@@ -107,15 +107,15 @@ exports.newAlgorithmicTradingBotModulesTradingSystem = function (processIndex) {
         }
 
         /* if these arrays are not definied already then initialize them */
-        initArrayIfUndefined(tradingSystem.errors)
-        initArrayIfUndefined(tradingSystem.warnings)
-        initArrayIfUndefined(tradingSystem.infos)
-        initArrayIfUndefined(tradingSystem.highlights)
-        initArrayIfUndefined(tradingSystem.values)
-        initArrayIfUndefined(tradingSystem.status)
-        initArrayIfUndefined(tradingSystem.progress)
-        initArrayIfUndefined(tradingSystem.running)
-        initArrayIfUndefined(tradingSystem.announcements)
+        if (tradingSystem.errors === undefined) { tradingSystem.errors = [] }
+        if (tradingSystem.warnings === undefined) { tradingSystem.warnings = [] }
+        if (tradingSystem.infos === undefined) { tradingSystem.infos = [] }
+        if (tradingSystem.highlights === undefined) { tradingSystem.highlights = [] }
+        if (tradingSystem.values === undefined) { tradingSystem.values = [] }
+        if (tradingSystem.status === undefined) { tradingSystem.status = [] }
+        if (tradingSystem.progress === undefined) { tradingSystem.progress = [] }
+        if (tradingSystem.running === undefined) { tradingSystem.running = [] }
+        if (tradingSystem.announcements === undefined) { tradingSystem.announcements = [] }
 
         tradingSystem.addError = function (errorDataArray) {
             /*
@@ -574,9 +574,4 @@ exports.newAlgorithmicTradingBotModulesTradingSystem = function (processIndex) {
         }
     }
 
-    function initArrayIfUndefined(property) {
-        if(property === undefined) {
-            property = []
-        }
-    }
 }

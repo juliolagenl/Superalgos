@@ -22,8 +22,8 @@ exports.dashboardsCommand = function dashboardsCommand() {
     }
 
     function runner(args) {
-        const arguments = []
-        if(args.minMemo) { arguments.push('minMemo')}
+        const runArguments = []
+        if(args.minMemo) { runArguments.push('minMemo')}
 
         const name = args.profile !== undefined ? 'sa-' + args.profile + '-dashboards' : 'sa-default-dashboards'
         const startProcess = {
@@ -44,7 +44,7 @@ exports.dashboardsCommand = function dashboardsCommand() {
             console.log('[INFO] Dashboards using profile: ' + args.profile)
         }
 
-        console.log('[INFO] Dashboards app starting with the following options: ', JSON.stringify(arguments))
+        console.log('[INFO] Dashboards app starting with the following options: ', JSON.stringify(runArguments))
         console.log('[INFO] Dashboards app pm2 logs location: ' + startProcess.log_file)
 
         pm2m.connect()

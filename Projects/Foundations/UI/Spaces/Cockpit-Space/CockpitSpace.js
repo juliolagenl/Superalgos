@@ -228,8 +228,8 @@ function newFoundationsCockpitSpace() {
 
         zeroPoint = thisObject.container.frame.frameThisPoint(zeroPoint)
 
-        let barColor = UI_COLOR.DARK_TURQUOISE // default
-        let textColor
+        let barColor = UI_COLOR.CHARLESTON_GREEN // default
+        let textColor = UI_COLOR.WHITE
 
         if (statusType !== undefined) {
             switch (statusType) {
@@ -254,15 +254,17 @@ function newFoundationsCockpitSpace() {
         browserCanvasContext.closePath()
         browserCanvasContext.fill()
 
+        /* Top Line */
         browserCanvasContext.beginPath()
         browserCanvasContext.rect(zeroPoint.x, zeroPoint.y, thisObject.container.frame.width, RED_LINE_HIGHT)
-        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.RUSTED_RED + ', ' + opacity + ')'
+        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.DARK_TURQUOISE + ', ' + opacity + ')'
         browserCanvasContext.closePath()
         browserCanvasContext.fill()
 
+        /* Bottom Line */
         browserCanvasContext.beginPath()
         browserCanvasContext.rect(zeroPoint.x, zeroPoint.y - RED_LINE_HIGHT + thisObject.container.frame.height, thisObject.container.frame.width, RED_LINE_HIGHT)
-        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.RUSTED_RED + ', ' + opacity + ')'
+        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.DARK_TURQUOISE + ', ' + opacity + ')'
         browserCanvasContext.closePath()
         browserCanvasContext.fill()
 

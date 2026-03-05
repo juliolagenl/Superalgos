@@ -101,7 +101,8 @@ describe('installExternalScripts()', () => {
   })
 })
 describe('runSetup()', () => {
-  it('should return success message if setup completes properly', () => {
-    expect(runSetup()).toEqual('Setup complete')
+  it('should return success message if setup completes properly', async () => {
+    const result = await runSetup()
+    expect(result).toEqual('Setup complete')
   })
 })

@@ -41,8 +41,8 @@ exports.multiCommand = function multiCommand() {
     }
 
     function runner(args) {
-        if(!(args.plaform || args.network || args.dashboards || args.socialTrading)) {
-            conosle.log(`At least one of ${chalk.italic('--platform')}, ${chalk.italic('--network')}, ${chalk.italic('--dashboards')} or ${chalk.italic('--socialTrading')} must be supplied`)
+        if(!(args.platform || args.network || args.dashboards || args.socialTrading)) {
+            console.log(`At least one of ${chalk.italic('--platform')}, ${chalk.italic('--network')}, ${chalk.italic('--dashboards')} or ${chalk.italic('--socialTrading')} must be supplied`)
             return
         }
 

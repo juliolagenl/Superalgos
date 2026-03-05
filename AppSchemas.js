@@ -17,8 +17,9 @@ exports.newAppSchemas = function () {
 
       function loadAppSchemasForAllProjects (resolve) {
         let projectsLoaded = 0
-        for (let i = 0; i < PROJECTS_SCHEMA.length; i++) {
-          let projectDefinition = PROJECTS_SCHEMA[i]
+        const projectSchemaToLoad = global.PROJECTS_SCHEMA || PROJECTS_SCHEMA
+        for (let i = 0; i < projectSchemaToLoad.length; i++) {
+          let projectDefinition = projectSchemaToLoad[i]
           loadAppSchemasForProject(projectDefinition.name)
         }
 
