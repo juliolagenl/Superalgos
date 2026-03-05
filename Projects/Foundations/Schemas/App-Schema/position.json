@@ -131,6 +131,12 @@
             "type": "node",
             "childType": "Position Quoted Asset",
             "autoAdd": true
+        },
+        {
+            "name": "leverage",
+            "type": "node",
+            "childType": "Leverage",
+            "project": "Algorithmic-Trading"
         }
     ]
 }

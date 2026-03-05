@@ -123,6 +123,11 @@
 
         // Exchange instantiation
         exchange = new exchangeClass(exchangeConstructorParams)
+
+        /* Futures Support */
+        if (sessionParameters.leverage !== undefined) {
+            exchange.options['defaultType'] = 'future'
+        }
         
         if (sandBox) {
             exchange.setSandboxMode(sandBox)

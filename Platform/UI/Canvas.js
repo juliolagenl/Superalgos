@@ -54,7 +54,7 @@ function newCanvas() {
             UI.projects.education.spaces.tutorialSpace.finalize()
             UI.projects.education.spaces.docsSpace.finalize()
             //thisObject.chatSpace.finalize()
-            UI.projects.foundations.sdsfsgfdpaces.sideSpace.finalize()
+            UI.projects.foundations.spaces.sideSpace.finalize()
             UI.projects.foundations.spaces.chartingSpace.finalize()
             UI.projects.foundations.spaces.floatingSpace.finalize()
             UI.projects.foundations.spaces.codeEditorSpace.finalize()

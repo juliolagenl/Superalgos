@@ -82,6 +82,18 @@
             "type": "node",
             "childType": "User Defined Parameters",
             "autoAdd": true
+        },
+        {
+            "name": "leverage",
+            "type": "node",
+            "childType": "Leverage",
+            "project": "Algorithmic-Trading"
+        },
+        {
+            "name": "marginType",
+            "type": "node",
+            "childType": "Margin Type",
+            "project": "Algorithmic-Trading"
         }
     ],
     "propertyNameAtParent": "tradingParameters"

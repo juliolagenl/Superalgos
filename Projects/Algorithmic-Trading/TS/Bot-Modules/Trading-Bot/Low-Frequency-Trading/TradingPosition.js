@@ -64,6 +64,13 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         tradingEngine.tradingCurrent.position.positionQuotedAsset.beginBalance.value = tradingEngine.tradingCurrent.tradingEpisode.episodeQuotedAsset.balance.value
         tradingEngine.tradingCurrent.position.situationName.value = situationName
 
+        /* Leverage */
+        if (sessionParameters.leverage !== undefined) {
+            tradingEngine.tradingCurrent.position.leverage.value = sessionParameters.leverage.config.value
+        } else {
+            tradingEngine.tradingCurrent.position.leverage.value = 1
+        }
+
         /* Initializing Stop and Take Phase */
         tradingEngine.tradingCurrent.position.stopLoss.stopLossPhase.value = 1
         tradingEngine.tradingCurrent.position.takeProfit.takeProfitPhase.value = 1
@@ -443,14 +450,20 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         calculatePositionStatistics()
 
         function calculateAssetsStatistics() {
+            /* Leverage Factor */
+            let leverage = 1
+            if (tradingEngine.tradingCurrent.position.leverage !== undefined) {
+                leverage = tradingEngine.tradingCurrent.position.leverage.value
+            }
+
             /* Profit Loss Calculation */
             tradingEngine.tradingCurrent.position.positionBaseAsset.profitLoss.value =
-                tradingEngine.tradingCurrent.tradingEpisode.episodeBaseAsset.balance.value -
-                tradingEngine.tradingCurrent.position.positionBaseAsset.beginBalance
+                (tradingEngine.tradingCurrent.tradingEpisode.episodeBaseAsset.balance.value -
+                tradingEngine.tradingCurrent.position.positionBaseAsset.beginBalance) * leverage
 
             tradingEngine.tradingCurrent.position.positionQuotedAsset.profitLoss.value =
-                tradingEngine.tradingCurrent.tradingEpisode.episodeQuotedAsset.balance.value -
-                tradingEngine.tradingCurrent.position.positionQuotedAsset.beginBalance
+                (tradingEngine.tradingCurrent.tradingEpisode.episodeQuotedAsset.balance.value -
+                tradingEngine.tradingCurrent.position.positionQuotedAsset.beginBalance) * leverage
 
             tradingEngine.tradingCurrent.position.positionBaseAsset.profitLoss.value = TS.projects.foundations.utilities.miscellaneousFunctions.truncateToThisPrecision(tradingEngine.tradingCurrent.position.positionBaseAsset.profitLoss.value, 10)
             tradingEngine.tradingCurrent.position.positionQuotedAsset.profitLoss.value = TS.projects.foundations.utilities.miscellaneousFunctions.truncateToThisPrecision(tradingEngine.tradingCurrent.position.positionQuotedAsset.profitLoss.value, 10)
