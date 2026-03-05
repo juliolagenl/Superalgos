@@ -94,6 +94,12 @@
             "type": "node",
             "childType": "Margin Type",
             "project": "Algorithmic-Trading"
+        },
+        {
+            "name": "positionMode",
+            "type": "node",
+            "childType": "Position Mode",
+            "project": "Algorithmic-Trading"
         }
     ],
     "propertyNameAtParent": "tradingParameters"

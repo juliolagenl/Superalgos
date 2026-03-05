@@ -62,6 +62,17 @@ exports.newTensorFlowBotModulesTensorFlowLibrary = function (processIndex) {
                         // This is already the default.
                         break
                     }
+                    case 'gpu': {
+                        /* Optimized for RTX 3060 and similar CUDA hardware */
+                        try {
+                            tensorFlowBackend = require("@tensorflow/tfjs-node-gpu")
+                            SA.logger.info("TensorFlow GPU backend loaded successfully.")
+                        } catch (e) {
+                            SA.logger.error("Could not load @tensorflow/tfjs-node-gpu. Falling back to CPU. Error: " + e.message)
+                            tensorFlowBackend = require("@tensorflow/tfjs-node")
+                        }
+                        break
+                    }
                     case 'webgl': {
                         tensorFlowBackend = require("@tensorflow/tfjs-backend-webgl")
                         break

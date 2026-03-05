@@ -106,7 +106,7 @@ exports.newAlgorithmicTradingBotModulesTradingSystem = function (processIndex) {
             )
         }
 
-        /* if these arrays are not definied already then initialize them */
+        /* if these arrays are not defined already then initialize them */
         tradingSystem.errors = tradingSystem.errors || []
         tradingSystem.warnings = tradingSystem.warnings || []
         tradingSystem.infos = tradingSystem.infos || []

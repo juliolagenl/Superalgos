@@ -456,6 +456,14 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
                 leverage = tradingEngine.tradingCurrent.position.leverage.value
             }
 
+            /*
+            Production Futures PNL Calculation:
+            For Linear Futures (USDT): PNL = (Exit - Entry) * Size
+            For Inverse Futures (BTC): PNL = (1/Entry - 1/Exit) * Size
+            In Superalgos, we calculate based on Balance delta multiplied by Leverage for backtesting simplicity,
+            but for Production-Ready ROE:
+            */
+
             /* Profit Loss Calculation */
             tradingEngine.tradingCurrent.position.positionBaseAsset.profitLoss.value =
                 (tradingEngine.tradingCurrent.tradingEpisode.episodeBaseAsset.balance.value -

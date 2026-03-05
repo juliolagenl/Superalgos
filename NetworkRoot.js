@@ -83,7 +83,7 @@ exports.newNetworkRoot = function newNetworkRoot() {
                 .then(() => SA.logger.info('Database migrations have run'))
         }
 
-        NT.app = require('./Network/NetwokApp.js').newNetworkApp()
+        NT.app = require('./Network/NetworkApp.js').newNetworkApp()
         NT.app.run()
     }
 }

@@ -82,9 +82,9 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
 
         function processExecutionNode(executionNode, stageStatus) {
 
-            preocessExecutionAlgorithms(executionNode)
+            processExecutionAlgorithms(executionNode)
 
-            function preocessExecutionAlgorithms(executionNode) {
+            function processExecutionAlgorithms(executionNode) {
                 for (let i = 0; i < executionNode.executionAlgorithms.length; i++) {
                     let executionAlgorithm = executionNode.executionAlgorithms[i]
                     processOrders(executionAlgorithm.marketBuyOrders)
@@ -638,7 +638,7 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
                 case 'Live Trading Session': {
                     break
                 }
-                case 'Fordward Testing Session': {
+                case 'Forward Testing Session': {
                     break
                 }
                 case 'Paper Trading Session': {
@@ -665,7 +665,7 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
             case 'Live Trading Session': {
                 break
             }
-            case 'Fordward Testing Session': {
+            case 'Forward Testing Session': {
                 break
             }
             case 'Paper Trading Session': {
@@ -827,7 +827,7 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
             case 'Live Trading Session': {
                 return
             }
-            case 'Fordward Testing Session': {
+            case 'Forward Testing Session': {
                 return
             }
             case 'Paper Trading Session': {
@@ -1064,7 +1064,7 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
             case 'Live Trading Session': {
                 return
             }
-            case 'Fordward Testing Session': {
+            case 'Forward Testing Session': {
                 return
             }
             case 'Paper Trading Session': {
@@ -1108,7 +1108,7 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
             case 'Live Trading Session': {
                 break
             }
-            case 'Fordward Testing Session': {
+            case 'Forward Testing Session': {
                 break
             }
             case 'Paper Trading Session': {
@@ -1289,7 +1289,7 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
                 passed = tradingSystem.checkConditions(situation, passed)
 
                 if (event.askPortfolioEventsManager !== undefined) {
-                    let response = await portfolioManagerClientModuleObject.askPortfolioEventsManager(event, passed)
+                    let response = await portfolioManagerClient.askPortfolioEventsManager(event, passed)
                     passed = response.passed
                 }
 
