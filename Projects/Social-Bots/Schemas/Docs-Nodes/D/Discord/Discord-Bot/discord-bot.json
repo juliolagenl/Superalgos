@@ -1,17 +1,17 @@
 {
     "type": "Discord Bot",
     "definition": {
-        "text": "The Discord Bot node is used for defining the configuration for a Discord Bot. This bot allows Superalgos to send announcements to a Discord Channel.",
+        "text": "The Discord Bot node is used for defining the configuration for a Discord Bot. This bot allows JulioBotPro to send announcements to a Discord Channel.",
         "updated": 1619546769461,
         "translations": [
             {
                 "language": "TR",
-                "text": "Discord Bot düğümü, bir Discord Bot için yapılandırmayı tanımlamak için kullanılır. Bu bot, Superalgos'un bir Discord Kanalına duyurular göndermesini sağlar.",
+                "text": "Discord Bot düğümü, bir Discord Bot için yapılandırmayı tanımlamak için kullanılır. Bu bot, JulioBotPro'un bir Discord Kanalına duyurular göndermesini sağlar.",
                 "updated": 1654396138578
             },
             {
                 "language": "DE",
-                "text": "Der Discord-Bot-Knoten dient zur Definition der Konfiguration eines Discord-Bots. Dieser Bot ermöglicht es Superalgos, Ankündigungen an einen Discord-Kanal zu senden.",
+                "text": "Der Discord-Bot-Knoten dient zur Definition der Konfiguration eines Discord-Bots. Dieser Bot ermöglicht es JulioBotPro, Ankündigungen an einen Discord-Kanal zu senden.",
                 "updated": 1705871294860
             }
         ]

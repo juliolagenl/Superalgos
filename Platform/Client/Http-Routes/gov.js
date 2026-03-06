@@ -104,7 +104,7 @@ exports.newGOVRoute = function newGOVRoute() {
                             await checkFork('Governance-Plugins')
                             await updateUser()
 
-                            async function checkFork(repo = 'Superalgos') {
+                            async function checkFork(repo = 'JulioBotPro') {
                                 let serverResponse = await PL.servers.GITHUB_SERVER.createGithubFork(
                                     username,
                                     token,
@@ -145,11 +145,11 @@ exports.newGOVRoute = function newGOVRoute() {
 
                                 const octokit = new Octokit({
                                     auth: token,
-                                    userAgent: 'Superalgos ' + SA.version
+                                    userAgent: 'JulioBotPro ' + SA.version
                                 })
 
                                 const repo = 'Governance-Plugins'
-                                const owner = 'Superalgos'
+                                const owner = 'JulioBotPro'
                                 const head = username + ':' + contributionsBranch
                                 //const base = currentBranch
                                 let base = undefined

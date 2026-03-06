@@ -5,7 +5,7 @@
           <img class="image" :src="dashboardIcon">
         </div>
         <div class="col-6 mt-4 text-center">
-          <h2><strong>Welcome to the Superalgos Governance Dashboard!</strong></h2>
+          <h2><strong>Welcome to the JulioBotPro Governance Dashboard!</strong></h2>
           <h5>(Under Construction ...)</h5>
                   <!-- Manage your SA tokens and control the distribution program from one place! -->
         </div>
@@ -282,7 +282,7 @@
        sendContribution() {
        },
         /* 
-        Urls to buy Tokens from Pankcake, 1Inch and URL to Superalgos Webpage
+        Urls to buy Tokens from Pankcake, 1Inch and URL to JulioBotPro Webpage
         */
         buyToken1 () {
           window.open('https://pancakeswap.finance/info/token/0xfb981ed9a92377ca4d75d924b9ca06df163924fd', '_blank') 
@@ -291,7 +291,7 @@
           window.open('https://app.1inch.io/#/1/simple/swap/USDT/SA', '_blank') 
         },
         mainPage () {
-          window.open('https://superalgos.org/index.shtml', '_blank')
+          window.open('https://juliobotpro.org/index.shtml', '_blank')
         }
       },
     }  

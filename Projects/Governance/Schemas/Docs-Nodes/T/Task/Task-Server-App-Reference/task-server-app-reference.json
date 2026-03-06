@@ -24,22 +24,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "By having access to the User's signing account, the current task will now be able to access the Superalgos peer to peer network.",
+            "text": "By having access to the User's signing account, the current task will now be able to access the JulioBotPro peer to peer network.",
             "updated": 1642820815167,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Получив доступ к учетной записи пользователя, текущая задача теперь сможет получить доступ к одноранговой сети Superalgos.",
+                    "text": "Получив доступ к учетной записи пользователя, текущая задача теперь сможет получить доступ к одноранговой сети JulioBotPro.",
                     "updated": 1645183452744
                 },
                 {
                     "language": "TR",
-                    "text": "Kullanıcının imzalama hesabına erişim sağlayarak, mevcut görev artık Superalgos eşler arası ağa erişebilecek.",
+                    "text": "Kullanıcının imzalama hesabına erişim sağlayarak, mevcut görev artık JulioBotPro eşler arası ağa erişebilecek.",
                     "updated": 1666689551602
                 },
                 {
                     "language": "DE",
-                    "text": "Durch den Zugriff auf das Benutzerkonto kann die aktuelle Aufgabe nun auf das Superalgos Peer-to-Peer-Netzwerk zugreifen.",
+                    "text": "Durch den Zugriff auf das Benutzerkonto kann die aktuelle Aufgabe nun auf das JulioBotPro Peer-to-Peer-Netzwerk zugreifen.",
                     "updated": 1704578435012
                 }
             ]

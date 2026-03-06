@@ -1,5 +1,5 @@
 {
-    "type": "Superalgos Storage",
+    "type": "JulioBotPro Storage",
     "menuItems": [
         {
             "action": "Configure",
@@ -13,9 +13,9 @@
             "action": "Add UI Object",
             "actionProject": "Visual-Scripting",
             "actionFunction": "payload.executeAction",
-            "label": "Add Superalgos Storage Container",
-            "translationKey": "add.superalgosStorageContainer",
-            "relatedUiObject": "Superalgos Storage Container",
+            "label": "Add JulioBotPro Storage Container",
+            "translationKey": "add.juliobotproStorageContainer",
+            "relatedUiObject": "JulioBotPro Storage Container",
             "relatedUiObjectProject": "Open-Storage"
         },      
         {
@@ -42,12 +42,12 @@
     "attachingRules": {
         "compatibleTypes": "->User Storage->"
     },
-    "propertyNameAtParent": "superalgosStorage",
+    "propertyNameAtParent": "juliobotproStorage",
     "childrenNodesProperties": [
         {
-            "name": "superalgosStorageContainers",
+            "name": "juliobotproStorageContainers",
             "type": "array",
-            "childType": "Superalgos Storage Container",
+            "childType": "JulioBotPro Storage Container",
             "autoAdd": false
         }
     ]

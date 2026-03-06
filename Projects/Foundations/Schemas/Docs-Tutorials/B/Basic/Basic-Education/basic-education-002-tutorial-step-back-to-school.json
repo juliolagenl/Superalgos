@@ -29,17 +29,17 @@
             },
             {
                 "language": "TR",
-                "text": "Arkadaşım \"Superalgos'a Hoş Geldiniz dersinin size etrafı gösterdiğini ve birkaç ucuz numarayla sizi büyülediğini duydum... Ne gösteriş ama !:-)",
+                "text": "Arkadaşım \"JulioBotPro'a Hoş Geldiniz dersinin size etrafı gösterdiğini ve birkaç ucuz numarayla sizi büyülediğini duydum... Ne gösteriş ama !:-)",
                 "updated": 1670336945922
             },
             {
                 "language": "RU",
-                "text": "Я слышал, мой друг, что учебник Welcome to Superalgos показал вам все необходимое и заворожил вас несколькими простыми трюками... Вот это показуха!",
+                "text": "Я слышал, мой друг, что учебник Welcome to JulioBotPro показал вам все необходимое и заворожил вас несколькими простыми трюками... Вот это показуха!",
                 "updated": 1640858585433
             },
             {
                 "language": "ID",
-                "text": "Aku mendengar temanku  Welcome to Superalgos Tutorial menunjukkan kamu sekeliling bot serta memperkenalkan beberapa trik mudah... Pertunjukan yang luar biasa bukan!",
+                "text": "Aku mendengar temanku  Welcome to JulioBotPro Tutorial menunjukkan kamu sekeliling bot serta memperkenalkan beberapa trik mudah... Pertunjukan yang luar biasa bukan!",
                 "updated": 1641093078598
             },
             {
@@ -96,43 +96,43 @@
         },
         {
             "style": "Text",
-            "text": "Learning Superalgos is quite an endeavor! Not because it's difficult, but because the system is vast, extremely flexible, and is built on a new paradigm that is not obvious in the beginning...",
+            "text": "Learning JulioBotPro is quite an endeavor! Not because it's difficult, but because the system is vast, extremely flexible, and is built on a new paradigm that is not obvious in the beginning...",
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Imparare Superalgos è impegantivo! Non perchè sia difficile, ma perchè il sistema è vasto, molto flessibile e costruito secondo un nuovo paradigma che non è scontato all'inizio...",
+                    "text": "Imparare JulioBotPro è impegantivo! Non perchè sia difficile, ma perchè il sistema è vasto, molto flessibile e costruito secondo un nuovo paradigma che non è scontato all'inizio...",
                     "updated": 1619458791004,
                     "style": "Text"
                 },
                 {
                     "language": "ES",
-                    "text": "¡Aprender Superalgos es todo un esfuerzo! No porque sea difícil, sino porque el sistema es vasto, extremadamente flexible y está construido sobre un nuevo paradigma que al principio no es obvio...",
+                    "text": "¡Aprender JulioBotPro es todo un esfuerzo! No porque sea difícil, sino porque el sistema es vasto, extremadamente flexible y está construido sobre un nuevo paradigma que al principio no es obvio...",
                     "updated": 1627322852878,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos zu lernen ist ein ziemliches Unterfangen! Nicht, weil es schwierig ist, sondern weil das System sehr umfangreich, extrem flexibel und auf einem neuen Paradigma aufgebaut ist, das am Anfang nicht offensichtlich ist...",
+                    "text": "JulioBotPro zu lernen ist ein ziemliches Unterfangen! Nicht, weil es schwierig ist, sondern weil das System sehr umfangreich, extrem flexibel und auf einem neuen Paradigma aufgebaut ist, das am Anfang nicht offensichtlich ist...",
                     "updated": 1634296907253
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'u öğrenmek oldukça zahmetli bir iştir! Zor olduğu için değil, sistem çok geniş, son derece esnek ve yeni bir paradigma üzerine kurulu olduğu için...",
+                    "text": "JulioBotPro'u öğrenmek oldukça zahmetli bir iştir! Zor olduğu için değil, sistem çok geniş, son derece esnek ve yeni bir paradigma üzerine kurulu olduğu için...",
                     "updated": 1636698298697
                 },
                 {
                     "language": "RU",
-                    "text": "Изучение Superalgos - довольно сложное занятие! Не потому, что это сложно, а потому, что система обширна, чрезвычайно гибка и построена на новой парадигме, которая не очевидна в начале...",
+                    "text": "Изучение JulioBotPro - довольно сложное занятие! Не потому, что это сложно, а потому, что система обширна, чрезвычайно гибка и построена на новой парадигме, которая не очевидна в начале...",
                     "updated": 1640858657887
                 },
                 {
                     "language": "ID",
-                    "text": "Belajar Superalgos cukup sulit! Bukan karena susah, tetapi karena sistemnya luas, sangat fleksibel, dan dibangun di atas paradigma baru yang tidak tentu pada awalnya...",
+                    "text": "Belajar JulioBotPro cukup sulit! Bukan karena susah, tetapi karena sistemnya luas, sangat fleksibel, dan dibangun di atas paradigma baru yang tidak tentu pada awalnya...",
                     "updated": 1641092701951
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos leren is een hele onderneming! Niet omdat het moeilijk is, maar omdat het systeem enorm is, extreem flexibel en gebouwd is op een nieuw paradigma dat in het begin niet voor de hand ligt...",
+                    "text": "JulioBotPro leren is een hele onderneming! Niet omdat het moeilijk is, maar omdat het systeem enorm is, extreem flexibel en gebouwd is op een nieuw paradigma dat in het begin niet voor de hand ligt...",
                     "updated": 1668333811196
                 }
             ]

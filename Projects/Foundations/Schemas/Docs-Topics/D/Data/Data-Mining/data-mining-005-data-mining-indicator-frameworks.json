@@ -335,22 +335,22 @@
         },
         {
             "style": "Success",
-            "text": "Most likely your new Bot will be added to the Superalgos project, so you should find the Project Schema File inside the Projects folder.",
+            "text": "Most likely your new Bot will be added to the JulioBotPro project, so you should find the Project Schema File inside the Projects folder.",
             "updated": 1622196885148,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Höchstwahrscheinlich wird Ihr neuer Bot zum Superalgos-Projekt hinzugefügt, so dass Sie die Project Schema File (Datei) im Ordner Projects finden sollten.",
+                    "text": "Höchstwahrscheinlich wird Ihr neuer Bot zum JulioBotPro-Projekt hinzugefügt, so dass Sie die Project Schema File (Datei) im Ordner Projects finden sollten.",
                     "updated": 1634681854110
                 },
                 {
                     "language": "RU",
-                    "text": "Скорее всего, ваш новый бот будет добавлен в проект Superalgos, поэтому вы должны найти файл Project Schema проекта в папке Projects.",
+                    "text": "Скорее всего, ваш новый бот будет добавлен в проект JulioBotPro, поэтому вы должны найти файл Project Schema проекта в папке Projects.",
                     "updated": 1639401291725
                 },
                 {
                     "language": "TR",
-                    "text": "İpucu: Büyük olasılıkla yeni Bot'unuz Superalgos projesine eklenecektir, bu nedenle Proje Şema Dosyasını ( Project Schema File ) Projeler klasöründe bulmalısınız.",
+                    "text": "İpucu: Büyük olasılıkla yeni Bot'unuz JulioBotPro projesine eklenecektir, bu nedenle Proje Şema Dosyasını ( Project Schema File ) Projeler klasöründe bulmalısınız.",
                     "updated": 1645368708156
                 }
             ]

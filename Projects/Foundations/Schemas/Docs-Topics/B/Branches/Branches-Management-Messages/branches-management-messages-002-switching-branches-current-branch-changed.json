@@ -3,22 +3,22 @@
     "pageNumber": "2",
     "type": "Switching Branches - Current Branch Changed",
     "definition": {
-        "text": "You are now standing at the new Current Branch, but the App is still running the code of the previous branch. To finish this process you need to restart the Superalgos Client and reload the UI.  ",
+        "text": "You are now standing at the new Current Branch, but the App is still running the code of the previous branch. To finish this process you need to restart the JulioBotPro Client and reload the UI.  ",
         "updated": 1610543555871,
         "translations": [
             {
                 "language": "RU",
-                "text": "Теперь вы находитесь в новой текущей ветке (Current Branch), но приложение все еще выполняет код предыдущей ветки. Чтобы завершить этот процесс, необходимо перезапустить Superalgos Client и перезагрузить пользовательский интерфейс UI.",
+                "text": "Теперь вы находитесь в новой текущей ветке (Current Branch), но приложение все еще выполняет код предыдущей ветки. Чтобы завершить этот процесс, необходимо перезапустить JulioBotPro Client и перезагрузить пользовательский интерфейс UI.",
                 "updated": 1640236393288
             },
             {
                 "language": "TR",
-                "text": "Özet: Şu anda yeni Mevcut Şubede duruyorsunuz, ancak Uygulama hala önceki şubenin kodunu çalıştırıyor. Bu işlemi bitirmek için Superalgos İstemcisini yeniden başlatmanız ve kullanıcı arayüzünü ( UI ) yeniden yüklemeniz gerekir.",
+                "text": "Özet: Şu anda yeni Mevcut Şubede duruyorsunuz, ancak Uygulama hala önceki şubenin kodunu çalıştırıyor. Bu işlemi bitirmek için JulioBotPro İstemcisini yeniden başlatmanız ve kullanıcı arayüzünü ( UI ) yeniden yüklemeniz gerekir.",
                 "updated": 1644420090358
             },
             {
                 "language": "DE",
-                "text": "Sie befinden sich nun im neuen aktuellen Zweig, aber die App führt noch den Code des vorherigen Zweigs aus. Um diesen Prozess abzuschließen, müssen Sie den Superalgos Client neu starten und die Benutzeroberfläche (UI) neu laden.",
+                "text": "Sie befinden sich nun im neuen aktuellen Zweig, aber die App führt noch den Code des vorherigen Zweigs aus. Um diesen Prozess abzuschließen, müssen Sie den JulioBotPro Client neu starten und die Benutzeroberfläche (UI) neu laden.",
                 "updated": 1680719484058
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Success",
-            "text": "Also remember that if you have tasks running at the same machine where the Superalgos Client is, they are still running the previous branch code. You need to restart them too after you restart the client.",
+            "text": "Also remember that if you have tasks running at the same machine where the JulioBotPro Client is, they are still running the previous branch code. You need to restart them too after you restart the client.",
             "updated": 1610543634663,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Также помните, что если на той же машине, где находится клиент Superalgos, запущены задачи, они все еще выполняют код предыдущей ветки. Их тоже нужно перезапустить после перезапуска клиента.",
+                    "text": "Также помните, что если на той же машине, где находится клиент JulioBotPro, запущены задачи, они все еще выполняют код предыдущей ветки. Их тоже нужно перезапустить после перезапуска клиента.",
                     "updated": 1640236412812
                 },
                 {
                     "language": "TR",
-                    "text": "İpucu: Ayrıca, Superalgos İstemcisinin bulunduğu makinede çalışan görevleriniz varsa, bunların hala önceki şube kodunu çalıştırdığını unutmayın. İstemciyi ( Client ) yeniden başlattıktan sonra onları da yeniden başlatmanız gerekir.",
+                    "text": "İpucu: Ayrıca, JulioBotPro İstemcisinin bulunduğu makinede çalışan görevleriniz varsa, bunların hala önceki şube kodunu çalıştırdığını unutmayın. İstemciyi ( Client ) yeniden başlattıktan sonra onları da yeniden başlatmanız gerekir.",
                     "updated": 1644420079691
                 },
                 {
                     "language": "DE",
-                    "text": "Denken Sie auch daran, dass Aufgaben, die auf demselben Rechner laufen, auf dem sich auch der Superalgos- Client befindet, immer noch den vorherigen Zweigcode ausführen. Sie müssen auch sie neu starten, nachdem Sie den client neu gestartet haben.",
+                    "text": "Denken Sie auch daran, dass Aufgaben, die auf demselben Rechner laufen, auf dem sich auch der JulioBotPro- Client befindet, immer noch den vorherigen Zweigcode ausführen. Sie müssen auch sie neu starten, nachdem Sie den client neu gestartet haben.",
                     "updated": 1680719512708
                 }
             ]
@@ -69,22 +69,22 @@
         },
         {
             "style": "Note",
-            "text": "This change does not affet other nodes running Superalgos. The only one affected is the one you are connecting to the UI.",
+            "text": "This change does not affet other nodes running JulioBotPro. The only one affected is the one you are connecting to the UI.",
             "updated": 1621288204638,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Это изменение не затрагивает другие узлы, на которых работает Superalgos. Затронут только тот узел, который вы подключаете к пользовательскому интерфейсу.",
+                    "text": "Это изменение не затрагивает другие узлы, на которых работает JulioBotPro. Затронут только тот узел, который вы подключаете к пользовательскому интерфейсу.",
                     "updated": 1640236455833
                 },
                 {
                     "language": "TR",
-                    "text": "Not: Bu değişiklik, Superalgos çalıştıran diğer düğümleri etkilemez. Etkilenen tek kişi, kullanıcı arayüzüne ( UI ) bağladığınızdır.",
+                    "text": "Not: Bu değişiklik, JulioBotPro çalıştıran diğer düğümleri etkilemez. Etkilenen tek kişi, kullanıcı arayüzüne ( UI ) bağladığınızdır.",
                     "updated": 1644420191869
                 },
                 {
                     "language": "DE",
-                    "text": "Diese Änderung betrifft keine anderen Knoten, auf denen Superalgos läuft. Es ist nur derjenige betroffen, den Sie mit der Benutzeroberfläche (UI )verbinden.",
+                    "text": "Diese Änderung betrifft keine anderen Knoten, auf denen JulioBotPro läuft. Es ist nur derjenige betroffen, den Sie mit der Benutzeroberfläche (UI )verbinden.",
                     "updated": 1680719551147
                 }
             ]

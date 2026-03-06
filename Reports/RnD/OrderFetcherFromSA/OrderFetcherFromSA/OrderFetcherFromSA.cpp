@@ -337,7 +337,7 @@ int main(int argc, char** argv)
     // * Process program arguments
     options.add_options()
         ("e,exchange", "i.e. binance. *** This is a mandatory argument ***", cxxopts::value<string>())
-        ("p,path-to-SA-install", "This is the path up to the 'Superalgos' directory of your install.\nFor Windows users it might be something like '/Users/YourUserName'\n"
+        ("p,path-to-SA-install", "This is the path up to the 'JulioBotPro' directory of your install.\nFor Windows users it might be something like '/Users/YourUserName'\n"
                                  "Careful when using '~' when trying to access your home directory and that you let the operating system expand it. i.e. don't put it in quotes", cxxopts::value<string>())
         ("m,month", "Orders for specific month. i.e. 1 = Jan, 2 = Feb etc.", cxxopts::value<int>())
         ("h,help", "(This) basic usage help")
@@ -349,7 +349,7 @@ int main(int argc, char** argv)
 
     if (argc == 1 || result.count("help") || !result.count("exchange") )
     {
-        cout << endl << "Order Fetcher (direct) from Superalgos (logs)         Ver: " << version << endl << endl;
+        cout << endl << "Order Fetcher (direct) from JulioBotPro (logs)         Ver: " << version << endl << endl;
         cout << options.help() << endl;
         return 0;
     }
@@ -383,7 +383,7 @@ int main(int argc, char** argv)
     }
 
     myPath = stringHomePath;
-    myPath += "/Superalgos";
+    myPath += "/JulioBotPro";
 
     if (exists(myPath))
     {
@@ -392,8 +392,8 @@ int main(int argc, char** argv)
     }
     else
     {
-        cout << endl << "Could not find Superalgos directory: " << myPath << endl;
-        cout << "Perhaps the path to Superalgos isn't quite right?" << endl;
+        cout << endl << "Could not find JulioBotPro directory: " << myPath << endl;
+        cout << "Perhaps the path to JulioBotPro isn't quite right?" << endl;
         return 0;
     }
 

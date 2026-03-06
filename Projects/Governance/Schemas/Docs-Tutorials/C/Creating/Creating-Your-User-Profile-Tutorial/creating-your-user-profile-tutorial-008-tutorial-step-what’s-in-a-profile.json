@@ -41,33 +41,33 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Your profile is set up just like the rest of the Superalgos system. It is a hierarchy of nodes. Only this hierarchy defines how you intend to use the Token Power you have earned or is delegated to you by other users. ",
+            "text": "Your profile is set up just like the rest of the JulioBotPro system. It is a hierarchy of nodes. Only this hierarchy defines how you intend to use the Token Power you have earned or is delegated to you by other users. ",
             "updated": 1629165991225,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Tu perfil está configurado como el resto del sistema Superalgos. Es una jerarquía de nodos. Solo esta jerarquía define cómo pretende utilizar el Token Power que has ganado o que otros usuarios te delegan.",
+                    "text": "Tu perfil está configurado como el resto del sistema JulioBotPro. Es una jerarquía de nodos. Solo esta jerarquía define cómo pretende utilizar el Token Power que has ganado o que otros usuarios te delegan.",
                     "updated": 1630875440411,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "Profiliniz tıpkı Superalgos sisteminin geri kalanda olduğu gibi kurulur. Bu bir düğüm hiyerarşisidir. Yalnızca bu hiyerarşi, kazandığınız veya diğer kullanıcılar tarafından size devredilen Token Gücünü ( Token Power ) nasıl kullanmayı planladığınızı tanımlar.",
+                    "text": "Profiliniz tıpkı JulioBotPro sisteminin geri kalanda olduğu gibi kurulur. Bu bir düğüm hiyerarşisidir. Yalnızca bu hiyerarşi, kazandığınız veya diğer kullanıcılar tarafından size devredilen Token Gücünü ( Token Power ) nasıl kullanmayı planladığınızı tanımlar.",
                     "updated": 1637159542629
                 },
                 {
                     "language": "RU",
-                    "text": "Ваш профиль настроен так же, как и остальная часть системы Superalgos. Это иерархия узлов. Только эта иерархия определяет, как вы собираетесь использовать свой Token Power, который вы заработали или делегировали вам другие пользователи.",
+                    "text": "Ваш профиль настроен так же, как и остальная часть системы JulioBotPro. Это иерархия узлов. Только эта иерархия определяет, как вы собираетесь использовать свой Token Power, который вы заработали или делегировали вам другие пользователи.",
                     "updated": 1639045524305
                 },
                 {
                     "language": "DE",
-                    "text": "Ihr Profil ist genauso aufgebaut wie der Rest des Superalgos-Systems. Es ist eine Hierarchie von Knotenpunkten. Nur diese Hierarchie legt fest, wie Sie die Token Power, die Sie verdient haben oder die Ihnen von anderen Nutzern übertragen wurde, zu verwenden gedenken.",
+                    "text": "Ihr Profil ist genauso aufgebaut wie der Rest des JulioBotPro-Systems. Es ist eine Hierarchie von Knotenpunkten. Nur diese Hierarchie legt fest, wie Sie die Token Power, die Sie verdient haben oder die Ihnen von anderen Nutzern übertragen wurde, zu verwenden gedenken.",
                     "updated": 1640072680734
                 },
                 {
                     "language": "ID",
-                    "text": "Profil mu diatur sama seperti sistem Superalgos lainnya. Itu merupakan node dari hirarki. Hanya hirarki ini yang mendefinisikan bagaimana maksud dari menggunakan Token Power kamu yang telah didapat atau delegasikan kepadamu dari pengguna lainnya.",
+                    "text": "Profil mu diatur sama seperti sistem JulioBotPro lainnya. Itu merupakan node dari hirarki. Hanya hirarki ini yang mendefinisikan bagaimana maksud dari menggunakan Token Power kamu yang telah didapat atau delegasikan kepadamu dari pengguna lainnya.",
                     "updated": 1670849489177
                 }
             ]

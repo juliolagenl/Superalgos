@@ -19,7 +19,7 @@ const port = 34248 // Default HTTP port
 
 // Check if it's the first time you run this app
 function firstRun() {
-  const configPath = path.join(process.env.DATA_PATH, '/Superalgos_Data/FirstRun');
+  const configPath = path.join(process.env.DATA_PATH, '/JulioBotPro_Data/FirstRun');
 
   if (fs.existsSync(configPath)) {
     return false;
@@ -29,7 +29,7 @@ function firstRun() {
     fs.writeFileSync(configPath, '')
   } catch (error) {
     if (error.code === 'ENOENT') {
-      fs.mkdirSync(path.join(process.env.DATA_PATH, '/Superalgos_Data/'), {recursive: true});
+      fs.mkdirSync(path.join(process.env.DATA_PATH, '/JulioBotPro_Data/'), {recursive: true});
       return firstRun();
     }
 
@@ -141,7 +141,7 @@ function openMain(workspace) {
         type: 'question',
         buttons: ['Yes', 'No'],
         title: 'Confirm',
-        message: 'Do you really want to close Superalgos?'
+        message: 'Do you really want to close JulioBotPro?'
       }
     )
       // 0 for Yes
@@ -201,7 +201,7 @@ function openConsoleWindow() {
         type: 'question',
         buttons: ['Yes', 'No'],
         title: 'Confirm',
-        message: 'Do you really want to close Superalgos?'
+        message: 'Do you really want to close JulioBotPro?'
       }
     )
       // 0 for Yes
@@ -307,7 +307,7 @@ function createMainMenus() {
         {
           label: 'New/Update',
           click: async () => {
-            data = {newUser: ["Governance", "Plugin → Token-Distribution-Superalgos"]}
+            data = {newUser: ["Governance", "Plugin → Token-Distribution-JulioBotPro"]}
             mainWindow.webContents.send("fromMaster", data)
           }
         },

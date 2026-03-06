@@ -14,7 +14,7 @@ function newEthereumFunctionLibraryAccounts() {
             entropy: walletAccountNode.id + (new Date()).valueOf()
         }
 
-        let url = 'WEB3' // we don't need to ask this to any specific superalgos node.
+        let url = 'WEB3' // we don't need to ask this to any specific juliobotpro node.
 
         httpRequest(JSON.stringify(params), url, onResponse)
 

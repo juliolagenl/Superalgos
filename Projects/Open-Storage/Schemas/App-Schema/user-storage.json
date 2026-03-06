@@ -23,12 +23,12 @@
         {
             "action": "Add UI Object",
             "disableIfPropertyIsDefined": true,
-            "propertyToCheckFor": "superalgosStorage",
+            "propertyToCheckFor": "juliobotproStorage",
             "actionProject": "Visual-Scripting",
             "actionFunction": "payload.executeAction",
-            "label": "Add Superalgos Storage",
-            "translationKey": "add.superalgosStorage",
-            "relatedUiObject": "Superalgos Storage",
+            "label": "Add JulioBotPro Storage",
+            "translationKey": "add.juliobotproStorage",
+            "relatedUiObject": "JulioBotPro Storage",
             "relatedUiObjectProject": "Open-Storage"
         },        
         {
@@ -64,9 +64,9 @@
             "autoAdd": false
         },
         {
-            "name": "superalgosStorage",
+            "name": "juliobotproStorage",
             "type": "node",
-            "childType": "Superalgos Storage",
+            "childType": "JulioBotPro Storage",
             "autoAdd": false
         }
     ]

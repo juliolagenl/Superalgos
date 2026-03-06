@@ -73,7 +73,7 @@ exports.documentationExporter = function documentationExporter() {
 
     function write() {
         const title = dom.window.document.createElement('title')
-        title.innerHTML = 'Superalgos - ' + thisObject.docsSchemaDocument.type.replace(/"/g, '&quot;').replace(/'/g, '&apos;')
+        title.innerHTML = 'JulioBotPro - ' + thisObject.docsSchemaDocument.type.replace(/"/g, '&quot;').replace(/'/g, '&apos;')
         dom.window.document.getElementsByTagName('head')[0].appendChild(title)
 
         const description = dom.window.document.createElement('meta')
@@ -222,7 +222,7 @@ exports.documentationExporter = function documentationExporter() {
             docsContentDiv.innerHTML = HTML
             // Create tooltip objects for all the elements
             // tippy('#tooltip-container', {
-            //     theme: "superalgos"
+            //     theme: "juliobotpro"
             // });
 
             // hightlightEmbeddedCode()

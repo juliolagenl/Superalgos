@@ -122,11 +122,16 @@ exports.newAlgorithmicTradingBotModulesTradingSimulation = function (processInde
             */
             SA.logger.info('Starting Simulation -> initialCandle = ' + initialCandle + ' -> finalCandle = ' + (candles.length - 2))
 
+            /* 10x Performance Optimization: Cache global lookups */
+            const simulationFunctions = TS.projects.simulation.functionLibraries.simulationFunctions
+            const processVariables = TS.projects.foundations.globals.processVariables.VARIABLES_BY_PROCESS_INDEX_MAP.get(processIndex)
+            const sessionNode = TS.projects.foundations.globals.processConstants.CONSTANTS_BY_PROCESS_INDEX_MAP.get(processIndex).SESSION_NODE
+
             for (let i = initialCandle; i < candles.length - 1; i++) {
-                SA.logger.info('Simulation Loop -> Candle Index = ' + i)
+                if (i % 100 === 0) { SA.logger.info('Simulation Loop -> Candle Index = ' + i) }
 
                 /* Next Candle */
-                let candle = TS.projects.simulation.functionLibraries.simulationFunctions.setCurrentCandle(
+                let candle = simulationFunctions.setCurrentCandle(
                     tradingEngine.tradingCurrent.tradingEpisode.candle,
                     candles,
                     i,

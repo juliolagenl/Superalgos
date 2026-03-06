@@ -135,7 +135,7 @@ exports.newSocialTradingFunctionLibrariesSocialEntitiesProfile = function () {
                 return
             }
 
-            const SUPERALGOS_ORGANIZATION_NAME = 'Superalgos'
+            const SUPERALGOS_ORGANIZATION_NAME = 'JulioBotPro'
             const GOVERNANCE_PLUGINS_REPO_NAME = 'Governance-Plugins'
             const GOVERNANCE_PLUGINS_REPO_BRANCH = 'develop'
             const SOCIAL_TRADING_REPO_NAME = profileMessage.socialEntityHandle + "-" + profileMessage.socialEntityType.replace(' ', '-') + "-Data"
@@ -144,7 +144,7 @@ exports.newSocialTradingFunctionLibrariesSocialEntitiesProfile = function () {
             const RetryOctokit = Octokit.plugin(retry)
             const octokit = new RetryOctokit({
                 auth: storageProviderToken,
-                userAgent: 'Superalgos ' + SA.version
+                userAgent: 'JulioBotPro ' + SA.version
             })
 
             await loadUserProfileFromStorage()

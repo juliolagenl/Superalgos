@@ -3,22 +3,22 @@
     "pageNumber": "1",
     "type": "Gov Message - Pull Requests Processed",
     "definition": {
-        "text": "The pull requests at the main Superalgos repository have been successfully processed.",
+        "text": "The pull requests at the main JulioBotPro repository have been successfully processed.",
         "updated": 1628336677481,
         "translations": [
             {
                 "language": "DE",
-                "text": "Die Pull Requests im Haupt-Repository von Superalgos wurden erfolgreich bearbeitet.",
+                "text": "Die Pull Requests im Haupt-Repository von JulioBotPro wurden erfolgreich bearbeitet.",
                 "updated": 1700772586768
             },
             {
                 "language": "RU",
-                "text": "Запросы на извлечение (Pull Request, PR) в основном репозитории Superalgos были успешно обработаны.",
+                "text": "Запросы на извлечение (Pull Request, PR) в основном репозитории JulioBotPro были успешно обработаны.",
                 "updated": 1645626855724
             },
             {
                 "language": "TR",
-                "text": "Özet: Ana Superalgos deposundaki çekme istekleri başarıyla işlendi.",
+                "text": "Özet: Ana JulioBotPro deposundaki çekme istekleri başarıyla işlendi.",
                 "updated": 1646741028459
             }
         ]

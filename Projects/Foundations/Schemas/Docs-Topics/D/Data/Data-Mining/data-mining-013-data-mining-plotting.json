@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Superalgos has the capability to allow it's users to create plotters without writing any code. The plotter is defined at the Designer Space. This is done by means of defining vertices and polygons. Users can create custom charts for any Dataset.",
+            "text": "JulioBotPro has the capability to allow it's users to create plotters without writing any code. The plotter is defined at the Designer Space. This is done by means of defining vertices and polygons. Users can create custom charts for any Dataset.",
             "updated": 1622227235452,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos bietet die Möglichkeit, Plotter zu erstellen, ohne dass ein Code geschrieben werden muss. Der Plotter wird im Designer Space definiert. Dies geschieht durch die Definition von Scheitelpunkten und Polygonen. Benutzer können benutzerdefinierte Diagramme für jedes Dataset erstellen.",
+                    "text": "JulioBotPro bietet die Möglichkeit, Plotter zu erstellen, ohne dass ein Code geschrieben werden muss. Der Plotter wird im Designer Space definiert. Dies geschieht durch die Definition von Scheitelpunkten und Polygonen. Benutzer können benutzerdefinierte Diagramme für jedes Dataset erstellen.",
                     "updated": 1635106017833
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos позволяет пользователям создавать плоттеры без написания кода. Плоттер определяется в пространстве Designer Space. Это делается посредством определения вершин и полигонов. Пользователи могут создавать собственные диаграммы для любого набора данных Dataset.",
+                    "text": "JulioBotPro позволяет пользователям создавать плоттеры без написания кода. Плоттер определяется в пространстве Designer Space. Это делается посредством определения вершин и полигонов. Пользователи могут создавать собственные диаграммы для любого набора данных Dataset.",
                     "updated": 1639580856393
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, kullanıcıları herhangi bir kod yazmadan çiziciler oluşturmasına izin verme yeteneğine sahiptir. Çizici, Tasarımcı Alanında tanımlanır. Bu, köşeleri ve çokgenleri tanımlayarak yapılır. Kullanıcılar, herhangi bir Veri Kümesi ( Dataset ) için özel grafikler oluşturabilir.",
+                    "text": "JulioBotPro, kullanıcıları herhangi bir kod yazmadan çiziciler oluşturmasına izin verme yeteneğine sahiptir. Çizici, Tasarımcı Alanında tanımlanır. Bu, köşeleri ve çokgenleri tanımlayarak yapılır. Kullanıcılar, herhangi bir Veri Kümesi ( Dataset ) için özel grafikler oluşturabilir.",
                     "updated": 1645964011882
                 }
             ]

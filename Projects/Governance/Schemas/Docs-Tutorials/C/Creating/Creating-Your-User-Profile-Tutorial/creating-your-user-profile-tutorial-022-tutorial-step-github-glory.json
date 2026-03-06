@@ -3,7 +3,7 @@
     "pageNumber": "22",
     "type": "Tutorial Step - GitHub Glory",
     "definition": {
-        "text": "Now, the Github Program rewards you with more tokens for helping developers find Superalgos on Github.com search!",
+        "text": "Now, the Github Program rewards you with more tokens for helping developers find JulioBotPro on Github.com search!",
         "updated": 1630601440266,
         "icon": {
             "name": "Programs\\github-program",
@@ -12,28 +12,28 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "¡Ahora el Github Program te recompensa con más tokens por ayudar a los desarrolladores a encontrar Superalgos en la búsqueda de Github.com!",
+                "text": "¡Ahora el Github Program te recompensa con más tokens por ayudar a los desarrolladores a encontrar JulioBotPro en la búsqueda de Github.com!",
                 "updated": 1630892122507,
                 "style": "Definition"
             },
             {
                 "language": "TR",
-                "text": "Github Programı ( Github Program ), geliştiricilerin Github.com aramasında Superalgos bulmasına yardımcı olduğunuz için sizi daha fazla token'la ödüllendirir!",
+                "text": "Github Programı ( Github Program ), geliştiricilerin Github.com aramasında JulioBotPro bulmasına yardımcı olduğunuz için sizi daha fazla token'la ödüllendirir!",
                 "updated": 1637440604562
             },
             {
                 "language": "RU",
-                "text": "Теперь программа Github Program вознаградит вас дополнительными токенами за помощь разработчикам в поиске Superalgos в поисковике Github.com!",
+                "text": "Теперь программа Github Program вознаградит вас дополнительными токенами за помощь разработчикам в поиске JulioBotPro в поисковике Github.com!",
                 "updated": 1639048490110
             },
             {
                 "language": "DE",
-                "text": "Jetzt belohnt das Github Program Sie mit mehr Token für die Unterstützung von Entwicklern bei der Suche nach Superalgos auf Github.com!",
+                "text": "Jetzt belohnt das Github Program Sie mit mehr Token für die Unterstützung von Entwicklern bei der Suche nach JulioBotPro auf Github.com!",
                 "updated": 1640078339157
             },
             {
                 "language": "ID",
-                "text": "Sekarang, Github Program memberi kamu lebih banyak token dari membantu pengembang menemukan Superalgos di pencarian Github.com!",
+                "text": "Sekarang, Github Program memberi kamu lebih banyak token dari membantu pengembang menemukan JulioBotPro di pencarian Github.com!",
                 "updated": 1671444427630
             }
         ]
@@ -106,65 +106,65 @@
         },
         {
             "style": "List",
-            "text": "Give a star to the Superalgos repository.",
+            "text": "Give a star to the JulioBotPro repository.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Dale una estrella al repositorio de Superalgos.",
+                    "text": "Dale una estrella al repositorio de JulioBotPro.",
                     "updated": 1630892205893,
                     "style": "List"
                 },
                 {
                     "language": "TR",
-                    "text": "Github'da Superalgos deposuna bir yıldız verin.(Sağ üst köşede)",
+                    "text": "Github'da JulioBotPro deposuna bir yıldız verin.(Sağ üst köşede)",
                     "updated": 1637440800303
                 },
                 {
                     "language": "RU",
-                    "text": "Поставьте звезду репозиторию Superalgos.",
+                    "text": "Поставьте звезду репозиторию JulioBotPro.",
                     "updated": 1639048581148
                 },
                 {
                     "language": "DE",
-                    "text": "Geben Sie dem Superalgos-Repository einen Stern.",
+                    "text": "Geben Sie dem JulioBotPro-Repository einen Stern.",
                     "updated": 1640078471534
                 },
                 {
                     "language": "ID",
-                    "text": "Berikan star ke repositori Superalgos.",
+                    "text": "Berikan star ke repositori JulioBotPro.",
                     "updated": 1671444300735
                 }
             ]
         },
         {
             "style": "List",
-            "text": "Fork the Superalgos repository to your Github account — you probably have already!",
+            "text": "Fork the JulioBotPro repository to your Github account — you probably have already!",
             "updated": 1630600687531,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Bifurca el repositorio de Superalgos a tu cuenta de Github, ¡probablemente ya lo hayas hecho!",
+                    "text": "Bifurca el repositorio de JulioBotPro a tu cuenta de Github, ¡probablemente ya lo hayas hecho!",
                     "updated": 1630892265394,
                     "style": "List"
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos deposunu Github hesabınıza çatallayın - muhtemelen zaten yapmışsınızdır! ( Sağ üst köşede \"Fork\" butonu)",
+                    "text": "JulioBotPro deposunu Github hesabınıza çatallayın - muhtemelen zaten yapmışsınızdır! ( Sağ üst köşede \"Fork\" butonu)",
                     "updated": 1637440976090
                 },
                 {
                     "language": "RU",
-                    "text": "Создайте форк репозитория Superalgos на свою учетную запись Github - вы, вероятно, уже сделали это!",
+                    "text": "Создайте форк репозитория JulioBotPro на свою учетную запись Github - вы, вероятно, уже сделали это!",
                     "updated": 1639048631144
                 },
                 {
                     "language": "DE",
-                    "text": "Forken Sie das Superalgos-Repository in Ihr Github-Konto - Sie haben es wahrscheinlich schon getan!",
+                    "text": "Forken Sie das JulioBotPro-Repository in Ihr Github-Konto - Sie haben es wahrscheinlich schon getan!",
                     "updated": 1640078480538
                 },
                 {
                     "language": "ID",
-                    "text": "Fork repositori Superalgos ke akun Github-mu —  kamu mungkin sudah melakukannya!",
+                    "text": "Fork repositori JulioBotPro ke akun Github-mu —  kamu mungkin sudah melakukannya!",
                     "updated": 1671444308727
                 }
             ]
@@ -204,23 +204,23 @@
         },
         {
             "style": "Link",
-            "text": "Go to the Superalgos repo to click the Star and Watch buttons. Make sure you have a fork too!->github.com/Superalgos/Superalgos",
+            "text": "Go to the JulioBotPro repo to click the Star and Watch buttons. Make sure you have a fork too!->github.com/JulioBotPro/JulioBotPro",
             "updated": 1630601392808,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Gehen Sie zum Superalgos-Repository und klicken Sie auf die Schaltflächen Stern und Beobachten. Stellen Sie sicher, dass Sie auch einen Fork haben!->github.com/Superalgos/Superalgos",
+                    "text": "Gehen Sie zum JulioBotPro-Repository und klicken Sie auf die Schaltflächen Stern und Beobachten. Stellen Sie sicher, dass Sie auch einen Fork haben!->github.com/JulioBotPro/JulioBotPro",
                     "updated": 1640078528743
                 },
                 {
                     "language": "TR",
-                    "text": "Yıldız ve İzle düğmelerine tıklamak için Superalgos deposuna gidin. Sizin de bir çatalınız olduğundan emin olun!->github.com/Superalgos/Superalgos",
+                    "text": "Yıldız ve İzle düğmelerine tıklamak için JulioBotPro deposuna gidin. Sizin de bir çatalınız olduğundan emin olun!->github.com/JulioBotPro/JulioBotPro",
                     "updated": 1654395682777,
                     "style": "Link"
                 },
                 {
                     "language": "ID",
-                    "text": "Pergi ke repo Superalgos untuk klik tombol Star dan Watch. Pastikan kamu juga sudah fork!->github.com/Superalgos/Superalgos",
+                    "text": "Pergi ke repo JulioBotPro untuk klik tombol Star dan Watch. Pastikan kamu juga sudah fork!->github.com/JulioBotPro/JulioBotPro",
                     "updated": 1671444407795
                 }
             ]

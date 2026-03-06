@@ -34,27 +34,27 @@
         },
         {
             "style": "Text",
-            "text": "The Airdrop program distributes the Rewards Pool defined under the Governance Programs > Onboarding Programs section of the Superalgos Pools hierarchy.",
+            "text": "The Airdrop program distributes the Rewards Pool defined under the Governance Programs > Onboarding Programs section of the JulioBotPro Pools hierarchy.",
             "updated": 1630221764293,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El programa Airdrop distribuye la Rewards Pool definido bajo los Governance Programs > Onboarding Programs section de la jerarquía de  Superalgos Pools.",
+                    "text": "El programa Airdrop distribuye la Rewards Pool definido bajo los Governance Programs > Onboarding Programs section de la jerarquía de  JulioBotPro Pools.",
                     "updated": 1637845331924
                 },
                 {
                     "language": "RU",
-                    "text": "Программа Airdrop распределяет пул вознаграждений Rewards Pool, определенный в разделе Governance Programs > Onboarding Programs иерархии Superalgos Pools.",
+                    "text": "Программа Airdrop распределяет пул вознаграждений Rewards Pool, определенный в разделе Governance Programs > Onboarding Programs иерархии JulioBotPro Pools.",
                     "updated": 1638605544880
                 },
                 {
                     "language": "TR",
-                    "text": "Airdrop program'ı, Superalgos Havuzları (Superalgos Pools) hiyerarşisinin Yönetişim Programları (Governance Programs) > Alıştırma Programları (Onboarding Programs) bölümünde tanımlanan Ödül Havuzunu (Reward Pool) dağıtır.",
+                    "text": "Airdrop program'ı, JulioBotPro Havuzları (JulioBotPro Pools) hiyerarşisinin Yönetişim Programları (Governance Programs) > Alıştırma Programları (Onboarding Programs) bölümünde tanımlanan Ödül Havuzunu (Reward Pool) dağıtır.",
                     "updated": 1644481470999
                 },
                 {
                     "language": "DE",
-                    "text": "Das Airdrop-Programm verteilt den Belohnungspool (Rewards Pool), der unter dem Abschnitt Governance Programs > Onboarding Programs in der Hierarchie der Superalgos Pools definiert ist.",
+                    "text": "Das Airdrop-Programm verteilt den Belohnungspool (Rewards Pool), der unter dem Abschnitt Governance Programs > Onboarding Programs in der Hierarchie der JulioBotPro Pools definiert ist.",
                     "updated": 1708290018165
                 }
             ]

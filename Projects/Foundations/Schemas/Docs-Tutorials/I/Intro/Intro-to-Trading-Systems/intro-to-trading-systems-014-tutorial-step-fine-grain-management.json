@@ -44,36 +44,36 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "We haven't yet got into how strategies are defined, but you do know that Superalgos allows managing the take profit and stop loss targets...",
+            "text": "We haven't yet got into how strategies are defined, but you do know that JulioBotPro allows managing the take profit and stop loss targets...",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Wir sind noch nicht darauf eingegangen, wie Strategien definiert werden, aber Sie wissen, dass Superalgos die Verwaltung von Take Profit- und Stop Loss-Zielen ermöglicht...",
+                    "text": "Wir sind noch nicht darauf eingegangen, wie Strategien definiert werden, aber Sie wissen, dass JulioBotPro die Verwaltung von Take Profit- und Stop Loss-Zielen ermöglicht...",
                     "updated": 1639148246835
                 },
                 {
                     "language": "TR",
-                    "text": "Stratejilerin nasıl tanımlandıklarına henüz girmedik, ancak Superalgos'un kar al (take profit) ve zararı durdur'u (stop loss) yönetmeye izin verdiğini biliyorsunuz...",
+                    "text": "Stratejilerin nasıl tanımlandıklarına henüz girmedik, ancak JulioBotPro'un kar al (take profit) ve zararı durdur'u (stop loss) yönetmeye izin verdiğini biliyorsunuz...",
                     "updated": 1640782959600
                 },
                 {
                     "language": "RU",
-                    "text": "Мы еще не рассмотрели, как определяются стратегии, но вы знаете, что Superalgos позволяет управлять целями тейк-профита и стоп-лосса...",
+                    "text": "Мы еще не рассмотрели, как определяются стратегии, но вы знаете, что JulioBotPro позволяет управлять целями тейк-профита и стоп-лосса...",
                     "updated": 1640886143633
                 },
                 {
                     "language": "NL",
-                    "text": "We zijn nog niet ingegaan op hoe strategieën worden gedefinieerd, maar u weet wel dat Superalgos het mogelijk maakt om de take profit- en stop loss-doelen te beheren...",
+                    "text": "We zijn nog niet ingegaan op hoe strategieën worden gedefinieerd, maar u weet wel dat JulioBotPro het mogelijk maakt om de take profit- en stop loss-doelen te beheren...",
                     "updated": 1670792199965
                 },
                 {
                     "language": "ID",
-                    "text": "Kita belum membahas bagaimana strategi didefinisikan, tetapi kamu tahu bahwa Superalgos memungkinkan pengelolaan target take profit dan stop loss...",
+                    "text": "Kita belum membahas bagaimana strategi didefinisikan, tetapi kamu tahu bahwa JulioBotPro memungkinkan pengelolaan target take profit dan stop loss...",
                     "updated": 1674626537168
                 },
                 {
                     "language": "ES",
-                    "text": "Todavía no hemos entrado en cómo se definen las estrategias, pero ya sabes que Superalgos permite gestionar los objetivos de Take Profit y Stop Loss...",
+                    "text": "Todavía no hemos entrado en cómo se definen las estrategias, pero ya sabes que JulioBotPro permite gestionar los objetivos de Take Profit y Stop Loss...",
                     "updated": 1675619971215
                 }
             ]

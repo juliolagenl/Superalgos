@@ -2,7 +2,7 @@ import "./UserCard.css"
 import React, {useState} from 'react';
 import {useNavigate} from 'react-router-dom'
 import {Avatar, Button, Card, CardContent, Typography} from "@mui/material";
-import pic from "../../images/superalgos.png"
+import pic from "../../images/juliobotpro.png"
 import {followUser} from "../../api/follow.httpService";
 import {STATUS_OK} from "../../api/httpConfig";
 

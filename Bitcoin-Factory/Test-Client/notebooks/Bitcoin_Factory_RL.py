@@ -944,7 +944,7 @@ ppo_trainer_config = {
     }
 
 
-# ### Custom reporter to get progress in Superalgos
+# ### Custom reporter to get progress in JulioBotPro
 class CustomReporter(ProgressReporter):
 
     def __init__(
@@ -1003,7 +1003,7 @@ def print_quantstats_full_report(portfolio_history, df_normal, filename='dqn_qua
     #quantstats.reports.html(returns, benchmark=df_normal['close'].iloc[1:], output=True, download_filename=res_dir + filename + '.html')
     quantstats.reports.html(returns, benchmark=benchmark, output=True, download_filename=res_dir + filename + '.html')
 
-# Printing a custom text to let Superalgos know that we are in a RL scenario
+# Printing a custom text to let JulioBotPro know that we are in a RL scenario
 sys.stdout.write('RL_SCENARIO')
 sys.stdout.write('\n')
 
@@ -1132,7 +1132,7 @@ for iter, env in enumerate(envs):
     print_quantstats_full_report(portfolio_history=pd.DataFrame(r3), df_normal=pd.DataFrame(r4), filename='QS_'+str(iter)+'')
 
 
-# Write the results to JSON file to be picked up by Superalgos
+# Write the results to JSON file to be picked up by JulioBotPro
 with open(location + "evaluation_results.json", "w+") as f:
     json.dump(json_dict, f)
     f.close()
@@ -1203,6 +1203,6 @@ plt.show()
 if ray.is_initialized():
     ray.shutdown()
 
-# Tell Superalgos we finished
+# Tell JulioBotPro we finished
 sys.stdout.write('RL_SCENARIO_END')
 sys.stdout.write('\n')

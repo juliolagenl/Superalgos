@@ -3,7 +3,7 @@
     "pageNumber": 30,
     "type": "Tutorial Step - A Book on Tutorials",
     "definition": {
-        "text": "Congratulations! You reached the end of another tutorial! I hope you feel that you're starting to grasp how Superalgos works!",
+        "text": "Congratulations! You reached the end of another tutorial! I hope you feel that you're starting to grasp how JulioBotPro works!",
         "updated": 1617034361694,
         "icon": {
             "name": "scripts-library",
@@ -12,39 +12,39 @@
         "translations": [
             {
                 "language": "IT",
-                "text": "Congratulazioni! Sei alla fine di un altro tutorial! Spero che ormai tu abbia un'idea di come funziona Superalgos!",
+                "text": "Congratulazioni! Sei alla fine di un altro tutorial! Spero che ormai tu abbia un'idea di come funziona JulioBotPro!",
                 "updated": 1619638188232,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "¡Felicidades! ¡Has llegado al final de otro tutorial! ¡Espero que sientas que estás empezando a comprender cómo funciona Superalgos!",
+                "text": "¡Felicidades! ¡Has llegado al final de otro tutorial! ¡Espero que sientas que estás empezando a comprender cómo funciona JulioBotPro!",
                 "updated": 1675454730971,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Herzlichen Glückwunsch! Du hast das Ende eines weiteren Tutorials erreicht! Ich hoffe, du hast das Gefühl, dass du langsam verstehst, wie Superalgos funktioniert!",
+                "text": "Herzlichen Glückwunsch! Du hast das Ende eines weiteren Tutorials erreicht! Ich hoffe, du hast das Gefühl, dass du langsam verstehst, wie JulioBotPro funktioniert!",
                 "updated": 1635151990380
             },
             {
                 "language": "TR",
-                "text": "Tebrikler! Bir eğitimin daha sonuna geldiniz! Umarım Superalgos'un nasıl çalıştığını kavramaya başladığınızı hissediyorsunuzdur!",
+                "text": "Tebrikler! Bir eğitimin daha sonuna geldiniz! Umarım JulioBotPro'un nasıl çalıştığını kavramaya başladığınızı hissediyorsunuzdur!",
                 "updated": 1640003125242
             },
             {
                 "language": "RU",
-                "text": "Поздравляем! Вы дошли до конца очередного урока! Надеюсь, вы чувствуете, что начинаете понимать, как работает Superalgos!",
+                "text": "Поздравляем! Вы дошли до конца очередного урока! Надеюсь, вы чувствуете, что начинаете понимать, как работает JulioBotPro!",
                 "updated": 1640163997856
             },
             {
                 "language": "ID",
-                "text": "Selamat! kamu telah menyelesaikan akhir dari sebuah tutorial lainnya! Aku harap kamu merasakan cara kerja Superalgos!",
+                "text": "Selamat! kamu telah menyelesaikan akhir dari sebuah tutorial lainnya! Aku harap kamu merasakan cara kerja JulioBotPro!",
                 "updated": 1669154778545
             },
             {
                 "language": "NL",
-                "text": "Gefeliciteerd! Je hebt het einde van een andere zelfstudie bereikt! Ik hoop dat je voelt dat je begint te begrijpen hoe Superalgos werkt!",
+                "text": "Gefeliciteerd! Je hebt het einde van een andere zelfstudie bereikt! Ik hoop dat je voelt dat je begint te begrijpen hoe JulioBotPro werkt!",
                 "updated": 1669750574143
             }
         ]
@@ -184,11 +184,11 @@
         },
         {
             "style": "Text",
-            "text": "Token Distribution Superalgos Governance Workspace",
+            "text": "Token Distribution JulioBotPro Governance Workspace",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Token Dağıtımı Superalgos Yönetişim Çalışma Alanı",
+                    "text": "Token Dağıtımı JulioBotPro Yönetişim Çalışma Alanı",
                     "updated": 1654393929016,
                     "style": "Text"
                 }

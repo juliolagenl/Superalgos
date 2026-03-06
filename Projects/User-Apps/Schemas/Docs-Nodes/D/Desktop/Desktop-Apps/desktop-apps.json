@@ -24,16 +24,16 @@
         },
         {
             "style": "Text",
-            "text": "Desktop apps are generally used to access the social trading funcitonality of the Superalgos Peer to Peer Network.",
+            "text": "Desktop apps are generally used to access the social trading funcitonality of the JulioBotPro Peer to Peer Network.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Приложения для настольных компьютеров обычно используются для доступа к социальным торговым функциям одноранговой сети Superalgos.",
+                    "text": "Приложения для настольных компьютеров обычно используются для доступа к социальным торговым функциям одноранговой сети JulioBotPro.",
                     "updated": 1645253757726
                 },
                 {
                     "language": "TR",
-                    "text": "Masaüstü uygulamaları genellikle Superalgos eşler arası ağın sosyal ticaret işlevine erişmek için kullanılır.",
+                    "text": "Masaüstü uygulamaları genellikle JulioBotPro eşler arası ağın sosyal ticaret işlevine erişmek için kullanılır.",
                     "updated": 1666692091334
                 }
             ]

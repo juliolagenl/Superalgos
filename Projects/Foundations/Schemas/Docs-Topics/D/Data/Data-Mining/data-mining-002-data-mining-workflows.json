@@ -3,22 +3,22 @@
     "pageNumber": 2,
     "type": "Data Mining - Workflows",
     "definition": {
-        "text": "Superalgos enables users to setup powerful data mining operations. This page will introduce the workflows that are involved in data mining.",
+        "text": "JulioBotPro enables users to setup powerful data mining operations. This page will introduce the workflows that are involved in data mining.",
         "updated": 1622201830789,
         "translations": [
             {
                 "language": "DE",
-                "text": "Superalgos ermöglicht es Benutzern, leistungsstarke Data-Mining-Operationen einzurichten. Auf dieser Seite werden die Arbeitsabläufe vorgestellt, die beim Data Mining involviert sind.",
+                "text": "JulioBotPro ermöglicht es Benutzern, leistungsstarke Data-Mining-Operationen einzurichten. Auf dieser Seite werden die Arbeitsabläufe vorgestellt, die beim Data Mining involviert sind.",
                 "updated": 1634578254653
             },
             {
                 "language": "RU",
-                "text": "Superalgos позволяет пользователям настраивать мощные операции интеллектуального анализа данных. На этой странице представлены рабочие процессы, участвующие в интеллектуальном анализе данных.",
+                "text": "JulioBotPro позволяет пользователям настраивать мощные операции интеллектуального анализа данных. На этой странице представлены рабочие процессы, участвующие в интеллектуальном анализе данных.",
                 "updated": 1639382432870
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos, kullanıcıların güçlü veri madenciliği operasyonları kurmasını sağlar. Bu sayfa, veri madenciliğine dahil olan iş akışlarını tanıtacaktır.",
+                "text": "Özet: JulioBotPro, kullanıcıların güçlü veri madenciliği operasyonları kurmasını sağlar. Bu sayfa, veri madenciliğine dahil olan iş akışlarını tanıtacaktır.",
                 "updated": 1645364827361
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "In general, data flows from the Internet into the Superalgos system. Once inside, it is then processed and reprocessed and finally consumed by trading strategies.",
+            "text": "In general, data flows from the Internet into the JulioBotPro system. Once inside, it is then processed and reprocessed and finally consumed by trading strategies.",
             "updated": 1622201876819,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Im Allgemeinen fließen die Daten aus dem Internet in das Superalgos-System. Dort werden sie anschließend verarbeitet und weiterverarbeitet und schließlich von den trading strategies (Handelsstrategien) verbraucht.",
+                    "text": "Im Allgemeinen fließen die Daten aus dem Internet in das JulioBotPro-System. Dort werden sie anschließend verarbeitet und weiterverarbeitet und schließlich von den trading strategies (Handelsstrategien) verbraucht.",
                     "updated": 1634578330154
                 },
                 {
                     "language": "RU",
-                    "text": "Как правило, данные поступают из Интернета в систему Superalgos. Попав внутрь, он обрабатывается и повторно обрабатывается и, наконец, потребляется торговыми стратегиями.",
+                    "text": "Как правило, данные поступают из Интернета в систему JulioBotPro. Попав внутрь, он обрабатывается и повторно обрабатывается и, наконец, потребляется торговыми стратегиями.",
                     "updated": 1639382456057
                 },
                 {
                     "language": "TR",
-                    "text": "Genel olarak, veriler İnternetten Superalgos sistemine akar. İçeri girdikten sonra işlenir ve yeniden işlenir ve son olarak ticaret stratejileri tarafından tüketilir.",
+                    "text": "Genel olarak, veriler İnternetten JulioBotPro sistemine akar. İçeri girdikten sonra işlenir ve yeniden işlenir ve son olarak ticaret stratejileri tarafından tüketilir.",
                     "updated": 1645364858482
                 }
             ]

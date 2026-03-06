@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 66,
     "type": "Tutorial Step - Plotters Magic!",
     "definition": {
@@ -88,7 +88,7 @@
                 },
                 {
                     "language": "ID",
-                    "text": "Sekali lagi, visual scripting yang terbaik! Plotter menggunakan polygons bergaya yang terbuat dari titik koordinat untuk melukis garis dan bentuk yang mewakili data. Setiap layer yang tersedia di charts dibuat dengan serangkaian definisi seperti yang kamu lihat sekarang. Kasus khusus bot Resistances dan Supports agak rumit, tetapi akan menunjukkan kekuatan Superalgos ini!",
+                    "text": "Sekali lagi, visual scripting yang terbaik! Plotter menggunakan polygons bergaya yang terbuat dari titik koordinat untuk melukis garis dan bentuk yang mewakili data. Setiap layer yang tersedia di charts dibuat dengan serangkaian definisi seperti yang kamu lihat sekarang. Kasus khusus bot Resistances dan Supports agak rumit, tetapi akan menunjukkan kekuatan JulioBotPro ini!",
                     "updated": 1639709926721
                 },
                 {

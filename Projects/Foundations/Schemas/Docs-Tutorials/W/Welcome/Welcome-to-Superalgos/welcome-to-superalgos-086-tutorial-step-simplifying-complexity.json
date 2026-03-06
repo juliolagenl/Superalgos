@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 86,
     "type": "Tutorial Step - Simplifying Complexity",
     "definition": {
@@ -147,43 +147,43 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos breaks down each issue to the minimum expression, and integrates the solutions. This is how it allows you to design, deploy, and manage both simple and the most complex trading setups you may envision.",
+            "text": "JulioBotPro breaks down each issue to the minimum expression, and integrates the solutions. This is how it allows you to design, deploy, and manage both simple and the most complex trading setups you may envision.",
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos decompone ogni problema al minimo, e integra le soluzioni. In questo modo ti permette di progettare, rilasciare e gestire ogni tipo di trading setup, semplice o complesso, che vuoi implementare!",
+                    "text": "JulioBotPro decompone ogni problema al minimo, e integra le soluzioni. In questo modo ti permette di progettare, rilasciare e gestire ogni tipo di trading setup, semplice o complesso, che vuoi implementare!",
                     "updated": 1618065967425,
                     "style": "Text"
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos desglosa cada tema a la mínima expresión e integra las soluciones. Así es como te permite diseñar, implementar y administrar configuraciones de trading tan simples y tan complejas como puedas imaginar.",
+                    "text": "JulioBotPro desglosa cada tema a la mínima expresión e integra las soluciones. Así es como te permite diseñar, implementar y administrar configuraciones de trading tan simples y tan complejas como puedas imaginar.",
                     "updated": 1675360959694,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos bricht jedes Problem auf den kleinsten Ausdruck herunter und integriert die Lösungen. Auf diese Weise können Sie sowohl einfache als auch die komplexesten Handels-Setups entwerfen, einsetzen und verwalten, die Sie sich vorstellen können.",
+                    "text": "JulioBotPro bricht jedes Problem auf den kleinsten Ausdruck herunter und integriert die Lösungen. Auf diese Weise können Sie sowohl einfache als auch die komplexesten Handels-Setups entwerfen, einsetzen und verwalten, die Sie sich vorstellen können.",
                     "updated": 1634225869664
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, her konuyu minimum ifadeye ayırır ve çözümleri bütünleştirir. Bu şekilde hem basit hem de hayal edebileceğiniz en karmaşık ticaret kurulumlarını tasarlamanıza, dağıtmanıza ve yönetmenize olanak tanır.",
+                    "text": "JulioBotPro, her konuyu minimum ifadeye ayırır ve çözümleri bütünleştirir. Bu şekilde hem basit hem de hayal edebileceğiniz en karmaşık ticaret kurulumlarını tasarlamanıza, dağıtmanıza ve yönetmenize olanak tanır.",
                     "updated": 1636210999536
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos memecah setiap masalah ke ekspresi minimum, dan mengintegrasikan solusi. Ini adalah bagaimana hal ini memungkinkan kamu untuk design, deploy, dan manage trading setup dari sederhana hingga paling kompleks yang mungkin kamu bayangkan.",
+                    "text": "JulioBotPro memecah setiap masalah ke ekspresi minimum, dan mengintegrasikan solusi. Ini adalah bagaimana hal ini memungkinkan kamu untuk design, deploy, dan manage trading setup dari sederhana hingga paling kompleks yang mungkin kamu bayangkan.",
                     "updated": 1640566531213
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos разбивает каждую проблему до минимального выражения и интегрирует решения. Таким образом, он позволяет вам разрабатывать, внедрять и управлять как простыми, так и самыми сложными торговыми сетапами, которые вы только можете себе представить.",
+                    "text": "JulioBotPro разбивает каждую проблему до минимального выражения и интегрирует решения. Таким образом, он позволяет вам разрабатывать, внедрять и управлять как простыми, так и самыми сложными торговыми сетапами, которые вы только можете себе представить.",
                     "updated": 1642769002941
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos splitst elk probleem in kleine stukken en integreert de oplossingen. Op deze manier kunt u zowel eenvoudige als de meest complexe handel strategieën die u zich kunt voorstellen, ontwerpen, implementeren en beheren.",
+                    "text": "JulioBotPro splitst elk probleem in kleine stukken en integreert de oplossingen. Op deze manier kunt u zowel eenvoudige als de meest complexe handel strategieën die u zich kunt voorstellen, ontwerpen, implementeren en beheren.",
                     "updated": 1667128078913
                 }
             ]

@@ -17,13 +17,13 @@ function newNetworkProfileManager() {
 
     async function run(debugSettings) {
         /* 
-        The NT object is accessible everywhere at the Superalgos Network.
+        The NT object is accessible everywhere at the JulioBotPro Network.
         It provides access to all modules built for this Network.
         */
         global.NT = {}
         /* 
-        The SA object is accessible everywhere at the Superalgos Network.
-        It provides access to all modules built for Superalgos in general.
+        The SA object is accessible everywhere at the JulioBotPro Network.
+        It provides access to all modules built for JulioBotPro in general.
         */
         global.SA = {}
         /* Load Environment Variables */
@@ -79,7 +79,7 @@ function newNetworkProfileManager() {
         let SECRETS = require('./Secrets.js').newSecrets()
         SECRETS.initialize()
 
-        NT.app = require('./Network/NetwokProfileManagerApp.js').newNetworkProfileManagerApp()
+        NT.app = require('./Network/NetworkProfileManagerApp.js').newNetworkProfileManagerApp()
         NT.app.run()
     }
 }

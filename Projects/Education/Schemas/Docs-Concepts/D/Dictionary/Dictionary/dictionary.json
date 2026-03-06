@@ -1,17 +1,17 @@
 {
     "type": "Dictionary",
     "definition": {
-        "text": "This page serves as a dictionary so you can look up Crypto/Superalgos terms or technical terms. This page simply serves as a dictionary with hopefully good explanations of those technical words.",
+        "text": "This page serves as a dictionary so you can look up Crypto/JulioBotPro terms or technical terms. This page simply serves as a dictionary with hopefully good explanations of those technical words.",
         "updated": 1641858987368,
         "translations": [
             {
                 "language": "RU",
-                "text": "Эта страница служит в качестве словаря, чтобы вы могли найти Crypto/Superalgos термины или технические термины. Эта страница просто служит словарем с надеждой на хорошее объяснение этих технических слов.",
+                "text": "Эта страница служит в качестве словаря, чтобы вы могли найти Crypto/JulioBotPro термины или технические термины. Эта страница просто служит словарем с надеждой на хорошее объяснение этих технических слов.",
                 "updated": 1645079805817
             },
             {
                 "language": "TR",
-                "text": "Bu sayfa, Crypto/Superalgos terimlerini veya teknik terimleri arayabilmeniz için bir sözlük görevi görür. Bu sayfa sadece bu teknik kelimelerin açıklamalarını içeren bir sözlük olarak hizmet vermektedir.",
+                "text": "Bu sayfa, Crypto/JulioBotPro terimlerini veya teknik terimleri arayabilmeniz için bir sözlük görevi görür. Bu sayfa sadece bu teknik kelimelerin açıklamalarını içeren bir sözlük olarak hizmet vermektedir.",
                 "updated": 1656946270232
             }
         ]
@@ -37,7 +37,7 @@
         },
         {
             "style": "Table",
-            "text": "| Technical/Superalgos Term | Explanation |\n| Blockchain | --- |\n| Bot | --- |\n| Exchange | --- |\n| Transaction Fees | --- |\n| Whale/-s | ---|\n| Data Mining | ---|",
+            "text": "| Technical/JulioBotPro Term | Explanation |\n| Blockchain | --- |\n| Bot | --- |\n| Exchange | --- |\n| Transaction Fees | --- |\n| Whale/-s | ---|\n| Data Mining | ---|",
             "updated": 1641858963165
         },
         {

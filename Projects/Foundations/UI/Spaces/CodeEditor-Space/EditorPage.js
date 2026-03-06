@@ -406,7 +406,7 @@ function newFoundationsCodeEditorEditorPage() {
 
         HTML += `<section id="code-editor-page" class="code-editor-page">`
         HTML += '<div class="governance-report-page-header">'
-        HTML += '<div class="governance-image-logo-report-page"><img src="Images/superalgos-logo.png" width=200></div>'
+        HTML += '<div class="governance-image-logo-report-page"><img src="Images/juliobotpro-logo.png" width=200></div>'
         HTML += '</div>'
         HTML += `<div class="docs-title-table"><div class="docs-table-cell"><h2 class="docs-h2"> Code Editor</h2></div><div id="projectImageDiv" class="docs-image-container"><img src="Icons/Foundations/javascript-code.png" width="50" height="50"></div></div>`
         HTML += `<div id="code-path"></div>`
@@ -431,7 +431,7 @@ function newFoundationsCodeEditorEditorPage() {
         HTML += '<div height="100%" class="governance-footer-row">'
 
         HTML += '<div class="governance-footer-cell">'
-        HTML += '<img src="Images/superalgos-logo-white.png" width="200 px" style="margin-bottom: 500px">'
+        HTML += '<img src="Images/juliobotpro-logo-white.png" width="200 px" style="margin-bottom: 500px">'
         HTML += '</div>'
 
         HTML += '</div>'

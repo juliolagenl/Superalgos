@@ -242,14 +242,14 @@
             }
 
             function checkStopTaskGracefully() {
-                /* Validation that we dont need to stop. */
+                /* Validation that we don't need to stop. */
                 if (TS.projects.foundations.globals.taskVariables.IS_TASK_STOPPING === true) {
                     return false
                 }
             }
 
             function checkStopProcessing() {
-                /* Validation that we dont need to stop. */
+                /* Validation that we don't need to stop. */
                 if (TS.projects.foundations.globals.processVariables.VARIABLES_BY_PROCESS_INDEX_MAP.get(processIndex).IS_SESSION_STOPPING === true) {
                     return false
                 }

@@ -1,29 +1,29 @@
 {
-    "topic": "Contributing to Superalgos",
+    "topic": "Contributing to JulioBotPro",
     "pageNumber": "6",
     "type": "How to Contribute Tutorials",
     "definition": {
-        "text": "Tutorials are the ultimate educational resource available in Superalgos, and they play a crucial role during the onboarding of new users. Contributing tutorials is a great way to help the project grow the user base and is highly appreciated!",
+        "text": "Tutorials are the ultimate educational resource available in JulioBotPro, and they play a crucial role during the onboarding of new users. Contributing tutorials is a great way to help the project grow the user base and is highly appreciated!",
         "updated": 1617710488028,
         "translations": [
             {
                 "language": "ES",
-                "text": "Los tutoriales son la última fuente educativa disponible en Superalgos, y juegan un papel crucial durante la introducción de los usuarios nuevos. Contribuir con los tutoriales es un excelente modo de ayudar al proyecto para que su base de usuarios crezca y lo apreciamos muchísimo!",
+                "text": "Los tutoriales son la última fuente educativa disponible en JulioBotPro, y juegan un papel crucial durante la introducción de los usuarios nuevos. Contribuir con los tutoriales es un excelente modo de ayudar al proyecto para que su base de usuarios crezca y lo apreciamos muchísimo!",
                 "updated": 1633370243631
             },
             {
                 "language": "RU",
-                "text": "Учебники являются основным образовательным ресурсом, доступным в Superalgos, и играют важную роль в процессе обучения новых пользователей. Вклад в создание учебников - это отличный способ помочь проекту расширить пользовательскую базу, и он высоко ценится!",
+                "text": "Учебники являются основным образовательным ресурсом, доступным в JulioBotPro, и играют важную роль в процессе обучения новых пользователей. Вклад в создание учебников - это отличный способ помочь проекту расширить пользовательскую базу, и он высоко ценится!",
                 "updated": 1640268509443
             },
             {
                 "language": "TR",
-                "text": "Özet: Öğreticiler Superalgos'ta bulunan en iyi eğitim kaynağıdır ve yeni kullanıcıların göreve sunulması sırasında çok önemli bir rol oynarlar. Katkıda bulunan öğreticiler, projenin kullanıcı tabanını büyütmesine yardımcı etmenin harika bir yoludur ve çok takdir edilir!",
+                "text": "Özet: Öğreticiler JulioBotPro'ta bulunan en iyi eğitim kaynağıdır ve yeni kullanıcıların göreve sunulması sırasında çok önemli bir rol oynarlar. Katkıda bulunan öğreticiler, projenin kullanıcı tabanını büyütmesine yardımcı etmenin harika bir yoludur ve çok takdir edilir!",
                 "updated": 1645296933905
             },
             {
                 "language": "DE",
-                "text": "Tutorials sind die ultimative Bildungsressource, die in Superalgos zur Verfügung steht, und sie spielen eine entscheidende Rolle bei der Einarbeitung neuer Benutzer. Das Beitragen von Tutorials ist eine großartige Möglichkeit, dem Projekt zu helfen, die Benutzerbasis zu vergrößern und wird sehr geschätzt!",
+                "text": "Tutorials sind die ultimative Bildungsressource, die in JulioBotPro zur Verfügung steht, und sie spielen eine entscheidende Rolle bei der Einarbeitung neuer Benutzer. Das Beitragen von Tutorials ist eine großartige Möglichkeit, dem Projekt zu helfen, die Benutzerbasis zu vergrößern und wird sehr geschätzt!",
                 "updated": 1681511558110
             }
         ]
@@ -31,27 +31,27 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "This page discusses best practices to build and contribute Superalgos tutorials. It doesn't cover the actual mechanics of building tutorials. Instead, it focuses on what is desirable.",
+            "text": "This page discusses best practices to build and contribute JulioBotPro tutorials. It doesn't cover the actual mechanics of building tutorials. Instead, it focuses on what is desirable.",
             "updated": 1617732597782,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Esta página habla acerca de las mejores prácticas para construir y contribuir tutoriales de Superalgos. No cubre la mecánica actual de construir tutoriales. en lugar de eso está enfocado en lo que sería deseable.",
+                    "text": "Esta página habla acerca de las mejores prácticas para construir y contribuir tutoriales de JulioBotPro. No cubre la mecánica actual de construir tutoriales. en lugar de eso está enfocado en lo que sería deseable.",
                     "updated": 1640113151245
                 },
                 {
                     "language": "RU",
-                    "text": "На этой странице обсуждаются лучшие методы создания и предоставления учебников Superalgos. Здесь не рассматривается фактическая механика создания учебников. Вместо этого она сосредоточена на том, что желательно.",
+                    "text": "На этой странице обсуждаются лучшие методы создания и предоставления учебников JulioBotPro. Здесь не рассматривается фактическая механика создания учебников. Вместо этого она сосредоточена на том, что желательно.",
                     "updated": 1640268528110
                 },
                 {
                     "language": "TR",
-                    "text": "Bu sayfada, Superalgos eğitimlerini oluşturmak ve katkıda bulunmak için en iyi uygulamalar anlatılmaktadır. Yapı eğitimlerinin gerçek mekaniğini kapsamaz. Bunun yerine, neyin arzu edildiğine odaklanır.",
+                    "text": "Bu sayfada, JulioBotPro eğitimlerini oluşturmak ve katkıda bulunmak için en iyi uygulamalar anlatılmaktadır. Yapı eğitimlerinin gerçek mekaniğini kapsamaz. Bunun yerine, neyin arzu edildiğine odaklanır.",
                     "updated": 1645296990967
                 },
                 {
                     "language": "DE",
-                    "text": "Auf dieser Seite werden die besten Praktiken zur Erstellung von Superalgos-Tutorials besprochen. Sie befasst sich nicht mit den eigentlichen Mechanismen der Erstellung von Tutorials. Stattdessen konzentriert sie sich darauf, was wünschenswert ist.",
+                    "text": "Auf dieser Seite werden die besten Praktiken zur Erstellung von JulioBotPro-Tutorials besprochen. Sie befasst sich nicht mit den eigentlichen Mechanismen der Erstellung von Tutorials. Stattdessen konzentriert sie sich darauf, was wünschenswert ist.",
                     "updated": 1681511589694
                 }
             ]
@@ -180,33 +180,33 @@
                 },
                 {
                     "language": "DE",
-                    "text": "Stellen Sie sicher, dass Sie einen Schritt einbauen, der es den Nutzern ermöglicht, zu BinanceUS zu wechseln, falls sie dies benötigen, genau wie im tutorial Willkommen bei Superalgos.",
+                    "text": "Stellen Sie sicher, dass Sie einen Schritt einbauen, der es den Nutzern ermöglicht, zu BinanceUS zu wechseln, falls sie dies benötigen, genau wie im tutorial Willkommen bei JulioBotPro.",
                     "updated": 1681511818855
                 }
             ]
         },
         {
             "style": "Success",
-            "text": "Make sure you include a step allowing users to switch to BinanceUS, in case they need to, just like in the Welcome to Superalgos Tutorial.",
+            "text": "Make sure you include a step allowing users to switch to BinanceUS, in case they need to, just like in the Welcome to JulioBotPro Tutorial.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Asegúrese de incluir un paso permitiendo a los usuarios enlazar con BinanceUS, en caso de que lo necesiten como en el caso del tutorial de Welcome to Superalgos.",
+                    "text": "Asegúrese de incluir un paso permitiendo a los usuarios enlazar con BinanceUS, en caso de que lo necesiten como en el caso del tutorial de Welcome to JulioBotPro.",
                     "updated": 1633365690047
                 },
                 {
                     "language": "RU",
-                    "text": "Обязательно включите шаг, позволяющий пользователям перейти на BinanceUS в случае необходимости, как в учебном пособии Welcome to Superalgos.",
+                    "text": "Обязательно включите шаг, позволяющий пользователям перейти на BinanceUS в случае необходимости, как в учебном пособии Welcome to JulioBotPro.",
                     "updated": 1640268916224
                 },
                 {
                     "language": "TR",
-                    "text": "İpucu: Superalgos'a Hoş Geldiniz Eğitiminde ( Welcome to Superalgos Tutorial ) olduğu gibi, kullanıcıların ihtiyaç duymaları durumunda BinanceUS'a geçmelerine izin veren bir adım eklediğinizden emin olun.",
+                    "text": "İpucu: JulioBotPro'a Hoş Geldiniz Eğitiminde ( Welcome to JulioBotPro Tutorial ) olduğu gibi, kullanıcıların ihtiyaç duymaları durumunda BinanceUS'a geçmelerine izin veren bir adım eklediğinizden emin olun.",
                     "updated": 1645297368332
                 },
                 {
                     "language": "DE",
-                    "text": "Stellen Sie sicher, dass Sie einen Schritt einbauen, der es den Nutzern ermöglicht, zu BinanceUS zu wechseln, falls sie dies benötigen, genau wie im tutorial Willkommen bei Superalgos (Welcome to Superalgos Tutorial).",
+                    "text": "Stellen Sie sicher, dass Sie einen Schritt einbauen, der es den Nutzern ermöglicht, zu BinanceUS zu wechseln, falls sie dies benötigen, genau wie im tutorial Willkommen bei JulioBotPro (Welcome to JulioBotPro Tutorial).",
                     "updated": 1681511865312
                 }
             ]
@@ -572,54 +572,54 @@
         },
         {
             "style": "Text",
-            "text": "Let's get into some of the specifics on building tutorials for Superalgos!",
+            "text": "Let's get into some of the specifics on building tutorials for JulioBotPro!",
             "updated": 1617720149756,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Analicemos algunos de los detalles sobre la construcción de los tutoriales para Superalgos!",
+                    "text": "Analicemos algunos de los detalles sobre la construcción de los tutoriales para JulioBotPro!",
                     "updated": 1640113587890
                 },
                 {
                     "language": "RU",
-                    "text": "Давайте разберемся в некоторых особенностях создания учебников для Superalgos!",
+                    "text": "Давайте разберемся в некоторых особенностях создания учебников для JulioBotPro!",
                     "updated": 1640269498860
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos için öğreticiler oluşturmanın bazı özelliklerine bakalım!",
+                    "text": "JulioBotPro için öğreticiler oluşturmanın bazı özelliklerine bakalım!",
                     "updated": 1645297875376
                 },
                 {
                     "language": "DE",
-                    "text": "Lassen Sie uns auf einige der Besonderheiten bei der Erstellung von Tutorials für Superalgos eingehen!",
+                    "text": "Lassen Sie uns auf einige der Besonderheiten bei der Erstellung von Tutorials für JulioBotPro eingehen!",
                     "updated": 1681513126726
                 }
             ]
         },
         {
             "style": "Callout",
-            "text": "Superalgos tutorials have evolved through several months worth of feedback from early adopters. We feel we have found a sweet spot, and have started to develop a style in the way we use the space available in each tutorial step. The following are some notes that will help you build tutorials that match the format of existing tutorials.",
+            "text": "JulioBotPro tutorials have evolved through several months worth of feedback from early adopters. We feel we have found a sweet spot, and have started to develop a style in the way we use the space available in each tutorial step. The following are some notes that will help you build tutorials that match the format of existing tutorials.",
             "updated": 1617733117832,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Los tutoriales de Superalgos han evolucionado a lo largo de varios meses valiosos feedbacks de los primeros usuarios. Sentimos que hemos encontrado un modo propio, y hemos comenzado a desarrollar un estilo en el modo en que utilizamos el espacio disponible en cada paso de un tutorial. A continuaciòn algunas notas que le ayudarán a construir tutoriales que combinen con el formato de los tutoriales existentes.",
+                    "text": "Los tutoriales de JulioBotPro han evolucionado a lo largo de varios meses valiosos feedbacks de los primeros usuarios. Sentimos que hemos encontrado un modo propio, y hemos comenzado a desarrollar un estilo en el modo en que utilizamos el espacio disponible en cada paso de un tutorial. A continuaciòn algunas notas que le ayudarán a construir tutoriales que combinen con el formato de los tutoriales existentes.",
                     "updated": 1640113597334
                 },
                 {
                     "language": "RU",
-                    "text": "Учебники Superalgos развивались в течение нескольких месяцев на основе отзывов первых пользователей. Мы чувствуем, что нашли оптимальный вариант, и начали вырабатывать свой стиль в использовании свободного пространства на каждом этапе обучения. Ниже приведены некоторые замечания, которые помогут вам создать учебники, соответствующие формату существующих учебников.",
+                    "text": "Учебники JulioBotPro развивались в течение нескольких месяцев на основе отзывов первых пользователей. Мы чувствуем, что нашли оптимальный вариант, и начали вырабатывать свой стиль в использовании свободного пространства на каждом этапе обучения. Ниже приведены некоторые замечания, которые помогут вам создать учебники, соответствующие формату существующих учебников.",
                     "updated": 1640269597893
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos eğitimleri, ilk benimseyenlerden gelen birkaç aylık geri bildirimle gelişti. Tatlı bir nokta bulduğumuzu hissediyoruz ve her eğitim adımında mevcut alanı kullanma şeklimizde bir stil geliştirmeye başladık. Aşağıda, mevcut eğitimlerin biçimiyle eşleşen öğreticiler oluşturmanıza yardımcı olacak bazı notlar bulunmaktadır.",
+                    "text": "JulioBotPro eğitimleri, ilk benimseyenlerden gelen birkaç aylık geri bildirimle gelişti. Tatlı bir nokta bulduğumuzu hissediyoruz ve her eğitim adımında mevcut alanı kullanma şeklimizde bir stil geliştirmeye başladık. Aşağıda, mevcut eğitimlerin biçimiyle eşleşen öğreticiler oluşturmanıza yardımcı olacak bazı notlar bulunmaktadır.",
                     "updated": 1645297901612
                 },
                 {
                     "language": "DE",
-                    "text": "Die Superalgos-Tutorials haben sich über mehrere Monate hinweg durch das Feedback der ersten Nutzer entwickelt. Wir sind der Meinung, dass wir einen guten Punkt gefunden haben und haben begonnen, einen Stil zu entwickeln, wie wir den verfügbaren Platz in jedem Schritt des Tutorials nutzen. Im Folgenden finden Sie einige Hinweise, die Ihnen helfen werden, Tutorials zu erstellen, die dem Format der bestehenden Tutorials entsprechen.",
+                    "text": "Die JulioBotPro-Tutorials haben sich über mehrere Monate hinweg durch das Feedback der ersten Nutzer entwickelt. Wir sind der Meinung, dass wir einen guten Punkt gefunden haben und haben begonnen, einen Stil zu entwickeln, wie wir den verfügbaren Platz in jedem Schritt des Tutorials nutzen. Im Folgenden finden Sie einige Hinweise, die Ihnen helfen werden, Tutorials zu erstellen, die dem Format der bestehenden Tutorials entsprechen.",
                     "updated": 1681513191502
                 }
             ]
@@ -1230,27 +1230,27 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos is a complex system. Helping users develop good organizational habits is highly desirable. The more top-level users we may help form, the more powerful the project becomes.",
+            "text": "JulioBotPro is a complex system. Helping users develop good organizational habits is highly desirable. The more top-level users we may help form, the more powerful the project becomes.",
             "updated": 1617732614881,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Superalgos es un sistema complejo. Ayudar a los usuarios a desarrollar buenos hábitos organizativos es muy deseable. Cuantos más usuarios de alto nivel podamos ayudar a formar, más poderoso se vuelve el proyecto.",
+                    "text": "JulioBotPro es un sistema complejo. Ayudar a los usuarios a desarrollar buenos hábitos organizativos es muy deseable. Cuantos más usuarios de alto nivel podamos ayudar a formar, más poderoso se vuelve el proyecto.",
                     "updated": 1640109341120
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos - это сложная система. Очень желательно помочь пользователям выработать хорошие организационные навыки. Чем больше пользователей высшего уровня мы можем помочь сформировать, тем мощнее становится проект.",
+                    "text": "JulioBotPro - это сложная система. Очень желательно помочь пользователям выработать хорошие организационные навыки. Чем больше пользователей высшего уровня мы можем помочь сформировать, тем мощнее становится проект.",
                     "updated": 1640272438547
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos karmaşık bir sistemdir. Kullanıcıların iyi organizasyon alışkanlıkları geliştirmelerine yardımcı olmak son derece arzu edilir. Ne kadar çok üst düzey kullanıcı oluşturmamıza yardımcı olabilirsek, proje o kadar güçlü olur.",
+                    "text": "JulioBotPro karmaşık bir sistemdir. Kullanıcıların iyi organizasyon alışkanlıkları geliştirmelerine yardımcı olmak son derece arzu edilir. Ne kadar çok üst düzey kullanıcı oluşturmamıza yardımcı olabilirsek, proje o kadar güçlü olur.",
                     "updated": 1645299060135
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos ist ein komplexes System. Es ist sehr wünschenswert, dass wir den Benutzern helfen, gute organisatorische Gewohnheiten zu entwickeln. Je mehr Top-Level-Nutzer wir bei der Bildung unterstützen können, desto leistungsfähiger wird das Projekt.",
+                    "text": "JulioBotPro ist ein komplexes System. Es ist sehr wünschenswert, dass wir den Benutzern helfen, gute organisatorische Gewohnheiten zu entwickeln. Je mehr Top-Level-Nutzer wir bei der Bildung unterstützen können, desto leistungsfähiger wird das Projekt.",
                     "updated": 1681514294614
                 }
             ]
@@ -1762,26 +1762,26 @@
         },
         {
             "style": "Callout",
-            "text": "For example, the first page of the Welcome to Superalgos! tutorial is Welcome to Superalgos Tutorial.",
+            "text": "For example, the first page of the Welcome to JulioBotPro! tutorial is Welcome to JulioBotPro Tutorial.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Por ejemplo, la primera página del ¡Bienvenido a Superalgos! tutorial es Welcome to Superalgos Tutorial.",
+                    "text": "Por ejemplo, la primera página del ¡Bienvenido a JulioBotPro! tutorial es Welcome to JulioBotPro Tutorial.",
                     "updated": 1640109973544
                 },
                 {
                     "language": "RU",
-                    "text": "Например, первая страница учебника Welcome to Superalgos Tutorial - \"Welcome to Superalgos!\".",
+                    "text": "Например, первая страница учебника Welcome to JulioBotPro Tutorial - \"Welcome to JulioBotPro!\".",
                     "updated": 1640274893159
                 },
                 {
                     "language": "TR",
-                    "text": "Örneğin, Superalgos'a Hoş Geldiniz! öğretici, Superalgos Eğitimine Hoş Geldiniz. ( Welcome to Superalgos Tutorial )",
+                    "text": "Örneğin, JulioBotPro'a Hoş Geldiniz! öğretici, JulioBotPro Eğitimine Hoş Geldiniz. ( Welcome to JulioBotPro Tutorial )",
                     "updated": 1645299923085
                 },
                 {
                     "language": "DE",
-                    "text": "Die erste Seite des Tutorials Willkommen bei Superalgos! heißt zum Beispiel Willkommen beim Superalgos tutorial (Welcome to Superalgos Tutorial).",
+                    "text": "Die erste Seite des Tutorials Willkommen bei JulioBotPro! heißt zum Beispiel Willkommen beim JulioBotPro tutorial (Welcome to JulioBotPro Tutorial).",
                     "updated": 1681515645431
                 }
             ]
@@ -1815,27 +1815,27 @@
         },
         {
             "style": "Success",
-            "text": "See the Welcome to Superalgos Tutorial page for an example.",
+            "text": "See the Welcome to JulioBotPro Tutorial page for an example.",
             "updated": 1621875007923,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Mirar la página del tutorial de bienvenida como ejemplo (Welcome to Superalgos Tutorial).",
+                    "text": "Mirar la página del tutorial de bienvenida como ejemplo (Welcome to JulioBotPro Tutorial).",
                     "updated": 1640114413800
                 },
                 {
                     "language": "RU",
-                    "text": "Пример смотрите на странице Welcome to Superalgos Tutorial.",
+                    "text": "Пример смотрите на странице Welcome to JulioBotPro Tutorial.",
                     "updated": 1640274960693
                 },
                 {
                     "language": "TR",
-                    "text": "İpucu: Örnek için Superalgos Eğitimine Hoş Geldiniz sayfasına bakın.",
+                    "text": "İpucu: Örnek için JulioBotPro Eğitimine Hoş Geldiniz sayfasına bakın.",
                     "updated": 1645300044177
                 },
                 {
                     "language": "DE",
-                    "text": "Auf der Seite Willkommen bei Superalgos Tutorial (Welcome to Superalgos Tutorial) finden Sie ein Beispiel.",
+                    "text": "Auf der Seite Willkommen bei JulioBotPro Tutorial (Welcome to JulioBotPro Tutorial) finden Sie ein Beispiel.",
                     "updated": 1681515745397
                 }
             ]

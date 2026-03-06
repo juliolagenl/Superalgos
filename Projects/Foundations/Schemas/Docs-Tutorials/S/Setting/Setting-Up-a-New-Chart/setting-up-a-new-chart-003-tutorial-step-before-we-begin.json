@@ -3,7 +3,7 @@
     "pageNumber": 3,
     "type": "Tutorial Step - Before We Begin",
     "definition": {
-        "text": "Before you start creating custom charts you should make sure you know the basics of getting around within Superalgos.",
+        "text": "Before you start creating custom charts you should make sure you know the basics of getting around within JulioBotPro.",
         "icon": {
             "name": "tutorial",
             "project": "Foundations"
@@ -12,22 +12,22 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "Antes de comenzar a crear gráficos personalizados, debes asegurate de conocer los conceptos básicos para moverse dentro de Superalgos.",
+                "text": "Antes de comenzar a crear gráficos personalizados, debes asegurate de conocer los conceptos básicos para moverse dentro de JulioBotPro.",
                 "updated": 1628638892014
             },
             {
                 "language": "DE",
-                "text": "Bevor Sie mit der Erstellung von benutzerdefinierten Diagrammen beginnen, sollten Sie sicherstellen, dass Sie sich mit den Grundlagen in Superalgos vertraut gemacht haben.",
+                "text": "Bevor Sie mit der Erstellung von benutzerdefinierten Diagrammen beginnen, sollten Sie sicherstellen, dass Sie sich mit den Grundlagen in JulioBotPro vertraut gemacht haben.",
                 "updated": 1637608746725
             },
             {
                 "language": "RU",
-                "text": "Прежде чем приступить к созданию пользовательских графиков, необходимо убедиться, что вы знаете основы работы в Superalgos.",
+                "text": "Прежде чем приступить к созданию пользовательских графиков, необходимо убедиться, что вы знаете основы работы в JulioBotPro.",
                 "updated": 1637914097943
             },
             {
                 "language": "TR",
-                "text": "Özel grafikler oluşturmaya başlamadan önce Superalgos'un temellerini bildiğinizden emin olmanız gerekir.",
+                "text": "Özel grafikler oluşturmaya başlamadan önce JulioBotPro'un temellerini bildiğinizden emin olmanız gerekir.",
                 "updated": 1642518250163
             }
         ]
@@ -62,16 +62,16 @@
         },
         {
             "style": "List",
-            "text": "Welcome to Superalgos Tutorial",
+            "text": "Welcome to JulioBotPro Tutorial",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Welcome to Superalgos Tutorial (Добро пожаловать в учебник Superalgos)",
+                    "text": "Welcome to JulioBotPro Tutorial (Добро пожаловать в учебник JulioBotPro)",
                     "updated": 1637914330246
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Eğitimine Hoş Geldiniz ( Welcome to Superalgos Tutorial )",
+                    "text": "JulioBotPro Eğitimine Hoş Geldiniz ( Welcome to JulioBotPro Tutorial )",
                     "updated": 1642518281740
                 }
             ]

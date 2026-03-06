@@ -56,7 +56,7 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos lets you fine tune the connection to exchanges. For example if a user want to use Bybit Perpetuals then he have the ability to set up the trading system at the exchange level to have an hedge position. This must be reflected in the way Superalgos connects to the exchange. Additional parameters can be set up and passed to Superalgos with the following properties:",
+            "text": "JulioBotPro lets you fine tune the connection to exchanges. For example if a user want to use Bybit Perpetuals then he have the ability to set up the trading system at the exchange level to have an hedge position. This must be reflected in the way JulioBotPro connects to the exchange. Additional parameters can be set up and passed to JulioBotPro with the following properties:",
             "updated": 1650647470784
         },
         {

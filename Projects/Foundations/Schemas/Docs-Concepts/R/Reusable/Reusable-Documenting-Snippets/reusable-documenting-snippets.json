@@ -35,16 +35,16 @@
         },
         {
             "style": "Text",
-            "text": "At Superalgos, we take pride in the quality of the product we are building. Documentation and tutorials are crucial parts of Superalgos.",
+            "text": "At JulioBotPro, we take pride in the quality of the product we are building. Documentation and tutorials are crucial parts of JulioBotPro.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "В Superalgos мы гордимся качеством создаваемого нами продукта. Документация и учебники - важнейшие составляющие Superalgos.",
+                    "text": "В JulioBotPro мы гордимся качеством создаваемого нами продукта. Документация и учебники - важнейшие составляющие JulioBotPro.",
                     "updated": 1647782421386
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'ta, oluşturduğumuz ürünün kalitesiyle gurur duyuyoruz. Dokümanlar ve öğreticiler Superalgos'un çok önemli parçalarıdır.",
+                    "text": "JulioBotPro'ta, oluşturduğumuz ürünün kalitesiyle gurur duyuyoruz. Dokümanlar ve öğreticiler JulioBotPro'un çok önemli parçalarıdır.",
                     "updated": 1667992400132
                 }
             ]
@@ -67,17 +67,17 @@
         },
         {
             "style": "Success",
-            "text": "When you write documentation or build a tutorial for Superalgos, you become the maintainer of what you've created. It is your responsibility to keep the material up to date with the system, and to implement the feedback users may share! Your material must become the ultimate resource to learn the topics it covers.",
+            "text": "When you write documentation or build a tutorial for JulioBotPro, you become the maintainer of what you've created. It is your responsibility to keep the material up to date with the system, and to implement the feedback users may share! Your material must become the ultimate resource to learn the topics it covers.",
             "updated": 1642954422784,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Когда вы пишете документацию или создаете учебник для Superalgos, вы становитесь сопровождающим того, что вы создали. Вы несете ответственность за поддержание материала в актуальном состоянии, а также за реализацию отзывов, которыми могут поделиться пользователи! Ваш материал должен стать основным ресурсом для изучения тем, которые он охватывает.",
+                    "text": "Когда вы пишете документацию или создаете учебник для JulioBotPro, вы становитесь сопровождающим того, что вы создали. Вы несете ответственность за поддержание материала в актуальном состоянии, а также за реализацию отзывов, которыми могут поделиться пользователи! Ваш материал должен стать основным ресурсом для изучения тем, которые он охватывает.",
                     "updated": 1647782450004
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos için bir döküman yazdığınızda veya bir öğretici oluşturduğunuzda, oluşturduğunuz şeyin koruyucusu olursunuz. Materyali sistemle güncel tutmak ve kullanıcıların paylaşabileceği geri bildirimleri uygulamak sizin sorumluluğunuzdadır! Materyaliniz, kapsadığı konuları öğrenmek için nihai kaynak haline gelmelidir.",
+                    "text": "JulioBotPro için bir döküman yazdığınızda veya bir öğretici oluşturduğunuzda, oluşturduğunuz şeyin koruyucusu olursunuz. Materyali sistemle güncel tutmak ve kullanıcıların paylaşabileceği geri bildirimleri uygulamak sizin sorumluluğunuzdadır! Materyaliniz, kapsadığı konuları öğrenmek için nihai kaynak haline gelmelidir.",
                     "updated": 1667992685247
                 }
             ]

@@ -8,13 +8,13 @@ async function runRoot() {
   */
 
   /*
-  The TS object is accessible everywhere at the Superalgos Platform Client.
+  The TS object is accessible everywhere at the JulioBotPro Platform Client.
   It provides access to all modules built for the Task Server.
   */
   global.TS = {}
   /*
-  The SA object is accessible everywhere at the Superalgos Social Trading App.
-  It provides access to all modules built for Superalgos in general.
+  The SA object is accessible everywhere at the JulioBotPro Social Trading App.
+  It provides access to all modules built for JulioBotPro in general.
   */
   global.SA = {}
   /* Load Environment Variables */
@@ -97,6 +97,6 @@ async function runRoot() {
   async function run() {
     TS.app = require('./TaskServer/TaskServer.js').newTaskServer()
     await TS.app.run()
-    console.log('Superalgos TaskServer is Running!')
+    console.log('JulioBotPro TaskServer is Running!')
   }
 }

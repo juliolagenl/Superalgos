@@ -1,12 +1,12 @@
 {
     "type": "Treasury Account",
     "definition": {
-        "text": "The Treasury Account is the address or addresses the Superalgos Project uses to hold the tokens that are yet to be distributed.",
+        "text": "The Treasury Account is the address or addresses the JulioBotPro Project uses to hold the tokens that are yet to be distributed.",
         "updated": 1630065643067,
         "translations": [
             {
                 "language": "RU",
-                "text": "Казначейский счет - это адрес или адреса, которые проект Superalgos использует для хранения токенов, которые еще предстоит распределить.",
+                "text": "Казначейский счет - это адрес или адреса, которые проект JulioBotPro использует для хранения токенов, которые еще предстоит распределить.",
                 "updated": 1640321694621
             }
         ]
@@ -14,12 +14,12 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "In the current deployment, the Superalgos SA Token is available on BNB Smart Chain (BSC) and Ethereum (ETH).",
+            "text": "In the current deployment, the JulioBotPro SA Token is available on BNB Smart Chain (BSC) and Ethereum (ETH).",
             "updated": 1664309551825,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "В текущем развертывании токена Superalgos SA Token в Binance Smart Chain (BSC) казначейским счетом является:",
+                    "text": "В текущем развертывании токена JulioBotPro SA Token в Binance Smart Chain (BSC) казначейским счетом является:",
                     "updated": 1640321766001
                 }
             ]

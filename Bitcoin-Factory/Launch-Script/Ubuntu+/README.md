@@ -1,4 +1,4 @@
-# These are Install scripts for the [Superalgos](https://github.com/Superalgos/Superalgos) project.
+# These are Install scripts for the [JulioBotPro](https://github.com/JulioBotPro/JulioBotPro) project.
 
 Currently the available convenience scripts:
 
@@ -9,14 +9,14 @@ Currently the available convenience scripts:
 
 ## What Exactly is this script going to do?
 
-**This Script is a convenience Installation Method for the Superalgos Project.**
+**This Script is a convenience Installation Method for the JulioBotPro Project.**
 
 **It is intended to simplify Installation for users not requiring custom Install options.**
 
 This script will:
  - Install needed dependencies
  - Optional Docker install (for Bitcoin-Factory)
- - Install Superalgos in the home directory
+ - Install JulioBotPro in the home directory
  - Run "node setup" script for you
  - Run "node setupPlugins" script for you
  - Run "node updateGithubRepos" script for you
@@ -36,6 +36,6 @@ Then to run the script enter:
 You will be asked to input your:
  - Github Username
  - Github Token
- - Superalgos Fork URL
+ - JulioBotPro Fork URL
 
 Finally you may be asked to input your user password to allow for the use of "sudo" during installation.

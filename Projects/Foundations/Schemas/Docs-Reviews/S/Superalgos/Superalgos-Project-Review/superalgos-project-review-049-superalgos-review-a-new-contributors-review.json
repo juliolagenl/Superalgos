@@ -1,7 +1,7 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 49,
-    "type": "Superalgos Review - A New Contributor's Review",
+    "type": "JulioBotPro Review - A New Contributor's Review",
     "definition": {
         "text": "A review from a very impressed JavaScript developer, potentially a new contributor",
         "updated": 1678915688197,
@@ -54,16 +54,16 @@
         },
         {
             "style": "Text",
-            "text": "Sorry for polluting develop branch with my PRs, it took me an effort to figure out the github error I kept getting on app.contribute, all superalgos reported was the following",
+            "text": "Sorry for polluting develop branch with my PRs, it took me an effort to figure out the github error I kept getting on app.contribute, all juliobotpro reported was the following",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Es tut mir leid, dass ich den Entwicklungszweig mit meinen PRs verunreinigt habe. Es hat mich einige Mühe gekostet, den Github-Fehler herauszufinden, den ich bei app.contribute immer wieder bekam, alles, was superalgos berichtete, war das Folgende",
+                    "text": "Es tut mir leid, dass ich den Entwicklungszweig mit meinen PRs verunreinigt habe. Es hat mich einige Mühe gekostet, den Github-Fehler herauszufinden, den ich bei app.contribute immer wieder bekam, alles, was juliobotpro berichtete, war das Folgende",
                     "updated": 1687642360865
                 },
                 {
                     "language": "TR",
-                    "text": "PR'larımla geliştirme dalını kirlettiğim için özür dilerim, app.contrib'da almaya devam ettiğim github hatasını çözmek için çaba sarf etmem gerekti, superalgos'un bildirdiği tek şey şuydu",
+                    "text": "PR'larımla geliştirme dalını kirlettiğim için özür dilerim, app.contrib'da almaya devam ettiğim github hatasını çözmek için çaba sarf etmem gerekti, juliobotpro'un bildirdiği tek şey şuydu",
                     "updated": 1696017805889
                 }
             ]
@@ -120,7 +120,7 @@
         },
         {
             "style": "Text",
-            "text": "git remote set-url origin https://fzaitsev:<my github token>@github.com/fzaitsev/Superalgos.git"
+            "text": "git remote set-url origin https://fzaitsev:<my github token>@github.com/fzaitsev/JulioBotPro.git"
         },
         {
             "style": "Text",

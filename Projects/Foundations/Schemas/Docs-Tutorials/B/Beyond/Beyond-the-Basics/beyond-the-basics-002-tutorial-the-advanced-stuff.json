@@ -140,33 +140,33 @@
         },
         {
             "style": "Link",
-            "text": "By the way, contributing to the project earns you Superalgos (SA) tokens! Click to learn more!->superalgos.org/token-overview.shtml",
+            "text": "By the way, contributing to the project earns you JulioBotPro (SA) tokens! Click to learn more!->juliobotpro.org/token-overview.shtml",
             "updated": 1617035100951,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Übrigens, wenn Du zum Projekt beiträgst, erhältst Du Superalgos (SA) Token! Klicke, um mehr zu erfahren!->superalgos.org/token-overview.shtml",
+                    "text": "Übrigens, wenn Du zum Projekt beiträgst, erhältst Du JulioBotPro (SA) Token! Klicke, um mehr zu erfahren!->juliobotpro.org/token-overview.shtml",
                     "updated": 1634819622423
                 },
                 {
                     "language": "TR",
-                    "text": "Bu arada, projeye katkıda bulunmak size Superalgos (SA) jetonları kazandırıyor! Daha fazlasını öğrenmek için tıklayın!->superalgos.org/token-overview.shtml",
+                    "text": "Bu arada, projeye katkıda bulunmak size JulioBotPro (SA) jetonları kazandırıyor! Daha fazlasını öğrenmek için tıklayın!->juliobotpro.org/token-overview.shtml",
                     "updated": 1654393892890,
                     "style": "Link"
                 },
                 {
                     "language": "ID",
-                    "text": "Ngomong-ngomong, berkontribusi ke project akan mendapatkan token  Superalgos (SA), Klik untuk mempelajari lebih lanjut!->superalgos.org/token-overview.shtml",
+                    "text": "Ngomong-ngomong, berkontribusi ke project akan mendapatkan token  JulioBotPro (SA), Klik untuk mempelajari lebih lanjut!->juliobotpro.org/token-overview.shtml",
                     "updated": 1667870927197
                 },
                 {
                     "language": "NL",
-                    "text": "Trouwens, door bij te dragen aan het project verdien je Superalgos (SA) tokens! Klik om er meer over te leren!->superalgos.org/token-overview.shtml",
+                    "text": "Trouwens, door bij te dragen aan het project verdien je JulioBotPro (SA) tokens! Klik om er meer over te leren!->juliobotpro.org/token-overview.shtml",
                     "updated": 1669573107218
                 },
                 {
                     "language": "ES",
-                    "text": "Por cierto, contribuir al proyecto te permite ganar tokens de Superalgos (SA). Haz clic para saber más->https://superalgos.org/token-overview.shtml",
+                    "text": "Por cierto, contribuir al proyecto te permite ganar tokens de JulioBotPro (SA). Haz clic para saber más->https://juliobotpro.org/token-overview.shtml",
                     "updated": 1675452122572
                 }
             ]

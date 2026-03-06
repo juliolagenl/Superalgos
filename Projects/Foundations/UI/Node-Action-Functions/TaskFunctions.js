@@ -115,7 +115,7 @@ function newFoundationsFunctionLibraryTaskFunctions() {
 
         if (UI.environment.DEMO_MODE === true) {
             if (window.location.hostname !== 'localhost') {
-                node.payload.uiObject.setWarningMessage('Superalgos is running is DEMO MODE. This means that you can not RUN Tasks.', 5)
+                node.payload.uiObject.setWarningMessage('JulioBotPro is running is DEMO MODE. This means that you can not RUN Tasks.', 5)
                 callBackFunction(GLOBAL.DEFAULT_FAIL_RESPONSE)
                 return
             }
@@ -222,7 +222,7 @@ function newFoundationsFunctionLibraryTaskFunctions() {
             /*
             Open Storage Nodes
             */
-            'Available Storage->Storage Container Reference->Github Storage Container->Superalgos Storage Container->Github Storage->Superalgos Storage->' +
+            'Available Storage->Storage Container Reference->Github Storage Container->JulioBotPro Storage Container->Github Storage->JulioBotPro Storage->' +
             /*
             P2P Network Client Nodes
             */
@@ -342,7 +342,7 @@ function newFoundationsFunctionLibraryTaskFunctions() {
 
         if (UI.environment.DEMO_MODE === true) {
             if (window.location.hostname !== 'localhost') {
-                node.payload.uiObject.setWarningMessage('Superalgos is running is DEMO MODE. This means that you can not STOP Tasks.', 5)
+                node.payload.uiObject.setWarningMessage('JulioBotPro is running is DEMO MODE. This means that you can not STOP Tasks.', 5)
                 callBackFunction(GLOBAL.DEFAULT_FAIL_RESPONSE)
                 return
             }

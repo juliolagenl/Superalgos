@@ -23,7 +23,7 @@ function newSocialBotsFunctionLibraryTradingSignalsFunctions() {
         }
 
         let params = {
-            text: "Test Message from Superalgos",
+            text: "Test Message from JulioBotPro",
             chat_id: chatId
         }
 

@@ -106,8 +106,8 @@ exports.newOpenStorageModulesOpenStorageTaskServerClient = function newOpenStora
 
                     break
                 }
-                case 'Superalgos Storage': {
-                    // TODO Build the Superalgos Storage Provider
+                case 'JulioBotPro Storage': {
+                    // TODO Build the JulioBotPro Storage Provider
                     break
                 }
             }
@@ -161,8 +161,8 @@ exports.newOpenStorageModulesOpenStorageTaskServerClient = function newOpenStora
                         .catch(onFileNodeSaved)
                     break
                 }
-                case 'Superalgos Storage Container': {
-                    // TODO Build the Superalgos Storage Provider
+                case 'JulioBotPro Storage Container': {
+                    // TODO Build the JulioBotPro Storage Provider
                     break
                 }
             }

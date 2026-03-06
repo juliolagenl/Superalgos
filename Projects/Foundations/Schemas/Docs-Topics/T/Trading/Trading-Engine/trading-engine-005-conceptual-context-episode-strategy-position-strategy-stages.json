@@ -266,22 +266,22 @@
         },
         {
             "style": "Text",
-            "text": "The Superalgos Protocol implements a trading framework by which strategies within a trading system are described in stages. The trading bot uses these definitions during runtime.",
+            "text": "The JulioBotPro Protocol implements a trading framework by which strategies within a trading system are described in stages. The trading bot uses these definitions during runtime.",
             "updated": 1611257532139,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Протокол Superalgos реализует торговую структуру, с помощью которой стратегии в рамках торговой системы описываются поэтапно. Торговый бот использует эти определения во время выполнения.",
+                    "text": "Протокол JulioBotPro реализует торговую структуру, с помощью которой стратегии в рамках торговой системы описываются поэтапно. Торговый бот использует эти определения во время выполнения.",
                     "updated": 1640343076326
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Protokolü, bir ticaret sistemi içindeki stratejilerin aşamalar halinde tanımlandığı bir ticaret çerçevesi uygular. Ticaret botu, çalışma zamanı sırasında bu tanımları kullanır.",
+                    "text": "JulioBotPro Protokolü, bir ticaret sistemi içindeki stratejilerin aşamalar halinde tanımlandığı bir ticaret çerçevesi uygular. Ticaret botu, çalışma zamanı sırasında bu tanımları kullanır.",
                     "updated": 1650575183833
                 },
                 {
                     "language": "DE",
-                    "text": "Das Superalgos-Protokoll implementiert einen Handelsrahmen, mit dem Strategien innerhalb eines Handelssystems in Stufen beschrieben werden. Der Trading-Bot verwendet diese Definitionen zur Laufzeit.",
+                    "text": "Das JulioBotPro-Protokoll implementiert einen Handelsrahmen, mit dem Strategien innerhalb eines Handelssystems in Stufen beschrieben werden. Der Trading-Bot verwendet diese Definitionen zur Laufzeit.",
                     "updated": 1702581066298
                 }
             ]

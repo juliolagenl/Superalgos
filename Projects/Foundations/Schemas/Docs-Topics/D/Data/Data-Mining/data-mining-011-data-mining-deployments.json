@@ -48,22 +48,22 @@
         },
         {
             "style": "Title",
-            "text": "How Does Superalgos Know How  to Coordinate Bots?",
+            "text": "How Does JulioBotPro Know How  to Coordinate Bots?",
             "updated": 1622226151968,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Woher weiß Superalgos, wie die Bots koordiniert werden?",
+                    "text": "Woher weiß JulioBotPro, wie die Bots koordiniert werden?",
                     "updated": 1634999399742
                 },
                 {
                     "language": "RU",
-                    "text": "Как Superalgos знает, как координировать работу ботов?",
+                    "text": "Как JulioBotPro знает, как координировать работу ботов?",
                     "updated": 1639578283371
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, Botları Nasıl Koordine Edeceğini Nasıl Biliyor?",
+                    "text": "JulioBotPro, Botları Nasıl Koordine Edeceğini Nasıl Biliyor?",
                     "updated": 1645963250906
                 }
             ]
@@ -180,22 +180,22 @@
         },
         {
             "style": "Success",
-            "text": "At runtime, Superalgos will provide the Bot with the Datasets defined at Data Dependencies, the Status Reports defined as Status Dependencies, and if necessary, it will help the Bot wait for the Bot defined as an Execution Dependency, no matter where all those resources are within the physical network.",
+            "text": "At runtime, JulioBotPro will provide the Bot with the Datasets defined at Data Dependencies, the Status Reports defined as Status Dependencies, and if necessary, it will help the Bot wait for the Bot defined as an Execution Dependency, no matter where all those resources are within the physical network.",
             "updated": 1635001475212,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Zur Laufzeit versorgt Superalgos den Bot mit den unter Data Dependencies definierten Datasets, den unter  Status Dependencies definierten Status Reports und hilft dem Bot bei Bedarf, auf den unter Execution Dependency definierten Bot zu warten, unabhängig davon, wo sich all diese Ressourcen im physischen Netzwerk befinden.",
+                    "text": "Zur Laufzeit versorgt JulioBotPro den Bot mit den unter Data Dependencies definierten Datasets, den unter  Status Dependencies definierten Status Reports und hilft dem Bot bei Bedarf, auf den unter Execution Dependency definierten Bot zu warten, unabhängig davon, wo sich all diese Ressourcen im physischen Netzwerk befinden.",
                     "updated": 1635104587315
                 },
                 {
                     "language": "RU",
-                    "text": "Во время выполнения Superalgos предоставит боту наборы данных Datasets, определенные в зависимостях Data Dependency, отчеты о состоянии Status Report, определенные как зависимости состояния Status Dependency, и при необходимости это поможет боту дождаться бота, определенного как зависимость Execution Dependency, независимо от того, где находятся все эти ресурсы в физической сети.",
+                    "text": "Во время выполнения JulioBotPro предоставит боту наборы данных Datasets, определенные в зависимостях Data Dependency, отчеты о состоянии Status Report, определенные как зависимости состояния Status Dependency, и при необходимости это поможет боту дождаться бота, определенного как зависимость Execution Dependency, независимо от того, где находятся все эти ресурсы в физической сети.",
                     "updated": 1639579079086
                 },
                 {
                     "language": "TR",
-                    "text": "İpucu: Superalgos, çalışma zamanında Bot'a Veri Bağımlılıkları'nda tanımlanan Veri Kümeleri, Durum Bağımlılıkları olarak tanımlanan Durum Raporları sağlar ve gerekirse, tüm bunlar nerede olursa olsun, Yürütme Bağımlılığı olarak tanımlanan Bot'u beklemesine yardımcı olur. kaynaklar fiziksel ağ içindedir.",
+                    "text": "İpucu: JulioBotPro, çalışma zamanında Bot'a Veri Bağımlılıkları'nda tanımlanan Veri Kümeleri, Durum Bağımlılıkları olarak tanımlanan Durum Raporları sağlar ve gerekirse, tüm bunlar nerede olursa olsun, Yürütme Bağımlılığı olarak tanımlanan Bot'u beklemesine yardımcı olur. kaynaklar fiziksel ağ içindedir.",
                     "updated": 1645963333546
                 }
             ]

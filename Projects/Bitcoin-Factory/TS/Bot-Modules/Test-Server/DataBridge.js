@@ -1,6 +1,6 @@
 exports.newDataBridge = function newDataBridge(processIndex) {
     /*
-    This modules bring the data from Superalgos Indicators into a time-series file for each Test Case, 
+    This modules bring the data from JulioBotPro Indicators into a time-series file for each Test Case,
     that can later be fed to a Machine Learning Model.
     */
     let thisObject = {
@@ -242,7 +242,7 @@ exports.newDataBridge = function newDataBridge(processIndex) {
                         let indicatorFileContent
                         if (cachedIndicator.expiration < now) {
                             /*
-                            Request the File content to Superalgos Platform.
+                            Request the File content to JulioBotPro Platform.
                             */
                             indicatorFileContent = await TS.projects.foundations.globals.taskConstants.TEST_SERVER.utilities.getIndicatorFile(
                                 featuresOrLabelsObject.dataMine,

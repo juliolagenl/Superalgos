@@ -1,27 +1,27 @@
 {
     "type": "TS",
     "definition": {
-        "text": "TS is the abbreviation of Task Server, one of the core components of the Superalgos Software.",
+        "text": "TS is the abbreviation of Task Server, one of the core components of the JulioBotPro Software.",
         "updated": 1610912495126,
         "translations": [
             {
                 "language": "RU",
-                "text": "TS - это аббревиатура от Task Server, одного из основных компонентов программного обеспечения Superalgos.",
+                "text": "TS - это аббревиатура от Task Server, одного из основных компонентов программного обеспечения JulioBotPro.",
                 "updated": 1638299708269
             },
             {
                 "language": "TR",
-                "text": "TS, Superalgos Yazılımının temel bileşenlerinden biri olan Task Server 'ın kısaltmasıdır.",
+                "text": "TS, JulioBotPro Yazılımının temel bileşenlerinden biri olan Task Server 'ın kısaltmasıdır.",
                 "updated": 1666872818479
             },
             {
                 "language": "DE",
-                "text": "TS ist die Abkürzung für Task Server, eine der Kernkomponenten der Superalgos Software.",
+                "text": "TS ist die Abkürzung für Task Server, eine der Kernkomponenten der JulioBotPro Software.",
                 "updated": 1698614096384
             },
             {
                 "language": "PT",
-                "text": "TS é a abreviatura de Servidor de Tarefas (Task Server) , um dos componentes principais do Software Superalgos.",
+                "text": "TS é a abreviatura de Servidor de Tarefas (Task Server) , um dos componentes principais do Software JulioBotPro.",
                 "updated": 1711386722199
             }
         ]

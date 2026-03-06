@@ -3,38 +3,38 @@
     "pageNumber": 1,
     "type": "Basic Education Tutorial",
     "definition": {
-        "text": "This tutorial complements the information delivered in the Welcome to Superalgos Tutorial, focusing on the Nodes Menu, Backups, Clones and Shares, Plugins, Workspaces, References, and more.",
+        "text": "This tutorial complements the information delivered in the Welcome to JulioBotPro Tutorial, focusing on the Nodes Menu, Backups, Clones and Shares, Plugins, Workspaces, References, and more.",
         "updated": 1616697309196,
         "translations": [
             {
                 "language": "ES",
-                "text": "Este tutorial complementa la información entregada en el Welcome to Superalgos Tutorial, centrándose en el Nodes Menu, Backups, Clones y Shares, Plugins, Workspaces, References, y más.",
+                "text": "Este tutorial complementa la información entregada en el Welcome to JulioBotPro Tutorial, centrándose en el Nodes Menu, Backups, Clones y Shares, Plugins, Workspaces, References, y más.",
                 "updated": 1628897004689,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Dieses Tutorial ergänzt die Informationen aus dem Welcome to Superalgos Tutorial und konzentriert sich auf Nodes Menu, Backups, Clones und Shares, Plugins, Workspaces, References, und mehr.",
+                "text": "Dieses Tutorial ergänzt die Informationen aus dem Welcome to JulioBotPro Tutorial und konzentriert sich auf Nodes Menu, Backups, Clones und Shares, Plugins, Workspaces, References, und mehr.",
                 "updated": 1634585384331
             },
             {
                 "language": "TR",
-                "text": "Bu eğitim, Superalgos'a Hoş Geldiniz Eğitiminde verilen bilgileri tamamlar ve Düğümler Menüsü, Yedeklemeler, Klonlar ve Paylaşma, Eklentiler, Çalışma Alanları, Referanslar ve daha fazlasına odaklanır.",
+                "text": "Bu eğitim, JulioBotPro'a Hoş Geldiniz Eğitiminde verilen bilgileri tamamlar ve Düğümler Menüsü, Yedeklemeler, Klonlar ve Paylaşma, Eklentiler, Çalışma Alanları, Referanslar ve daha fazlasına odaklanır.",
                 "updated": 1670336159085
             },
             {
                 "language": "RU",
-                "text": "Этот учебник дополняет информацию, предоставленную в учебнике Welcome to Superalgos, уделяя особое внимание узлам Nodes Menu, Backups, Clones, Shares, Plugins, Workspaces, References и др.",
+                "text": "Этот учебник дополняет информацию, предоставленную в учебнике Welcome to JulioBotPro, уделяя особое внимание узлам Nodes Menu, Backups, Clones, Shares, Plugins, Workspaces, References и др.",
                 "updated": 1640858460148
             },
             {
                 "language": "ID",
-                "text": "Tutorial ini melengkapi informasi yang disampaikan dalam Welcome to Superalgos Tutorial, dengan fokus pada Nodes Menu, Backups, Clones dan Shares, Plugins, Workspaces, References, dan banyak lagi.",
+                "text": "Tutorial ini melengkapi informasi yang disampaikan dalam Welcome to JulioBotPro Tutorial, dengan fokus pada Nodes Menu, Backups, Clones dan Shares, Plugins, Workspaces, References, dan banyak lagi.",
                 "updated": 1641092905709
             },
             {
                 "language": "NL",
-                "text": "Deze zelfstudie is een aanvulling op de informatie in de Welcome to Superalgos Tutorial, met de nadruk op het Nodes Menu, Backups, Clones en Shares, Plugins, Workspaces, References en meer.",
+                "text": "Deze zelfstudie is een aanvulling op de informatie in de Welcome to JulioBotPro Tutorial, met de nadruk op het Nodes Menu, Backups, Clones en Shares, Plugins, Workspaces, References en meer.",
                 "updated": 1668333601433
             }
         ]

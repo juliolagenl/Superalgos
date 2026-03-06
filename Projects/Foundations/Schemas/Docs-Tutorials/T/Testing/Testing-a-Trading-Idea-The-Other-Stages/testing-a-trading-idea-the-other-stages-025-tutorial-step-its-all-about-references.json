@@ -35,26 +35,26 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "References are a crucial concept in Superalgos, as they relate information across nodes and hierarchies!",
+            "text": "References are a crucial concept in JulioBotPro, as they relate information across nodes and hierarchies!",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Referenzen sind ein wichtiges Konzept in Superalgos, da sie Informationen über Knoten und Hierarchien hinweg in Beziehung setzen!",
+                    "text": "Referenzen sind ein wichtiges Konzept in JulioBotPro, da sie Informationen über Knoten und Hierarchien hinweg in Beziehung setzen!",
                     "updated": 1639399310342
                 },
                 {
                     "language": "TR",
-                    "text": "Referanslar ( References ), bilgileri düğümler ve hiyerarşiler arasında ilişkilendirdikleri için Superalgos'ta önemli bir kavramdır!",
+                    "text": "Referanslar ( References ), bilgileri düğümler ve hiyerarşiler arasında ilişkilendirdikleri için JulioBotPro'ta önemli bir kavramdır!",
                     "updated": 1641747215209
                 },
                 {
                     "language": "RU",
-                    "text": "Ссылки - важнейшее понятие в Superalgos, поскольку они связывают информацию между узлами и иерархиями!",
+                    "text": "Ссылки - важнейшее понятие в JulioBotPro, поскольку они связывают информацию между узлами и иерархиями!",
                     "updated": 1642941594159
                 },
                 {
                     "language": "ES",
-                    "text": "References son un concepto crucial en Superalgos, ya que relacionan información entre nodos y jerarquías.",
+                    "text": "References son un concepto crucial en JulioBotPro, ya que relacionan información entre nodos y jerarquías.",
                     "updated": 1680808437259
                 }
             ]

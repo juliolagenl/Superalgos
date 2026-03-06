@@ -224,43 +224,43 @@
         },
         {
             "style": "List",
-            "text": "codeName This is the name this bot will use internally within the user's instance of the Superalgos Platform.",
+            "text": "codeName This is the name this bot will use internally within the user's instance of the JulioBotPro Platform.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "codeName Это имя, которое бот будет использовать внутри пользовательского экземпляра платформы Superalgos.",
+                    "text": "codeName Это имя, которое бот будет использовать внутри пользовательского экземпляра платформы JulioBotPro.",
                     "updated": 1645195041827
                 },
                 {
                     "language": "TR",
-                    "text": "codeName Bu bot, kullanıcının Superalgos Platformu arayüzünde dahili olarak kullanacağı addır.",
+                    "text": "codeName Bu bot, kullanıcının JulioBotPro Platformu arayüzünde dahili olarak kullanacağı addır.",
                     "updated": 1666701319387
                 },
                 {
                     "language": "DE",
-                    "text": "codeName Dies ist der Name, den der Bot intern in der Instanz der Superalgos-Plattform des Benutzers verwenden wird.",
+                    "text": "codeName Dies ist der Name, den der Bot intern in der Instanz der JulioBotPro-Plattform des Benutzers verwenden wird.",
                     "updated": 1705958583375
                 }
             ]
         },
         {
             "style": "List",
-            "text": "handle This is the name this bot will use on the Superalgos peer to peer network.",
+            "text": "handle This is the name this bot will use on the JulioBotPro peer to peer network.",
             "updated": 1666701564869,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "handle Это имя, которое бот будет использовать в одноранговой сети Superalgos.",
+                    "text": "handle Это имя, которое бот будет использовать в одноранговой сети JulioBotPro.",
                     "updated": 1645195052522
                 },
                 {
                     "language": "TR",
-                    "text": "handle Bu, botun Superalgos eşler arası ağda kullanacağı adıdır.",
+                    "text": "handle Bu, botun JulioBotPro eşler arası ağda kullanacağı adıdır.",
                     "updated": 1666701674356
                 },
                 {
                     "language": "DE",
-                    "text": "handle Dies ist der Name, den der Bot im Superalgos Peer-to-Peer-Netzwerk verwenden wird.",
+                    "text": "handle Dies ist der Name, den der Bot im JulioBotPro Peer-to-Peer-Netzwerk verwenden wird.",
                     "updated": 1705958592503
                 }
             ]

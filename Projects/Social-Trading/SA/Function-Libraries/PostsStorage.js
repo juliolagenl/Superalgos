@@ -77,8 +77,8 @@ exports.newSocialTradingFunctionLibrariesPostsStorage = function () {
                             .catch(onFileNodeSaved)
                         break
                     }
-                    case 'Superalgos Storage Container': {
-                        // TODO Build the Superalgos Storage Provider
+                    case 'JulioBotPro Storage Container': {
+                        // TODO Build the JulioBotPro Storage Provider
                         break
                     }
                 }
@@ -192,8 +192,8 @@ exports.newSocialTradingFunctionLibrariesPostsStorage = function () {
                                 .catch(onFileNotLoaded)
                             break
                         }
-                        case 'Superalgos Storage': {
-                            // TODO Build the Superalgos Storage Provider
+                        case 'JulioBotPro Storage': {
+                            // TODO Build the JulioBotPro Storage Provider
                             break
                         }
                     }
@@ -282,8 +282,8 @@ exports.newSocialTradingFunctionLibrariesPostsStorage = function () {
                             
                         break
                     }
-                    case 'Superalgos Storage': {
-                        // TODO Build the Superalgos Storage Provider
+                    case 'JulioBotPro Storage': {
+                        // TODO Build the JulioBotPro Storage Provider
                         break
                     }
                 }

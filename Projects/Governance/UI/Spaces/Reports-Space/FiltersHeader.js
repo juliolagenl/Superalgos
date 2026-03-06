@@ -23,7 +23,7 @@ function newGovernanceReportsFiltersHeader() {
     function render() {
         let HTML = ''
         HTML = HTML + '<div id="governance-search-page-div">'
-        HTML = HTML + '<center><img src="Images/superalgos-logo.png" class="governance-image-logo-search" width=400></center>'
+        HTML = HTML + '<center><img src="Images/juliobotpro-logo.png" class="governance-image-logo-search" width=400></center>'
         HTML = HTML + '<center><div class="governance-font-normal governance-search-box"><input class="governance-filter-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></input></div></center>'
         HTML = HTML + '</div>'
         let docsContentDiv = document.getElementById('governance-content-div')
@@ -37,7 +37,7 @@ function newGovernanceReportsFiltersHeader() {
         let HTML = ''
         // Logo & Search Box
         HTML = HTML + '<div class="governance-report-page-header">'
-        HTML = HTML + '<div class="governance-image-logo-report-page"><img src="Images/superalgos-logo.png" width=200></div>'
+        HTML = HTML + '<div class="governance-image-logo-report-page"><img src="Images/juliobotpro-logo.png" width=200></div>'
         HTML = HTML + '<div class="governance-report-page-box">'
         HTML = HTML + '<input class="governance-filter-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></input>'
         HTML = HTML + '</div>'

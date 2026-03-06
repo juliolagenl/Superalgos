@@ -15,7 +15,7 @@ import {
 import styled from "@emotion/styled";
 import "./UserProfileModal.css"
 import {CloseOutlined, Input} from "@mui/icons-material";
-import pfp from "../../images/superalgos.png";
+import pfp from "../../images/juliobotpro.png";
 import AvatarEditor from "react-avatar-editor";
 
 const UserProfileModalView = (props) => {

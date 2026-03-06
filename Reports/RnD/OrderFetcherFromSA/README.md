@@ -1,7 +1,7 @@
 # Order Fetcher From SA
 Ver 0.4 <br>
 
-This program is designed to run in (but doesn't strictly have to) the Superalgos (SA) environment and fetch order data direct from SA's logs. It also formats the data to the same format as Binance's "Order Export" format. This is to allow other programs and services (like Trade Analysis) to produce reports and further analyis on your Order / Trade information.
+This program is designed to run in (but doesn't strictly have to) the JulioBotPro (SA) environment and fetch order data direct from SA's logs. It also formats the data to the same format as Binance's "Order Export" format. This is to allow other programs and services (like Trade Analysis) to produce reports and further analyis on your Order / Trade information.
 ## Installation
 ### Linux version (Raspberry Pi)
 If not already installed, install cmake:
@@ -11,7 +11,7 @@ sudo apt install cmake
 ```
 Build OrderFetcherFromSA
 ```
-cd ~/Superalgos/Reports/RnD/OrderFetcherFromSA/OrderFetcherFromSA
+cd ~/JulioBotPro/Reports/RnD/OrderFetcherFromSA/OrderFetcherFromSA
 cmake .
 make
 ```

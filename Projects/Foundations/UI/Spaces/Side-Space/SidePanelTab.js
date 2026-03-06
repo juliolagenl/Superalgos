@@ -277,7 +277,7 @@ function newSidePanelTab() {
 
         let opacity = 1
 
-        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.GREY + ', ' + opacity + ''
+        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.GREY + ', ' + opacity + ')'
         browserCanvasContext.fill()
     }
 
@@ -327,7 +327,7 @@ function newSidePanelTab() {
             browserCanvasContext.lineTo(point1.x + i, point1.y + i)
             browserCanvasContext.closePath()
 
-            browserCanvasContext.strokeStyle = 'rgba(' + UI_COLOR.BLACK + ', ' + opacity + ''
+            browserCanvasContext.strokeStyle = 'rgba(' + UI_COLOR.BLACK + ', ' + opacity + ')'
             browserCanvasContext.lineWidth = 1
             browserCanvasContext.setLineDash([]) // Resets Line Dash
             browserCanvasContext.stroke()
@@ -346,10 +346,10 @@ function newSidePanelTab() {
 
         opacity = 1
 
-        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.WHITE + ', ' + opacity + ''
+        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.CHARLESTON_GREEN + ', ' + opacity + ')'
         browserCanvasContext.fill()
 
-        browserCanvasContext.strokeStyle = 'rgba(' + UI_COLOR.GREY + ', ' + opacity + ''
+        browserCanvasContext.strokeStyle = 'rgba(' + UI_COLOR.DARK_TURQUOISE + ', ' + opacity + ')'
         browserCanvasContext.lineWidth = 0.3
         browserCanvasContext.setLineDash([]) // Resets Line Dash
         browserCanvasContext.stroke()
@@ -389,7 +389,7 @@ function newSidePanelTab() {
         labelPosition = thisObject.container.frame.frameThisPoint(labelPosition)
 
         browserCanvasContext.font = 12 + 'px ' + UI_FONT.PRIMARY
-        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.GREY + ', 1)'
+        browserCanvasContext.fillStyle = 'rgba(' + UI_COLOR.WHITE + ', 1)'
         browserCanvasContext.fillText(
             thisObject.tabLabel,
             labelPosition.x - getTextWidth(thisObject.tabLabel) / 2,

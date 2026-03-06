@@ -33,27 +33,27 @@
         },
         {
             "style": "Text",
-            "text": "When there is no need for a special algorithm to be coded, Superalgos users run an API Data Fetcher Bot, which uses an API Map to describe the API itself and the bot allows fetching data without the need to code an algorithm at all.",
+            "text": "When there is no need for a special algorithm to be coded, JulioBotPro users run an API Data Fetcher Bot, which uses an API Map to describe the API itself and the bot allows fetching data without the need to code an algorithm at all.",
             "updated": 1621692364436,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Когда нет необходимости в кодировании специального алгоритма, пользователи Superalgos запускают бот API Data Fetcher Bot, который использует API Map для описания самого API, а бот позволяет извлекать данные без необходимости кодировать алгоритм вообще.",
+                    "text": "Когда нет необходимости в кодировании специального алгоритма, пользователи JulioBotPro запускают бот API Data Fetcher Bot, который использует API Map для описания самого API, а бот позволяет извлекать данные без необходимости кодировать алгоритм вообще.",
                     "updated": 1639406773116
                 },
                 {
                     "language": "ES",
-                    "text": "Cuando no es necesario codificar un algoritmo en especial, los usuarios de Superalgos ejecutan una API Data Fetcher Bot (Bot de Obtención de Datos), que utiliza un API Map para describir la propia API, así el bot permite obtener datos sin necesidad de codificar un algoritmo en absoluto.",
+                    "text": "Cuando no es necesario codificar un algoritmo en especial, los usuarios de JulioBotPro ejecutan una API Data Fetcher Bot (Bot de Obtención de Datos), que utiliza un API Map para describir la propia API, así el bot permite obtener datos sin necesidad de codificar un algoritmo en absoluto.",
                     "updated": 1641093316274
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn kein spezieller Algorithmus kodiert werden muss, können Superalgos-Benutzer einen API Data Fetcher Bot einsetzen, der eine API-Map verwendet, um die API selbst zu beschreiben, und der Bot ermöglicht das Abrufen von Daten, ohne dass überhaupt ein Algorithmus kodiert werden muss.",
+                    "text": "Wenn kein spezieller Algorithmus kodiert werden muss, können JulioBotPro-Benutzer einen API Data Fetcher Bot einsetzen, der eine API-Map verwendet, um die API selbst zu beschreiben, und der Bot ermöglicht das Abrufen von Daten, ohne dass überhaupt ein Algorithmus kodiert werden muss.",
                     "updated": 1646078971787
                 },
                 {
                     "language": "TR",
-                    "text": "Özel bir algoritmanın kodlanmasına gerek olmadığında, Superalgos kullanıcıları API'nin kendisini tanımlamak için bir API Haritası ( API Map ) kullanan bir API Veri Alıcı Botu ( API Data Fetcher Bot ) çalıştırır ve bot, herhangi bir algoritma kodlamasına gerek kalmadan veri alınmasına izin verir.",
+                    "text": "Özel bir algoritmanın kodlanmasına gerek olmadığında, JulioBotPro kullanıcıları API'nin kendisini tanımlamak için bir API Haritası ( API Map ) kullanan bir API Veri Alıcı Botu ( API Data Fetcher Bot ) çalıştırır ve bot, herhangi bir algoritma kodlamasına gerek kalmadan veri alınmasına izin verir.",
                     "updated": 1652013871684
                 }
             ]

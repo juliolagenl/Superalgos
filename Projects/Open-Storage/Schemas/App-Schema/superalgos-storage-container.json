@@ -1,5 +1,5 @@
 {
-    "type": "Superalgos Storage Container",
+    "type": "JulioBotPro Storage Container",
     "menuItems": [
         {
             "action": "Configure",
@@ -31,8 +31,8 @@
     "addLeftIcons": true,
     "level": 2,
     "attachingRules": {
-        "compatibleTypes": "->Superalgos Storage->"
+        "compatibleTypes": "->JulioBotPro Storage->"
     },
-    "propertyNameAtParent": "superalgosStorageContainers",
+    "propertyNameAtParent": "juliobotproStorageContainers",
     "childrenNodesProperties": []
 }

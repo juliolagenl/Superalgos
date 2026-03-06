@@ -1,4 +1,4 @@
-package com.devosonder.superalgostranslate.app.factory;
+package com.devosonder.juliobotprotranslate.app.factory;
 
 import com.devosonder.deepltranslator.DeepLConfiguration;
 import com.devosonder.deepltranslator.DeepLTranslator;

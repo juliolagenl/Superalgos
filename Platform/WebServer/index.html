@@ -2,8 +2,8 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Superalgos Platform</title>
-    <meta name="description" content="Free and Open Source Crypto Trading Tools">
+    <title>JulioBotPro Platform</title>
+    <meta name="description" content="The Ultimate Professional AI Trading Bot">
     <link rel="stylesheet" href="main.css" type="text/css" charset="utf-8"/>
     <link rel="stylesheet" href="credits.css" type="text/css" charset="utf-8"/>
     <link rel="stylesheet" href="tutorial.css" type="text/css" charset="utf-8"/>
@@ -68,7 +68,7 @@
             
             try {
                 drawSplashText()
-                loadSuperalgos()
+                loadJulioBotPro()
                 if (window.api !== undefined) {
                     window.api.receive('fromMaster', (data) => {
                         if (data.newUser) {
@@ -105,18 +105,16 @@
         function drawSplashText() {
             const splashTextArray = [
                 {
-                    "splashTextLine1Html": '<span class="credits-red">Contribute to Superalgos!</span>'
-                    ,
-                    "splashTextLine2Html": 'Superalgos is open source and forever free for everyone thanks to the involvement of contributors!'
-                    ,
-                    "splashTextLine3Html": 'You may contribute, earn tokens, and participate in Governance, no matter what your set of skills may be!'
+                    "splashTextLine1Html": '<span class="credits-red">Welcome to JulioBotPro!</span>',
+                    "splashTextLine2Html": 'The most advanced AI-powered trading platform for Bybit, Binance, OKX, and KuCoin.',
+                    "splashTextLine3Html": 'Professional parameters preloaded. 10x Performance enabled.'
                 },
                 {
                     "splashTextLine1Html": '<span class="credits-red">Join our Chat Groups!</span>'
                     ,
-                    "splashTextLine2Html": 'Superalgos is a community project! The platform improves with everyone\'s feedback and contributions.'
+                    "splashTextLine2Html": 'JulioBotPro is a community project! The platform improves with everyone\'s feedback and contributions.'
                     ,
-                    "splashTextLine3Html": 'We\'d love to know how you\'re using Superalgos!'
+                    "splashTextLine3Html": 'We\'d love to know how you\'re using JulioBotPro!'
                 },
                 {
                     "splashTextLine1Html": '<span class="credits-red">We\'re on Team People!</span>'
@@ -126,35 +124,35 @@
                     "splashTextLine3Html": ' We respect your privacy, your freedom to use and improve the platform, and your freedom to innovate!'
                 },
                 {
-                    "splashTextLine1Html": '<span class="credits-red">Superalgos is Permissionless!</span>'
+                    "splashTextLine1Html": '<span class="credits-red">JulioBotPro is Permissionless!</span>'
                     ,
                     "splashTextLine2Html": 'Don\'t like the UI, the charting system, or anything else?'
                     ,
                     "splashTextLine3Html": 'No problem! Code or integrate libraries with your version of any component and we will ship it as an alternative!'
                 },
                 {
-                    "splashTextLine1Html": '<span class="credits-red">Give Superalgos a Star on GitHub!</span>'
+                    "splashTextLine1Html": '<span class="credits-red">Give JulioBotPro a Star on GitHub!</span>'
                     ,
                     "splashTextLine2Html": 'Stars make the repository easier to find on GitHub.com search. '
                     ,
                     "splashTextLine3Html": 'The more developers find us, the more people contribute to the project, and the better the system gets for everyone!'
                 },
                 {
-                    "splashTextLine1Html": '<span class="credits-red">Join the Superalgos\' Developer Team!</span>'
+                    "splashTextLine1Html": '<span class="credits-red">Join the JulioBotPro\' Developer Team!</span>'
                     ,
                     "splashTextLine2Html": 'Look around, discover you\'re missing something, and start coding! If you need help, ask in the chat groups to find a mentor!'
                     ,
                     "splashTextLine3Html": 'Follow our motto: Just code it!'
                 },
                 {
-                    "splashTextLine1Html": '<span class="credits-red">Superalgos is a Unique Crypto Project!</span>'
+                    "splashTextLine1Html": '<span class="credits-red">JulioBotPro is a Unique Crypto Project!</span>'
                     ,
-                    "splashTextLine2Html": 'With a collective business model around the native token and friction reduced to zero, Superalgos will eventually channel a significant fraction of the global trading volume.'
+                    "splashTextLine2Html": 'With a collective business model around the native token and friction reduced to zero, JulioBotPro will eventually channel a significant fraction of the global trading volume.'
                     ,
                     "splashTextLine3Html": 'We designed the project to win the market cap game, and we won\'t stop until we reach the Top 10!'
                 },
                 {
-                    "splashTextLine1Html": '<span class="credits-red">Buy the Superalgos $SA Token!</span>'
+                    "splashTextLine1Html": '<span class="credits-red">Buy the JulioBotPro $SA Token!</span>'
                     ,
                     "splashTextLine2Html": 'If you have no time to contribute but still wish to support those who do, just go to PancakeSwap and buy some tokens!'
                     ,
@@ -163,12 +161,12 @@
                 {
                     "splashTextLine1Html": '<span class="credits-red">Bring a Friend!</span>'
                     ,
-                    "splashTextLine2Html": 'Your colleagues and friends have never seen anything like Superalgos!'
+                    "splashTextLine2Html": 'Your colleagues and friends have never seen anything like JulioBotPro!'
                     ,
                     "splashTextLine3Html": 'Be the first to tell them!'
                 },
                 {
-                    "splashTextLine1Html": '<span class="credits-red">Earn Superalgos $SA Tokens!</span>'
+                    "splashTextLine1Html": '<span class="credits-red">Earn JulioBotPro $SA Tokens!</span>'
                     ,
                     "splashTextLine2Html": 'Create and submit your user profile to earn tokens on each distribution!'
                     ,
@@ -197,33 +195,33 @@
 </head>
 
 <body id="body" onload="loadApp()"
-    style="overflow:hidden; background: url(Images/superalgos-platform.jpg); background-size: cover;"
+    style="overflow:hidden;"
     onresize="onResize()">
 <div id="splash-text" class="credits">
     <p id="splash-text-line-1" style="font-size: 120%;"></p>
     <p id="splash-text-line-2" style="font-size: 120%;"></p>
     <p id="splash-text-line-3" style="font-size: 120%;"></p>
-    <p id="splash-text-status-paragraph" class="credits-yellow">The UI is loading...</p>
+    <p id="splash-text-status-paragraph">The UI is loading...</p>
 </div>
 <div id="masterApp"></div>
 <div id="canvasApp"></div>
 <div id="topMenu"></div>
-<div id="docs-space-div" class="docs-page" style="position:fixed; top:100000px; left:100000px">
+<div id="docs-space-div" class="docs-page hidden-space">
     <div id="docs-navigation-elements-header-menu" style="width: inherit; height: 3%"></div>
     <div id="docs-content-div"></div>
 </div>
-<div id="governance-reports-space-div" class="governance-page" style="position:fixed; top:100000px; left:100000px">
+<div id="governance-reports-space-div" class="governance-page hidden-space">
     <div id="governance-content-div"></div>
 </div>
-<div id="code-editor-space-div" class="docs-page" style="position:fixed; top:100000px; left:100000px">
+<div id="code-editor-space-div" class="docs-page hidden-space">
     <div id="code-editor-content-div" class="code-editor-content-div">
     </div>
 </div>
-<div id="contributions-space-div" class="docs-page" style="position:fixed; top:100000px; left:100000px">
+<div id="contributions-space-div" class="docs-page hidden-space">
     <div id="contributions-content-div" class="contributions-content-div">
     </div>
 </div>
-<div id="chatApp" style="position:fixed; top:100000px; left:100000px">
+<div id="chatApp" class="hidden-space">
     <iframe id="chatIFrame" style="border:none; " height="2000" width="900"></iframe>
 </div>
 <div id="textAreaDiv"></div>

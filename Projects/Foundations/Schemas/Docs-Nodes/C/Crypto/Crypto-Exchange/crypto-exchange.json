@@ -55,27 +55,27 @@
         },
         {
             "style": "Text",
-            "text": "In theory, Superalgos supports dozens of exchanges. However, each exchange must go through a testing process, as not all of them conform to the standard proposed by the CCXT library.",
+            "text": "In theory, JulioBotPro supports dozens of exchanges. However, each exchange must go through a testing process, as not all of them conform to the standard proposed by the CCXT library.",
             "updated": 1615201479524,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "En teoría, Superalgos soporta docenas de exchanges. De todas formas, cada exchange debe ir a través de un proceso de testeo, ya que no todos ellos están conformados  bajo los estándares propuestos por la  biblioteca CCXT.",
+                    "text": "En teoría, JulioBotPro soporta docenas de exchanges. De todas formas, cada exchange debe ir a través de un proceso de testeo, ya que no todos ellos están conformados  bajo los estándares propuestos por la  biblioteca CCXT.",
                     "updated": 1636383259902
                 },
                 {
                     "language": "RU",
-                    "text": "Теоретически Superalgos поддерживает десятки бирж. Однако каждый обмен должен проходить процесс тестирования, так как не все из них соответствуют стандарту, предложенному библиотекой CCXT.",
+                    "text": "Теоретически JulioBotPro поддерживает десятки бирж. Однако каждый обмен должен проходить процесс тестирования, так как не все из них соответствуют стандарту, предложенному библиотекой CCXT.",
                     "updated": 1638648390810
                 },
                 {
                     "language": "TR",
-                    "text": "Teorik olarak, Superalgos düzinelerce borsayı destekler. Ancak, hepsi CCXT kitaplığı tarafından önerilen standarda uymadığından, her değişim bir test sürecinden geçmelidir.",
+                    "text": "Teorik olarak, JulioBotPro düzinelerce borsayı destekler. Ancak, hepsi CCXT kitaplığı tarafından önerilen standarda uymadığından, her değişim bir test sürecinden geçmelidir.",
                     "updated": 1652799075432
                 },
                 {
                     "language": "DE",
-                    "text": "Theoretisch unterstützt Superalgos Dutzende von Börsen. Allerdings muss jede Börse einen Testprozess durchlaufen, da nicht alle dem von der CCXT-Bibliothek vorgeschlagenen Standard entsprechen.",
+                    "text": "Theoretisch unterstützt JulioBotPro Dutzende von Börsen. Allerdings muss jede Börse einen Testprozess durchlaufen, da nicht alle dem von der CCXT-Bibliothek vorgeschlagenen Standard entsprechen.",
                     "updated": 1708265562914,
                     "style": "Text"
                 }
@@ -340,17 +340,17 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos uses CCXT (CryptoCurrency eXchange Trading Library) to connect to exchanges. It supports hundreds of exchanges to which it connects through APIs created on the exchange by the user. One of the best feature of ccxt is that it is exchange agnostic. Whether you trade on FTX or Bybit the process to connect to the exchange is the same. The library accepts many parameters to fine tune the connection when needed. For well supported exchanges like Binance, all you need to connect to the exchange is to declare the codeName that is the name of the exchange you want to use, usually in lowercase letters.",
+            "text": "JulioBotPro uses CCXT (CryptoCurrency eXchange Trading Library) to connect to exchanges. It supports hundreds of exchanges to which it connects through APIs created on the exchange by the user. One of the best feature of ccxt is that it is exchange agnostic. Whether you trade on FTX or Bybit the process to connect to the exchange is the same. The library accepts many parameters to fine tune the connection when needed. For well supported exchanges like Binance, all you need to connect to the exchange is to declare the codeName that is the name of the exchange you want to use, usually in lowercase letters.",
             "updated": 1650806161770,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Superalgos, borsalara bağlanmak için CCXT'yi (CryptoCurrency eXchange Trading Library) kullanır. Kullanıcı tarafından exchange üzerinde oluşturulan API'ler aracılığıyla bağlandığı yüzlerce exchange'i destekler. ccxt'nin en iyi özelliklerinden biri, exchange agnostik olmasıdır. İster FTX'te ister Bybit'te işlem yapın, borsaya bağlanma süreci aynıdır. Kitaplık, gerektiğinde bağlantıya ince ayar yapmak için birçok parametreyi kabul eder. Binance gibi iyi desteklenen borsalar için borsaya bağlanmak için tek yapmanız gereken kullanmak istediğiniz borsanın adı olan codeName'i genellikle küçük harflerle bildirmektir.",
+                    "text": "JulioBotPro, borsalara bağlanmak için CCXT'yi (CryptoCurrency eXchange Trading Library) kullanır. Kullanıcı tarafından exchange üzerinde oluşturulan API'ler aracılığıyla bağlandığı yüzlerce exchange'i destekler. ccxt'nin en iyi özelliklerinden biri, exchange agnostik olmasıdır. İster FTX'te ister Bybit'te işlem yapın, borsaya bağlanma süreci aynıdır. Kitaplık, gerektiğinde bağlantıya ince ayar yapmak için birçok parametreyi kabul eder. Binance gibi iyi desteklenen borsalar için borsaya bağlanmak için tek yapmanız gereken kullanmak istediğiniz borsanın adı olan codeName'i genellikle küçük harflerle bildirmektir.",
                     "updated": 1652799206992
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos verwendet CCXT (CryptoCurrency eXchange Trading Library), um sich mit Börsen zu verbinden. Sie unterstützt Hunderte von Börsen, mit denen sie sich über APIs verbindet, die vom Benutzer an der Börse erstellt werden. Eine der besten Eigenschaften von ccxt ist, dass es börsenunabhängig ist. Ob Sie nun an FTX oder Bybit handeln, der Prozess der Verbindung zur Börse ist derselbe. Die Bibliothek akzeptiert viele Parameter, um die Verbindung bei Bedarf fein abzustimmen. Bei gut unterstützten Börsen wie Binance müssen Sie nur den CodeName angeben, der der Name der Börse ist, die Sie verwenden möchten, normalerweise in Kleinbuchstaben.",
+                    "text": "JulioBotPro verwendet CCXT (CryptoCurrency eXchange Trading Library), um sich mit Börsen zu verbinden. Sie unterstützt Hunderte von Börsen, mit denen sie sich über APIs verbindet, die vom Benutzer an der Börse erstellt werden. Eine der besten Eigenschaften von ccxt ist, dass es börsenunabhängig ist. Ob Sie nun an FTX oder Bybit handeln, der Prozess der Verbindung zur Börse ist derselbe. Die Bibliothek akzeptiert viele Parameter, um die Verbindung bei Bedarf fein abzustimmen. Bei gut unterstützten Börsen wie Binance müssen Sie nur den CodeName angeben, der der Name der Börse ist, die Sie verwenden möchten, normalerweise in Kleinbuchstaben.",
                     "updated": 1708265564682,
                     "style": "Text"
                 }

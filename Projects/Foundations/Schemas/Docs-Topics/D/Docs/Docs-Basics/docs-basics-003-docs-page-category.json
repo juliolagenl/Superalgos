@@ -346,33 +346,33 @@
         },
         {
             "style": "Text",
-            "text": "Reviews are user-generated content describing their experience with certain components of Superalgos or other projects.",
+            "text": "Reviews are user-generated content describing their experience with certain components of JulioBotPro or other projects.",
             "translations": [
                 {
                     "language": "ID",
-                    "text": "Reviews adalah konten buatan pengguna yang menjelaskan pengalaman mereka dengan komponen tertentu dari Superalgos atau proyek lain.",
+                    "text": "Reviews adalah konten buatan pengguna yang menjelaskan pengalaman mereka dengan komponen tertentu dari JulioBotPro atau proyek lain.",
                     "updated": 1613860497517,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Reviews sind von Benutzern erstellte Inhalte, die ihre Erfahrungen mit bestimmten Komponenten von Superalgos oder anderen Projekten beschreiben.",
+                    "text": "Reviews sind von Benutzern erstellte Inhalte, die ihre Erfahrungen mit bestimmten Komponenten von JulioBotPro oder anderen Projekten beschreiben.",
                     "updated": 1633857053512,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Reviews - это создаваемый пользователями контент, в котором описывается их опыт работы с определенными компонентами Superalgos или других проектов.",
+                    "text": "Reviews - это создаваемый пользователями контент, в котором описывается их опыт работы с определенными компонентами JulioBotPro или других проектов.",
                     "updated": 1638459974909
                 },
                 {
                     "language": "TR",
-                    "text": "Reviews , Superalgos'un belirli bileşenleri veya diğer projelerle ilgili deneyimlerini açıklayan, kullanıcı tarafından oluşturulan içeriktir.",
+                    "text": "Reviews , JulioBotPro'un belirli bileşenleri veya diğer projelerle ilgili deneyimlerini açıklayan, kullanıcı tarafından oluşturulan içeriktir.",
                     "updated": 1646207607985
                 },
                 {
                     "language": "PT",
-                    "text": "As avaliações (Reviews) são conteúdos gerados pelos utilizadores que descrevem a sua experiência com certos componentes do Superalgos ou de outros projetos.",
+                    "text": "As avaliações (Reviews) são conteúdos gerados pelos utilizadores que descrevem a sua experiência com certos componentes do JulioBotPro ou de outros projetos.",
                     "updated": 1712250928652
                 }
             ]

@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Open Chrome’s DevTools with the F12 key (when the browser is in focus) and click the Console tab. Then go back to Superalgos and reproduce the issue. The console may display network errors and warnings of different sorts. Those are not important and you may safely ignore them.",
+            "text": "Open Chrome’s DevTools with the F12 key (when the browser is in focus) and click the Console tab. Then go back to JulioBotPro and reproduce the issue. The console may display network errors and warnings of different sorts. Those are not important and you may safely ignore them.",
             "updated": 1611515578715,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Откройте DevTools в Chrome с помощью клавиши F12 (когда браузер находится в фокусе) и перейдите на вкладку Console. Затем вернитесь в Superalgos и воспроизведите проблему. В консоли могут отображаться сетевые ошибки и предупреждения различного рода. Они не важны, и вы можете смело игнорировать их.",
+                    "text": "Откройте DevTools в Chrome с помощью клавиши F12 (когда браузер находится в фокусе) и перейдите на вкладку Console. Затем вернитесь в JulioBotPro и воспроизведите проблему. В консоли могут отображаться сетевые ошибки и предупреждения различного рода. Они не важны, и вы можете смело игнорировать их.",
                     "updated": 1640538962295
                 },
                 {
                     "language": "TR",
-                    "text": "F12 tuşuyla (tarayıcı odaktayken) Chrome'un DevTools'unu açın ve Konsol sekmesini tıklayın. Ardından Superalgos'a geri dönün ve sorunu yeniden oluşturun. Konsol, ağ hatalarını ve farklı türden uyarıları görüntüleyebilir. Bunlar önemli değildir ve bunları güvenle görmezden gelebilirsiniz.",
+                    "text": "F12 tuşuyla (tarayıcı odaktayken) Chrome'un DevTools'unu açın ve Konsol sekmesini tıklayın. Ardından JulioBotPro'a geri dönün ve sorunu yeniden oluşturun. Konsol, ağ hatalarını ve farklı türden uyarıları görüntüleyebilir. Bunlar önemli değildir ve bunları güvenle görmezden gelebilirsiniz.",
                     "updated": 1647867724126
                 },
                 {
                     "language": "DE",
-                    "text": "Öffnen Sie die DevTools von Chrome mit der Taste F12 (wenn der Browser im Vordergund ist) und klicken Sie auf die Registerkarte Konsole. Gehen Sie dann zurück zu Superalgos und reproduzieren Sie das Problem. Die Konsole kann Netzwerkfehler und Warnungen verschiedener Art anzeigen. Diese sind nicht wichtig und Sie können sie getrost ignorieren.",
+                    "text": "Öffnen Sie die DevTools von Chrome mit der Taste F12 (wenn der Browser im Vordergund ist) und klicken Sie auf die Registerkarte Konsole. Gehen Sie dann zurück zu JulioBotPro und reproduzieren Sie das Problem. Die Konsole kann Netzwerkfehler und Warnungen verschiedener Art anzeigen. Diese sind nicht wichtig und Sie können sie getrost ignorieren.",
                     "updated": 1678647624675
                 }
             ]

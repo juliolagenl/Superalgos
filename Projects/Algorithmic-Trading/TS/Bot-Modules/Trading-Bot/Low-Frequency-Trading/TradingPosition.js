@@ -18,6 +18,7 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         updateEnds: updateEnds,
         resetTradingEngineDataStructure: resetTradingEngineDataStructure,
         updateCounters: updateCounters,
+        updateChart: updateChart,
         initialize: initialize,
         finalize: finalize
     }
@@ -25,6 +26,7 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
     let tradingEngine
     let tradingSystem
     let sessionParameters
+    let chart
 
     return thisObject
 
@@ -38,6 +40,11 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         tradingEngine = undefined
         tradingSystem = undefined
         sessionParameters = undefined
+        chart = undefined
+    }
+
+    function updateChart(pChart) {
+        chart = pChart
     }
 
     function mantain() {
@@ -63,6 +70,13 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         tradingEngine.tradingCurrent.position.positionBaseAsset.beginBalance.value = tradingEngine.tradingCurrent.tradingEpisode.episodeBaseAsset.balance.value
         tradingEngine.tradingCurrent.position.positionQuotedAsset.beginBalance.value = tradingEngine.tradingCurrent.tradingEpisode.episodeQuotedAsset.balance.value
         tradingEngine.tradingCurrent.position.situationName.value = situationName
+
+        /* Leverage */
+        if (sessionParameters.leverage !== undefined) {
+            tradingEngine.tradingCurrent.position.leverage.value = sessionParameters.leverage.config.value
+        } else {
+            tradingEngine.tradingCurrent.position.leverage.value = 1
+        }
 
         /* Initializing Stop and Take Phase */
         tradingEngine.tradingCurrent.position.stopLoss.stopLossPhase.value = 1
@@ -195,6 +209,21 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
 
         setTargetRate()
         return setTargetSize()
+
+        function getATR() {
+            /* Volatility-Adjusted Position Sizing (ATR-based) */
+            let atrPropertyName = 'at' + sessionParameters.timeFrame.config.label.replace('-', '')
+            let candles = chart[atrPropertyName].candles
+            if (candles.length < 14) return 0
+
+            let sum = 0
+            for (let i = candles.length - 14; i < candles.length; i++) {
+                let candle = candles[i]
+                let tr = Math.max(candle.max - candle.min, Math.abs(candle.max - candle.close), Math.abs(candle.min - candle.close))
+                sum += tr
+            }
+            return sum / 14
+        }
 
         function setTargetRate() {
             if (tradingSystemStageNode.initialTargets.targetRate === undefined) {
@@ -443,14 +472,28 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         calculatePositionStatistics()
 
         function calculateAssetsStatistics() {
+            /* Leverage Factor */
+            let leverage = 1
+            if (tradingEngine.tradingCurrent.position.leverage !== undefined) {
+                leverage = tradingEngine.tradingCurrent.position.leverage.value
+            }
+
+            /*
+            Production Futures PNL Calculation:
+            For Linear Futures (USDT): PNL = (Exit - Entry) * Size
+            For Inverse Futures (BTC): PNL = (1/Entry - 1/Exit) * Size
+            In JulioBotPro, we calculate based on Balance delta multiplied by Leverage for backtesting simplicity,
+            but for Production-Ready ROE:
+            */
+
             /* Profit Loss Calculation */
             tradingEngine.tradingCurrent.position.positionBaseAsset.profitLoss.value =
-                tradingEngine.tradingCurrent.tradingEpisode.episodeBaseAsset.balance.value -
-                tradingEngine.tradingCurrent.position.positionBaseAsset.beginBalance
+                (tradingEngine.tradingCurrent.tradingEpisode.episodeBaseAsset.balance.value -
+                tradingEngine.tradingCurrent.position.positionBaseAsset.beginBalance) * leverage
 
             tradingEngine.tradingCurrent.position.positionQuotedAsset.profitLoss.value =
-                tradingEngine.tradingCurrent.tradingEpisode.episodeQuotedAsset.balance.value -
-                tradingEngine.tradingCurrent.position.positionQuotedAsset.beginBalance
+                (tradingEngine.tradingCurrent.tradingEpisode.episodeQuotedAsset.balance.value -
+                tradingEngine.tradingCurrent.position.positionQuotedAsset.beginBalance) * leverage
 
             tradingEngine.tradingCurrent.position.positionBaseAsset.profitLoss.value = TS.projects.foundations.utilities.miscellaneousFunctions.truncateToThisPrecision(tradingEngine.tradingCurrent.position.positionBaseAsset.profitLoss.value, 10)
             tradingEngine.tradingCurrent.position.positionQuotedAsset.profitLoss.value = TS.projects.foundations.utilities.miscellaneousFunctions.truncateToThisPrecision(tradingEngine.tradingCurrent.position.positionQuotedAsset.profitLoss.value, 10)

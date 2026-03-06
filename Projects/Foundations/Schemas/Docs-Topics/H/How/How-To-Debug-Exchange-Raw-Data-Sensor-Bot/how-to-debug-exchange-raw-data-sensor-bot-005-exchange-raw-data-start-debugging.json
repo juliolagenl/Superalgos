@@ -109,17 +109,17 @@
         },
         {
             "style": "Text",
-            "text": "1. Run Superalgos client",
+            "text": "1. Run JulioBotPro client",
             "updated": 1614596880175,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "1. Запустите клиент Superalgos",
+                    "text": "1. Запустите клиент JulioBotPro",
                     "updated": 1640362184554
                 },
                 {
                     "language": "DE",
-                    "text": "1. den Superalgos-Client ausführen",
+                    "text": "1. den JulioBotPro-Client ausführen",
                     "updated": 1687721747059
                 }
             ]
@@ -210,39 +210,39 @@
         },
         {
             "style": "Subtitle",
-            "text": "Superalgos Client is not Running",
+            "text": "JulioBotPro Client is not Running",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Клиент Superalgos не запущен",
+                    "text": "Клиент JulioBotPro не запущен",
                     "updated": 1640362340798
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos Client wird nicht ausgeführt",
+                    "text": "JulioBotPro Client wird nicht ausgeführt",
                     "updated": 1687721816860
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "If you see a message like this at the VS Code console, that means that the Superalgos Client is not currently running.",
+            "text": "If you see a message like this at the VS Code console, that means that the JulioBotPro Client is not currently running.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Если в консоли VS Code вы видите сообщение, подобное этому, это означает, что Superalgos Client в настоящее время не запущен.",
+                    "text": "Если в консоли VS Code вы видите сообщение, подобное этому, это означает, что JulioBotPro Client в настоящее время не запущен.",
                     "updated": 1640362331336
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie eine Meldung wie diese in der VS Code-Konsole sehen, bedeutet dies, dass der Superalgos Client derzeit nicht läuft.",
+                    "text": "Wenn Sie eine Meldung wie diese in der VS Code-Konsole sehen, bedeutet dies, dass der JulioBotPro Client derzeit nicht läuft.",
                     "updated": 1687721831789
                 }
             ]
         },
         {
             "style": "Javascript",
-            "text": "[ERROR] Task Server -> Event Server Client -> setuptWebSockets -> On connection error -> error = undefined\nEventServerClient.js:50\n[ERROR] This could mean that the port 18041 is taken by some other app running at your system. To resolve this issue, please pick another port number and change it at the.ENV file inside the Superalgos folder AND at the.Environment.js file inside the TaskServer folder. After that run the app again.\nEventServerClient.js:51\n[ERROR] If you are debugging, it can also mean that the Superalgos Client is not running.",
+            "text": "[ERROR] Task Server -> Event Server Client -> setuptWebSockets -> On connection error -> error = undefined\nEventServerClient.js:50\n[ERROR] This could mean that the port 18041 is taken by some other app running at your system. To resolve this issue, please pick another port number and change it at the.ENV file inside the JulioBotPro folder AND at the.Environment.js file inside the TaskServer folder. After that run the app again.\nEventServerClient.js:51\n[ERROR] If you are debugging, it can also mean that the JulioBotPro Client is not running.",
             "updated": 1614597267564
         },
         {

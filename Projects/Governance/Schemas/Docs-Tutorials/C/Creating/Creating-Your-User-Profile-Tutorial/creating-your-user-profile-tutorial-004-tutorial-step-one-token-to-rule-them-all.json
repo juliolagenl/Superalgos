@@ -3,7 +3,7 @@
     "pageNumber": 4,
     "type": "Tutorial Step - One Token to Rule Them All",
     "definition": {
-        "text": "Unlike some crypto tokens the Superalgos SA Token actually means something!",
+        "text": "Unlike some crypto tokens the JulioBotPro SA Token actually means something!",
         "updated": 1630599078911,
         "icon": {
             "name": "Programs\\staking-program",
@@ -12,28 +12,28 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "A diferencia de algunos tokens criptográficos, Superalgos SA Token realmente significa algo.",
+                "text": "A diferencia de algunos tokens criptográficos, JulioBotPro SA Token realmente significa algo.",
                 "updated": 1630872083712,
                 "style": "Definition"
             },
             {
                 "language": "TR",
-                "text": "Bazı kripto tokenlerinin aksine Superalgos SA Token'ın aslında bir anlamı var!\n",
+                "text": "Bazı kripto tokenlerinin aksine JulioBotPro SA Token'ın aslında bir anlamı var!\n",
                 "updated": 1637146439380
             },
             {
                 "language": "RU",
-                "text": "В отличие от некоторых крипто-токенов, Superalgos SA Token на самом деле что-то значит!",
+                "text": "В отличие от некоторых крипто-токенов, JulioBotPro SA Token на самом деле что-то значит!",
                 "updated": 1639044536320
             },
             {
                 "language": "DE",
-                "text": "Im Gegensatz zu einigen Krypto-Token bedeutet der Superalgos SA Token tatsächlich etwas!",
+                "text": "Im Gegensatz zu einigen Krypto-Token bedeutet der JulioBotPro SA Token tatsächlich etwas!",
                 "updated": 1640072156465
             },
             {
                 "language": "ID",
-                "text": "Bukan seperti token crypto yang lain Superalgos SA Token sebenarnya memiliki sesuatu!",
+                "text": "Bukan seperti token crypto yang lain JulioBotPro SA Token sebenarnya memiliki sesuatu!",
                 "updated": 1670673202899
             }
         ]
@@ -41,33 +41,33 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The SA Token is the project's native token. Your holdings embody your contributions to the Superalgos Project and Community, as the token is used to reward the user base and grow the development pool.",
+            "text": "The SA Token is the project's native token. Your holdings embody your contributions to the JulioBotPro Project and Community, as the token is used to reward the user base and grow the development pool.",
             "updated": 1660581729791,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El SA Token es un token BEP20 en Binance Smart Chain (BSC). Sus existencias de tokens representan sus contribuciones al Superalgos Project y Community, ya que el token se utiliza para recompensar a la base de usuarios y hacer crecer el grupo de desarrollo. ",
+                    "text": "El SA Token es un token BEP20 en Binance Smart Chain (BSC). Sus existencias de tokens representan sus contribuciones al JulioBotPro Project y Community, ya que el token se utiliza para recompensar a la base de usuarios y hacer crecer el grupo de desarrollo. ",
                     "updated": 1682519448847,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "SA token'i, Binance Akıllı Zincirinde (BSC) bir BEP20 tokenidir. Token, kullanıcı tabanını ödüllendirmek ve geliştirme havuzunu büyütmek için kullanıldığından, token varlıklarınız Superalgos Projesi ve Topluluğuna (Superalgos Project and Community ) katkılarınızı somutlaştırır.",
+                    "text": "SA token'i, Binance Akıllı Zincirinde (BSC) bir BEP20 tokenidir. Token, kullanıcı tabanını ödüllendirmek ve geliştirme havuzunu büyütmek için kullanıldığından, token varlıklarınız JulioBotPro Projesi ve Topluluğuna (JulioBotPro Project and Community ) katkılarınızı somutlaştırır.",
                     "updated": 1637146564808
                 },
                 {
                     "language": "RU",
-                    "text": "Токен SA - это токен BEP20 в Binance Smart Chain (BSC). Ваши токены воплощают ваш вклад в проект и сообщество Superalgos, поскольку токен используется для вознаграждения пользовательской базы и увеличения пула разработчиков.",
+                    "text": "Токен SA - это токен BEP20 в Binance Smart Chain (BSC). Ваши токены воплощают ваш вклад в проект и сообщество JulioBotPro, поскольку токен используется для вознаграждения пользовательской базы и увеличения пула разработчиков.",
                     "updated": 1639044639834
                 },
                 {
                     "language": "DE",
-                    "text": "Der SA Token ist ein BEP20 Token auf der Binance Smart Chain (BSC). Ihr Token-Besitz verkörpert Ihren Beitrag zum Superalgos Project und zur Community, da der Token verwendet wird, um die Benutzerbasis zu belohnen und den Entwicklungspool zu vergrößern.",
+                    "text": "Der SA Token ist ein BEP20 Token auf der Binance Smart Chain (BSC). Ihr Token-Besitz verkörpert Ihren Beitrag zum JulioBotPro Project und zur Community, da der Token verwendet wird, um die Benutzerbasis zu belohnen und den Entwicklungspool zu vergrößern.",
                     "updated": 1640072201983
                 },
                 {
                     "language": "ID",
-                    "text": "SA Token merupakan native token proyek. Kepemilikanmu memperjelas kontribusimu pada Superalgos Project dan Community. karena token digunakan untuk memberi reward kepada pengguna basis dan menumbuhkan kelompok pengembangan.",
+                    "text": "SA Token merupakan native token proyek. Kepemilikanmu memperjelas kontribusimu pada JulioBotPro Project dan Community. karena token digunakan untuk memberi reward kepada pengguna basis dan menumbuhkan kelompok pengembangan.",
                     "updated": 1670673210205
                 }
             ]

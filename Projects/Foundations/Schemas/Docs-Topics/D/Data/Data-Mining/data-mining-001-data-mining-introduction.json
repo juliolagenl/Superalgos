@@ -3,22 +3,22 @@
     "pageNumber": 1,
     "type": "Data Mining - Introduction",
     "definition": {
-        "text": "Data Mining in Superalgos means extracting data from external sources and processing that data in order to have it ready for consumption by trading strategies.\n",
+        "text": "Data Mining in JulioBotPro means extracting data from external sources and processing that data in order to have it ready for consumption by trading strategies.\n",
         "updated": 1635521444812,
         "translations": [
             {
                 "language": "DE",
-                "text": "Data Mining in Superalgos bedeutet die Extraktion von Daten aus externen Quellen und die Verarbeitung dieser Daten, um sie für Handelsstrategien nutzbar zu machen. Ins deutsche übersetzt von gitforkgit.",
+                "text": "Data Mining in JulioBotPro bedeutet die Extraktion von Daten aus externen Quellen und die Verarbeitung dieser Daten, um sie für Handelsstrategien nutzbar zu machen. Ins deutsche übersetzt von gitforkgit.",
                 "updated": 1635521809616
             },
             {
                 "language": "RU",
-                "text": "Data Mining в Superalgos означает извлечение данных из внешних источников и обработку этих данных, чтобы они были готовы к использованию в торговых стратегиях.",
+                "text": "Data Mining в JulioBotPro означает извлечение данных из внешних источников и обработку этих данных, чтобы они были готовы к использованию в торговых стратегиях.",
                 "updated": 1639375412227
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos'ta Veri Madenciliği, dış kaynaklardan veri çıkarmak ve bu verileri ticaret stratejileri ile tüketime hazır hale getirmek için işlemek anlamına gelir.",
+                "text": "Özet: JulioBotPro'ta Veri Madenciliği, dış kaynaklardan veri çıkarmak ve bu verileri ticaret stratejileri ile tüketime hazır hale getirmek için işlemek anlamına gelir.",
                 "updated": 1645363226135
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Superalgos offers an extensive set of Data Mining tools. These tools allow users to fetch data from external sources, process that data into more elaborate datasets, plot the datasets within the Charting Space, feed ML Bot's models, and ultimately consume the data within their trading strategies.",
+            "text": "JulioBotPro offers an extensive set of Data Mining tools. These tools allow users to fetch data from external sources, process that data into more elaborate datasets, plot the datasets within the Charting Space, feed ML Bot's models, and ultimately consume the data within their trading strategies.",
             "updated": 1622200769538,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos bietet ein umfangreiches Set von Data-Mining-Tools. Mit diesen Werkzeugen können Benutzer Daten aus externen Quellen abrufen, diese Daten zu komplexeren Datensätzen verarbeiten, die Datensätze im Charting Space darstellen, die Modelle von ML Bot füttern und die Daten schließlich in ihre Handelsstrategien einfließen lassen.",
+                    "text": "JulioBotPro bietet ein umfangreiches Set von Data-Mining-Tools. Mit diesen Werkzeugen können Benutzer Daten aus externen Quellen abrufen, diese Daten zu komplexeren Datensätzen verarbeiten, die Datensätze im Charting Space darstellen, die Modelle von ML Bot füttern und die Daten schließlich in ihre Handelsstrategien einfließen lassen.",
                     "updated": 1634502210131
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos предлагает обширный набор инструментов интеллектуального анализа данных. Эти инструменты позволяют пользователям извлекать данные из внешних источников, преобразовывать эти данные в более сложные наборы данных, отображать наборы данных в пространстве Charting Space, загружать модели ML Bot и, в конечном итоге, использовать данные в своих торговых стратегиях.",
+                    "text": "JulioBotPro предлагает обширный набор инструментов интеллектуального анализа данных. Эти инструменты позволяют пользователям извлекать данные из внешних источников, преобразовывать эти данные в более сложные наборы данных, отображать наборы данных в пространстве Charting Space, загружать модели ML Bot и, в конечном итоге, использовать данные в своих торговых стратегиях.",
                     "updated": 1639381920147
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, kapsamlı bir Veri Madenciliği araçları seti sunar. Bu araçlar, kullanıcıların harici kaynaklardan veri almasına, bu verileri daha ayrıntılı veri kümelerinde işlemesine, Grafik Alanı içindeki veri kümelerini çizmesine, ML Bot modellerini beslemesine ve nihayetinde verileri ticaret stratejileri içinde tüketmesine olanak tanır.",
+                    "text": "JulioBotPro, kapsamlı bir Veri Madenciliği araçları seti sunar. Bu araçlar, kullanıcıların harici kaynaklardan veri almasına, bu verileri daha ayrıntılı veri kümelerinde işlemesine, Grafik Alanı içindeki veri kümelerini çizmesine, ML Bot modellerini beslemesine ve nihayetinde verileri ticaret stratejileri içinde tüketmesine olanak tanır.",
                     "updated": 1645364750727
                 }
             ]
@@ -100,22 +100,22 @@
         },
         {
             "style": "Text",
-            "text": "All of the data inside the Superalgos system has an origin somewhere outside the system, usually somewhere on the Internet. There are currently 3 ways to bring data into the system:",
+            "text": "All of the data inside the JulioBotPro system has an origin somewhere outside the system, usually somewhere on the Internet. There are currently 3 ways to bring data into the system:",
             "updated": 1622200785987,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Alle Daten innerhalb des Superalgos-Systems haben ihren Ursprung irgendwo außerhalb des Systems, normalerweise irgendwo im Internet. Derzeit gibt es 3 Möglichkeiten, Daten in das System einzubringen:",
+                    "text": "Alle Daten innerhalb des JulioBotPro-Systems haben ihren Ursprung irgendwo außerhalb des Systems, normalerweise irgendwo im Internet. Derzeit gibt es 3 Möglichkeiten, Daten in das System einzubringen:",
                     "updated": 1634502941525
                 },
                 {
                     "language": "RU",
-                    "text": "Все данные в системе Superalgos берут начало где-то вне системы, обычно где-то в Интернете. В настоящее время существует 3 способа ввода данных в систему:",
+                    "text": "Все данные в системе JulioBotPro берут начало где-то вне системы, обычно где-то в Интернете. В настоящее время существует 3 способа ввода данных в систему:",
                     "updated": 1639382042869
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos sistemi içindeki tüm veriler, sistemin dışında bir yerde, genellikle İnternet'te bir yerde bulunur. Şu anda sisteme veri getirmenin 3 yolu vardır:",
+                    "text": "JulioBotPro sistemi içindeki tüm veriler, sistemin dışında bir yerde, genellikle İnternet'te bir yerde bulunur. Şu anda sisteme veri getirmenin 3 yolu vardır:",
                     "updated": 1645364329202
                 }
             ]

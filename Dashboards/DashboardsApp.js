@@ -10,7 +10,7 @@ exports.newDashboardsApp = function newDashboardsApp() {
         
         process.on('uncaughtException', function (err) {
             if (err.message && err.message.indexOf("EADDRINUSE") > 0) {
-                SA.logger.error("The Superalgos Dashboards Client cannot be started. Reason: the port configured might be being used by another application, or Superalgos Dashboards Client might be already running.")
+                SA.logger.error("The JulioBotPro Dashboards Client cannot be started. Reason: the port configured might be being used by another application, or JulioBotPro Dashboards Client might be already running.")
                 return
             }
             SA.logger.error('Dashboards App -> uncaughtException -> err.message = ' + err.message)
@@ -22,7 +22,7 @@ exports.newDashboardsApp = function newDashboardsApp() {
         process.on('unhandledRejection', (reason, p) => {
             // Signal user that a necessary node module is missing
             if (reason.code == 'MODULE_NOT_FOUND') {
-                SA.logger.error("Dependency library not found. Please try running the 'node setup' command and then restart the Superalgos Dashboards Client.")
+                SA.logger.error("Dependency library not found. Please try running the 'node setup' command and then restart the JulioBotPro Dashboards Client.")
                 SA.logger.error('Dashboards App -> reason = ' + JSON.stringify(reason))
                 process.exit(1)
             }
@@ -93,9 +93,9 @@ exports.newDashboardsApp = function newDashboardsApp() {
             }
 
             SA.logger.info('')
-            SA.logger.info("You are running Superalgos Dashboards App: " + SA.version)
+            SA.logger.info("You are running JulioBotPro Dashboards App: " + SA.version)
             SA.logger.info('')
-            SA.logger.info('Join the @superalgosdevelop Telegram Group to learn more!')
+            SA.logger.info('Join the @juliobotprodevelop Telegram Group to learn more!')
 
             SA.logger.info('')
 

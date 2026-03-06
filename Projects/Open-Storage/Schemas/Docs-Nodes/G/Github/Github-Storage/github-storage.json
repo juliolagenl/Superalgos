@@ -1,12 +1,12 @@
 {
     "type": "Github Storage",
     "definition": {
-        "text": "The Github Storage node contains definitions of all public github repositories set up as Open Storage locations on the Superalgos Peer to Peer network for the current User Profile.",
+        "text": "The Github Storage node contains definitions of all public github repositories set up as Open Storage locations on the JulioBotPro Peer to Peer network for the current User Profile.",
         "updated": 1643398297750,
         "translations": [
             {
                 "language": "TR",
-                "text": "Github Depolama düğümü, mevcut Kullanıcı Profili için Superalgos Eşler Arası ağda Açık Depolama konumları olarak ayarlanmış tüm genel github depolarının tanımlarını içerir.",
+                "text": "Github Depolama düğümü, mevcut Kullanıcı Profili için JulioBotPro Eşler Arası ağda Açık Depolama konumları olarak ayarlanmış tüm genel github depolarının tanımlarını içerir.",
                 "updated": 1654396019892
             }
         ]

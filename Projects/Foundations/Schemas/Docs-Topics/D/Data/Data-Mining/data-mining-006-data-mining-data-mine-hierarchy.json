@@ -3,27 +3,27 @@
     "pageNumber": 6,
     "type": "Data Mining - Data Mine Hierarchy",
     "definition": {
-        "text": "Data mines enable the processing of data by consuming datasets others have produced, performing calculations, and outputting a new value-added data product that others may consume. In other words, Data Mines are user created packages of definitions. These definitions usually include Sensor Bot, Indicator Bot and Plotter definitions. The Data Mines shipped with Superalgos are packages contributed by users of the software.",
+        "text": "Data mines enable the processing of data by consuming datasets others have produced, performing calculations, and outputting a new value-added data product that others may consume. In other words, Data Mines are user created packages of definitions. These definitions usually include Sensor Bot, Indicator Bot and Plotter definitions. The Data Mines shipped with JulioBotPro are packages contributed by users of the software.",
         "updated": 1622238150464,
         "translations": [
             {
                 "language": "DE",
-                "text": "Data Mines ermöglichen die Verarbeitung von Daten, indem sie von anderen erstellte Datensätze nutzen, Berechnungen durchführen und ein neues Datenprodukt mit Mehrwert erzeugen, das von anderen genutzt werden kann. Mit anderen Worten: Data Mines sind vom Benutzer erstellte Definitionspakete. Diese Definitionen umfassen in der Regel Sensor Bot , Indicator Bot und Plotter Definitionen. Die mit Superalgos ausgelieferten Data Mines sind Pakete, die von den Benutzern der Software beigetragen wurden.",
+                "text": "Data Mines ermöglichen die Verarbeitung von Daten, indem sie von anderen erstellte Datensätze nutzen, Berechnungen durchführen und ein neues Datenprodukt mit Mehrwert erzeugen, das von anderen genutzt werden kann. Mit anderen Worten: Data Mines sind vom Benutzer erstellte Definitionspakete. Diese Definitionen umfassen in der Regel Sensor Bot , Indicator Bot und Plotter Definitionen. Die mit JulioBotPro ausgelieferten Data Mines sind Pakete, die von den Benutzern der Software beigetragen wurden.",
                 "updated": 1634739156353
             },
             {
                 "language": "ES",
-                "text": "Las minas de datos permiten el procesamiento de datos consumiendo conjuntos de datos que otros han producido, realizando cálculos, y generar un nuevo producto de datos de valor agregado que otros puedan consumir. En otras palabras, Data Mines son paquetes de definiciones creados por el usuario. Estas definiciones suelen incluir Sensor Bot, Indicator Bot ay definiciones de Plotter. El  Data Mines \nenviado con Superalgos son paquetes aportados por los usuarios del software.",
+                "text": "Las minas de datos permiten el procesamiento de datos consumiendo conjuntos de datos que otros han producido, realizando cálculos, y generar un nuevo producto de datos de valor agregado que otros puedan consumir. En otras palabras, Data Mines son paquetes de definiciones creados por el usuario. Estas definiciones suelen incluir Sensor Bot, Indicator Bot ay definiciones de Plotter. El  Data Mines \nenviado con JulioBotPro son paquetes aportados por los usuarios del software.",
                 "updated": 1636382728489
             },
             {
                 "language": "RU",
-                "text": "Data Mines позволяют обрабатывать данные, используя наборы данных, созданные другими, выполняя вычисления и выводя новый продукт данных с добавленной стоимостью, который могут потреблять другие. Другими словами, Data Mines - это созданные пользователем пакеты определений. Эти определения обычно включают определения Sensor Bot, Indicator Bot и Plotter. Data Mines, поставляемые с Superalgos, представляют собой пакеты, предоставленные пользователями программного обеспечения.",
+                "text": "Data Mines позволяют обрабатывать данные, используя наборы данных, созданные другими, выполняя вычисления и выводя новый продукт данных с добавленной стоимостью, который могут потреблять другие. Другими словами, Data Mines - это созданные пользователем пакеты определений. Эти определения обычно включают определения Sensor Bot, Indicator Bot и Plotter. Data Mines, поставляемые с JulioBotPro, представляют собой пакеты, предоставленные пользователями программного обеспечения.",
                 "updated": 1639407739867
             },
             {
                 "language": "TR",
-                "text": "Özet: Veri madenleri ( Data Mines ), başkalarının ürettiği veri kümelerini tüketerek, hesaplamalar yaparak ve başkalarının tüketebileceği yeni bir katma değerli veri ürünü çıkararak verilerin işlenmesini sağlar. Başka bir deyişle, Veri Madenleri ( Data Mines ), kullanıcı tarafından oluşturulan tanım paketleridir. Bu tanımlar genellikle Sensör Botu ( Sensor Bot ), Gösterge Botu ( Indicator Bot ) ve Plotter tanımlarını içerir. Superalgos ile birlikte gönderilen Veri Madenleri, yazılım geliştiricileri kullanıcıları tarafından sağlanan paketlerdir.",
+                "text": "Özet: Veri madenleri ( Data Mines ), başkalarının ürettiği veri kümelerini tüketerek, hesaplamalar yaparak ve başkalarının tüketebileceği yeni bir katma değerli veri ürünü çıkararak verilerin işlenmesini sağlar. Başka bir deyişle, Veri Madenleri ( Data Mines ), kullanıcı tarafından oluşturulan tanım paketleridir. Bu tanımlar genellikle Sensör Botu ( Sensor Bot ), Gösterge Botu ( Indicator Bot ) ve Plotter tanımlarını içerir. JulioBotPro ile birlikte gönderilen Veri Madenleri, yazılım geliştiricileri kullanıcıları tarafından sağlanan paketlerdir.",
                 "updated": 1645898737805
             }
         ]
@@ -31,27 +31,27 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Superalgos puts a powerful data processing and visualization system into your hands. Use it to the fullest and you will see your intelligence increase by orders of magnitude.",
+            "text": "JulioBotPro puts a powerful data processing and visualization system into your hands. Use it to the fullest and you will see your intelligence increase by orders of magnitude.",
             "updated": 1622235471834,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos gibt Ihnen ein leistungsstarkes Datenverarbeitungs- und Visualisierungssystem an die Hand. Nutzen Sie es in vollem Umfang und Sie werden sehen, dass Ihre Fähigkeiten schnell zunehmen. ",
+                    "text": "JulioBotPro gibt Ihnen ein leistungsstarkes Datenverarbeitungs- und Visualisierungssystem an die Hand. Nutzen Sie es in vollem Umfang und Sie werden sehen, dass Ihre Fähigkeiten schnell zunehmen. ",
                     "updated": 1634747145524
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos pone en sus manos un potente sistema de procesamiento y visualización de datos. Úsalo al máximo y verás aumentar tu inteligencia en órdenes de magnitud.",
+                    "text": "JulioBotPro pone en sus manos un potente sistema de procesamiento y visualización de datos. Úsalo al máximo y verás aumentar tu inteligencia en órdenes de magnitud.",
                     "updated": 1636383683023
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos предоставляет вам мощную систему обработки и визуализации данных. Используйте его в полной мере, и вы увидите, что ваш интеллект увеличится на порядки.",
+                    "text": "JulioBotPro предоставляет вам мощную систему обработки и визуализации данных. Используйте его в полной мере, и вы увидите, что ваш интеллект увеличится на порядки.",
                     "updated": 1639407758198
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, size güçlü bir veri işleme ve görselleştirme sistemini veriyor. Onu sonuna kadar kullanın ve zekanızın büyüklük derecelerinde arttığını göreceksiniz.",
+                    "text": "JulioBotPro, size güçlü bir veri işleme ve görselleştirme sistemini veriyor. Onu sonuna kadar kullanın ve zekanızın büyüklük derecelerinde arttığını göreceksiniz.",
                     "updated": 1645898840387
                 }
             ]
@@ -84,26 +84,26 @@
         },
         {
             "style": "Callout",
-            "text": "However, Superalgos allows you to perform any sort of processing over existing information across the whole span of the market, store the results into new datasets, and make them available to trading strategies. Moreover, it allows you to produce elaborate graphical representations of data, which is instantly browsable over the charts.",
+            "text": "However, JulioBotPro allows you to perform any sort of processing over existing information across the whole span of the market, store the results into new datasets, and make them available to trading strategies. Moreover, it allows you to produce elaborate graphical representations of data, which is instantly browsable over the charts.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Mit Superalgos können Sie jedoch jede Art von Verarbeitung vorhandener Informationen über die gesamte Marktspanne hinweg durchführen, die Ergebnisse in neuen Datasets (Datensätzen) speichern und sie für Handelsstrategien verfügbar machen. Darüber hinaus können Sie mit Superalgos aufwendige grafische Darstellungen von Daten erstellen, die sofort über die Charts abrufbar sind.",
+                    "text": "Mit JulioBotPro können Sie jedoch jede Art von Verarbeitung vorhandener Informationen über die gesamte Marktspanne hinweg durchführen, die Ergebnisse in neuen Datasets (Datensätzen) speichern und sie für Handelsstrategien verfügbar machen. Darüber hinaus können Sie mit JulioBotPro aufwendige grafische Darstellungen von Daten erstellen, die sofort über die Charts abrufbar sind.",
                     "updated": 1634748282622
                 },
                 {
                     "language": "ES",
-                    "text": "De todas maneras Superalgos le permite realizar cualquier tipo de procesamiento sobre la información existente en todo el mercado, almacenar los resultados en nuevos conjuntos de datos, y ponerlos a disposición de estrategias de trading strategies. Además, le permite producir representaciones gráficas elaboradas de datos, que se pueden explorar instantáneamente en los gráficos.",
+                    "text": "De todas maneras JulioBotPro le permite realizar cualquier tipo de procesamiento sobre la información existente en todo el mercado, almacenar los resultados en nuevos conjuntos de datos, y ponerlos a disposición de estrategias de trading strategies. Además, le permite producir representaciones gráficas elaboradas de datos, que se pueden explorar instantáneamente en los gráficos.",
                     "updated": 1636383997506
                 },
                 {
                     "language": "RU",
-                    "text": "Однако Superalgos позволяет выполнять любую обработку существующей информации по всему рынку, сохранять результаты в новых наборах данных и делать их доступными для торговых стратегий. Более того, он позволяет создавать сложные графические представления данных, которые можно мгновенно просматривать на диаграммах.",
+                    "text": "Однако JulioBotPro позволяет выполнять любую обработку существующей информации по всему рынку, сохранять результаты в новых наборах данных и делать их доступными для торговых стратегий. Более того, он позволяет создавать сложные графические представления данных, которые можно мгновенно просматривать на диаграммах.",
                     "updated": 1639407899552
                 },
                 {
                     "language": "TR",
-                    "text": "Bununla birlikte, Superalgos, piyasanın tamamında mevcut bilgiler üzerinde her türlü işlemi gerçekleştirmenize, sonuçları yeni veri kümelerinde saklamanıza ve bunları ticaret stratejileri için kullanılabilir hale getirmenize olanak tanır. Ayrıca, grafikler üzerinde anında göz atılabilen ayrıntılı grafik temsilleri oluşturmanıza olanak tanır.",
+                    "text": "Bununla birlikte, JulioBotPro, piyasanın tamamında mevcut bilgiler üzerinde her türlü işlemi gerçekleştirmenize, sonuçları yeni veri kümelerinde saklamanıza ve bunları ticaret stratejileri için kullanılabilir hale getirmenize olanak tanır. Ayrıca, grafikler üzerinde anında göz atılabilen ayrıntılı grafik temsilleri oluşturmanıza olanak tanır.",
                     "updated": 1645898968144
                 }
             ]
@@ -366,7 +366,7 @@
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Data Mines werden von Power-Usern erstellt und zum Projekt beigesteuert (die, die mit der Software geliefert werden). Benutzer können Data Mines jedoch auch für ihren persönlichen Gebrauch erstellen und sie niemals mit dem Superalgos Projekt teilen. Wenn sie sie jedoch mit dem Superalgos Projekt teilen, erhalten sie dafür SA-Token und auch für die Anpassung und Pflege der Data-Mines, falls erforderlich erhalten sie SA-Tokens. Ebenfalls für jede neue Version.",
+                    "text": "Data Mines werden von Power-Usern erstellt und zum Projekt beigesteuert (die, die mit der Software geliefert werden). Benutzer können Data Mines jedoch auch für ihren persönlichen Gebrauch erstellen und sie niemals mit dem JulioBotPro Projekt teilen. Wenn sie sie jedoch mit dem JulioBotPro Projekt teilen, erhalten sie dafür SA-Token und auch für die Anpassung und Pflege der Data-Mines, falls erforderlich erhalten sie SA-Tokens. Ebenfalls für jede neue Version.",
                     "updated": 1634756595052
                 },
                 {

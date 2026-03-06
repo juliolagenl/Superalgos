@@ -1,9 +1,9 @@
 /*
-The Superalgos Social Trade is one of the 3 clients of the Superalgos P2P Network:
+The JulioBotPro Social Trade is one of the 3 clients of the JulioBotPro P2P Network:
 
-    * Superalgos Mobile
-    * Superalgos Social Trade
-    * Superalgos Server
+    * JulioBotPro Mobile
+    * JulioBotPro Social Trade
+    * JulioBotPro Server
     
 Users can use any of these clients for their social trading activities.
 

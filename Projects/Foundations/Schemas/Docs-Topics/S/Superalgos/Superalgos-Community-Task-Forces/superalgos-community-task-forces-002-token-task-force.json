@@ -1,24 +1,24 @@
 {
-    "topic": "Superalgos Community Task Forces",
+    "topic": "JulioBotPro Community Task Forces",
     "pageNumber": "2",
     "type": "Token Task Force",
     "definition": {
-        "text": "The mission of the Token Task Force is to realize the maximum potential of the Superalgos SA Token.",
+        "text": "The mission of the Token Task Force is to realize the maximum potential of the JulioBotPro SA Token.",
         "updated": 1618852034121,
         "translations": [
             {
                 "language": "ES",
-                "text": "La misión del Token Task Force es realizar el máximo potencial del Superalgos SA Token.",
+                "text": "La misión del Token Task Force es realizar el máximo potencial del JulioBotPro SA Token.",
                 "updated": 1637160957992
             },
             {
                 "language": "RU",
-                "text": "Миссия Token Task Force заключается в реализации максимального потенциала токена Superalgos SA Token.",
+                "text": "Миссия Token Task Force заключается в реализации максимального потенциала токена JulioBotPro SA Token.",
                 "updated": 1640353983781
             },
             {
                 "language": "DE",
-                "text": "Die Aufgabe der Token-Task-Force besteht darin, das maximale Potenzial des Superalgos SA Token auszuschöpfen.  ",
+                "text": "Die Aufgabe der Token-Task-Force besteht darin, das maximale Potenzial des JulioBotPro SA Token auszuschöpfen.  ",
                 "updated": 1687466383106
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The Superalgos SA Token is the backbone of the project and the main resource available to incentivize contributions. As such, it is of the utmost importance that sufficient resources are allocated to developing the token ecosystem.",
+            "text": "The JulioBotPro SA Token is the backbone of the project and the main resource available to incentivize contributions. As such, it is of the utmost importance that sufficient resources are allocated to developing the token ecosystem.",
             "updated": 1618852056760,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El Superalgos SA Token es la columna vertebral del proyecto y el principal recurso disponible para incentivar las contribuciones. Como tal, es de suma importancia que se asignen recursos suficientes para desarrollar el ecosistema del token.",
+                    "text": "El JulioBotPro SA Token es la columna vertebral del proyecto y el principal recurso disponible para incentivar las contribuciones. Como tal, es de suma importancia que se asignen recursos suficientes para desarrollar el ecosistema del token.",
                     "updated": 1637161052701
                 },
                 {
                     "language": "RU",
-                    "text": "Токен Superalgos SA является основой проекта и основным ресурсом, доступным для стимулирования вкладов. Поэтому крайне важно, чтобы на развитие экосистемы токенов выделялось достаточно ресурсов.",
+                    "text": "Токен JulioBotPro SA является основой проекта и основным ресурсом, доступным для стимулирования вкладов. Поэтому крайне важно, чтобы на развитие экосистемы токенов выделялось достаточно ресурсов.",
                     "updated": 1640354014694
                 },
                 {
                     "language": "DE",
-                    "text": "Der Superalgos SA Token ist das Rückgrat des Projekts und die wichtigste verfügbare Ressource, um Anreize für Beiträge zu schaffen. Daher ist es von größter Bedeutung, dass ausreichende Ressourcen für die Entwicklung des Token-Ökosystems bereitgestellt werden.  ",
+                    "text": "Der JulioBotPro SA Token ist das Rückgrat des Projekts und die wichtigste verfügbare Ressource, um Anreize für Beiträge zu schaffen. Daher ist es von größter Bedeutung, dass ausreichende Ressourcen für die Entwicklung des Token-Ökosystems bereitgestellt werden.  ",
                     "updated": 1687466395762
                 }
             ]
@@ -91,22 +91,22 @@
         },
         {
             "style": "Note",
-            "text": "The current focus of the Token Task Force is getting the Superalgos SA Token listed in as many exchanges as possible.",
+            "text": "The current focus of the Token Task Force is getting the JulioBotPro SA Token listed in as many exchanges as possible.",
             "updated": 1618852050971,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El foco actual del Token Task Force es lograr listar Superalgos SA Token en tantos exchanges como sea posible.",
+                    "text": "El foco actual del Token Task Force es lograr listar JulioBotPro SA Token en tantos exchanges como sea posible.",
                     "updated": 1637161225370
                 },
                 {
                     "language": "RU",
-                    "text": "В настоящее время Token Task Force сосредоточена на том, чтобы Superalgos SA Token был зарегистрирован на как можно большем количестве бирж.",
+                    "text": "В настоящее время Token Task Force сосредоточена на том, чтобы JulioBotPro SA Token был зарегистрирован на как можно большем количестве бирж.",
                     "updated": 1640354177311
                 },
                 {
                     "language": "DE",
-                    "text": "Der derzeitige Schwerpunkt der Token Task Force ist es, den Superalgos SA Token an so vielen Börsen wie möglich zu notieren.  ",
+                    "text": "Der derzeitige Schwerpunkt der Token Task Force ist es, den JulioBotPro SA Token an so vielen Börsen wie möglich zu notieren.  ",
                     "updated": 1687466438626
                 }
             ]

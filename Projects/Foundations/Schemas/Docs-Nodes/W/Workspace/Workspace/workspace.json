@@ -194,11 +194,11 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos ships with several Native Workspaces. These are pre-configured workspaces built for specific purposes, for example, to host tutorials, demo strategies, specific projects, and so on.",
+            "text": "JulioBotPro ships with several Native Workspaces. These are pre-configured workspaces built for specific purposes, for example, to host tutorials, demo strategies, specific projects, and so on.",
             "translations": [
                 {
                     "language": "PT",
-                    "text": "O Superalgos é fornecido com várias Área de Trabalho Nativa (Native Workspace). Estas são Área de Trabalho (Workspace) pré-configurados construídos para fins específicos, por exemplo, para hospedar tutoriais, estratégias de demonstração, projetos específicos, entre outros.",
+                    "text": "O JulioBotPro é fornecido com várias Área de Trabalho Nativa (Native Workspace). Estas são Área de Trabalho (Workspace) pré-configurados construídos para fins específicos, por exemplo, para hospedar tutoriais, estratégias de demonstração, projetos específicos, entre outros.",
                     "updated": 1711486501167
                 }
             ]

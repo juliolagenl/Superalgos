@@ -3,22 +3,22 @@
     "pageNumber": "2",
     "type": "Basic Signal Architecture",
     "definition": {
-        "text": "Signals sent across the Superalgos peer to peer network are designed to be extensible and resource wise.",
+        "text": "Signals sent across the JulioBotPro peer to peer network are designed to be extensible and resource wise.",
         "updated": 1642463394466,
         "translations": [
             {
                 "language": "RU",
-                "text": "Сигналы, передаваемые по одноранговой сети Superalgos, разработаны таким образом, чтобы быть расширяемыми и не требовать больших ресурсов.",
+                "text": "Сигналы, передаваемые по одноранговой сети JulioBotPro, разработаны таким образом, чтобы быть расширяемыми и не требовать больших ресурсов.",
                 "updated": 1645623645444
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos eşler arası ağ üzerinden gönderilen sinyalleri genişletilebilir ve kaynak açısından uygun olacak şekilde tasarlanmıştır.",
+                "text": "Özet: JulioBotPro eşler arası ağ üzerinden gönderilen sinyalleri genişletilebilir ve kaynak açısından uygun olacak şekilde tasarlanmıştır.",
                 "updated": 1646296871090
             },
             {
                 "language": "DE",
-                "text": "Die über das Superalgos-Peer-to-Peer-Netz gesendeten Signale sind so konzipiert, dass sie erweiterbar und ressourcenschonend sind.",
+                "text": "Die über das JulioBotPro-Peer-to-Peer-Netz gesendeten Signale sind so konzipiert, dass sie erweiterbar und ressourcenschonend sind.",
                 "updated": 1674676725795
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Now that we know a little bit about what signals can do, let’s discuss some of the basic architecture of where trading signals live. Because signals can hold a large amount of data, the entirety of a signal is not sent via the Superalgos peer to peer network. Instead, signal providers send a header message via the peer to peer network that contains an encryption key and address to the contents of the signal. Breaking this architecture down looks like this:",
+            "text": "Now that we know a little bit about what signals can do, let’s discuss some of the basic architecture of where trading signals live. Because signals can hold a large amount of data, the entirety of a signal is not sent via the JulioBotPro peer to peer network. Instead, signal providers send a header message via the peer to peer network that contains an encryption key and address to the contents of the signal. Breaking this architecture down looks like this:",
             "updated": 1647054695356,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Теперь, когда мы немного знаем о том, что могут делать сигналы, давайте обсудим базовую архитектуру того, где живут торговые сигналы. Поскольку сигналы могут содержать большой объем данных, весь сигнал не отправляется через одноранговую сеть Superalgos. Вместо этого поставщики сигналов отправляют по одноранговой сети заголовочное сообщение, содержащее ключ шифрования и адрес содержимого сигнала. В развернутом виде эта архитектура выглядит следующим образом:",
+                    "text": "Теперь, когда мы немного знаем о том, что могут делать сигналы, давайте обсудим базовую архитектуру того, где живут торговые сигналы. Поскольку сигналы могут содержать большой объем данных, весь сигнал не отправляется через одноранговую сеть JulioBotPro. Вместо этого поставщики сигналов отправляют по одноранговой сети заголовочное сообщение, содержащее ключ шифрования и адрес содержимого сигнала. В развернутом виде эта архитектура выглядит следующим образом:",
                     "updated": 1647785350717
                 },
                 {
                     "language": "TR",
-                    "text": "Artık sinyallerin neler yapabileceğini biraz bildiğimize göre, ticaret sinyallerinin nerede yaşadığının bazı temel mimarisini tartışalım. Sinyaller büyük miktarda veri tutabildiğinden, bir sinyalin tamamı Superalgos eşler arası ağ aracılığıyla gönderilmez. Bunun yerine, sinyal sağlayıcılar, sinyal içeriğinin adresini içeren eşler arası ağ aracılığıyla bir başlık mesajı gönderir. Bu mimariyi yıkmak şuna benzer:",
+                    "text": "Artık sinyallerin neler yapabileceğini biraz bildiğimize göre, ticaret sinyallerinin nerede yaşadığının bazı temel mimarisini tartışalım. Sinyaller büyük miktarda veri tutabildiğinden, bir sinyalin tamamı JulioBotPro eşler arası ağ aracılığıyla gönderilmez. Bunun yerine, sinyal sağlayıcılar, sinyal içeriğinin adresini içeren eşler arası ağ aracılığıyla bir başlık mesajı gönderir. Bu mimariyi yıkmak şuna benzer:",
                     "updated": 1646296964446
                 },
                 {
                     "language": "DE",
-                    "text": "Nun, da wir ein wenig darüber wissen, was Signale tun können, lassen Sie uns einige der grundlegenden Architektur diskutieren, wo Handelssignale leben. Da Signale eine große Menge an Daten enthalten können, wird die Gesamtheit eines Signals nicht über das Superalgos Peer-to-Peer-Netzwerk gesendet. Stattdessen senden die Signalanbieter eine Header-Nachricht über das Peer-to-Peer-Netzwerk, die einen Kryptoschlüssel und eine Adresse für den Inhalt des Signals enthält. Wenn man diese Architektur aufschlüsselt, sieht das folgendermaßen aus:",
+                    "text": "Nun, da wir ein wenig darüber wissen, was Signale tun können, lassen Sie uns einige der grundlegenden Architektur diskutieren, wo Handelssignale leben. Da Signale eine große Menge an Daten enthalten können, wird die Gesamtheit eines Signals nicht über das JulioBotPro Peer-to-Peer-Netzwerk gesendet. Stattdessen senden die Signalanbieter eine Header-Nachricht über das Peer-to-Peer-Netzwerk, die einen Kryptoschlüssel und eine Adresse für den Inhalt des Signals enthält. Wenn man diese Architektur aufschlüsselt, sieht das folgendermaßen aus:",
                     "updated": 1674676737904
                 }
             ]
@@ -173,21 +173,21 @@
         },
         {
             "style": "Text",
-            "text": "This signal architecture greatly reduces the load on the Superalgos network allowing the transmission of large amounts of data to many recipients while using minimal network resources.  ",
+            "text": "This signal architecture greatly reduces the load on the JulioBotPro network allowing the transmission of large amounts of data to many recipients while using minimal network resources.  ",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Такая архитектура сигнала значительно снижает нагрузку на сеть Superalgos, позволяя передавать большие объемы данных многим получателям при минимальном использовании сетевых ресурсов.",
+                    "text": "Такая архитектура сигнала значительно снижает нагрузку на сеть JulioBotPro, позволяя передавать большие объемы данных многим получателям при минимальном использовании сетевых ресурсов.",
                     "updated": 1645624111790
                 },
                 {
                     "language": "TR",
-                    "text": "Bu sinyal mimarisi, Superalgos ağındaki yükü büyük ölçüde azaltır ve minimum ağ kaynakları kullanırken büyük miktarda verinin birçok alıcıya iletilmesine olanak tanır.",
+                    "text": "Bu sinyal mimarisi, JulioBotPro ağındaki yükü büyük ölçüde azaltır ve minimum ağ kaynakları kullanırken büyük miktarda verinin birçok alıcıya iletilmesine olanak tanır.",
                     "updated": 1646297085484
                 },
                 {
                     "language": "DE",
-                    "text": "Diese Signalarchitektur reduziert die Belastung des Superalgos-Netzes erheblich und ermöglicht die Übertragung großer Datenmengen an viele Empfänger bei minimalem Einsatz von Netzressourcen.",
+                    "text": "Diese Signalarchitektur reduziert die Belastung des JulioBotPro-Netzes erheblich und ermöglicht die Übertragung großer Datenmengen an viele Empfänger bei minimalem Einsatz von Netzressourcen.",
                     "updated": 1674755960032
                 }
             ]

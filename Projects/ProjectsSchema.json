@@ -768,6 +768,24 @@
                     "onMouseOverIndex": 5,
                     "onMouseClickIndex": 4,
                     "onMouseDownIndex": 4
+                },
+                {
+                    "name": "Futures Space",
+                    "folderName": "Futures-Space",
+                    "propertyName": "futuresSpace",
+                    "functionName": "newFoundationsFuturesSpace",
+                    "initializationIndex": 16,
+                    "animationPhysicsIndex": 16,
+                    "animationDrawIndex": 16
+                },
+                {
+                    "name": "JulioBotPro Space",
+                    "folderName": "JulioBotPro-Space",
+                    "propertyName": "julioBotProSpace",
+                    "functionName": "newFoundationsJulioBotProSpace",
+                    "initializationIndex": 17,
+                    "animationPhysicsIndex": 17,
+                    "animationDrawIndex": 17
                 }
             ]
         },

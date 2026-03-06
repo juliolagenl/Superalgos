@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "There are several reasons why you may experience issues while using Superalgos. It may be due to a lack of understanding of how the system works, because you may be skipping a step or two in the process you are trying to engage with, or because something may not be working as it should.",
+            "text": "There are several reasons why you may experience issues while using JulioBotPro. It may be due to a lack of understanding of how the system works, because you may be skipping a step or two in the process you are trying to engage with, or because something may not be working as it should.",
             "updated": 1611509396717,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Существует несколько причин, по которым вы можете столкнуться с проблемами при использовании Superalgos. Это может быть связано с непониманием того, как работает система, с тем, что вы пропускаете пару шагов в процессе, который вы пытаетесь осуществить, или с тем, что что-то может работать не так, как должно.",
+                    "text": "Существует несколько причин, по которым вы можете столкнуться с проблемами при использовании JulioBotPro. Это может быть связано с непониманием того, как работает система, с тем, что вы пропускаете пару шагов в процессе, который вы пытаетесь осуществить, или с тем, что что-то может работать не так, как должно.",
                     "updated": 1640438814988
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'u kullanırken sorun yaşamanızın birkaç nedeni olabilir. Sistemin nasıl çalıştığını anlamamanızdan kaynaklanıyor olabilir, katılmaya çalıştığınız süreçte bir veya iki adımı atlıyor olabilirsiniz veya bir şey olması gerektiği gibi çalışmıyor olabilir.",
+                    "text": "JulioBotPro'u kullanırken sorun yaşamanızın birkaç nedeni olabilir. Sistemin nasıl çalıştığını anlamamanızdan kaynaklanıyor olabilir, katılmaya çalıştığınız süreçte bir veya iki adımı atlıyor olabilirsiniz veya bir şey olması gerektiği gibi çalışmıyor olabilir.",
                     "updated": 1647852076876
                 },
                 {
                     "language": "DE",
-                    "text": "Es gibt verschiedene Gründe, warum Sie bei der Verwendung von Superalgos Probleme haben können. Es kann daran liegen, dass Sie nicht verstehen, wie das System funktioniert, dass Sie einen oder zwei Schritte in dem Prozess, den Sie versuchen, zu nutzen, übersehen haben oder dass etwas nicht so funktioniert, wie es sollte.",
+                    "text": "Es gibt verschiedene Gründe, warum Sie bei der Verwendung von JulioBotPro Probleme haben können. Es kann daran liegen, dass Sie nicht verstehen, wie das System funktioniert, dass Sie einen oder zwei Schritte in dem Prozess, den Sie versuchen, zu nutzen, übersehen haben oder dass etwas nicht so funktioniert, wie es sollte.",
                     "updated": 1678640398666
                 }
             ]
@@ -264,22 +264,22 @@
         },
         {
             "style": "List",
-            "text": "If you are not sure what you should search for, go to the User Manual book and scan the topics covered there. If you are serious about learning Superalgos, reading the whole User Manual will put you at the top of the food chain.",
+            "text": "If you are not sure what you should search for, go to the User Manual book and scan the topics covered there. If you are serious about learning JulioBotPro, reading the whole User Manual will put you at the top of the food chain.",
             "updated": 1612874813098,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Если вы не уверены в том, что вам следует искать, обратитесь к книге User Manual и просмотрите темы, затронутые в ней. Если вы серьезно относитесь к изучению Superalgos, прочтение всего руководства пользователя поставит вас на вершину пищевой цепочки.",
+                    "text": "Если вы не уверены в том, что вам следует искать, обратитесь к книге User Manual и просмотрите темы, затронутые в ней. Если вы серьезно относитесь к изучению JulioBotPro, прочтение всего руководства пользователя поставит вас на вершину пищевой цепочки.",
                     "updated": 1640439429836
                 },
                 {
                     "language": "TR",
-                    "text": "Ne aramanız gerektiğinden emin değilseniz, Kullanım Kılavuzu ( User Manual ) kitabına gidin ve orada ele alınan konuları tarayın. Superalgos'u öğrenmek konusunda ciddiyseniz, Kullanım Kılavuzunun ( User Manual ) tamamını okumak sizi besin zincirinin en üstüne yerleştirecektir.",
+                    "text": "Ne aramanız gerektiğinden emin değilseniz, Kullanım Kılavuzu ( User Manual ) kitabına gidin ve orada ele alınan konuları tarayın. JulioBotPro'u öğrenmek konusunda ciddiyseniz, Kullanım Kılavuzunun ( User Manual ) tamamını okumak sizi besin zincirinin en üstüne yerleştirecektir.",
                     "updated": 1647852877661
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie nicht sicher sind, wonach Sie suchen sollen, gehen Sie zum Benutzerhandbuch (User Manual) und lesen Sie die dort behandelten Themen. Wenn Sie Superalgos erlernen wollen, werden Sie sich durch das Lesen des gesamten Benutzerhandbuchs (User Manual) viel Wissen aneignen.",
+                    "text": "Wenn Sie nicht sicher sind, wonach Sie suchen sollen, gehen Sie zum Benutzerhandbuch (User Manual) und lesen Sie die dort behandelten Themen. Wenn Sie JulioBotPro erlernen wollen, werden Sie sich durch das Lesen des gesamten Benutzerhandbuchs (User Manual) viel Wissen aneignen.",
                     "updated": 1678640560927
                 }
             ]
@@ -458,21 +458,21 @@
         },
         {
             "style": "Text",
-            "text": "Running the latest version of the software is virtually mandatory, as bugs affecting you may have already been solved. Make sure you are running the latest stable software version in the master branch of the Superalgos repository, or the latest software in the develop branch.",
+            "text": "Running the latest version of the software is virtually mandatory, as bugs affecting you may have already been solved. Make sure you are running the latest stable software version in the master branch of the JulioBotPro repository, or the latest software in the develop branch.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Запуск последней версии программного обеспечения практически обязателен, так как ошибки, затрагивающие вас, могут быть уже решены. Убедитесь, что вы используете последнюю стабильную версию ПО в ветке master репозитория Superalgos или последнюю версию ПО в ветке develop.",
+                    "text": "Запуск последней версии программного обеспечения практически обязателен, так как ошибки, затрагивающие вас, могут быть уже решены. Убедитесь, что вы используете последнюю стабильную версию ПО в ветке master репозитория JulioBotPro или последнюю версию ПО в ветке develop.",
                     "updated": 1640439927102
                 },
                 {
                     "language": "TR",
-                    "text": "Sizi etkileyen hatalar zaten çözülmüş olabileceğinden, yazılımın en son sürümünü çalıştırmak neredeyse zorunludur. Superalgos deposunun ana dalında en son kararlı yazılım sürümünü veya geliştirme dalında en son yazılımı çalıştırdığınızdan emin olun.",
+                    "text": "Sizi etkileyen hatalar zaten çözülmüş olabileceğinden, yazılımın en son sürümünü çalıştırmak neredeyse zorunludur. JulioBotPro deposunun ana dalında en son kararlı yazılım sürümünü veya geliştirme dalında en son yazılımı çalıştırdığınızdan emin olun.",
                     "updated": 1647854007066
                 },
                 {
                     "language": "DE",
-                    "text": "Die Verwendung der neuesten Version der Software ist praktisch obligatorisch, da Fehler, die Sie betreffen, möglicherweise bereits behoben wurden. Stellen Sie sicher, dass Sie die neueste stabile Softwareversion im Master-Zweig des Superalgos-Repositorys oder die neueste Software im Entwicklungszweig verwenden.",
+                    "text": "Die Verwendung der neuesten Version der Software ist praktisch obligatorisch, da Fehler, die Sie betreffen, möglicherweise bereits behoben wurden. Stellen Sie sicher, dass Sie die neueste stabile Softwareversion im Master-Zweig des JulioBotPro-Repositorys oder die neueste Software im Entwicklungszweig verwenden.",
                     "updated": 1678640665653
                 }
             ]
@@ -1040,21 +1040,21 @@
         },
         {
             "style": "Text",
-            "text": "Deploying and running Superalgos in complex or very particular setups augments the probability of issues related to the setup itself, which may be very hard or even impossible for the Team to reproduce. The team will investigate issues that happen while running Superalgos in your local machine, or while running in a classic trading farm setup as described in the documentation. We can not investigate issues unrelated to the software itself.",
+            "text": "Deploying and running JulioBotPro in complex or very particular setups augments the probability of issues related to the setup itself, which may be very hard or even impossible for the Team to reproduce. The team will investigate issues that happen while running JulioBotPro in your local machine, or while running in a classic trading farm setup as described in the documentation. We can not investigate issues unrelated to the software itself.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Развертывание и запуск Superalgos в сложных или очень специфических установках увеличивает вероятность возникновения проблем, связанных с самой установкой, которые команде может быть очень сложно или даже невозможно воспроизвести. Команда будет исследовать проблемы, возникающие при запуске Superalgos на вашей локальной машине или при работе в классической конфигурации торговой фермы, как описано в документации. Мы не можем исследовать проблемы, не связанные с самим программным обеспечением.",
+                    "text": "Развертывание и запуск JulioBotPro в сложных или очень специфических установках увеличивает вероятность возникновения проблем, связанных с самой установкой, которые команде может быть очень сложно или даже невозможно воспроизвести. Команда будет исследовать проблемы, возникающие при запуске JulioBotPro на вашей локальной машине или при работе в классической конфигурации торговой фермы, как описано в документации. Мы не можем исследовать проблемы, не связанные с самим программным обеспечением.",
                     "updated": 1640440994472
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'u karmaşık veya çok özel kurulumlarda dağıtmak ve çalıştırmak, kurulumun kendisiyle ilgili, Ekibin yeniden oluşturması çok zor veya hatta imkansız olabilecek sorunların olasılığını artırır. Ekip, yerel makinenizde Superalgos çalıştırırken veya belgelerde açıklandığı gibi klasik bir ticaret çiftliği kurulumunda çalışırken meydana gelen sorunları araştıracaktır. Yazılımın kendisiyle ilgili olmayan sorunları araştıramayız.",
+                    "text": "JulioBotPro'u karmaşık veya çok özel kurulumlarda dağıtmak ve çalıştırmak, kurulumun kendisiyle ilgili, Ekibin yeniden oluşturması çok zor veya hatta imkansız olabilecek sorunların olasılığını artırır. Ekip, yerel makinenizde JulioBotPro çalıştırırken veya belgelerde açıklandığı gibi klasik bir ticaret çiftliği kurulumunda çalışırken meydana gelen sorunları araştıracaktır. Yazılımın kendisiyle ilgili olmayan sorunları araştıramayız.",
                     "updated": 1647855222411
                 },
                 {
                     "language": "DE",
-                    "text": "Der Einsatz und Betrieb von Superalgos in komplexen oder sehr speziellen Setups erhöht die Wahrscheinlichkeit von Problemen, die mit dem Setup selbst zusammenhängen und die für das Team sehr schwer oder sogar unmöglich zu reproduzieren sind. Das Team wird Probleme untersuchen, die beim Betrieb von Superalgos auf Ihrem lokalen Rechner oder in einer klassischen Handelsfarm auftreten, wie in der Dokumentation beschrieben. Wir können keine Probleme untersuchen, die nicht mit der Software selbst zusammenhängen.",
+                    "text": "Der Einsatz und Betrieb von JulioBotPro in komplexen oder sehr speziellen Setups erhöht die Wahrscheinlichkeit von Problemen, die mit dem Setup selbst zusammenhängen und die für das Team sehr schwer oder sogar unmöglich zu reproduzieren sind. Das Team wird Probleme untersuchen, die beim Betrieb von JulioBotPro auf Ihrem lokalen Rechner oder in einer klassischen Handelsfarm auftreten, wie in der Dokumentation beschrieben. Wir können keine Probleme untersuchen, die nicht mit der Software selbst zusammenhängen.",
                     "updated": 1678641493108
                 }
             ]

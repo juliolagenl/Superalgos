@@ -3,12 +3,12 @@
     "pageNumber": "3",
     "type": "Data Products Visualization",
     "definition": {
-        "text": "The Superalgos trading bot outputs several data products which may be visualized on the frontend application in multiple manners.",
+        "text": "The JulioBotPro trading bot outputs several data products which may be visualized on the frontend application in multiple manners.",
         "updated": 1611240250659,
         "translations": [
             {
                 "language": "RU",
-                "text": "Торговый бот Superalgos выводит несколько продуктов данных, которые могут быть визуализированы во внешнем приложении различными способами.",
+                "text": "Торговый бот JulioBotPro выводит несколько продуктов данных, которые могут быть визуализированы во внешнем приложении различными способами.",
                 "updated": 1640097341374
             }
         ]

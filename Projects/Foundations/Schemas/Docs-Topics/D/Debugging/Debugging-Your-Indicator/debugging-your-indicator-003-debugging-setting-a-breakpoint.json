@@ -74,22 +74,22 @@
         },
         {
             "style": "Text",
-            "text": "Expand the Projects folder and open the file \"SingleMarketFunctions.js\" (..Superalgos/Projects/Superalgos/TS/Function-Libraries/SingleMarketFunctions.js).",
+            "text": "Expand the Projects folder and open the file \"SingleMarketFunctions.js\" (..JulioBotPro/Projects/JulioBotPro/TS/Function-Libraries/SingleMarketFunctions.js).",
             "updated": 1623414479019,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Раскройте папку Projects и откройте файл \"SingleMarketFunctions.js\" (...Superalgos/Projects/Superalgos/TS/Function-Libraries/SingleMarketFunctions.js).",
+                    "text": "Раскройте папку Projects и откройте файл \"SingleMarketFunctions.js\" (...JulioBotPro/Projects/JulioBotPro/TS/Function-Libraries/SingleMarketFunctions.js).",
                     "updated": 1640281130717
                 },
                 {
                     "language": "TR",
-                    "text": "Projeler klasörünü genişletin ve \"SingleMarketFunctions.js\" dosyasını açın (..Superalgos/Projects/Superalgos/TS/Function-Libraries/SingleMarketFunctions.js).",
+                    "text": "Projeler klasörünü genişletin ve \"SingleMarketFunctions.js\" dosyasını açın (..JulioBotPro/Projects/JulioBotPro/TS/Function-Libraries/SingleMarketFunctions.js).",
                     "updated": 1645358655166
                 },
                 {
                     "language": "DE",
-                    "text": "Erweitern Sie den Ordner Projekte und öffnen Sie die Datei \"SingleMarketFunctions.js\" (..Superalgos/Projects/Superalgos/TS/Function-Libraries/SingleMarketFunctions.js).",
+                    "text": "Erweitern Sie den Ordner Projekte und öffnen Sie die Datei \"SingleMarketFunctions.js\" (..JulioBotPro/Projects/JulioBotPro/TS/Function-Libraries/SingleMarketFunctions.js).",
                     "updated": 1647165768902
                 }
             ]

@@ -60,16 +60,16 @@
         },
         {
             "style": "Important",
-            "text": "Remember that Superalgos does not place stop or take profit orders at the time of entering the position. Instead, the trading bot checks the current price upon each execution Cycle and determines whether Managed Stop Loss or Managed Take Profit targets have been hit or not. If targets are hit, the Close Stage opens and orders are placed on the next cycle, which happens to be on the next candle.",
+            "text": "Remember that JulioBotPro does not place stop or take profit orders at the time of entering the position. Instead, the trading bot checks the current price upon each execution Cycle and determines whether Managed Stop Loss or Managed Take Profit targets have been hit or not. If targets are hit, the Close Stage opens and orders are placed on the next cycle, which happens to be on the next candle.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Помните, что Superalgos не размещает стоп-приказы или приказы о фиксации прибыли во время входа в позицию. Вместо этого торговый бот проверяет текущую цену в каждом цикле исполнения и определяет, были ли достигнуты цели по управляемому стоп-лоссу Managed Stop Loss или управляемому тейк-профиту Managed Take Profit. Если цели поражены, открывается стадия закрытия Close Stage, и ордера размещаются в следующем цикле, который происходит на следующей свече.",
+                    "text": "Помните, что JulioBotPro не размещает стоп-приказы или приказы о фиксации прибыли во время входа в позицию. Вместо этого торговый бот проверяет текущую цену в каждом цикле исполнения и определяет, были ли достигнуты цели по управляемому стоп-лоссу Managed Stop Loss или управляемому тейк-профиту Managed Take Profit. Если цели поражены, открывается стадия закрытия Close Stage, и ордера размещаются в следующем цикле, который происходит на следующей свече.",
                     "updated": 1639143379106
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'un pozisyona girerken durdurma veya kar alma emirleri vermediğini unutmayın. Bunun yerine, ticaret botu her yürütme Döngüsünde (Cycle) mevcut fiyatı kontrol eder ve Yönetilen Zararı Durdur (Managed Stop Loss) veya Yönetilen Kâr Al (Managed Take Profit) hedeflerine ulaşılıp ulaşılmadığını belirler. Hedeflere ulaşılırsa, Kapanış Aşaması (Close Stage) açılır ve emirler bir sonraki mumda verilir.",
+                    "text": "JulioBotPro'un pozisyona girerken durdurma veya kar alma emirleri vermediğini unutmayın. Bunun yerine, ticaret botu her yürütme Döngüsünde (Cycle) mevcut fiyatı kontrol eder ve Yönetilen Zararı Durdur (Managed Stop Loss) veya Yönetilen Kâr Al (Managed Take Profit) hedeflerine ulaşılıp ulaşılmadığını belirler. Hedeflere ulaşılırsa, Kapanış Aşaması (Close Stage) açılır ve emirler bir sonraki mumda verilir.",
                     "updated": 1654756866515
                 }
             ]
@@ -158,17 +158,17 @@
         },
         {
             "style": "Text",
-            "text": "Remember what was said about stop loss and take profit orders earlier: they do not exist in Superalgos. When a target is hit, orders are placed in the following Cycle, which happens to be on the next candle!",
+            "text": "Remember what was said about stop loss and take profit orders earlier: they do not exist in JulioBotPro. When a target is hit, orders are placed in the following Cycle, which happens to be on the next candle!",
             "updated": 1611867434260,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Вспомните, что было сказано ранее об ордерах стоп-лосс и тейк-профит: их нет в Superalgos. Когда цель достигнута, ордеры размещаются в следующем цикле Cycle, который происходит на следующей свече!",
+                    "text": "Вспомните, что было сказано ранее об ордерах стоп-лосс и тейк-профит: их нет в JulioBotPro. Когда цель достигнута, ордеры размещаются в следующем цикле Cycle, который происходит на следующей свече!",
                     "updated": 1640852855944
                 },
                 {
                     "language": "TR",
-                    "text": "Daha önce zararı durdur ve kar al emirleri hakkında söylenenleri hatırlayın: bunlar Superalgos'ta mevcut değildir. Bir hedefe ulaşıldığında, siparişler bir sonraki mumda, Döngüde (Cycle) verilir!",
+                    "text": "Daha önce zararı durdur ve kar al emirleri hakkında söylenenleri hatırlayın: bunlar JulioBotPro'ta mevcut değildir. Bir hedefe ulaşıldığında, siparişler bir sonraki mumda, Döngüde (Cycle) verilir!",
                     "updated": 1654757266382
                 }
             ]

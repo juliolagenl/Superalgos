@@ -48,21 +48,21 @@
         },
         {
             "style": "Text",
-            "text": "The Download and Set Up guide walks you through the process of installing Node JS, an open-source server environment required to run Superalgos. Make sure you have installed the software correctly. Double-check in case the installation hasn’t finished yet.",
+            "text": "The Download and Set Up guide walks you through the process of installing Node JS, an open-source server environment required to run JulioBotPro. Make sure you have installed the software correctly. Double-check in case the installation hasn’t finished yet.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Руководство Download and Set Up проведет вас через процесс установки Node JS, серверной среды с открытым исходным кодом, необходимой для работы Superalgos. Убедитесь, что вы правильно установили программное обеспечение. Дважды проверьте, если установка еще не завершилась.",
+                    "text": "Руководство Download and Set Up проведет вас через процесс установки Node JS, серверной среды с открытым исходным кодом, необходимой для работы JulioBotPro. Убедитесь, что вы правильно установили программное обеспечение. Дважды проверьте, если установка еще не завершилась.",
                     "updated": 1640456738452
                 },
                 {
                     "language": "TR",
-                    "text": "İndirme ve Kurulum kılavuzu, Superalgos'u çalıştırmak için gereken açık kaynaklı bir sunucu ortamı olan Node JS'yi yükleme sürecinde size yol gösterir. Yazılımı doğru yüklediğinizden emin olun. Kurulumun henüz bitmemesi durumunda iki kez kontrol edin.",
+                    "text": "İndirme ve Kurulum kılavuzu, JulioBotPro'u çalıştırmak için gereken açık kaynaklı bir sunucu ortamı olan Node JS'yi yükleme sürecinde size yol gösterir. Yazılımı doğru yüklediğinizden emin olun. Kurulumun henüz bitmemesi durumunda iki kez kontrol edin.",
                     "updated": 1647862137048
                 },
                 {
                     "language": "DE",
-                    "text": "Die Anleitung zum Herunterladen und Einrichten führt Sie durch den Prozess der Installation von Node JS, einer Open-Source-Serverumgebung, die für den Betrieb von Superalgos erforderlich ist. Stellen Sie sicher, dass Sie die Software korrekt installiert haben. Überprüfen Sie es noch einmal, falls die Installation noch nicht abgeschlossen ist.",
+                    "text": "Die Anleitung zum Herunterladen und Einrichten führt Sie durch den Prozess der Installation von Node JS, einer Open-Source-Serverumgebung, die für den Betrieb von JulioBotPro erforderlich ist. Stellen Sie sicher, dass Sie die Software korrekt installiert haben. Überprüfen Sie es noch einmal, falls die Installation noch nicht abgeschlossen ist.",
                     "updated": 1678644685885
                 }
             ]
@@ -90,21 +90,21 @@
         },
         {
             "style": "Text",
-            "text": "Make sure you run the command from within the Superalgos-master folder.",
+            "text": "Make sure you run the command from within the JulioBotPro-master folder.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Убедитесь, что вы запустили команду из папки Superalgos-master.",
+                    "text": "Убедитесь, что вы запустили команду из папки JulioBotPro-master.",
                     "updated": 1640456889460
                 },
                 {
                     "language": "TR",
-                    "text": "Komutu Superalgos-master klasörü içinden çalıştırdığınızdan emin olun.",
+                    "text": "Komutu JulioBotPro-master klasörü içinden çalıştırdığınızdan emin olun.",
                     "updated": 1647862185230
                 },
                 {
                     "language": "DE",
-                    "text": "Stellen Sie sicher, dass Sie den Befehl aus dem Ordner Superalgos-master ausführen.",
+                    "text": "Stellen Sie sicher, dass Sie den Befehl aus dem Ordner JulioBotPro-master ausführen.",
                     "updated": 1678644730206
                 }
             ]

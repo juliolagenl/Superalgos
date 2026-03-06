@@ -3,27 +3,27 @@
     "pageNumber": "2",
     "type": "Getting Started Tutorials Native Workspace",
     "definition": {
-        "text": "This workspace is the first point of contact with Superalgos. Its purpose is to get new users familiar with all the basic aspects of Superalgos.",
+        "text": "This workspace is the first point of contact with JulioBotPro. Its purpose is to get new users familiar with all the basic aspects of JulioBotPro.",
         "updated": 1630066493238,
         "translations": [
             {
                 "language": "RU",
-                "text": "Рабочее пространство плагина является первой точкой соприкосновения с Superalgos. Его цель - познакомить новых пользователей со всеми базовыми аспектами Superalgos.",
+                "text": "Рабочее пространство плагина является первой точкой соприкосновения с JulioBotPro. Его цель - познакомить новых пользователей со всеми базовыми аспектами JulioBotPro.",
                 "updated": 1635628485258
             },
             {
                 "language": "ES",
-                "text": "Este workspace es el primer punto de contacto con Superalgos. Su propósito es familiarizar a los nuevs usuarios con lo aspectos básicos de Superalgos.",
+                "text": "Este workspace es el primer punto de contacto con JulioBotPro. Su propósito es familiarizar a los nuevs usuarios con lo aspectos básicos de JulioBotPro.",
                 "updated": 1636559957769
             },
             {
                 "language": "TR",
-                "text": "Bu çalışma alanı, Superalgos ile ilk temas noktanızdır. Amacı, yeni kullanıcıları Superalgos'un tüm temel yönleriyle kullanıcıları tanıştırmaktır.",
+                "text": "Bu çalışma alanı, JulioBotPro ile ilk temas noktanızdır. Amacı, yeni kullanıcıları JulioBotPro'un tüm temel yönleriyle kullanıcıları tanıştırmaktır.",
                 "updated": 1639143266142
             },
             {
                 "language": "DE",
-                "text": "Dieser Arbeitsbereich ist der erste Kontaktpunkt mit Superalgos. Er dient dazu, neue Benutzer mit allen grundlegenden Aspekten von Superalgos vertraut zu machen.",
+                "text": "Dieser Arbeitsbereich ist der erste Kontaktpunkt mit JulioBotPro. Er dient dazu, neue Benutzer mit allen grundlegenden Aspekten von JulioBotPro vertraut zu machen.",
                 "updated": 1688852474603
             }
         ]
@@ -48,11 +48,11 @@
         },
         {
             "style": "List",
-            "text": "Welcome to Superalgos Tutorial",
+            "text": "Welcome to JulioBotPro Tutorial",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Welcome to Superalgos Tutorial ( bienvenido al tutorial de Superalgos)",
+                    "text": "Welcome to JulioBotPro Tutorial ( bienvenido al tutorial de JulioBotPro)",
                     "updated": 1636559981023
                 }
             ]

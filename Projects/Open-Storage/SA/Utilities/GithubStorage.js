@@ -24,7 +24,7 @@ exports.newOpenStorageUtilitiesGithubStorage = function () {
             const { Octokit } = SA.nodeModules.octokit
             const octokit = new Octokit({
                 auth: token,
-                userAgent: 'Superalgos ' + SA.version
+                userAgent: 'JulioBotPro ' + SA.version
             })
             const repo = storageContainer.config.repositoryName
             const owner = storageContainer.config.githubUserName
@@ -147,7 +147,7 @@ exports.newOpenStorageUtilitiesGithubStorage = function () {
             const { Octokit } = SA.nodeModules.octokit;
             const octokit = new Octokit({
                 auth: token,
-                userAgent: `Superalgos ${SA.version}`,
+                userAgent: `JulioBotPro ${SA.version}`,
             });
     
             const repo = storageContainer.config.repositoryName;

@@ -27,7 +27,7 @@ const profileFunctions = require('./common').commonProfileFunctions()
 function stdBoxedMessage(message) {
   return boxen(message, {
       borderColor: 'yellow',
-      title: 'Welcome to Superalgos Ecosystem App Management',
+      title: 'Welcome to JulioBotPro Ecosystem App Management',
       titleAlignment: 'center',
       padding: 1,
       margin: 1
@@ -47,14 +47,14 @@ function getProfile(profileName) {
 function profileCommands() {
     const thisObject = {
         name: 'profile',
-        description: chalk.bold('Use this command to manage your Superalgos profiles'),
+        description: chalk.bold('Use this command to manage your JulioBotPro profiles'),
         options: options,
         runner: runner
     }
 
     const message = `
 USAGE:
-    ${chalk.red('superalgos profile')} ${chalk.italic.red('[command] [options]')}
+    ${chalk.red('juliobotpro profile')} ${chalk.italic.red('[command] [options]')}
         
 COMMANDS:
     - ${chalk.red('create')}

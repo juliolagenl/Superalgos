@@ -1,42 +1,42 @@
 {
     "type": "First Steps Tutorials",
     "definition": {
-        "text": "This book walks you through the path that will help you learn Superalgos in the most efficient possible way. Interactive tutorials are the very best tools to tackle the learning curve. Doing the tutorials in the proposed order is highly recommended.",
+        "text": "This book walks you through the path that will help you learn JulioBotPro in the most efficient possible way. Interactive tutorials are the very best tools to tackle the learning curve. Doing the tutorials in the proposed order is highly recommended.",
         "updated": 1674742942350,
         "translations": [
             {
                 "language": "ES",
-                "text": "Este libro te guiará por el camino que te ayudará a aprender Superalgos de la manera más eficiente posible. Los tutoriales interactivos son la mejor herramienta para abordar la curva de aprendizaje. Es muy recomendable hacer los tutoriales en el orden propuesto.",
+                "text": "Este libro te guiará por el camino que te ayudará a aprender JulioBotPro de la manera más eficiente posible. Los tutoriales interactivos son la mejor herramienta para abordar la curva de aprendizaje. Es muy recomendable hacer los tutoriales en el orden propuesto.",
                 "updated": 1675204438524
             },
             {
                 "language": "RU",
-                "text": "Эта книга проведет вас по пути, который поможет вам изучить Superalgos наиболее эффективным способом. Интерактивные учебники - лучший инструмент для преодоления кривой обучения. Настоятельно рекомендуется выполнять учебники в предложенном порядке.",
+                "text": "Эта книга проведет вас по пути, который поможет вам изучить JulioBotPro наиболее эффективным способом. Интерактивные учебники - лучший инструмент для преодоления кривой обучения. Настоятельно рекомендуется выполнять учебники в предложенном порядке.",
                 "updated": 1637920073292
             },
             {
                 "language": "TR",
-                "text": "Bu kılavuz, Superalgos'u mümkün olan en verimli şekilde öğrenmenize yardımcı olacak yolda size rehberlik edecektir. Etkileşimli öğreticiler, öğrenme sürecinin üstesinden gelmek için en iyi araçtır. Öğreticileri önerilen sırayla yapmak şiddetle tavsiye edilir.",
+                "text": "Bu kılavuz, JulioBotPro'u mümkün olan en verimli şekilde öğrenmenize yardımcı olacak yolda size rehberlik edecektir. Etkileşimli öğreticiler, öğrenme sürecinin üstesinden gelmek için en iyi araçtır. Öğreticileri önerilen sırayla yapmak şiddetle tavsiye edilir.",
                 "updated": 1638914991277
             },
             {
                 "language": "ID",
-                "text": "Book ini menuntun kamu melalui jalan yang akan membantu kamu mempelajari Superalgos dengan cara yang seefisien mungkin. Tutorial interaktif adalah alat terbaik untuk mengatasi learning curve. Melakukan tutorial sesuai urutan yang diusulkan sangat dianjurkan.",
+                "text": "Book ini menuntun kamu melalui jalan yang akan membantu kamu mempelajari JulioBotPro dengan cara yang seefisien mungkin. Tutorial interaktif adalah alat terbaik untuk mengatasi learning curve. Melakukan tutorial sesuai urutan yang diusulkan sangat dianjurkan.",
                 "updated": 1640594637960
             },
             {
                 "language": "DE",
-                "text": "Dieses Buch führt Sie durch den Weg, der Ihnen helfen wird, Superalgos auf die effizienteste Weise zu erlernen. Interaktive Tutorien sind das beste Mittel, um die Lernkurve zu bewältigen. Es wird dringend empfohlen, die Tutorials in der vorgeschlagenen Reihenfolge zu absolvieren.",
+                "text": "Dieses Buch führt Sie durch den Weg, der Ihnen helfen wird, JulioBotPro auf die effizienteste Weise zu erlernen. Interaktive Tutorien sind das beste Mittel, um die Lernkurve zu bewältigen. Es wird dringend empfohlen, die Tutorials in der vorgeschlagenen Reihenfolge zu absolvieren.",
                 "updated": 1650359318804
             },
             {
                 "language": "PL",
-                "text": "Książka ta przeprowadzi Cię przez ścieżkę, która pomoże Ci poznać Superalgos w najbardziej efektywny sposób. Interaktywne samouczki to bardzo dobre narzędzia aby zmierzyć się procesem nauki. Bardzo mocno sugerujemy wykonywanie samouczków w zaproponowanej kolejności.",
+                "text": "Książka ta przeprowadzi Cię przez ścieżkę, która pomoże Ci poznać JulioBotPro w najbardziej efektywny sposób. Interaktywne samouczki to bardzo dobre narzędzia aby zmierzyć się procesem nauki. Bardzo mocno sugerujemy wykonywanie samouczków w zaproponowanej kolejności.",
                 "updated": 1674743098756
             },
             {
                 "language": "PT",
-                "text": "Este livro vai ser o seu guia pelo caminho que o ajudará a aprender o Superalgos da forma mais eficiente possível. Os tutoriais interativos são as melhores ferramentas para enfrentar a curva de aprendizagem. Fazer os tutoriais na ordem proposta é a nossa forte recomendação. ",
+                "text": "Este livro vai ser o seu guia pelo caminho que o ajudará a aprender o JulioBotPro da forma mais eficiente possível. Os tutoriais interativos são as melhores ferramentas para enfrentar a curva de aprendizagem. Fazer os tutoriais na ordem proposta é a nossa forte recomendação. ",
                 "updated": 1711655814743
             }
         ]
@@ -340,19 +340,19 @@
         },
         {
             "style": "Chapter",
-            "text": "I->Foundations->Tutorial->Welcome to Superalgos!->This tutorial introduces you to the Superalgos universe. It walks you through the main areas of the system, teaches you the basic operation, walks you through the process of backtesting a demo Trading System, and even sets you up with your first Live Trading Session.",
+            "text": "I->Foundations->Tutorial->Welcome to JulioBotPro!->This tutorial introduces you to the JulioBotPro universe. It walks you through the main areas of the system, teaches you the basic operation, walks you through the process of backtesting a demo Trading System, and even sets you up with your first Live Trading Session.",
             "updated": 1617207891956,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "I->Foundations->Tutorial->Welcome to Superalgos!->Este tutorial te introduce en el universo Superalgos. Te guía a través de las principales áreas del sistema, te enseña el funcionamiento básico, te guía a través del proceso de Backtesting de un Sistema de Trading de prueba, e incluso te prepara para tu primera Sesión de Trading en Vivo.",
+                    "text": "I->Foundations->Tutorial->Welcome to JulioBotPro!->Este tutorial te introduce en el universo JulioBotPro. Te guía a través de las principales áreas del sistema, te enseña el funcionamiento básico, te guía a través del proceso de Backtesting de un Sistema de Trading de prueba, e incluso te prepara para tu primera Sesión de Trading en Vivo.",
                     "updated": 1675627707815
                 }
             ]
         },
         {
             "style": "Chapter",
-            "text": "II->Foundations->Tutorial->Basic Education->This tutorial complements the information delivered in the Welcome to Superalgos Tutorial, focusing on the Nodes Menu, Backups, Clones and Shares, Plugins, Workspaces, References, and more.",
+            "text": "II->Foundations->Tutorial->Basic Education->This tutorial complements the information delivered in the Welcome to JulioBotPro Tutorial, focusing on the Nodes Menu, Backups, Clones and Shares, Plugins, Workspaces, References, and more.",
             "updated": 1617208207170
         },
         {
@@ -372,7 +372,7 @@
         },
         {
             "style": "Chapter",
-            "text": "VI->Foundations->Tutorial->Intro to Trading Systems->This tutorial is the first in a series of tutorials that teach you how to build trading systems. The series goes deep into multiple topics and takes you through a progression that intends to match basic trading knowledge with particular Superalgos implementations. This first tutorial covers theoretical concepts, explains how trading systems are structured in Superalgos, and highlights how you need to frame your strategies to make the most out of the trading framework built-in the system.",
+            "text": "VI->Foundations->Tutorial->Intro to Trading Systems->This tutorial is the first in a series of tutorials that teach you how to build trading systems. The series goes deep into multiple topics and takes you through a progression that intends to match basic trading knowledge with particular JulioBotPro implementations. This first tutorial covers theoretical concepts, explains how trading systems are structured in JulioBotPro, and highlights how you need to frame your strategies to make the most out of the trading framework built-in the system.",
             "updated": 1617208471535
         },
         {
@@ -402,7 +402,7 @@
         },
         {
             "style": "Chapter",
-            "text": "XII->Governance->Tutorial->Creating Your User Profile Tutorial->This tutorial covers everything you need to know about adding a user profile within the  Superalgos Governance system.",
+            "text": "XII->Governance->Tutorial->Creating Your User Profile Tutorial->This tutorial covers everything you need to know about adding a user profile within the  JulioBotPro Governance system.",
             "updated": 1637591853047
         }
     ]

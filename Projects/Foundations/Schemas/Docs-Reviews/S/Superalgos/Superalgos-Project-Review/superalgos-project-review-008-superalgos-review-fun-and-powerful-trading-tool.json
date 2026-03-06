@@ -1,24 +1,24 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 8,
-    "type": "Superalgos Review - Fun and powerful trading tool!",
+    "type": "JulioBotPro Review - Fun and powerful trading tool!",
     "definition": {
-        "text": "Superalgos is the perfect blend of an entry-level interface, with powerful tools for trading and analyzing data.",
+        "text": "JulioBotPro is the perfect blend of an entry-level interface, with powerful tools for trading and analyzing data.",
         "updated": 1619776163739,
         "translations": [
             {
                 "language": "RU",
-                "text": "Superalgos - это идеальное сочетание интерфейса начального уровня с мощными инструментами для торговли и анализа данных.",
+                "text": "JulioBotPro - это идеальное сочетание интерфейса начального уровня с мощными инструментами для торговли и анализа данных.",
                 "updated": 1640411307855
             },
             {
                 "language": "TR",
-                "text": "Superalgos, veri ticareti ve analizi için güçlü araçlarla giriş seviyesi bir arayüzün mükemmel bir karışımıdır.",
+                "text": "JulioBotPro, veri ticareti ve analizi için güçlü araçlarla giriş seviyesi bir arayüzün mükemmel bir karışımıdır.",
                 "updated": 1669193755409
             },
             {
                 "language": "DE",
-                "text": "Superalgos ist die perfekte Mischung aus einer Einstiegsoberfläche und leistungsstarken Tools für den Handel und die Datenanalyse.",
+                "text": "JulioBotPro ist die perfekte Mischung aus einer Einstiegsoberfläche und leistungsstarken Tools für den Handel und die Datenanalyse.",
                 "updated": 1685391954810
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "My first impression of superalgos was a bit mixed, but after going through the tutorials I warmed up to the software a lot. While the interface can be a bit difficult to navigate at times, this makes it a bit challenging and therefore fun. I am especially exciting to experiment with data mines and trading systems.",
+            "text": "My first impression of juliobotpro was a bit mixed, but after going through the tutorials I warmed up to the software a lot. While the interface can be a bit difficult to navigate at times, this makes it a bit challenging and therefore fun. I am especially exciting to experiment with data mines and trading systems.",
             "updated": 1619776228324,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Мое первое впечатление от Superalgos было несколько неоднозначным, но после изучения учебных пособий я значительно потеплел к программе.Хотя временами в интерфейсе может быть немного сложно ориентироваться, это делает его немного сложным и, следовательно, увлекательным. Мне особенно интересно экспериментировать с шахтами данных и торговыми системами.",
+                    "text": "Мое первое впечатление от JulioBotPro было несколько неоднозначным, но после изучения учебных пособий я значительно потеплел к программе.Хотя временами в интерфейсе может быть немного сложно ориентироваться, это делает его немного сложным и, следовательно, увлекательным. Мне особенно интересно экспериментировать с шахтами данных и торговыми системами.",
                     "updated": 1640411529084
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos hakkındaki ilk izlenimim biraz karışıktı, ancak öğreticileri okuduktan sonra yazılıma çok ısındım. Arayüzde gezinmek bazen biraz zor olsa da, bu onu biraz zorlayıcı ve dolayısıyla eğlenceli hale getiriyor. Veri madenleri ve ticaret sistemleri ile deney yapmak beni özellikle heyecanlandırıyor.",
+                    "text": "JulioBotPro hakkındaki ilk izlenimim biraz karışıktı, ancak öğreticileri okuduktan sonra yazılıma çok ısındım. Arayüzde gezinmek bazen biraz zor olsa da, bu onu biraz zorlayıcı ve dolayısıyla eğlenceli hale getiriyor. Veri madenleri ve ticaret sistemleri ile deney yapmak beni özellikle heyecanlandırıyor.",
                     "updated": 1669193785388
                 },
                 {
                     "language": "DE",
-                    "text": "Mein erster Eindruck von superalgos war ein wenig gemischt, aber nachdem ich die Tutorials durchgelesen hatte, wurde ich mit der Software sehr warm. Die Benutzeroberfläche ist zwar manchmal etwas schwierig zu bedienen, aber das macht es zu einer Herausforderung und damit zu einem Vergnügen. Ich finde es besonders spannend, mit Data Mines und Handelssystemen zu experimentieren.",
+                    "text": "Mein erster Eindruck von juliobotpro war ein wenig gemischt, aber nachdem ich die Tutorials durchgelesen hatte, wurde ich mit der Software sehr warm. Die Benutzeroberfläche ist zwar manchmal etwas schwierig zu bedienen, aber das macht es zu einer Herausforderung und damit zu einem Vergnügen. Ich finde es besonders spannend, mit Data Mines und Handelssystemen zu experimentieren.",
                     "updated": 1685391975698
                 }
             ]

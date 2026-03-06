@@ -18,8 +18,8 @@ exports.newLoadPluginRoute = function newLoadPluginRoute() {
                 let fileName = unescape(requestPath[4])
 
                 /*Refactoring Code: Remove this before releasing 1.0.0*/
-                if(fileName === 'Superalgos-CL.json') {
-                    fileName = 'Superalgos-PL.json'
+                if(fileName === 'JulioBotPro-CL.json') {
+                    fileName = 'JulioBotPro-PL.json'
                 }
 
                 await SA.projects.communityPlugins.utilities.plugins.getPluginFileContent(

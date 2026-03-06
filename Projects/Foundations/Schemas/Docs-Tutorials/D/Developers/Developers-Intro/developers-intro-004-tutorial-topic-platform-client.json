@@ -134,21 +134,21 @@
         },
         {
             "style": "Note",
-            "text": "All of these servers are custom built&mdash;in-house&mdash;for Superalgos. We prefer to build on top of rock-solid, widely-used, low-level libraries only, like WS, for instance.",
+            "text": "All of these servers are custom built&mdash;in-house&mdash;for JulioBotPro. We prefer to build on top of rock-solid, widely-used, low-level libraries only, like WS, for instance.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Alle diese Server wurden speziell für Superalgos entwickelt. Wir ziehen es vor, nur auf grundsoliden, weit verbreiteten Low-Level-Bibliotheken aufzubauen, wie z.B. WS.",
+                    "text": "Alle diese Server wurden speziell für JulioBotPro entwickelt. Wir ziehen es vor, nur auf grundsoliden, weit verbreiteten Low-Level-Bibliotheken aufzubauen, wie z.B. WS.",
                     "updated": 1641729330917
                 },
                 {
                     "language": "RU",
-                    "text": "Все эти серверы являются встроенными в Superalgos. Мы предпочитаем строить только на основе надежных, широко используемых низкоуровневых библиотек, таких как WS, например.",
+                    "text": "Все эти серверы являются встроенными в JulioBotPro. Мы предпочитаем строить только на основе надежных, широко используемых низкоуровневых библиотек, таких как WS, например.",
                     "updated": 1640929481445
                 },
                 {
                     "language": "TR",
-                    "text": "Not: Bu sunucuların tümü Superalgos için özel olarak üretilmiştir. Örneğin, yalnızca WS gibi sağlam, yaygın olarak kullanılan, düşük seviyeli kütüphanelerin üzerine inşa etmeyi tercih ediyoruz.",
+                    "text": "Not: Bu sunucuların tümü JulioBotPro için özel olarak üretilmiştir. Örneğin, yalnızca WS gibi sağlam, yaygın olarak kullanılan, düşük seviyeli kütüphanelerin üzerine inşa etmeyi tercih ediyoruz.",
                     "updated": 1643026534160
                 }
             ]

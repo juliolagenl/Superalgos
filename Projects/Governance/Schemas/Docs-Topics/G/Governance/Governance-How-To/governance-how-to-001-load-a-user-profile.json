@@ -164,27 +164,27 @@
         },
         {
             "style": "List",
-            "text": "Verify that a file with the same name exists in the following path within the Superalgos folder in your hard drive...",
+            "text": "Verify that a file with the same name exists in the following path within the JulioBotPro folder in your hard drive...",
             "updated": 1630597624699,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Verifiqueque un archivo con el mismo nombre exista en la siguiente ruta dentro de Superalgos folder en su disco duro...",
+                    "text": "Verifiqueque un archivo con el mismo nombre exista en la siguiente ruta dentro de JulioBotPro folder en su disco duro...",
                     "updated": 1633517151535
                 },
                 {
                     "language": "RU",
-                    "text": "Убедитесь, что файл с таким же именем существует по следующему пути в папке Superalgos на вашем жестком диске ...",
+                    "text": "Убедитесь, что файл с таким же именем существует по следующему пути в папке JulioBotPro на вашем жестком диске ...",
                     "updated": 1639042633703
                 },
                 {
                     "language": "TR",
-                    "text": "Sabit sürücünüzdeki Superalgos klasöründe aşağıdaki yolda aynı ada sahip (kişinin Github kullanıcı adıyla aynı)  bir dosyanın bulunduğunu doğrulayın...",
+                    "text": "Sabit sürücünüzdeki JulioBotPro klasöründe aşağıdaki yolda aynı ada sahip (kişinin Github kullanıcı adıyla aynı)  bir dosyanın bulunduğunu doğrulayın...",
                     "updated": 1645097453123
                 },
                 {
                     "language": "DE",
-                    "text": "Vergewissern Sie sich, dass eine Datei mit demselben Namen in folgendem Pfad im Superalgos-Ordner auf Ihrer Festplatte existiert...",
+                    "text": "Vergewissern Sie sich, dass eine Datei mit demselben Namen in folgendem Pfad im JulioBotPro-Ordner auf Ihrer Festplatte existiert...",
                     "updated": 1674843303839
                 }
             ]

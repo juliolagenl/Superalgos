@@ -41,33 +41,33 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Superalgos generates the private key locally. No one else in the world has access or knowledge of your key, as long as your machine is secure.",
+            "text": "JulioBotPro generates the private key locally. No one else in the world has access or knowledge of your key, as long as your machine is secure.",
             "updated": 1630933019771,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Superalgos genera la clave privada localmente. Nadie más en el mundo tiene acceso o conocimiento de tu clave, siempre que su máquina sea segura.",
+                    "text": "JulioBotPro genera la clave privada localmente. Nadie más en el mundo tiene acceso o conocimiento de tu clave, siempre que su máquina sea segura.",
                     "updated": 1632014575112,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, özel anahtarı yerel olarak oluşturur. Makineniz güvende olduğu sürece, dünyada başka hiç kimse anahtarınıza erişemez veya anahtarınıza ilişkin bilgi sahibi olamaz.",
+                    "text": "JulioBotPro, özel anahtarı yerel olarak oluşturur. Makineniz güvende olduğu sürece, dünyada başka hiç kimse anahtarınıza erişemez veya anahtarınıza ilişkin bilgi sahibi olamaz.",
                     "updated": 1637244882805
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos генерирует закрытый ключ локально. Никто в мире не имеет доступа к вашему ключу и не знает его, пока ваша машина в безопасности.",
+                    "text": "JulioBotPro генерирует закрытый ключ локально. Никто в мире не имеет доступа к вашему ключу и не знает его, пока ваша машина в безопасности.",
                     "updated": 1639047734831
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos generiert den privaten Schlüssel lokal. Niemand sonst auf der Welt hat Zugang zu Ihrem Schlüssel oder kennt ihn, solange Ihr Rechner sicher ist.",
+                    "text": "JulioBotPro generiert den privaten Schlüssel lokal. Niemand sonst auf der Welt hat Zugang zu Ihrem Schlüssel oder kennt ihn, solange Ihr Rechner sicher ist.",
                     "updated": 1640077220051
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos menghasilkan private key secara lokal. Tidak ada seorangpun didunia ini yang memiliki akses atau pengetahuan terkait kuncimu, selama mesinmu tetap aman.",
+                    "text": "JulioBotPro menghasilkan private key secara lokal. Tidak ada seorangpun didunia ini yang memiliki akses atau pengetahuan terkait kuncimu, selama mesinmu tetap aman.",
                     "updated": 1671441850673
                 }
             ]

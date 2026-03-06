@@ -101,7 +101,7 @@
                     return
                 }
                 if (TS.projects.foundations.globals.taskConstants.P2P_NETWORK.p2pNetworkClient.machineLearningNetworkServiceClient === undefined) {
-                    SA.logger.info("Not connected to the Superalgos Network. Retrying in 10 seconds...")
+                    SA.logger.info("Not connected to the JulioBotPro Network. Retrying in 10 seconds...")
                     await SA.projects.foundations.utilities.asyncFunctions.sleep(10000)
                 } else {
                     await TS.projects.foundations.globals.taskConstants.P2P_NETWORK.p2pNetworkClient.machineLearningNetworkServiceClient.sendMessage(messageHeader)

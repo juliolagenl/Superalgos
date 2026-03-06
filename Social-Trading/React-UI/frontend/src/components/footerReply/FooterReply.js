@@ -1,7 +1,7 @@
 import React, {useState} from 'react';
 import "./FooterReply.css"
 import {Avatar, Button, Stack, TextField, Typography} from "@mui/material";
-import pic from "../../images/superalgos.png";
+import pic from "../../images/juliobotpro.png";
 
 const FooterReply = () => {
     const [postText, setPostText] = useState(undefined);

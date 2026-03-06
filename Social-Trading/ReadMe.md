@@ -1,6 +1,6 @@
-# Superalgos Social Trading App
+# JulioBotPro Social Trading App
 
-Welcome to Superalgos Social Trading App! This project is built with:
+Welcome to JulioBotPro Social Trading App! This project is built with:
 
 ### Vue UI
 
@@ -17,7 +17,7 @@ _** This Document and App is Under Development **_
 
 
 
-Welcome to Superalgos Social Trading App! This project is built with Vue.js, Vite, and Vuetify.
+Welcome to JulioBotPro Social Trading App! This project is built with Vue.js, Vite, and Vuetify.
 
 ## Getting Started
 
@@ -25,8 +25,8 @@ To successfully run the app, please follow these preliminary steps:
 
 ### Pre-requisites
 
-  1. **Clone the Superalgos Repository:**
-    - Copy the entire Superalgos repository to your local machine.
+  1. **Clone the JulioBotPro Repository:**
+    - Copy the entire JulioBotPro repository to your local machine.
 
   2. **Setting up Your SocialPersona and UserProfile**
 
@@ -54,7 +54,7 @@ To successfully run the app, please follow these preliminary steps:
         ```json
         {
           "userProfile": {
-            "id": "Superalgos Generated",
+            "id": "JulioBotPro Generated",
             "codeName": "GitHub UserName"
           },
           "storageProvider": {
@@ -92,7 +92,7 @@ To successfully run the app, please follow these preliminary steps:
     - This command starts the development server, and you can view the application in the browser.
 
   4. **Start Developing:**
-    - Superalgos Social Trading App is now set up! Explore the source code, make changes, and start building with us on [Telegram](https://t.me/superalgosdevelop/19772).
+    - JulioBotPro Social Trading App is now set up! Explore the source code, make changes, and start building with us on [Telegram](https://t.me/juliobotprodevelop/19772).
 	
 	
 	## Development Status
@@ -130,7 +130,7 @@ To successfully run the app, please follow these preliminary steps:
 	- [Vue.js](https://vuejs.org/)
 	- [Vuetify](https://vuetifyjs.com/)
 	  
-- Join the development community on Telegram: [Superalgos Development Group](https://t.me/superalgosdevelop/19772)
+- Join the development community on Telegram: [JulioBotPro Development Group](https://t.me/juliobotprodevelop/19772)
 
 ### Pending Changes and Work in Progress
 

@@ -36,7 +36,7 @@ const installExternalScripts = () => {
   return 'External scripts installed'
 }
 
-const setUpstreamAndOrigin = async (dir, repo='Superalgos') => {
+const setUpstreamAndOrigin = async (dir, repo='JulioBotPro') => {
   console.log('Setting up github upstream and origin...')
   // initialize simpleGit
   const simpleGit = require('simple-git')
@@ -46,7 +46,7 @@ const setUpstreamAndOrigin = async (dir, repo='Superalgos') => {
   }
 
   // main app repo should be the working directory
-  if (repo === 'Superalgos') options.baseDir = dir || process.cwd()
+  if (repo === 'JulioBotPro') options.baseDir = dir || process.cwd()
   // if repo is not main app repo, assume it is a plugin, in ./Plugins.
   else options.baseDir = path.join(process.cwd(), 'Plugins', dir)
   const git = simpleGit(options)
@@ -68,13 +68,13 @@ const setUpstreamAndOrigin = async (dir, repo='Superalgos') => {
 
   // If upstream has not been set. Set it now
   if (isUpstreamSet === false) {
-    await git.addRemote('upstream', `https://github.com/Superalgos/${repo}.git`).catch(errorResp)
+    await git.addRemote('upstream', `https://github.com/JulioBotPro/${repo}.git`).catch(errorResp)
   }
 
   let gitUser
   let usesSSH
-  // if in main Superalgos repo, set gitUser from origin
-  if (repo === 'Superalgos' && origin) {
+  // if in main JulioBotPro repo, set gitUser from origin
+  if (repo === 'JulioBotPro' && origin) {
     if (origin.indexOf('@') === -1) {
       gitUser = origin.split('/')[3]
       usesSSH = false
@@ -105,11 +105,11 @@ const setUpstreamAndOrigin = async (dir, repo='Superalgos') => {
     await git.checkout(['-B', 'develop'])
   }
 
-  if (repo !== 'Superalgos' && origin && gitUser) {
+  if (repo !== 'JulioBotPro' && origin && gitUser) {
     await git.removeRemote('origin').catch(errorResp)
   }
 
-  if (repo !== 'Superalgos' && gitUser) {
+  if (repo !== 'JulioBotPro' && gitUser) {
     let orURL
     if (usesSSH) {
       orURL = `git@github.com:${gitUser}/${repo}.git`
@@ -128,7 +128,7 @@ const runSetup = async (tfjs=false) => {
   // Output the Logo
   showLogo()
 
-  // Install Node_Modules to Main Superalgos Directory
+  // Install Node_Modules to Main JulioBotPro Directory
 
   // install tensorflow if user ran tensorflow setup file
   if (tfjs !== false) {

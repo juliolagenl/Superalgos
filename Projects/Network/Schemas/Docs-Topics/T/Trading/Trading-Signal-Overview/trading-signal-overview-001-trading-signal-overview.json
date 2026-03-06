@@ -3,22 +3,22 @@
     "pageNumber": 1,
     "type": "Trading Signal Overview",
     "definition": {
-        "text": "Trading signals are the lifeblood of the Superalgos trading network. They allow the sharing of trading intelligence across the community in an extremely powerful and flexible fashion. ",
+        "text": "Trading signals are the lifeblood of the JulioBotPro trading network. They allow the sharing of trading intelligence across the community in an extremely powerful and flexible fashion. ",
         "updated": 1642463037757,
         "translations": [
             {
                 "language": "RU",
-                "text": "Торговые сигналы являются жизненной силой торговой сети Superalgos. Они позволяют обмениваться торговыми данными между членами сообщества чрезвычайно мощным и гибким способом.",
+                "text": "Торговые сигналы являются жизненной силой торговой сети JulioBotPro. Они позволяют обмениваться торговыми данными между членами сообщества чрезвычайно мощным и гибким способом.",
                 "updated": 1645623350482
             },
             {
                 "language": "TR",
-                "text": "Özet: Ticaret ( Trading ) sinyalleri, Superalgos ticaret ağının can damarıdır. Ticaret istihbaratının topluluk genelinde son derece güçlü ve esnek bir şekilde paylaşılmasına izin verirler.",
+                "text": "Özet: Ticaret ( Trading ) sinyalleri, JulioBotPro ticaret ağının can damarıdır. Ticaret istihbaratının topluluk genelinde son derece güçlü ve esnek bir şekilde paylaşılmasına izin verirler.",
                 "updated": 1646296280645
             },
             {
                 "language": "DE",
-                "text": "Handels (Trading) -Signale sind das Lebenselixier des Superalgos-Handelsnetzwerks. Sie ermöglichen den Austausch von Trading-Intelligenz innerhalb der Community in einer extrem leistungsstarken und flexiblen Art und Weise.",
+                "text": "Handels (Trading) -Signale sind das Lebenselixier des JulioBotPro-Handelsnetzwerks. Sie ermöglichen den Austausch von Trading-Intelligenz innerhalb der Community in einer extrem leistungsstarken und flexiblen Art und Weise.",
                 "updated": 1674676624241
             }
         ]
@@ -69,21 +69,21 @@
         },
         {
             "style": "Text",
-            "text": "As mentioned before, trading signals are in essence packages of trading intelligence.  Things like take position rates, stop loss parameters, or any other information can be sent by signal providers in order to be helpful to other traders.  Because signals can have such a wide array of information in them, Superalgos does not force the recipient of a signal to use it in any particular way. Receiving a signal is like taking a package off of your front porch and looking through it to find what is useful for you.  You can think of signals as simply resources available to be consumed by your trading systems and bots.  ",
+            "text": "As mentioned before, trading signals are in essence packages of trading intelligence.  Things like take position rates, stop loss parameters, or any other information can be sent by signal providers in order to be helpful to other traders.  Because signals can have such a wide array of information in them, JulioBotPro does not force the recipient of a signal to use it in any particular way. Receiving a signal is like taking a package off of your front porch and looking through it to find what is useful for you.  You can think of signals as simply resources available to be consumed by your trading systems and bots.  ",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Как уже говорилось, торговые сигналы - это, по сути, пакеты торгового интеллекта. Такие вещи, как ставки на взятие позиции, параметры стоп-лосса или любая другая информация, могут быть отправлены поставщиками сигналов, чтобы быть полезными для других трейдеров. Поскольку сигналы могут содержать такой широкий спектр информации, Superalgos не заставляет получателя сигнала использовать его каким-то определенным образом. Получение сигнала - это как взять посылку с крыльца и просмотреть ее в поисках полезного для себя. Вы можете рассматривать сигналы как просто ресурсы, доступные для потребления вашими торговыми системами и ботами.",
+                    "text": "Как уже говорилось, торговые сигналы - это, по сути, пакеты торгового интеллекта. Такие вещи, как ставки на взятие позиции, параметры стоп-лосса или любая другая информация, могут быть отправлены поставщиками сигналов, чтобы быть полезными для других трейдеров. Поскольку сигналы могут содержать такой широкий спектр информации, JulioBotPro не заставляет получателя сигнала использовать его каким-то определенным образом. Получение сигнала - это как взять посылку с крыльца и просмотреть ее в поисках полезного для себя. Вы можете рассматривать сигналы как просто ресурсы, доступные для потребления вашими торговыми системами и ботами.",
                     "updated": 1645623578051
                 },
                 {
                     "language": "TR",
-                    "text": "Daha önce de belirtildiği gibi, ticaret sinyalleri özünde ticaret zekası paketleridir. Pozisyon alma oranları, zararı durdurma parametreleri veya diğer bilgiler gibi şeyler, diğer tüccarlara yardımcı olmak için sinyal sağlayıcılar tarafından gönderilebilir. Sinyaller çok geniş bir bilgi dizisine sahip olabileceğinden, Superalgos bir sinyalin alıcısını onu herhangi bir şekilde kullanmaya zorlamaz. Bir sinyal almak, ön verandanızdan bir paket alıp sizin için neyin yararlı olduğunu bulmak için ona bakmak gibidir. Sinyalleri, ticaret sistemleriniz ve botlarınız tarafından tüketilebilecek basit kaynaklar olarak düşünebilirsiniz.",
+                    "text": "Daha önce de belirtildiği gibi, ticaret sinyalleri özünde ticaret zekası paketleridir. Pozisyon alma oranları, zararı durdurma parametreleri veya diğer bilgiler gibi şeyler, diğer tüccarlara yardımcı olmak için sinyal sağlayıcılar tarafından gönderilebilir. Sinyaller çok geniş bir bilgi dizisine sahip olabileceğinden, JulioBotPro bir sinyalin alıcısını onu herhangi bir şekilde kullanmaya zorlamaz. Bir sinyal almak, ön verandanızdan bir paket alıp sizin için neyin yararlı olduğunu bulmak için ona bakmak gibidir. Sinyalleri, ticaret sistemleriniz ve botlarınız tarafından tüketilebilecek basit kaynaklar olarak düşünebilirsiniz.",
                     "updated": 1646296636101
                 },
                 {
                     "language": "DE",
-                    "text": "Wie bereits erwähnt, sind Handelssignale im Wesentlichen Pakete mit Handelsinformationen. Dinge wie Take-Position-Raten, Stop-Loss-Parameter oder andere Informationen können von Signalanbietern gesendet werden, um für andere Händler hilfreich zu sein. Da Signale ein so breites Spektrum an Informationen enthalten können, zwingt Superalgos den Empfänger eines Signals nicht dazu, es auf eine bestimmte Art zu nutzen. Der Empfang eines Signals ist so, als ob Sie ein Paket von Ihrer Veranda nehmen und es durchsehen, um das zu finden, was für Sie nützlich ist. Sie können die Signale einfach als Ressourcen betrachten, die von Ihren Handelssystemen und Bots genutzt werden können.",
+                    "text": "Wie bereits erwähnt, sind Handelssignale im Wesentlichen Pakete mit Handelsinformationen. Dinge wie Take-Position-Raten, Stop-Loss-Parameter oder andere Informationen können von Signalanbietern gesendet werden, um für andere Händler hilfreich zu sein. Da Signale ein so breites Spektrum an Informationen enthalten können, zwingt JulioBotPro den Empfänger eines Signals nicht dazu, es auf eine bestimmte Art zu nutzen. Der Empfang eines Signals ist so, als ob Sie ein Paket von Ihrer Veranda nehmen und es durchsehen, um das zu finden, was für Sie nützlich ist. Sie können die Signale einfach als Ressourcen betrachten, die von Ihren Handelssystemen und Bots genutzt werden können.",
                     "updated": 1674676692622
                 }
             ]

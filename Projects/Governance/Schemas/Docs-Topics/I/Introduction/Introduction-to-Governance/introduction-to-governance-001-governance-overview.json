@@ -3,28 +3,28 @@
     "pageNumber": "1",
     "type": "Governance Overview",
     "definition": {
-        "text": "Governance of the Superalgos Project is distributed among all members of the Community willing to participate. You may engage in multiple manners, help drive development in the desired directions, and contribute to nurturing a healthy community.",
+        "text": "Governance of the JulioBotPro Project is distributed among all members of the Community willing to participate. You may engage in multiple manners, help drive development in the desired directions, and contribute to nurturing a healthy community.",
         "updated": 1630424148804,
         "translations": [
             {
                 "language": "ES",
-                "text": "La gobernanza del proyecto de Superalgos está distribuída entre todos los miembros de la comunidad que estén dispuestos a participar. Puede comprometerse de múltiples maneras, ayudar a dirigir el desarrollo en las direcciones deseadas, y contribuir a nutrir una comunidad saludable.",
+                "text": "La gobernanza del proyecto de JulioBotPro está distribuída entre todos los miembros de la comunidad que estén dispuestos a participar. Puede comprometerse de múltiples maneras, ayudar a dirigir el desarrollo en las direcciones deseadas, y contribuir a nutrir una comunidad saludable.",
                 "updated": 1633345029161,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Управление проектом Superalgos Project расп��еделяется между всеми членами Community, желающими участвовать. Вы можете использовать разные манеры, помогать развитию в желаемых направлениях и способствовать формированию здорового сообщества.",
+                "text": "Управление проектом JulioBotPro Project расп��еделяется между всеми членами Community, желающими участвовать. Вы можете использовать разные манеры, помогать развитию в желаемых направлениях и способствовать формированию здорового сообщества.",
                 "updated": 1638974998112
             },
             {
                 "language": "DE",
-                "text": "Die Leitung (Governance) des Superalgos Projekts ist auf alle Mitglieder der Gemeinschaft verteilt, die sich beteiligen möchten. Sie können sich auf vielfältige Weise engagieren, die Entwicklung in die gewünschten Richtungen vorantreiben und dazu beitragen, eine gesunde Gemeinschaft zu fördern.",
+                "text": "Die Leitung (Governance) des JulioBotPro Projekts ist auf alle Mitglieder der Gemeinschaft verteilt, die sich beteiligen möchten. Sie können sich auf vielfältige Weise engagieren, die Entwicklung in die gewünschten Richtungen vorantreiben und dazu beitragen, eine gesunde Gemeinschaft zu fördern.",
                 "updated": 1640090118430
             },
             {
                 "language": "TR",
-                "text": "Topluluğun katılmaya istekli tüm üyeleri Superalgos Projesi'nin yönetimine katılabilir.. Farklı davranışlar sergileyebilir, gelişmeyi istenen yönlere yönlendirmeye yardımcı olabilir ve sağlıklı bir topluluk oluşturmaya katkıda bulunabilirsiniz.",
+                "text": "Topluluğun katılmaya istekli tüm üyeleri JulioBotPro Projesi'nin yönetimine katılabilir.. Farklı davranışlar sergileyebilir, gelişmeyi istenen yönlere yönlendirmeye yardımcı olabilir ve sağlıklı bir topluluk oluşturmaya katkıda bulunabilirsiniz.",
                 "updated": 1645179786810
             }
         ]
@@ -32,28 +32,28 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "To participate in governance, community members leverage their Superalgos SA Token holdings, exerting influence proportional to their Token Power and their Reputation. The combined influence of all token holders participating in governance determines, among other things:",
+            "text": "To participate in governance, community members leverage their JulioBotPro SA Token holdings, exerting influence proportional to their Token Power and their Reputation. The combined influence of all token holders participating in governance determines, among other things:",
             "updated": 1630065456504,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Para participar en la gobernanza, los miembros de la comunidad apalancan su tenencia de  Superalgos SA Token, ejerciendo influencia proporcional a su Token Power y a su Reputation. La inlfuencia combinada de todos los tenedores de token que  participan en la gobernancia determinan, entre otras cosas:",
+                    "text": "Para participar en la gobernanza, los miembros de la comunidad apalancan su tenencia de  JulioBotPro SA Token, ejerciendo influencia proporcional a su Token Power y a su Reputation. La inlfuencia combinada de todos los tenedores de token que  participan en la gobernancia determinan, entre otras cosas:",
                     "updated": 1633345582953,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Для участия в управлении члены сообщества используют свои токены Superalgos SA, оказывая влияние, пропорциональное их силе токенов Token Power и их репутации Reputation. Совместное влияние всех держателей токенов, участвующих в управлении, среди прочего определяет:",
+                    "text": "Для участия в управлении члены сообщества используют свои токены JulioBotPro SA, оказывая влияние, пропорциональное их силе токенов Token Power и их репутации Reputation. Совместное влияние всех держателей токенов, участвующих в управлении, среди прочего определяет:",
                     "updated": 1638975114183
                 },
                 {
                     "language": "DE",
-                    "text": "Um an der Governance teilzunehmen, nutzen die Community Mitglieder ihren Besitz an Superalgos SA-Token und üben ihren Einfluss proportional zu ihrer Token Power und ihrem Ansehen aus. Der kombinierte Einfluss aller Token Inhaber, die an der Governance teilnehmen, bestimmt u.a.:",
+                    "text": "Um an der Governance teilzunehmen, nutzen die Community Mitglieder ihren Besitz an JulioBotPro SA-Token und üben ihren Einfluss proportional zu ihrer Token Power und ihrem Ansehen aus. Der kombinierte Einfluss aller Token Inhaber, die an der Governance teilnehmen, bestimmt u.a.:",
                     "updated": 1640090236733
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetime katılmak için topluluk üyeleri, Token Güçleri (token Power) ve İtibarlarıyla (Reputation) orantılı etki uygulayarak Superalgos SA Token varlıklarını kullanır. Yönetime katılan tüm token sahiplerinin birleşik etkisi, diğer şeylerin yanı sıra şunları belirler:",
+                    "text": "Yönetime katılmak için topluluk üyeleri, Token Güçleri (token Power) ve İtibarlarıyla (Reputation) orantılı etki uygulayarak JulioBotPro SA Token varlıklarını kullanır. Yönetime katılan tüm token sahiplerinin birleşik etkisi, diğer şeylerin yanı sıra şunları belirler:",
                     "updated": 1645179849592
                 }
             ]
@@ -141,27 +141,27 @@
         },
         {
             "style": "Text",
-            "text": "You may exert your influence dynamically, as you may redirect your Token Power at any moment. The distribution of Token Power upon each release of the software — tied to the corresponding Superalgos SA Token Distribution Event — determines how tokens allocated to the release are distributed.",
+            "text": "You may exert your influence dynamically, as you may redirect your Token Power at any moment. The distribution of Token Power upon each release of the software — tied to the corresponding JulioBotPro SA Token Distribution Event — determines how tokens allocated to the release are distributed.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Puedes ejercer tu influencia de forma dinámica, ya que puedes redirigir tu Token Power en cualquier momento. La distribución de Token Power en cada lanzamiento del software — atado al correspondiente Superalgos SA Token Distribution Event — determina cómo se distribuyen los tokens asignados al lanzamiento.",
+                    "text": "Puedes ejercer tu influencia de forma dinámica, ya que puedes redirigir tu Token Power en cualquier momento. La distribución de Token Power en cada lanzamiento del software — atado al correspondiente JulioBotPro SA Token Distribution Event — determina cómo se distribuyen los tokens asignados al lanzamiento.",
                     "updated": 1682593098133,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Распределение сил Token Power при каждом выпуске программного обеспечения — привязанное к соответствующему событию распределения токенов Superalgos SA — определяет, как распределяются токены, выделенные для выпуска.",
+                    "text": "Распределение сил Token Power при каждом выпуске программного обеспечения — привязанное к соответствующему событию распределения токенов JulioBotPro SA — определяет, как распределяются токены, выделенные для выпуска.",
                     "updated": 1638975766065
                 },
                 {
                     "language": "DE",
-                    "text": "Sie können Ihren Einfluss dynamisch ausüben, da Sie Ihre Token Power jederzeit umleiten können. Die Verteilung von Token Power bei jeder Veröffentlichung der Software — verbunden mit dem entsprechenden Superalgos SA Token Distribution Event — bestimmt, wie die für die Freigabe zugewiesenen Token verteilt werden.",
+                    "text": "Sie können Ihren Einfluss dynamisch ausüben, da Sie Ihre Token Power jederzeit umleiten können. Die Verteilung von Token Power bei jeder Veröffentlichung der Software — verbunden mit dem entsprechenden JulioBotPro SA Token Distribution Event — bestimmt, wie die für die Freigabe zugewiesenen Token verteilt werden.",
                     "updated": 1640090459852
                 },
                 {
                     "language": "TR",
-                    "text": "Token Gücünüzü (Token Power) istediğiniz herhangi bir anda yeniden yönlendirebileceğiniz için etkinizi dinamik olarak kullanabilirsiniz. Yazılımın her sürümünde Token Gücünün dağıtımı - ilgili Superalgos SA Token Dağıtım Olayına bağlı olarak (Superalgos SA Token Distribution Event) - sürüme tahsis edilen jetonların nasıl dağıtılacağını belirler.",
+                    "text": "Token Gücünüzü (Token Power) istediğiniz herhangi bir anda yeniden yönlendirebileceğiniz için etkinizi dinamik olarak kullanabilirsiniz. Yazılımın her sürümünde Token Gücünün dağıtımı - ilgili JulioBotPro SA Token Dağıtım Olayına bağlı olarak (JulioBotPro SA Token Distribution Event) - sürüme tahsis edilen jetonların nasıl dağıtılacağını belirler.",
                     "updated": 1645180682060
                 }
             ]
@@ -195,27 +195,27 @@
         },
         {
             "style": "Note",
-            "text": "A Community engaged in governance is crucial for the development of the project, therefore participation is incentivized. In other words, you will earn Superalgos SA Tokens if you take part in the governance of Superalgos.",
+            "text": "A Community engaged in governance is crucial for the development of the project, therefore participation is incentivized. In other words, you will earn JulioBotPro SA Tokens if you take part in the governance of JulioBotPro.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Una comunidad comprometida con la gobernanza es fundamental para el desarrollo del proyecto, por lo tanto se incentiva la participación, en otras palabras, ganará Superalgos SA Tokens si forma parte de la gobernanza de Superalgos.",
+                    "text": "Una comunidad comprometida con la gobernanza es fundamental para el desarrollo del proyecto, por lo tanto se incentiva la participación, en otras palabras, ganará JulioBotPro SA Tokens si forma parte de la gobernanza de JulioBotPro.",
                     "updated": 1633346519203,
                     "style": "Note"
                 },
                 {
                     "language": "RU",
-                    "text": "Сообщество, вовлеченное в управление, имеет решающее значение для развития проекта, поэтому участие поощряется. Другими словами, вы будете зарабатывать токены Superalgos SA, если примете участие в управлении Superalgos.",
+                    "text": "Сообщество, вовлеченное в управление, имеет решающее значение для развития проекта, поэтому участие поощряется. Другими словами, вы будете зарабатывать токены JulioBotPro SA, если примете участие в управлении JulioBotPro.",
                     "updated": 1638975941760
                 },
                 {
                     "language": "DE",
-                    "text": "Eine Gemeinschaft, die sich an der Governance beteiligt, ist entscheidend für die Entwicklung des Projekts, daher wird die Teilnahme gefördert. Mit anderen Worten, sie werden Superalgos SA Token verdienen, wenn Sie an der Governance von Superalgos teilnehmen.",
+                    "text": "Eine Gemeinschaft, die sich an der Governance beteiligt, ist entscheidend für die Entwicklung des Projekts, daher wird die Teilnahme gefördert. Mit anderen Worten, sie werden JulioBotPro SA Token verdienen, wenn Sie an der Governance von JulioBotPro teilnehmen.",
                     "updated": 1676839379687
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetişim ile ilgilenen bir Topluluk, projenin gelişimi için çok önemlidir, bu nedenle katılım teşvik edilir. Başka bir deyişle, Superalgos'un yönetiminde yer alırsanız Superalgos SA Jetonları kazanırsınız",
+                    "text": "Yönetişim ile ilgilenen bir Topluluk, projenin gelişimi için çok önemlidir, bu nedenle katılım teşvik edilir. Başka bir deyişle, JulioBotPro'un yönetiminde yer alırsanız JulioBotPro SA Jetonları kazanırsınız",
                     "updated": 1645180847564
                 }
             ]
@@ -248,54 +248,54 @@
         },
         {
             "style": "Text",
-            "text": "The governance system is implemented within Superalgos as the Governance Project, making use of the same visual scripting resources, hierarchical data structures, and concepts such as References that make up the Superalgos paradigm you are familiar with.",
+            "text": "The governance system is implemented within JulioBotPro as the Governance Project, making use of the same visual scripting resources, hierarchical data structures, and concepts such as References that make up the JulioBotPro paradigm you are familiar with.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El sistema de gobernanza se implementa con Superalgos, haciendo uso de los mismos recursos de secuencias de comandos visuale, estructuras de datos jerárquicos, y conceptos tales como referencias que conforman el paradigma de Superalgos con el que está familiarizado.",
+                    "text": "El sistema de gobernanza se implementa con JulioBotPro, haciendo uso de los mismos recursos de secuencias de comandos visuale, estructuras de datos jerárquicos, y conceptos tales como referencias que conforman el paradigma de JulioBotPro con el que está familiarizado.",
                     "updated": 1633346787559,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Система управления реализована в Superalgos как проект управления с использованием тех же ресурсов визуальных сценариев, иерархических структур данных и таких концепций, как ссылки, которые составляют знакомую вам парадигму Superalgos.",
+                    "text": "Система управления реализована в JulioBotPro как проект управления с использованием тех же ресурсов визуальных сценариев, иерархических структур данных и таких концепций, как ссылки, которые составляют знакомую вам парадигму JulioBotPro.",
                     "updated": 1638975978383
                 },
                 {
                     "language": "DE",
-                    "text": "Das Governance System wird innerhalb von Superalgos als Governance Projekt implementiert, wobei dieselben visuellen Skripting Ressourcen, hierarchischen Datenstrukturen und Konzepte wie References (Referenzen) verwendet werden, die das Ihnen bekannte Superalgos Paradigma ausmachen.",
+                    "text": "Das Governance System wird innerhalb von JulioBotPro als Governance Projekt implementiert, wobei dieselben visuellen Skripting Ressourcen, hierarchischen Datenstrukturen und Konzepte wie References (Referenzen) verwendet werden, die das Ihnen bekannte JulioBotPro Paradigma ausmachen.",
                     "updated": 1640090785950
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetişim sistemi, Superalgos içinde Yönetişim Projesi olarak uygulanır ve aynı görsel komut dosyası oluşturma kaynakları, hiyerarşik veri yapıları ve aşina olduğunuz Superalgos paradigmasını oluşturan Referanslar (References) gibi kavramlardan yararlanılır.",
+                    "text": "Yönetişim sistemi, JulioBotPro içinde Yönetişim Projesi olarak uygulanır ve aynı görsel komut dosyası oluşturma kaynakları, hiyerarşik veri yapıları ve aşina olduğunuz JulioBotPro paradigmasını oluşturan Referanslar (References) gibi kavramlardan yararlanılır.",
                     "updated": 1645180911539
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "As such, governance does not require the use of smart contracts to enforce immutable rules. On the contrary, in Superalgos, governance is an ever-evolving notion, pretty much like the rest of the project.",
+            "text": "As such, governance does not require the use of smart contracts to enforce immutable rules. On the contrary, in JulioBotPro, governance is an ever-evolving notion, pretty much like the rest of the project.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Como tal, la gobernanza no requiere el uso de contratos inteligentes para hacer cumplir reglas inmutables. Por el contrario, en Superalgos, la gobernanza es una noción en constante evolución, muy parecida al resto del proyecto. ",
+                    "text": "Como tal, la gobernanza no requiere el uso de contratos inteligentes para hacer cumplir reglas inmutables. Por el contrario, en JulioBotPro, la gobernanza es una noción en constante evolución, muy parecida al resto del proyecto. ",
                     "updated": 1633346878247,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Таким образом, управление не требует использования смарт-контрактов для обеспечения неизменных правил. Напротив, в Superalgos управление - это постоянно развивающееся понятие, во многом как и в остальном проекте.",
+                    "text": "Таким образом, управление не требует использования смарт-контрактов для обеспечения неизменных правил. Напротив, в JulioBotPro управление - это постоянно развивающееся понятие, во многом как и в остальном проекте.",
                     "updated": 1638975997161
                 },
                 {
                     "language": "DE",
-                    "text": "Daher erfordert Governance nicht die Verwendung von ismart contracts zur Durchsetzung unveränderlicher Regeln. Im Gegenteil: In Superalgos ist Governance ein sich ständig weiterentwickelnder Begriff, ganz ähnlich wie der Rest des Projekts.",
+                    "text": "Daher erfordert Governance nicht die Verwendung von ismart contracts zur Durchsetzung unveränderlicher Regeln. Im Gegenteil: In JulioBotPro ist Governance ein sich ständig weiterentwickelnder Begriff, ganz ähnlich wie der Rest des Projekts.",
                     "updated": 1640090834545
                 },
                 {
                     "language": "TR",
-                    "text": "Bu nedenle yönetişim, değişmez kuralları uygulamak için akıllı sözleşmelerin kullanılmasını gerektirmez. Aksine, Superalgos'ta yönetişim, neredeyse projenin geri kalanı gibi, sürekli gelişen bir kavramdır.",
+                    "text": "Bu nedenle yönetişim, değişmez kuralları uygulamak için akıllı sözleşmelerin kullanılmasını gerektirmez. Aksine, JulioBotPro'ta yönetişim, neredeyse projenin geri kalanı gibi, sürekli gelişen bir kavramdır.",
                     "updated": 1645180942115
                 }
             ]
@@ -358,28 +358,28 @@
         },
         {
             "style": "Text",
-            "text": "To participate in governance, users must set up and submit a User Profile plugin defining how they intend to exert the influence conferred by their Superalgos SA Token holdings. The influence and participation is defined through different types of programs, votes, and claims.",
+            "text": "To participate in governance, users must set up and submit a User Profile plugin defining how they intend to exert the influence conferred by their JulioBotPro SA Token holdings. The influence and participation is defined through different types of programs, votes, and claims.",
             "updated": 1629992750219,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Para participar en la gobernanza, los usuarios deben configurar y enviar un User Profile Plugin que define cómo pretenden ejercer la influencia conferida por sus tenencias de Superalgos SA Token. La inlfuencia y participación está definida mediante diferentes tipos de programas, votos y declaraciones.",
+                    "text": "Para participar en la gobernanza, los usuarios deben configurar y enviar un User Profile Plugin que define cómo pretenden ejercer la influencia conferida por sus tenencias de JulioBotPro SA Token. La inlfuencia y participación está definida mediante diferentes tipos de programas, votos y declaraciones.",
                     "updated": 1682593767213,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Чтобы участвовать в управлении, пользователи должны настроить и отправить плагин профиля пользователя User Profile, определяющий, как они намереваются оказывать влияние, предоставляемое их токенами Superalgos SA Token. Влияние и участие определяется через различные типы программ, голосований и требований.",
+                    "text": "Чтобы участвовать в управлении, пользователи должны настроить и отправить плагин профиля пользователя User Profile, определяющий, как они намереваются оказывать влияние, предоставляемое их токенами JulioBotPro SA Token. Влияние и участие определяется через различные типы программ, голосований и требований.",
                     "updated": 1638976748865
                 },
                 {
                     "language": "DE",
-                    "text": "Um an der Governance teilzunehmen, müssen die Nutzer ein Nutzerprofil Plugin (User Profile plugin) erstellen und einreichen (submit User Profile), in dem sie angeben, wie sie den Einfluss, der sich aus ihrem Besitz von Superalgos SA-Token ergibt, ausüben wollen. Der Einfluss (influence) und die Beteiligung werden durch verschiedene Arten von Programmen (programs), Abstimmungen (votes) und Forderungen (claims) definiert.",
+                    "text": "Um an der Governance teilzunehmen, müssen die Nutzer ein Nutzerprofil Plugin (User Profile plugin) erstellen und einreichen (submit User Profile), in dem sie angeben, wie sie den Einfluss, der sich aus ihrem Besitz von JulioBotPro SA-Token ergibt, ausüben wollen. Der Einfluss (influence) und die Beteiligung werden durch verschiedene Arten von Programmen (programs), Abstimmungen (votes) und Forderungen (claims) definiert.",
                     "updated": 1640091176753
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetişime katılmak için, kullanıcıların Superalgos SA Token varlıkları tarafından verilen etkiyi nasıl kullanmayı düşündüklerini tanımlayan bir Kullanıcı Profili eklentisi kurması ve göndermesi gerekir. Etki ve katılım, farklı programlar, oylar ve iddialar aracılığıyla tanımlanır.",
+                    "text": "Yönetişime katılmak için, kullanıcıların JulioBotPro SA Token varlıkları tarafından verilen etkiyi nasıl kullanmayı düşündüklerini tanımlayan bir Kullanıcı Profili eklentisi kurması ve göndermesi gerekir. Etki ve katılım, farklı programlar, oylar ve iddialar aracılığıyla tanımlanır.",
                     "updated": 1645181116888
                 }
             ]
@@ -484,28 +484,28 @@
         },
         {
             "style": "List",
-            "text": "Any user may, at any point, load the corresponding Native Workspaces and visualize how influence is being exerted by all Superalgos SA Token holders participating.",
+            "text": "Any user may, at any point, load the corresponding Native Workspaces and visualize how influence is being exerted by all JulioBotPro SA Token holders participating.",
             "updated": 1629995410591,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Cualquier usuario puede, en cualquier momento, cargar el correspondiente Native Workspaces y visualizar cómo la influencia está siendo ejercida por todos participantes titulares de Superalgos SA Token.",
+                    "text": "Cualquier usuario puede, en cualquier momento, cargar el correspondiente Native Workspaces y visualizar cómo la influencia está siendo ejercida por todos participantes titulares de JulioBotPro SA Token.",
                     "updated": 1682593948466,
                     "style": "List"
                 },
                 {
                     "language": "RU",
-                    "text": "Любой пользователь может в любой момент загрузить соответствующие рабочие пространства подключаемых модулей Native Workspaces и визуализировать влияние всех участвующих держателей токенов Superalgos SA Token.",
+                    "text": "Любой пользователь может в любой момент загрузить соответствующие рабочие пространства подключаемых модулей Native Workspaces и визуализировать влияние всех участвующих держателей токенов JulioBotPro SA Token.",
                     "updated": 1638976735618
                 },
                 {
                     "language": "DE",
-                    "text": "Jeder Nutzer kann jederzeit die entsprechenden Native Workspaces laden und den Einfluss aller beteiligten Superalgos SA Token-Inhaber visualisieren.",
+                    "text": "Jeder Nutzer kann jederzeit die entsprechenden Native Workspaces laden und den Einfluss aller beteiligten JulioBotPro SA Token-Inhaber visualisieren.",
                     "updated": 1640091410436
                 },
                 {
                     "language": "TR",
-                    "text": "Herhangi bir kullanıcı, herhangi bir noktada ilgili Eklenti Çalışma Alanlarını (Native Workspaces) yükleyebilir ve katılan tüm Superalgos SA Token sahipleri tarafından etkinin nasıl uygulandığını görselleştirebilir.",
+                    "text": "Herhangi bir kullanıcı, herhangi bir noktada ilgili Eklenti Çalışma Alanlarını (Native Workspaces) yükleyebilir ve katılan tüm JulioBotPro SA Token sahipleri tarafından etkinin nasıl uygulandığını görselleştirebilir.",
                     "updated": 1645181237991
                 }
             ]
@@ -539,55 +539,55 @@
         },
         {
             "style": "List",
-            "text": "Any user may run a simulation of the Superalgos SA Token distribution process and verify how tokens allocated to the next release will be distributed.",
+            "text": "Any user may run a simulation of the JulioBotPro SA Token distribution process and verify how tokens allocated to the next release will be distributed.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Cualquier usuario puede hacer correr una simulación de el proceso de distribución de Superalgos SA Token y verificar cómo se distribuirán los tokens asignados a la próxima versión.",
+                    "text": "Cualquier usuario puede hacer correr una simulación de el proceso de distribución de JulioBotPro SA Token y verificar cómo se distribuirán los tokens asignados a la próxima versión.",
                     "updated": 1682593979959,
                     "style": "List"
                 },
                 {
                     "language": "RU",
-                    "text": "Любой пользователь может запустить моделирование процесса распределения токенов Superalgos SA Token и проверить, как будут распределяться токены, выделенные для следующего выпуска.",
+                    "text": "Любой пользователь может запустить моделирование процесса распределения токенов JulioBotPro SA Token и проверить, как будут распределяться токены, выделенные для следующего выпуска.",
                     "updated": 1638977022872
                 },
                 {
                     "language": "DE",
-                    "text": "Jeder Benutzer kann eine Simulation des Verteilungsprozesses (distribution process) der Superalgos SA Token durchführen und überprüfen, wie die Token für die nächste Version verteilt werden.",
+                    "text": "Jeder Benutzer kann eine Simulation des Verteilungsprozesses (distribution process) der JulioBotPro SA Token durchführen und überprüfen, wie die Token für die nächste Version verteilt werden.",
                     "updated": 1640091509488
                 },
                 {
                     "language": "TR",
-                    "text": "Herhangi bir kullanıcı, Superalgos SA Token dağıtım sürecinin bir simülasyonunu çalıştırabilir ve bir sonraki sürüme tahsis edilen tokenların nasıl dağıtılacağını doğrulayabilir.",
+                    "text": "Herhangi bir kullanıcı, JulioBotPro SA Token dağıtım sürecinin bir simülasyonunu çalıştırabilir ve bir sonraki sürüme tahsis edilen tokenların nasıl dağıtılacağını doğrulayabilir.",
                     "updated": 1645181355911
                 }
             ]
         },
         {
             "style": "List",
-            "text": "Any user may obtain (from GitHub) and load historical versions of the software, and run a simulation of the Superalgos SA Token Distribution Event to verify how tokens were distributed in past releases. Notice that, in this case, the absolute number of votes may not be valid as token holdings will have varied; however, any user may validate the relative distribution.",
+            "text": "Any user may obtain (from GitHub) and load historical versions of the software, and run a simulation of the JulioBotPro SA Token Distribution Event to verify how tokens were distributed in past releases. Notice that, in this case, the absolute number of votes may not be valid as token holdings will have varied; however, any user may validate the relative distribution.",
             "updated": 1630425087155,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Cualquier usuario puede obtener (mediante GitHub) y cargar versiones históricas del software, y hacer correr una simulación de Superalgos SA Token Distribution Event para verificar como los tokens han sido distribuidos en lanzamientos anteriores. En este caso, el número absoluto de votos puede no ser válido ya que las tenencias de token habrán variado, de todas maneras, cualquier usuario puede validar la distribución relativa.",
+                    "text": "Cualquier usuario puede obtener (mediante GitHub) y cargar versiones históricas del software, y hacer correr una simulación de JulioBotPro SA Token Distribution Event para verificar como los tokens han sido distribuidos en lanzamientos anteriores. En este caso, el número absoluto de votos puede no ser válido ya que las tenencias de token habrán variado, de todas maneras, cualquier usuario puede validar la distribución relativa.",
                     "updated": 1682594029014,
                     "style": "List"
                 },
                 {
                     "language": "RU",
-                    "text": "Любой пользователь может получить (из GitHub) и загрузить исторические версии программного обеспечения, а также запустить моделирование события распределения токенов Superalgos SA Token, чтобы проверить, как токены были распределены в прошлых выпусках. Обратите внимание, что в этом случае абсолютное количество голосов может быть недействительным, поскольку владение токенами будет изменяться; тем не мение, любой пользователь может пров��рить относительное распределение.",
+                    "text": "Любой пользователь может получить (из GitHub) и загрузить исторические версии программного обеспечения, а также запустить моделирование события распределения токенов JulioBotPro SA Token, чтобы проверить, как токены были распределены в прошлых выпусках. Обратите внимание, что в этом случае абсолютное количество голосов может быть недействительным, поскольку владение токенами будет изменяться; тем не мение, любой пользователь может пров��рить относительное распределение.",
                     "updated": 1638977085559
                 },
                 {
                     "language": "DE",
-                    "text": "Jeder Benutzer kann (von GitHub) historische Versionen der Software abrufen und laden und eine Simulation des Superalgos SA Token Distribution Events durchführen, um zu überprüfen, wie die Token in vergangenen Versionen verteilt wurden. Beachten Sie, dass in diesem Fall die absolute Anzahl der Stimmen möglicherweise nicht gültig ist, da die Token Bestände variiert haben; jedoch kann jeder Benutzer die relative Verteilung überprüfen.",
+                    "text": "Jeder Benutzer kann (von GitHub) historische Versionen der Software abrufen und laden und eine Simulation des JulioBotPro SA Token Distribution Events durchführen, um zu überprüfen, wie die Token in vergangenen Versionen verteilt wurden. Beachten Sie, dass in diesem Fall die absolute Anzahl der Stimmen möglicherweise nicht gültig ist, da die Token Bestände variiert haben; jedoch kann jeder Benutzer die relative Verteilung überprüfen.",
                     "updated": 1640091579834
                 },
                 {
                     "language": "TR",
-                    "text": "Herhangi bir kullanıcı (GitHub'dan) yazılımın geçmiş sürümlerini edinebilir ve yükleyebilir ve jetonların geçmiş sürümlerde nasıl dağıtıldığını doğrulamak için Superalgos SA Token Distribution Event simülasyonunu çalıştırabilir. Bu durumda, tokenlar değişeceği için mutlak oy sayısının geçerli olmayabileceğine dikkat edin; ancak, herhangi bir kullanıcı göreli dağılımı doğrulayabilir.",
+                    "text": "Herhangi bir kullanıcı (GitHub'dan) yazılımın geçmiş sürümlerini edinebilir ve yükleyebilir ve jetonların geçmiş sürümlerde nasıl dağıtıldığını doğrulamak için JulioBotPro SA Token Distribution Event simülasyonunu çalıştırabilir. Bu durumda, tokenlar değişeceği için mutlak oy sayısının geçerli olmayabileceğine dikkat edin; ancak, herhangi bir kullanıcı göreli dağılımı doğrulayabilir.",
                     "updated": 1645181637581
                 }
             ]

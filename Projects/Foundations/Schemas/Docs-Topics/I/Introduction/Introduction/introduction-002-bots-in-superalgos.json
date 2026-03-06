@@ -1,34 +1,34 @@
 {
     "topic": "Introduction",
     "pageNumber": "2",
-    "type": "Bots In Superalgos",
+    "type": "Bots In JulioBotPro",
     "definition": {
-        "text": "Bots are a crucial concept in Superalgos, and a good thread to explain how hierarchies interact with each other.",
+        "text": "Bots are a crucial concept in JulioBotPro, and a good thread to explain how hierarchies interact with each other.",
         "updated": 1609944023850,
         "translations": [
             {
                 "language": "RU",
-                "text": "Боты - важнейшая концепция в Superalgos и хорошая ветка, объясняющая, как иерархии взаимодействуют друг с другом.",
+                "text": "Боты - важнейшая концепция в JulioBotPro и хорошая ветка, объясняющая, как иерархии взаимодействуют друг с другом.",
                 "updated": 1637939070957
             },
             {
                 "language": "EL",
-                "text": "Τα ρομπότ είναι μια κρίσιμη έννοια στο Superalgos και μια καλή αρχή για να εξηγήσουμε πώς αλληλοεπιδρούν οι ιεραρχίες μεταξύ τους.",
+                "text": "Τα ρομπότ είναι μια κρίσιμη έννοια στο JulioBotPro και μια καλή αρχή για να εξηγήσουμε πώς αλληλοεπιδρούν οι ιεραρχίες μεταξύ τους.",
                 "updated": 1638964017793
             },
             {
                 "language": "DE",
-                "text": "Bots sind ein entscheidendes Konzept in Superalgos und ein guter Leitfaden, um zu erklären, wie Hierarchien miteinander interagieren.",
+                "text": "Bots sind ein entscheidendes Konzept in JulioBotPro und ein guter Leitfaden, um zu erklären, wie Hierarchien miteinander interagieren.",
                 "updated": 1641741276059
             },
             {
                 "language": "TR",
-                "text": "Botlar Superalgos'da çok önemli bir kavramdır ve hiyerarşilerin birbirleriyle nasıl etkileşime girdiğini açıklamak için iyi bir konu başlığıdır.",
+                "text": "Botlar JulioBotPro'da çok önemli bir kavramdır ve hiyerarşilerin birbirleriyle nasıl etkileşime girdiğini açıklamak için iyi bir konu başlığıdır.",
                 "updated": 1698699077443
             },
             {
                 "language": "PT",
-                "text": "Os Bots são um conceito crucial no Superalgos e representam uma boa explicação para demonstrar como as hierarquias interagem entre si. ",
+                "text": "Os Bots são um conceito crucial no JulioBotPro e representam uma boa explicação para demonstrar como as hierarquias interagem entre si. ",
                 "updated": 1711655470376
             }
         ]
@@ -36,32 +36,32 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "While sometimes people use the terms trading bot, trading strategy, and trading system interchangeably, in Superalgos the distinction is sharp and unequivocal. Let’s start by offering three fundamental definitions:",
+            "text": "While sometimes people use the terms trading bot, trading strategy, and trading system interchangeably, in JulioBotPro the distinction is sharp and unequivocal. Let’s start by offering three fundamental definitions:",
             "updated": 1609944046617,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Хотя иногда люди используют термины «торговый бот», «торговая стратегия» и «торговая система» как синонимы, в Superalgos различие является резким и недвусмысленным. Давайте начнем с трех основных определений:",
+                    "text": "Хотя иногда люди используют термины «торговый бот», «торговая стратегия» и «торговая система» как синонимы, в JulioBotPro различие является резким и недвусмысленным. Давайте начнем с трех основных определений:",
                     "updated": 1637939113632
                 },
                 {
                     "language": "EL",
-                    "text": "Ενώ μερικές φορές οι άνθρωποι χρησιμοποιούν εναλλακτικά τους όρους ρομπότ συναλλαγών, στρατηγική συναλλαγών και σύστημα συναλλαγών, στο Superalgos η διάκριση είναι οξεία και ξεκάθαρη. Ας ξεκινήσουμε προσφέροντας τρεις θεμελιώδεις ορισμούς:",
+                    "text": "Ενώ μερικές φορές οι άνθρωποι χρησιμοποιούν εναλλακτικά τους όρους ρομπότ συναλλαγών, στρατηγική συναλλαγών και σύστημα συναλλαγών, στο JulioBotPro η διάκριση είναι οξεία και ξεκάθαρη. Ας ξεκινήσουμε προσφέροντας τρεις θεμελιώδεις ορισμούς:",
                     "updated": 1638964027439
                 },
                 {
                     "language": "DE",
-                    "text": "Während die Begriffe Trading Bot, Trading Strategie und Trading System manchmal synonym verwendet werden, ist die Unterscheidung in Superalgos scharf und unmissverständlich. Lassen Sie uns mit drei grundlegenden Definitionen beginnen:",
+                    "text": "Während die Begriffe Trading Bot, Trading Strategie und Trading System manchmal synonym verwendet werden, ist die Unterscheidung in JulioBotPro scharf und unmissverständlich. Lassen Sie uns mit drei grundlegenden Definitionen beginnen:",
                     "updated": 1641741337487
                 },
                 {
                     "language": "TR",
-                    "text": "Bazen insanlar ticaret botu, ticaret stratejisi ve ticaret sistemi terimlerini birbirinin yerine kullanırken, Superalgos'ta ayrım keskin ve nettir. Üç temel tanım sunarak başlayalım:",
+                    "text": "Bazen insanlar ticaret botu, ticaret stratejisi ve ticaret sistemi terimlerini birbirinin yerine kullanırken, JulioBotPro'ta ayrım keskin ve nettir. Üç temel tanım sunarak başlayalım:",
                     "updated": 1698699082731
                 },
                 {
                     "language": "PT",
-                    "text": "Embora às vezes as pessoas usem os termos bot de negociação, estratégia de negociação e sistema de negociação (trading system) de forma indistinta, no Superalgos a distinção é clara e inequívoca. Vamos começar oferecendo três definições fundamentais:",
+                    "text": "Embora às vezes as pessoas usem os termos bot de negociação, estratégia de negociação e sistema de negociação (trading system) de forma indistinta, no JulioBotPro a distinção é clara e inequívoca. Vamos começar oferecendo três definições fundamentais:",
                     "updated": 1711459791756
                 }
             ]
@@ -161,31 +161,31 @@
         },
         {
             "style": "Callout",
-            "text": "In Superalgos, trading systems and trading strategies are definitions describing trading logic, while the trading bot is the computer program that uses the trading logic to test strategies, produce simulations, and trade.",
+            "text": "In JulioBotPro, trading systems and trading strategies are definitions describing trading logic, while the trading bot is the computer program that uses the trading logic to test strategies, produce simulations, and trade.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "В Superalgos торговые системы и торговые стратегии - это определения, описывающие торговую логику, а торговый бот - это компьютерная программа, которая использует торговую логику для тестирования стратегий, моделирования и торговли.",
+                    "text": "В JulioBotPro торговые системы и торговые стратегии - это определения, описывающие торговую логику, а торговый бот - это компьютерная программа, которая использует торговую логику для тестирования стратегий, моделирования и торговли.",
                     "updated": 1637939519505
                 },
                 {
                     "language": "EL",
-                    "text": "Στο Superalgos, τα συστήματα συναλλαγών και οι στρατηγικές συναλλαγών είναι ορισμοί που περιγράφουν τη λογική των συναλλαγών, ενώ το ρομπότ συναλλαγών είναι το πρόγραμμα υπολογιστή που χρησιμοποιεί τη λογική συναλλαγών για να δοκιμάσει στρατηγικές, να παράγει προσομοιώσεις και να κάνει συναλλαγές.",
+                    "text": "Στο JulioBotPro, τα συστήματα συναλλαγών και οι στρατηγικές συναλλαγών είναι ορισμοί που περιγράφουν τη λογική των συναλλαγών, ενώ το ρομπότ συναλλαγών είναι το πρόγραμμα υπολογιστή που χρησιμοποιεί τη λογική συναλλαγών για να δοκιμάσει στρατηγικές, να παράγει προσομοιώσεις και να κάνει συναλλαγές.",
                     "updated": 1638964063091
                 },
                 {
                     "language": "DE",
-                    "text": "In Superalgos sind Trading Systems und Trading Strategies Definitionen, die die Handelslogik beschreiben, während der Trading Bot das Computerprogramm ist, das die Handelslogik verwendet, um Strategien zu testen, Simulationen zu erstellen und zu handeln.",
+                    "text": "In JulioBotPro sind Trading Systems und Trading Strategies Definitionen, die die Handelslogik beschreiben, während der Trading Bot das Computerprogramm ist, das die Handelslogik verwendet, um Strategien zu testen, Simulationen zu erstellen und zu handeln.",
                     "updated": 1641742387913
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'ta ticaret sistemleri ve ticaret stratejileri, ticaret mantığını açıklayan tanımlardır; ticaret botu ise stratejileri test etmek, simülasyonlar üretmek ve ticaret yapmak için ticaret mantığını kullanan bilgisayar programıdır.",
+                    "text": "JulioBotPro'ta ticaret sistemleri ve ticaret stratejileri, ticaret mantığını açıklayan tanımlardır; ticaret botu ise stratejileri test etmek, simülasyonlar üretmek ve ticaret yapmak için ticaret mantığını kullanan bilgisayar programıdır.",
                     "updated": 1698699170017
                 },
                 {
                     "language": "PT",
-                    "text": "No Superalgos, sistemas de negociação (Trading System) e estratégia de negociação (Trading Strategy) são definições que descrevem a lógica de negociação, enquanto o bot de negociação é o programa de computador que utiliza a lógica de negociação para testar estratégias, produzir simulações e negociar.",
+                    "text": "No JulioBotPro, sistemas de negociação (Trading System) e estratégia de negociação (Trading Strategy) são definições que descrevem a lógica de negociação, enquanto o bot de negociação é o programa de computador que utiliza a lógica de negociação para testar estratégias, produzir simulações e negociar.",
                     "updated": 1711463525163
                 }
             ]
@@ -224,31 +224,31 @@
         },
         {
             "style": "Text",
-            "text": "Before diving into an in-depth exploration of each hierarchy, a quick overview is in order. One of the most important underlying concepts in Superalgos is that of bots. Let’s then use bots as the guiding thread to show you how the different hierarchies in Superalgos interact with each other.",
+            "text": "Before diving into an in-depth exploration of each hierarchy, a quick overview is in order. One of the most important underlying concepts in JulioBotPro is that of bots. Let’s then use bots as the guiding thread to show you how the different hierarchies in JulioBotPro interact with each other.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Прежде чем углубиться в изучение каждой иерархии, сделаем краткий обзор. Одна из наиболее важных концепций, лежащих в основе Superalgos, - это боты. Затем давайте воспользуемся ботами в качестве ориентира, чтобы показать вам, как различные иерархии в Superalgos взаимодействуют друг с другом.",
+                    "text": "Прежде чем углубиться в изучение каждой иерархии, сделаем краткий обзор. Одна из наиболее важных концепций, лежащих в основе JulioBotPro, - это боты. Затем давайте воспользуемся ботами в качестве ориентира, чтобы показать вам, как различные иерархии в JulioBotPro взаимодействуют друг с другом.",
                     "updated": 1637939606532
                 },
                 {
                     "language": "EL",
-                    "text": "Πριν μπούμε σε μια εις βάθος εξερεύνηση κάθε ιεραρχίας, χρειάζεται μια γρήγορη επισκόπηση. Μία από τις πιο σημαντικές υποκείμενες έννοιες στο Superalgos είναι αυτή των ρομπότ. Ας χρησιμοποιήσουμε στη συνέχεια τα ρομπότ ως κατευθυντήριο νήμα για να σας δείξουμε πώς αλληλεπιδρούν μεταξύ τους οι διαφορετικές ιεραρχίες στο Superalgos.",
+                    "text": "Πριν μπούμε σε μια εις βάθος εξερεύνηση κάθε ιεραρχίας, χρειάζεται μια γρήγορη επισκόπηση. Μία από τις πιο σημαντικές υποκείμενες έννοιες στο JulioBotPro είναι αυτή των ρομπότ. Ας χρησιμοποιήσουμε στη συνέχεια τα ρομπότ ως κατευθυντήριο νήμα για να σας δείξουμε πώς αλληλεπιδρούν μεταξύ τους οι διαφορετικές ιεραρχίες στο JulioBotPro.",
                     "updated": 1638964100273
                 },
                 {
                     "language": "DE",
-                    "text": "Bevor wir die einzelnen Hierarchien eingehend erforschen, ist ein kurzer Überblick angebracht. Eines der wichtigsten grundlegenden Konzepte in Superalgos ist das der Bots. Anhand der Bots wollen wir Ihnen zeigen, wie die verschiedenen Hierarchien in Superalgos miteinander interagieren.",
+                    "text": "Bevor wir die einzelnen Hierarchien eingehend erforschen, ist ein kurzer Überblick angebracht. Eines der wichtigsten grundlegenden Konzepte in JulioBotPro ist das der Bots. Anhand der Bots wollen wir Ihnen zeigen, wie die verschiedenen Hierarchien in JulioBotPro miteinander interagieren.",
                     "updated": 1641757433329
                 },
                 {
                     "language": "TR",
-                    "text": "Her bir hiyerarşiyi derinlemesine incelemeye başlamadan önce, hızlı bir genel bakış yapmak yerinde olacaktır. Superalgos'un altında yatan en önemli kavramlardan biri botlardır. O halde, Superalgos'taki farklı hiyerarşilerin birbirleriyle nasıl etkileşime girdiğini göstermek için botları yol gösterici olarak kullanalım.",
+                    "text": "Her bir hiyerarşiyi derinlemesine incelemeye başlamadan önce, hızlı bir genel bakış yapmak yerinde olacaktır. JulioBotPro'un altında yatan en önemli kavramlardan biri botlardır. O halde, JulioBotPro'taki farklı hiyerarşilerin birbirleriyle nasıl etkileşime girdiğini göstermek için botları yol gösterici olarak kullanalım.",
                     "updated": 1698699179278
                 },
                 {
                     "language": "PT",
-                    "text": "Antes de mergulharmos na exploração mais detalhada de cada hierarquia, será necessário uma visão geral rápida. Um dos conceitos mais importantes subjacentes ao Superalgos são os bots. Vamos então usar os bots como fio condutor para mostrar como as diferentes hierarquias no Superalgos interagem entre si.",
+                    "text": "Antes de mergulharmos na exploração mais detalhada de cada hierarquia, será necessário uma visão geral rápida. Um dos conceitos mais importantes subjacentes ao JulioBotPro são os bots. Vamos então usar os bots como fio condutor para mostrar como as diferentes hierarquias no JulioBotPro interagem entre si.",
                     "updated": 1711460770530
                 }
             ]

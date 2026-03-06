@@ -258,43 +258,43 @@
         },
         {
             "style": "Text",
-            "text": "Everytime you run Superalgos the system will try to load the latest loaded workspace. It remembers the last workspace because it stores at the browser's local storage the name of the latest successfully loaded workspace.",
+            "text": "Everytime you run JulioBotPro the system will try to load the latest loaded workspace. It remembers the last workspace because it stores at the browser's local storage the name of the latest successfully loaded workspace.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Каждый раз, когда вы запускаете Superalgos, система будет пытаться загрузить последнее загруженное рабочее пространство. Она запоминает последнее рабочее пространство, поскольку хранит в локальном хранилище браузера название последнего успешно загруженного рабочего пространства.",
+                    "text": "Каждый раз, когда вы запускаете JulioBotPro, система будет пытаться загрузить последнее загруженное рабочее пространство. Она запоминает последнее рабочее пространство, поскольку хранит в локальном хранилище браузера название последнего успешно загруженного рабочего пространства.",
                     "updated": 1640541623924
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'u her çalıştırdığınızda, sistem en son yüklenen çalışma alanını yüklemeye çalışacaktır. En son başarıyla yüklenen çalışma alanının adını tarayıcının yerel deposunda sakladığı için son çalışma alanını hatırlar.",
+                    "text": "JulioBotPro'u her çalıştırdığınızda, sistem en son yüklenen çalışma alanını yüklemeye çalışacaktır. En son başarıyla yüklenen çalışma alanının adını tarayıcının yerel deposunda sakladığı için son çalışma alanını hatırlar.",
                     "updated": 1647872443360
                 },
                 {
                     "language": "DE",
-                    "text": "Jedes Mal, wenn Sie Superalgos starten, wird das System versuchen, den zuletzt geladenen Arbeitsbereich zu laden. Es merkt sich den letzten Arbeitsbereich, weil es im lokalen Speicher des Browsers den Namen des zuletzt erfolgreich geladenen Arbeitsbereichs speichert.",
+                    "text": "Jedes Mal, wenn Sie JulioBotPro starten, wird das System versuchen, den zuletzt geladenen Arbeitsbereich zu laden. Es merkt sich den letzten Arbeitsbereich, weil es im lokalen Speicher des Browsers den Namen des zuletzt erfolgreich geladenen Arbeitsbereichs speichert.",
                     "updated": 1678649909007
                 }
             ]
         },
         {
             "style": "Note",
-            "text": "This means that if you want Superalgos to forget the latest loaded workspace you can do that by deleting the local storage variable at the browser.",
+            "text": "This means that if you want JulioBotPro to forget the latest loaded workspace you can do that by deleting the local storage variable at the browser.",
             "updated": 1620846746582,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Это означает, что если вы хотите, чтобы Superalgos забыл последнее загруженное рабочее пространство, вы можете сделать это, удалив переменную локального хранения в браузере.",
+                    "text": "Это означает, что если вы хотите, чтобы JulioBotPro забыл последнее загруженное рабочее пространство, вы можете сделать это, удалив переменную локального хранения в браузере.",
                     "updated": 1640541650567
                 },
                 {
                     "language": "TR",
-                    "text": "Not: Superalgos'un en son yüklenen çalışma alanını unutmasını istiyorsanız, bunu tarayıcıdaki yerel depolama değişkenini silerek yapabilirsiniz.",
+                    "text": "Not: JulioBotPro'un en son yüklenen çalışma alanını unutmasını istiyorsanız, bunu tarayıcıdaki yerel depolama değişkenini silerek yapabilirsiniz.",
                     "updated": 1647872517581
                 },
                 {
                     "language": "DE",
-                    "text": "Hinweis: Wenn Sie also möchten, dass Superalgos den zuletzt geladenen Arbeitsbereich vergisst, können Sie dies tun, indem Sie die lokale Speichervariable im Browser löschen.",
+                    "text": "Hinweis: Wenn Sie also möchten, dass JulioBotPro den zuletzt geladenen Arbeitsbereich vergisst, können Sie dies tun, indem Sie die lokale Speichervariable im Browser löschen.",
                     "updated": 1678649915800
                 }
             ]
@@ -388,16 +388,16 @@
         },
         {
             "style": "Text",
-            "text": "The first time you run Superalgos it will load the Getting Started Native Workspace. The system will try to save the loaded workspace every minute. But Native Workspaces can no be replaced by the one loaded, instead a copy of it is created at the My Workspaces folder with the name of the node of type Workspace, which represents the whole workspace. The way to create a new workspace is by renaming the workspace node and saving after that. ",
+            "text": "The first time you run JulioBotPro it will load the Getting Started Native Workspace. The system will try to save the loaded workspace every minute. But Native Workspaces can no be replaced by the one loaded, instead a copy of it is created at the My Workspaces folder with the name of the node of type Workspace, which represents the whole workspace. The way to create a new workspace is by renaming the workspace node and saving after that. ",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "При первом запуске Superalgos будет загружено рабочее пространство Getting Started Native Workspace. Система будет пытаться сохранить загруженное рабочее пространство каждую минуту. Но рабочее пространство Native Workspaces не может быть заменено загруженным, вместо этого создается его копия в папке My Workspaces с названием узла типа Workspace, который представляет все рабочее пространство. Создать новое рабочее пространство можно, переименовав узел рабочего пространства и сохранив его после этого.",
+                    "text": "При первом запуске JulioBotPro будет загружено рабочее пространство Getting Started Native Workspace. Система будет пытаться сохранить загруженное рабочее пространство каждую минуту. Но рабочее пространство Native Workspaces не может быть заменено загруженным, вместо этого создается его копия в папке My Workspaces с названием узла типа Workspace, который представляет все рабочее пространство. Создать новое рабочее пространство можно, переименовав узел рабочего пространства и сохранив его после этого.",
                     "updated": 1640541811121
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'u ilk çalıştırdığınızda, Başlarken Eklenti Çalışma Alanını ( Native Workspace ) yükleyecektir. Sistem, yüklenen çalışma alanını her dakika kaydetmeye çalışacaktır. Ancak Eklenti Çalışma Alanları ( Native Workspace ), yüklenenle değiştirilemez, bunun yerine Çalışma Alanlarım klasöründe, tüm çalışma alanını temsil eden Çalışma Alanı ( Workspaces ) türü düğüm adıyla bir kopyası oluşturulur. Yeni bir çalışma alanı yaratmanın yolu, çalışma alanı düğümünü yeniden adlandırmak ve bundan sonra kaydetmektir.",
+                    "text": "JulioBotPro'u ilk çalıştırdığınızda, Başlarken Eklenti Çalışma Alanını ( Native Workspace ) yükleyecektir. Sistem, yüklenen çalışma alanını her dakika kaydetmeye çalışacaktır. Ancak Eklenti Çalışma Alanları ( Native Workspace ), yüklenenle değiştirilemez, bunun yerine Çalışma Alanlarım klasöründe, tüm çalışma alanını temsil eden Çalışma Alanı ( Workspaces ) türü düğüm adıyla bir kopyası oluşturulur. Yeni bir çalışma alanı yaratmanın yolu, çalışma alanı düğümünü yeniden adlandırmak ve bundan sonra kaydetmektir.",
                     "updated": 1647872763170
                 },
                 {

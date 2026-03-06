@@ -370,16 +370,16 @@
         },
         {
             "style": "Text",
-            "text": "For a limit order to be closed while partially filled, it must be closed manually by the user directly at the exchange, or forcefully closed by the exchange itself, for whatever reason. The system handles such occurrences so that they do not disrupt the trading session or the accounts at Superalgos.",
+            "text": "For a limit order to be closed while partially filled, it must be closed manually by the user directly at the exchange, or forcefully closed by the exchange itself, for whatever reason. The system handles such occurrences so that they do not disrupt the trading session or the accounts at JulioBotPro.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Для того чтобы лимитный ордер был закрыт при частичном исполнении, он должен быть закрыт вручную пользователем непосредственно на бирже или принудительно закрыт самой биржей по какой-либо причине. Система обрабатывает такие случаи таким образом, чтобы они не нарушали ход торговой сессии или состояние счетов в Superalgos.",
+                    "text": "Для того чтобы лимитный ордер был закрыт при частичном исполнении, он должен быть закрыт вручную пользователем непосредственно на бирже или принудительно закрыт самой биржей по какой-либо причине. Система обрабатывает такие случаи таким образом, чтобы они не нарушали ход торговой сессии или состояние счетов в JulioBotPro.",
                     "updated": 1640187360117
                 },
                 {
                     "language": "DE",
-                    "text": "Damit ein limitierter Auftrag geschlossen werden kann, obwohl er teilweise gefüllt ist, muss er manuell vom Benutzer direkt an der Börse geschlossen werden, oder er muss von der Börse selbst zwangsweise geschlossen werden, aus welchem Grund auch immer. Das System behandelt solche Vorfälle so, dass sie weder die Handelssitzung noch die Konten bei Superalgos stören.",
+                    "text": "Damit ein limitierter Auftrag geschlossen werden kann, obwohl er teilweise gefüllt ist, muss er manuell vom Benutzer direkt an der Börse geschlossen werden, oder er muss von der Börse selbst zwangsweise geschlossen werden, aus welchem Grund auch immer. Das System behandelt solche Vorfälle so, dass sie weder die Handelssitzung noch die Konten bei JulioBotPro stören.",
                     "updated": 1679594111024
                 }
             ]

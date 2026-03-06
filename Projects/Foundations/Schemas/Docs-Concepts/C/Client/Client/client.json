@@ -1,38 +1,38 @@
 {
     "type": "Client",
     "definition": {
-        "text": "The Client, together with the TS and the UI is one of the three core components of the Superalgos Software.",
+        "text": "The Client, together with the TS and the UI is one of the three core components of the JulioBotPro Software.",
         "updated": 1610911936882,
         "translations": [
             {
                 "language": "ES",
-                "text": "El Client, junto con el TS y la UI es uno de los tres componentes centrales del Software Superalgos.",
+                "text": "El Client, junto con el TS y la UI es uno de los tres componentes centrales del Software JulioBotPro.",
                 "updated": 1624379422979,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Client вместе с TS и UI является одним из трех основных компонентов программного обеспечения Superalgos.",
+                "text": "Client вместе с TS и UI является одним из трех основных компонентов программного обеспечения JulioBotPro.",
                 "updated": 1638276853370
             },
             {
                 "language": "TR",
-                "text": "İstemci, TS (Task Server) ve UI (User Interface) ile birlikte Superalgos Yazılımının üç temel bileşeninden biridir.",
+                "text": "İstemci, TS (Task Server) ve UI (User Interface) ile birlikte JulioBotPro Yazılımının üç temel bileşeninden biridir.",
                 "updated": 1639119130060
             },
             {
                 "language": "IT",
-                "text": "Il Client, insieme a TS e UI, è uno dei tre componenti principali del Software Superalgos.",
+                "text": "Il Client, insieme a TS e UI, è uno dei tre componenti principali del Software JulioBotPro.",
                 "updated": 1666389841351
             },
             {
                 "language": "DE",
-                "text": "Der Client ist zusammen mit dem TS und der UI eine der drei Kernkomponenten der Superalgos Software.",
+                "text": "Der Client ist zusammen mit dem TS und der UI eine der drei Kernkomponenten der JulioBotPro Software.",
                 "updated": 1696955460616
             },
             {
                 "language": "PT",
-                "text": "O Cliente, juntamente com o TS e a IU, é um dos três principais componentes do Software Superalgos.",
+                "text": "O Cliente, juntamente com o TS e a IU, é um dos três principais componentes do Software JulioBotPro.",
                 "updated": 1711386536837
             }
         ]

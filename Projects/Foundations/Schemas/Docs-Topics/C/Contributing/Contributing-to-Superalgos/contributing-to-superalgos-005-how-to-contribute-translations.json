@@ -1,31 +1,31 @@
 {
-    "topic": "Contributing to Superalgos",
+    "topic": "Contributing to JulioBotPro",
     "pageNumber": 5,
     "type": "How to Contribute Translations",
     "definition": {
-        "text": "The Docs are originally written in English. Making Superalgos more accessible is a key endeavor to grow the Community and the user base. Translating tutorials and software documentation into languages other than English is of huge value!",
+        "text": "The Docs are originally written in English. Making JulioBotPro more accessible is a key endeavor to grow the Community and the user base. Translating tutorials and software documentation into languages other than English is of huge value!",
         "updated": 1613822257340,
         "translations": [
             {
                 "language": "DE",
-                "text": "Die Docs sind ursprünglich auf Englisch geschrieben. Superalgos zugänglicher zu machen ist ein wichtiges Anliegen, um die Gemeinschaft (Community) und die Benutzerbasis zu vergrößern. Die Übersetzung von Tutorials und Software-Dokumentation in andere Sprachen als Englisch ist von großem Wert!",
+                "text": "Die Docs sind ursprünglich auf Englisch geschrieben. JulioBotPro zugänglicher zu machen ist ein wichtiges Anliegen, um die Gemeinschaft (Community) und die Benutzerbasis zu vergrößern. Die Übersetzung von Tutorials und Software-Dokumentation in andere Sprachen als Englisch ist von großem Wert!",
                 "updated": 1681497705548,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "Los Docs (documentos) son originalmente escritos en Ingles. Hacer a Superalgos más accesible es un esfuerzo clave para el crecimiento de la comunidad y la base de usuarios. Traducir tutoriales y documentación del software a otros idiomas que no sean el Inglés es un aporte muy valioso!",
+                "text": "Los Docs (documentos) son originalmente escritos en Ingles. Hacer a JulioBotPro más accesible es un esfuerzo clave para el crecimiento de la comunidad y la base de usuarios. Traducir tutoriales y documentación del software a otros idiomas que no sean el Inglés es un aporte muy valioso!",
                 "updated": 1633170996967,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Документация изначально написана на английском языке. Сделать Superalgos более доступным - это ключевая задача по развитию сообщества и пользовательской базы. Перевод учебных пособий и документации по программному обеспечению на другие языки, кроме английского, имеет огромное значение!",
+                "text": "Документация изначально написана на английском языке. Сделать JulioBotPro более доступным - это ключевая задача по развитию сообщества и пользовательской базы. Перевод учебных пособий и документации по программному обеспечению на другие языки, кроме английского, имеет огромное значение!",
                 "updated": 1637925514224
             },
             {
                 "language": "TR",
-                "text": "Özet: Dokümanlar orijinalinde İngilizce olarak yazılmıştır. Superalgos'u daha erişilebilir kılmak, Topluluğu ( Community ) ve kullanıcı tabanını büyütmek için önemli bir çabadır. Öğreticileri ve yazılım belgelerini İngilizce dışındaki dillere çevirmek çok değerlidir!",
+                "text": "Özet: Dokümanlar orijinalinde İngilizce olarak yazılmıştır. JulioBotPro'u daha erişilebilir kılmak, Topluluğu ( Community ) ve kullanıcı tabanını büyütmek için önemli bir çabadır. Öğreticileri ve yazılım belgelerini İngilizce dışındaki dillere çevirmek çok değerlidir!",
                 "updated": 1645295757822
             }
         ]
@@ -213,23 +213,23 @@
         },
         {
             "style": "Important",
-            "text": "Whatever you translate, be careful not to translate keywords. They offer the possibility to jump to the docs page of the respective keyword by clicking on the keywords. You can recognize them by the dashed line below them and the fact that they start with a capital letter. For example Node. But it can also be short phrases that are linked by the heading of an docs article. You can translate them by putting them in () after the keywords so that new Superalgos users have an easier start.",
+            "text": "Whatever you translate, be careful not to translate keywords. They offer the possibility to jump to the docs page of the respective keyword by clicking on the keywords. You can recognize them by the dashed line below them and the fact that they start with a capital letter. For example Node. But it can also be short phrases that are linked by the heading of an docs article. You can translate them by putting them in () after the keywords so that new JulioBotPro users have an easier start.",
             "updated": 1634057127540,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Was auch immer Sie übersetzen, achten Sie darauf, dass Sie keine Schlüsselwörter übersetzen. Sie bieten die Möglichkeit, durch Anklicken der Schlüsselwörter auf die Dokumentseite des jeweiligen Schlüsselworts zu springen. Sie erkennen sie an der gestrichelten Linie unter ihnen und daran, dass sie mit einem Großbuchstaben beginnen. Zum Beispiel Node. Es können aber auch kurze Phrasen sein, die durch die Überschrift eines Doku-Artikels verlinkt sind. Sie können sie übersetzen, indem Sie sie in () nach den Schlüsselwörtern einfügen, damit neue Superalgos-Benutzer einen leichteren Einstieg haben.",
+                    "text": "Was auch immer Sie übersetzen, achten Sie darauf, dass Sie keine Schlüsselwörter übersetzen. Sie bieten die Möglichkeit, durch Anklicken der Schlüsselwörter auf die Dokumentseite des jeweiligen Schlüsselworts zu springen. Sie erkennen sie an der gestrichelten Linie unter ihnen und daran, dass sie mit einem Großbuchstaben beginnen. Zum Beispiel Node. Es können aber auch kurze Phrasen sein, die durch die Überschrift eines Doku-Artikels verlinkt sind. Sie können sie übersetzen, indem Sie sie in () nach den Schlüsselwörtern einfügen, damit neue JulioBotPro-Benutzer einen leichteren Einstieg haben.",
                     "updated": 1634065297899,
                     "style": "Important"
                 },
                 {
                     "language": "RU",
-                    "text": "Что бы вы ни переводили, будьте осторожны, чтобы не перевести ключевые слова. Они предоставляют возможность перейти на страницу документа по соответствующему ключевому слову, щелкнув по ключевым словам. Их можно узнать по пунктирной линии под ними и по тому, что они начинаются с заглавной буквы. Например, Node. Но это также могут быть короткие фразы, которые связаны с заголовком статьи в документах. Вы можете перевести их, поставив () после ключевых слов, чтобы новым пользователям Superalgos было легче освоиться.",
+                    "text": "Что бы вы ни переводили, будьте осторожны, чтобы не перевести ключевые слова. Они предоставляют возможность перейти на страницу документа по соответствующему ключевому слову, щелкнув по ключевым словам. Их можно узнать по пунктирной линии под ними и по тому, что они начинаются с заглавной буквы. Например, Node. Но это также могут быть короткие фразы, которые связаны с заголовком статьи в документах. Вы можете перевести их, поставив () после ключевых слов, чтобы новым пользователям JulioBotPro было легче освоиться.",
                     "updated": 1640267621613
                 },
                 {
                     "language": "TR",
-                    "text": "Önemli: Ne çevirirseniz çevirin, anahtar kelimeleri çevirmemeye dikkat edin. Anahtar kelimelere tıklayarak ilgili anahtar kelimenin dokümanlar sayfasına atlama imkanı sunarlar. Bunları altlarındaki kesikli çizgiden ve büyük harfle başlamalarından tanıyabilirsiniz. Örneğin Düğüm ( Node ) . Ancak, bir dokümanlar makalesinin başlığıyla bağlantılı kısa ifadeler de olabilir. Yeni Superalgos kullanıcılarının daha kolay bir başlangıç yapması için onları anahtar kelimelerin arkasına () koyarak çevirebilirsiniz.",
+                    "text": "Önemli: Ne çevirirseniz çevirin, anahtar kelimeleri çevirmemeye dikkat edin. Anahtar kelimelere tıklayarak ilgili anahtar kelimenin dokümanlar sayfasına atlama imkanı sunarlar. Bunları altlarındaki kesikli çizgiden ve büyük harfle başlamalarından tanıyabilirsiniz. Örneğin Düğüm ( Node ) . Ancak, bir dokümanlar makalesinin başlığıyla bağlantılı kısa ifadeler de olabilir. Yeni JulioBotPro kullanıcılarının daha kolay bir başlangıç yapması için onları anahtar kelimelerin arkasına () koyarak çevirebilirsiniz.",
                     "updated": 1645296035699
                 }
             ]
@@ -432,29 +432,29 @@
         },
         {
             "style": "List",
-            "text": "You may find it easier to write your translations in a separate text editor, where you may use spelling and grammar-checking software. Once you've double-checked your translation, you may come back to Superalgos to replace each paragraph with the translated version.",
+            "text": "You may find it easier to write your translations in a separate text editor, where you may use spelling and grammar-checking software. Once you've double-checked your translation, you may come back to JulioBotPro to replace each paragraph with the translated version.",
             "updated": 1613825640442,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Vielleicht finden Sie es einfacher, Ihre Übersetzungen in einem separaten Texteditor zu schreiben, in dem Sie eine Software zur Rechtschreib- und Grammatikprüfung verwenden können. Sobald Sie Ihre Übersetzung überprüft haben, können Sie zu Superalgos zurückkehren und jeden Absatz durch die übersetzte Version ersetzen.",
+                    "text": "Vielleicht finden Sie es einfacher, Ihre Übersetzungen in einem separaten Texteditor zu schreiben, in dem Sie eine Software zur Rechtschreib- und Grammatikprüfung verwenden können. Sobald Sie Ihre Übersetzung überprüft haben, können Sie zu JulioBotPro zurückkehren und jeden Absatz durch die übersetzte Version ersetzen.",
                     "updated": 1681510680960,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Puede encontrar más fácil escribir su traducción en un editor de texto separado, donde puede utilizar corrector ortográfico y gramatical. Ona vez que haya doble chequeado su traducción, puede volver a Superalgos para reemplazar cada parrafo con la versión traducida.",
+                    "text": "Puede encontrar más fácil escribir su traducción en un editor de texto separado, donde puede utilizar corrector ortográfico y gramatical. Ona vez que haya doble chequeado su traducción, puede volver a JulioBotPro para reemplazar cada parrafo con la versión traducida.",
                     "updated": 1633278119180,
                     "style": "List"
                 },
                 {
                     "language": "RU",
-                    "text": "Возможно, вам будет проще писать свои переводы в отдельном текстовом редакторе, где вы можете использовать программы проверки орфографии и грамматики. После того, как вы перепроверили свой перевод, вы можете вернуться в Superalgos, чтобы заменить каждый абзац переведенной версией.",
+                    "text": "Возможно, вам будет проще писать свои переводы в отдельном текстовом редакторе, где вы можете использовать программы проверки орфографии и грамматики. После того, как вы перепроверили свой перевод, вы можете вернуться в JulioBotPro, чтобы заменить каждый абзац переведенной версией.",
                     "updated": 1640267865011
                 },
                 {
                     "language": "TR",
-                    "text": "Çevirilerinizi, yazım ve dil bilgisi denetimi yazılımını kullanabileceğiniz ayrı bir metin düzenleyicide yazmayı daha kolay bulabilirsiniz. Çevirinizi iki kez kontrol ettikten sonra, her paragrafı çevrilmiş sürümle değiştirmek için Superalgos'a geri dönebilirsiniz.",
+                    "text": "Çevirilerinizi, yazım ve dil bilgisi denetimi yazılımını kullanabileceğiniz ayrı bir metin düzenleyicide yazmayı daha kolay bulabilirsiniz. Çevirinizi iki kez kontrol ettikten sonra, her paragrafı çevrilmiş sürümle değiştirmek için JulioBotPro'a geri dönebilirsiniz.",
                     "updated": 1645296476486
                 }
             ]
@@ -485,29 +485,29 @@
         },
         {
             "style": "List",
-            "text": "Participate in the Superalgos Docs Group. Let people know what part of the Docs or which Tutorial you will be working with. This basic coordination will help avoid conflicts when more than one user works on the same pages at the same time.",
+            "text": "Participate in the JulioBotPro Docs Group. Let people know what part of the Docs or which Tutorial you will be working with. This basic coordination will help avoid conflicts when more than one user works on the same pages at the same time.",
             "updated": 1616762526615,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Beteiligen Sie sich an der Superalgos Docs Gruppe (Docs Group). Teilen Sie anderen mit, an welchem Teil der Docs oder an welchem Tutorial Sie arbeiten werden. Diese grundlegende Koordination hilft, Konflikte zu vermeiden, wenn mehrere Benutzer gleichzeitig an denselben Seiten arbeiten.",
+                    "text": "Beteiligen Sie sich an der JulioBotPro Docs Gruppe (Docs Group). Teilen Sie anderen mit, an welchem Teil der Docs oder an welchem Tutorial Sie arbeiten werden. Diese grundlegende Koordination hilft, Konflikte zu vermeiden, wenn mehrere Benutzer gleichzeitig an denselben Seiten arbeiten.",
                     "updated": 1681510740139,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Participe en Superalgos Docs Group ( grupo de documentos de superalgos). Permita que la gente sepa que parte de los documentos o que tutoriales  va a estar trabajando. Esto coordinación básica  ayudará a evitar conflictos cuando más de un usuario trabajan en la misma página al mismo tiempo.",
+                    "text": "Participe en JulioBotPro Docs Group ( grupo de documentos de juliobotpro). Permita que la gente sepa que parte de los documentos o que tutoriales  va a estar trabajando. Esto coordinación básica  ayudará a evitar conflictos cuando más de un usuario trabajan en la misma página al mismo tiempo.",
                     "updated": 1633278524671,
                     "style": "List"
                 },
                 {
                     "language": "RU",
-                    "text": "Участвуйте в работе группы Superalgos Docs Group. Сообщите людям, с какой частью документов или с каким учебником вы будете работать. Эта базовая координация поможет избежать конфликтов, когда несколько пользователей одновременно работают над одними и теми же страницами.",
+                    "text": "Участвуйте в работе группы JulioBotPro Docs Group. Сообщите людям, с какой частью документов или с каким учебником вы будете работать. Эта базовая координация поможет избежать конфликтов, когда несколько пользователей одновременно работают над одними и теми же страницами.",
                     "updated": 1640267903661
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Dokümanlar Grubuna ( Docs Group ) katılın. İnsanlara Dokümanlar'ın hangi bölümüyle veya hangi Öğretici ( Tutorial ) ile çalışacağınızı bildirin. Bu temel koordinasyon, aynı anda birden fazla kullanıcı aynı sayfalarda çalıştığında çakışmaları önlemeye yardımcı olacaktır.",
+                    "text": "JulioBotPro Dokümanlar Grubuna ( Docs Group ) katılın. İnsanlara Dokümanlar'ın hangi bölümüyle veya hangi Öğretici ( Tutorial ) ile çalışacağınızı bildirin. Bu temel koordinasyon, aynı anda birden fazla kullanıcı aynı sayfalarda çalıştığında çakışmaları önlemeye yardımcı olacaktır.",
                     "updated": 1645296562427
                 }
             ]

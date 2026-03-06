@@ -72,23 +72,23 @@
         },
         {
             "style": "Success",
-            "text": "As with everything else in Superalgos, node children are considered clockwise. This is important because it will affect the order in which Superalgos builds the URL request you will send to the API.",
+            "text": "As with everything else in JulioBotPro, node children are considered clockwise. This is important because it will affect the order in which JulioBotPro builds the URL request you will send to the API.",
             "updated": 1622773291926,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Как и во всем остальном в Superalgos, дочерние узлы рассматриваются по часовой стрелке. Это важно, потому что это повлияет на порядок, в котором Superalgos создает URL-запрос, который вы отправите в API.",
+                    "text": "Как и во всем остальном в JulioBotPro, дочерние узлы рассматриваются по часовой стрелке. Это важно, потому что это повлияет на порядок, в котором JulioBotPro создает URL-запрос, который вы отправите в API.",
                     "updated": 1638628966941
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'taki diğer her şeyde olduğu gibi, düğüm çocukları saat yönünde kabul edilir. Bu önemlidir çünkü Superalgos'un API'ye göndereceğiniz URL isteğini oluşturma sırasını etkileyecektir.",
+                    "text": "JulioBotPro'taki diğer her şeyde olduğu gibi, düğüm çocukları saat yönünde kabul edilir. Bu önemlidir çünkü JulioBotPro'un API'ye göndereceğiniz URL isteğini oluşturma sırasını etkileyecektir.",
                     "updated": 1654391385778,
                     "style": "Success"
                 },
                 {
                     "language": "DE",
-                    "text": "Wie bei allem anderen in Superalgos werden Knotenkinder im Uhrzeigersinn betrachtet. Dies ist wichtig, weil es die Reihenfolge beeinflusst, in der Superalgos die URL Anfrage erstellt, die Sie an die API senden.",
+                    "text": "Wie bei allem anderen in JulioBotPro werden Knotenkinder im Uhrzeigersinn betrachtet. Dies ist wichtig, weil es die Reihenfolge beeinflusst, in der JulioBotPro die URL Anfrage erstellt, die Sie an die API senden.",
                     "updated": 1701930777892,
                     "style": "Success"
                 }

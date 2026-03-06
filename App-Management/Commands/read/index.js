@@ -11,7 +11,7 @@ exports.readCommands = function readCommands() {
 
     const message = `
 USAGE:
-    ${chalk.red('superalgos read')} ${chalk.italic.red('[command] [options]')}
+    ${chalk.red('juliobotpro read')} ${chalk.italic.red('[command] [options]')}
         
 COMMANDS:
     - ${chalk.red('all')}

@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The process of synchronizing the data in the trading engine with what actually happens at the exchange is crucial to monitoring and controlling a live trading operation from within Superalgos. It is this process that allows users to access the information at the exchange throughout the life cycle of each order, on the fly.",
+            "text": "The process of synchronizing the data in the trading engine with what actually happens at the exchange is crucial to monitoring and controlling a live trading operation from within JulioBotPro. It is this process that allows users to access the information at the exchange throughout the life cycle of each order, on the fly.",
             "updated": 1610221245028,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El proceso de sincronizar los datos en el motor de trading con lo que realmente sucede en el intercambio es crucial para monitorear y controlar una operación comercial en vivo desde Superalgos. Es este proceso el que permite a los usuarios acceder a la información en el intercambio a lo largo del ciclo de vida de cada pedido, sobre la marcha.",
+                    "text": "El proceso de sincronizar los datos en el motor de trading con lo que realmente sucede en el intercambio es crucial para monitorear y controlar una operación comercial en vivo desde JulioBotPro. Es este proceso el que permite a los usuarios acceder a la información en el intercambio a lo largo del ciclo de vida de cada pedido, sobre la marcha.",
                     "updated": 1636385801690
                 },
                 {
                     "language": "RU",
-                    "text": "Процесс синхронизации данных в торговом движке с тем, что фактически происходит на бирже, имеет решающее значение для мониторинга и управления операциями в реальной торговле из Superalgos. Именно этот процесс позволяет пользователям получать доступ к информации на бирже на протяжении всего жизненного цикла каждого ордера \"на лету\".",
+                    "text": "Процесс синхронизации данных в торговом движке с тем, что фактически происходит на бирже, имеет решающее значение для мониторинга и управления операциями в реальной торговле из JulioBotPro. Именно этот процесс позволяет пользователям получать доступ к информации на бирже на протяжении всего жизненного цикла каждого ордера \"на лету\".",
                     "updated": 1640327262864
                 },
                 {
                     "language": "DE",
-                    "text": "Der Prozess der Synchronisierung der Daten in der Handelsmaschine mit dem, was tatsächlich an der Börse passiert, ist entscheidend für die Überwachung und Steuerung einer Live-Handelsoperation von Superalgos aus. Dieser Prozess ermöglicht es den Nutzern, während des gesamten Lebenszyklus eines jeden Auftrags auf die Informationen an der Börse zuzugreifen, und zwar on the fly.",
+                    "text": "Der Prozess der Synchronisierung der Daten in der Handelsmaschine mit dem, was tatsächlich an der Börse passiert, ist entscheidend für die Überwachung und Steuerung einer Live-Handelsoperation von JulioBotPro aus. Dieser Prozess ermöglicht es den Nutzern, während des gesamten Lebenszyklus eines jeden Auftrags auf die Informationen an der Börse zuzugreifen, und zwar on the fly.",
                     "updated": 1679594322413
                 }
             ]
@@ -580,16 +580,16 @@
         },
         {
             "style": "Callout",
-            "text": "Surprisingly, the exchange does not explicitly report how much is charged in fees on each order. This apparent contradiction must be resolved by Superalgos, so let’s dive into the details.",
+            "text": "Surprisingly, the exchange does not explicitly report how much is charged in fees on each order. This apparent contradiction must be resolved by JulioBotPro, so let’s dive into the details.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Удивительно, но биржа не сообщает в явном виде, сколько комиссионных взимается с каждого ордера. Это очевидное противоречие должно быть разрешено Superalgos, поэтому давайте погрузимся в детали.",
+                    "text": "Удивительно, но биржа не сообщает в явном виде, сколько комиссионных взимается с каждого ордера. Это очевидное противоречие должно быть разрешено JulioBotPro, поэтому давайте погрузимся в детали.",
                     "updated": 1640330657886
                 },
                 {
                     "language": "DE",
-                    "text": "Überraschenderweise gibt die Börse nicht ausdrücklich an, wie hoch die Gebühren für jede Bestellung sind. Dieser scheinbare Widerspruch muss von Superalgos aufgelöst werden, also lassen Sie uns in die Details eintauchen.",
+                    "text": "Überraschenderweise gibt die Börse nicht ausdrücklich an, wie hoch die Gebühren für jede Bestellung sind. Dieser scheinbare Widerspruch muss von JulioBotPro aufgelöst werden, also lassen Sie uns in die Details eintauchen.",
                     "updated": 1679595914202
                 }
             ]
@@ -677,16 +677,16 @@
         },
         {
             "style": "Callout",
-            "text": "Properly calculating fees is crucial to keeping an accurate accounting system, as they directly affect balances. This is why: The actual size reported by the exchange is not representative of the actual amount of the asset acquired in the transaction. This is because the exchange fills the order, determines the size filled, and then subtracts the fees from the size filled. That is, the size filled reported by the exchange is greater than the amount you receive. In fact, the amount you receive is the actual size filled minus the fees. That calculation is the one used to estimate the balances for both assets in Superalgos so that they match the balances at the exchange.",
+            "text": "Properly calculating fees is crucial to keeping an accurate accounting system, as they directly affect balances. This is why: The actual size reported by the exchange is not representative of the actual amount of the asset acquired in the transaction. This is because the exchange fills the order, determines the size filled, and then subtracts the fees from the size filled. That is, the size filled reported by the exchange is greater than the amount you receive. In fact, the amount you receive is the actual size filled minus the fees. That calculation is the one used to estimate the balances for both assets in JulioBotPro so that they match the balances at the exchange.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Правильный расчет комиссионных имеет решающее значение для ведения точной системы учета, поскольку они непосредственно влияют на балансы. Вот почему: фактический размер, сообщаемый биржей, не отражает фактическую сумму актива, приобретенного в ходе сделки. Это происходит потому, что биржа заполняет ордер, определяет его размер, а затем вычитает комиссионные из заполненного размера. Таким образом, размер исполненного ордера, о котором сообщает биржа, больше, чем сумма, которую вы получаете. На самом деле, сумма, которую вы получаете, - это фактический исполненный размер за вычетом комиссионных. Именно этот расчет используется для оценки балансов обоих активов в Superalgos, чтобы они совпадали с балансами на бирже.",
+                    "text": "Правильный расчет комиссионных имеет решающее значение для ведения точной системы учета, поскольку они непосредственно влияют на балансы. Вот почему: фактический размер, сообщаемый биржей, не отражает фактическую сумму актива, приобретенного в ходе сделки. Это происходит потому, что биржа заполняет ордер, определяет его размер, а затем вычитает комиссионные из заполненного размера. Таким образом, размер исполненного ордера, о котором сообщает биржа, больше, чем сумма, которую вы получаете. На самом деле, сумма, которую вы получаете, - это фактический исполненный размер за вычетом комиссионных. Именно этот расчет используется для оценки балансов обоих активов в JulioBotPro, чтобы они совпадали с балансами на бирже.",
                     "updated": 1640330857504
                 },
                 {
                     "language": "DE",
-                    "text": "Die korrekte Berechnung von Gebühren ist für eine korrekte Buchführung von entscheidender Bedeutung, da sie sich direkt auf die Salden auswirken. Das ist der Grund: Die von der Börse gemeldete tatsächliche Größe ist nicht repräsentativ für den tatsächlichen Betrag des in der Transaktion erworbenen Vermögenswerts. Der Grund dafür ist, dass die Börse den Auftrag ausführt, die ausgeführte Größe bestimmt und dann die Gebühren von der ausgeführten Größe abzieht. Das heißt, die von der Börse gemeldete gefüllte Größe ist größer als der Betrag, den Sie erhalten. Tatsächlich ist der Betrag, den Sie erhalten, die tatsächlich ausgeführte Größe abzüglich der Gebühren. Diese Berechnung wird verwendet, um die Salden für beide Vermögenswerte in Superalgos so zu schätzen, dass sie mit den Salden an der Börse übereinstimmen.",
+                    "text": "Die korrekte Berechnung von Gebühren ist für eine korrekte Buchführung von entscheidender Bedeutung, da sie sich direkt auf die Salden auswirken. Das ist der Grund: Die von der Börse gemeldete tatsächliche Größe ist nicht repräsentativ für den tatsächlichen Betrag des in der Transaktion erworbenen Vermögenswerts. Der Grund dafür ist, dass die Börse den Auftrag ausführt, die ausgeführte Größe bestimmt und dann die Gebühren von der ausgeführten Größe abzieht. Das heißt, die von der Börse gemeldete gefüllte Größe ist größer als der Betrag, den Sie erhalten. Tatsächlich ist der Betrag, den Sie erhalten, die tatsächlich ausgeführte Größe abzüglich der Gebühren. Diese Berechnung wird verwendet, um die Salden für beide Vermögenswerte in JulioBotPro so zu schätzen, dass sie mit den Salden an der Börse übereinstimmen.",
                     "updated": 1679595996106
                 }
             ]

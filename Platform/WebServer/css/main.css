@@ -32,3 +32,39 @@ kbd {
   border-style: outset;
   border-width: 1px;
 }
+
+.hidden-space {
+  position: fixed !important;
+  top: -100000px !important;
+  left: -100000px !important;
+  visibility: hidden !important;
+}
+
+body {
+  background-color: #121212 !important;
+  color: #e0e0e0;
+  font-family: 'Saira', sans-serif !important;
+}
+
+#splash-text-status-paragraph {
+  color: #bcd643;
+}
+
+/* Scrollbar Modernization */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444;
+}

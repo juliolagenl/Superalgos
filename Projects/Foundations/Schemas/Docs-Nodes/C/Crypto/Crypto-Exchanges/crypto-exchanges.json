@@ -84,27 +84,27 @@
         },
         {
             "style": "List",
-            "text": "Untested: features a collection of Crypto Exchange nodes of untested exchanges that comply with the set of API requirements of the CCXT library that Superalgos needs to function.",
+            "text": "Untested: features a collection of Crypto Exchange nodes of untested exchanges that comply with the set of API requirements of the CCXT library that JulioBotPro needs to function.",
             "updated": 1609771650992,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Untested ( sin testear): presenta una colección de nodos de Crypto Exchange de exchangesno testeados que cumplen con el conjunto de requisitos de la API de la CCXT library que Superalgos necesita para funcionar function.",
+                    "text": "Untested ( sin testear): presenta una colección de nodos de Crypto Exchange de exchangesno testeados que cumplen con el conjunto de requisitos de la API de la CCXT library que JulioBotPro necesita para funcionar function.",
                     "updated": 1640977707849
                 },
                 {
                     "language": "RU",
-                    "text": "Untested: содержит набор узлов Crypto Exchange непроверенных бирж, которые соответствуют набору требований API библиотеки CCXT, необходимых Superalgos для работы.",
+                    "text": "Untested: содержит набор узлов Crypto Exchange непроверенных бирж, которые соответствуют набору требований API библиотеки CCXT, необходимых JulioBotPro для работы.",
                     "updated": 1638649058992
                 },
                 {
                     "language": "TR",
-                    "text": "Test Edilmemiş: Superalgos'un çalışması gereken CCXT kitaplığının API gereksinimlerine uyan, test edilmemiş borsalardan oluşan bir Crypto Exchange düğümleri koleksiyonuna sahiptir.",
+                    "text": "Test Edilmemiş: JulioBotPro'un çalışması gereken CCXT kitaplığının API gereksinimlerine uyan, test edilmemiş borsalardan oluşan bir Crypto Exchange düğümleri koleksiyonuna sahiptir.",
                     "updated": 1652799559376
                 },
                 {
                     "language": "DE",
-                    "text": "Ungetestet: enthält eine Sammlung von Krypto-Börsenknoten von ungetesteten Börsen, die die API-Anforderungen der CCXT-Bibliothek erfüllen, die Superalgos zum Funktionieren benötigt.",
+                    "text": "Ungetestet: enthält eine Sammlung von Krypto-Börsenknoten von ungetesteten Börsen, die die API-Anforderungen der CCXT-Bibliothek erfüllen, die JulioBotPro zum Funktionieren benötigt.",
                     "updated": 1708265568755,
                     "style": "List"
                 }

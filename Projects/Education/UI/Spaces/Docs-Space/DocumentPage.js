@@ -191,7 +191,7 @@ function newFoundationsDocsDocumentPage() {
             docsContentDiv.innerHTML = HTML + UI.projects.education.spaces.docsSpace.footer.addFooter()
             // Create tooltip objects for all the elements
             tippy('#tooltip-container', {
-                theme: "superalgos"
+                theme: "juliobotpro"
             });
 
             hightlightEmbeddedCode()

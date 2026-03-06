@@ -1,22 +1,22 @@
 {
-    "type": "Superalgos SA Token",
+    "type": "JulioBotPro SA Token",
     "definition": {
-        "text": "It is the native token of the Superalgos Project, distributed among contributors as rewards for value added to the project. You may use the token to participate in governance and to access premium Community services.",
+        "text": "It is the native token of the JulioBotPro Project, distributed among contributors as rewards for value added to the project. You may use the token to participate in governance and to access premium Community services.",
         "updated": 1660584831716,
         "translations": [
             {
                 "language": "RU",
-                "text": "Это собственный токен проекта Superalgos, распределяемый среди участников в качестве вознаграждения за добавленную в проект пользу. Вы можете использовать токен для участия в управлении и для доступа к премиум-услугам Сообщества.",
+                "text": "Это собственный токен проекта JulioBotPro, распределяемый среди участников в качестве вознаграждения за добавленную в проект пользу. Вы можете использовать токен для участия в управлении и для доступа к премиум-услугам Сообщества.",
                 "updated": 1661149288535
             },
             {
                 "language": "TR",
-                "text": "Superalgos kullanıcılarının alıp sattıkları ürün veya hizmetler için ödeme yaparken değişim aracı olarak kullanacakları Binance Akıllı Zincirindeki BEP20 tokenidir.",
+                "text": "JulioBotPro kullanıcılarının alıp sattıkları ürün veya hizmetler için ödeme yaparken değişim aracı olarak kullanacakları Binance Akıllı Zincirindeki BEP20 tokenidir.",
                 "updated": 1642711509778
             },
             {
                 "language": "DE",
-                "text": "Es handelt sich um den nativen Token des Superalgos-Projekts (Superalgos Project), der unter den Mitwirkenden als Belohnung für den Mehrwert für das Projekt verteilt wird. Sie können den Token verwenden, um an der Governance teilzunehmen und um auf Premium- Community -Dienste zuzugreifen.",
+                "text": "Es handelt sich um den nativen Token des JulioBotPro-Projekts (JulioBotPro Project), der unter den Mitwirkenden als Belohnung für den Mehrwert für das Projekt verteilt wird. Sie können den Token verwenden, um an der Governance teilzunehmen und um auf Premium- Community -Dienste zuzugreifen.",
                 "updated": 1701031471523
             }
         ]
@@ -100,11 +100,11 @@
         },
         {
             "style": "List",
-            "text": "Name: Superalgos",
+            "text": "Name: JulioBotPro",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Adı: Superalgos",
+                    "text": "Adı: JulioBotPro",
                     "updated": 1642711579431
                 }
             ]
@@ -212,12 +212,12 @@
         },
         {
             "style": "Note",
-            "text": "Superalgos utilizes zkSync, a Layer-2 scaling solution based on ETH. The ETH Max Supply is commonly used between ETH (L1) and zkSync (L2).",
+            "text": "JulioBotPro utilizes zkSync, a Layer-2 scaling solution based on ETH. The ETH Max Supply is commonly used between ETH (L1) and zkSync (L2).",
             "updated": 1690067429378,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos verwendet zkSync, eine Layer-2-Skalierungslösung, die auf ETH basiert. Die ETH Max Supply wird üblicherweise zwischen ETH (L1) und zkSync (L2) eingesetzt.",
+                    "text": "JulioBotPro verwendet zkSync, eine Layer-2-Skalierungslösung, die auf ETH basiert. Die ETH Max Supply wird üblicherweise zwischen ETH (L1) und zkSync (L2) eingesetzt.",
                     "updated": 1701031853831
                 }
             ]
@@ -285,21 +285,21 @@
         },
         {
             "style": "Success",
-            "text": "Learn more about the Superalgos SA Token on the website.",
+            "text": "Learn more about the JulioBotPro SA Token on the website.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Узнайте больше о токене Superalgos SA на веб-сайте.",
+                    "text": "Узнайте больше о токене JulioBotPro SA на веб-сайте.",
                     "updated": 1638298987604
                 },
                 {
                     "language": "TR",
-                    "text": "Web sitesinde Superalgos SA Simgesi hakkında daha fazla bilgi edinebilirsiniz.",
+                    "text": "Web sitesinde JulioBotPro SA Simgesi hakkında daha fazla bilgi edinebilirsiniz.",
                     "updated": 1642711932425
                 },
                 {
                     "language": "DE",
-                    "text": "Erfahren Sie mehr über den Superalgos SA Token auf der Website.",
+                    "text": "Erfahren Sie mehr über den JulioBotPro SA Token auf der Website.",
                     "updated": 1701031940994
                 }
             ]

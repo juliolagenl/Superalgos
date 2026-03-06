@@ -1,21 +1,21 @@
 {
     "type": "Slack Bot",
     "definition": {
-        "text": "The Slack Bot node is used for defining the configuration for a Slack Bot. This bot allows Superalgos to send announcements to a Slack channel or Direct Message. Use the Getting Started guide in the Slack API Documentation for more details.",
+        "text": "The Slack Bot node is used for defining the configuration for a Slack Bot. This bot allows JulioBotPro to send announcements to a Slack channel or Direct Message. Use the Getting Started guide in the Slack API Documentation for more details.",
         "translations": [
             {
                 "language": "RU",
-                "text": "Узел Slack Bot используется для определения конфигурации Slack Bot. Этот бот позволяет Superalgos отправлять объявления в канал Slack или прямые сообщения. Для получения более подробной информации воспользуйтесь руководством по началу работы в документации Slack API.",
+                "text": "Узел Slack Bot используется для определения конфигурации Slack Bot. Этот бот позволяет JulioBotPro отправлять объявления в канал Slack или прямые сообщения. Для получения более подробной информации воспользуйтесь руководством по началу работы в документации Slack API.",
                 "updated": 1645193948180
             },
             {
                 "language": "TR",
-                "text": "Slack Bot düğümü, bir Slack Bot için yapılandırmayı tanımlamak için kullanılır. Bu bot, Superalgos'un bir Slack kanalına veya Doğrudan Mesaja duyurular göndermesini sağlar. Daha fazla ayrıntı için Slack API Dokümantasyonu'ndaki Başlarken kılavuzunu kullanın.",
+                "text": "Slack Bot düğümü, bir Slack Bot için yapılandırmayı tanımlamak için kullanılır. Bu bot, JulioBotPro'un bir Slack kanalına veya Doğrudan Mesaja duyurular göndermesini sağlar. Daha fazla ayrıntı için Slack API Dokümantasyonu'ndaki Başlarken kılavuzunu kullanın.",
                 "updated": 1654396215624
             },
             {
                 "language": "DE",
-                "text": "Der Slack-Bot-Knoten dient zur Definition der Konfiguration für einen Slack-Bot. Dieser Bot ermöglicht es Superalgos, Ankündigungen an einen Slack-Kanal oder eine Direktnachricht zu senden. Verwenden Sie die Anleitung \"Erste Schritte\" in der Slack-API-Dokumentation für weitere Details.",
+                "text": "Der Slack-Bot-Knoten dient zur Definition der Konfiguration für einen Slack-Bot. Dieser Bot ermöglicht es JulioBotPro, Ankündigungen an einen Slack-Kanal oder eine Direktnachricht zu senden. Verwenden Sie die Anleitung \"Erste Schritte\" in der Slack-API-Dokumentation für weitere Details.",
                 "updated": 1705871944018
             }
         ]

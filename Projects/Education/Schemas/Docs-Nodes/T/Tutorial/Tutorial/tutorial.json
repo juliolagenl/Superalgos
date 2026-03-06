@@ -560,28 +560,28 @@
         },
         {
             "style": "Text",
-            "text": "The above configuration places the balance.png icon of the Superalgos project in the table of the corresponding Docs page (see the docs property below).",
+            "text": "The above configuration places the balance.png icon of the JulioBotPro project in the table of the corresponding Docs page (see the docs property below).",
             "updated": 1617635461827,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Die obige Konfiguration platziert das Symbol balance.png des Superalgos-Projekts in der Tabelle der entsprechenden Docs-Seite (siehe die docs Eigenschaft unten).",
+                    "text": "Die obige Konfiguration platziert das Symbol balance.png des JulioBotPro-Projekts in der Tabelle der entsprechenden Docs-Seite (siehe die docs Eigenschaft unten).",
                     "updated": 1633977851249,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Приведенная выше конфигурация помещает значок balance.png проекта Superalgos в таблицу на соответствующей странице Docs (см. Свойство docs ниже).",
+                    "text": "Приведенная выше конфигурация помещает значок balance.png проекта JulioBotPro в таблицу на соответствующей странице Docs (см. Свойство docs ниже).",
                     "updated": 1638341767468
                 },
                 {
                     "language": "ES",
-                    "text": "La configuración anterior coloca el ícono balance.png del proyecto Superalgos en la tabla de la página de Documentos correspondiente (consulte la propiedad de documentos a continuación).",
+                    "text": "La configuración anterior coloca el ícono balance.png del proyecto JulioBotPro en la tabla de la página de Documentos correspondiente (consulte la propiedad de documentos a continuación).",
                     "updated": 1640106770457
                 },
                 {
                     "language": "TR",
-                    "text": "Yukarıdaki yapılandırma, Superalgos projesinin Balance.png simgesini ilgili Dokümanlar sayfasının tablosuna yerleştirir (aşağıdaki dokümanlar özelliğine bakın).",
+                    "text": "Yukarıdaki yapılandırma, JulioBotPro projesinin Balance.png simgesini ilgili Dokümanlar sayfasının tablosuna yerleştirir (aşağıdaki dokümanlar özelliğine bakın).",
                     "updated": 1652014931017
                 }
             ]

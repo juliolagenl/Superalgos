@@ -2,7 +2,7 @@ import "./Post.css"
 import React, {useState} from 'react';
 import {useDispatch} from 'react-redux'
 import {Avatar, Typography} from "@mui/material";
-import pic from "../../images/superalgos.png"
+import pic from "../../images/juliobotpro.png"
 import {useNavigate, useParams} from "react-router-dom";
 import PostFooter from "../postFooter/PostFooter";
 

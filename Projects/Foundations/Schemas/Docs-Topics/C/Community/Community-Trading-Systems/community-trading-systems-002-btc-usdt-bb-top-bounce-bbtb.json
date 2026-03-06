@@ -54,33 +54,33 @@
         },
         {
             "style": "Text",
-            "text": "The trading system conforms to the Superalgos Trading Protocol, therefore, it may function as a fully automated trading system. People not interested in trading automation may still obtain the strategy’s rules (situations, conditions, and formulas) from the design space and use the set of rules as they see fit.",
+            "text": "The trading system conforms to the JulioBotPro Trading Protocol, therefore, it may function as a fully automated trading system. People not interested in trading automation may still obtain the strategy’s rules (situations, conditions, and formulas) from the design space and use the set of rules as they see fit.",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Ticaret sistemi Superalgos Ticaret Protokolüne uygundur, bu nedenle tam otomatik bir ticaret sistemi olarak işlev görebilir. Ticaret otomasyonu ile ilgilenmeyen kişiler yine de stratejinin kurallarını (durumlar, koşullar ve formüller) tasarım alanından alabilir ve uygun gördükleri şekilde kurallar dizisini kullanabilirler.",
+                    "text": "Ticaret sistemi JulioBotPro Ticaret Protokolüne uygundur, bu nedenle tam otomatik bir ticaret sistemi olarak işlev görebilir. Ticaret otomasyonu ile ilgilenmeyen kişiler yine de stratejinin kurallarını (durumlar, koşullar ve formüller) tasarım alanından alabilir ve uygun gördükleri şekilde kurallar dizisini kullanabilirler.",
                     "updated": 1644670895414
                 },
                 {
                     "language": "DE",
-                    "text": "Das Handelssystem entspricht dem Superalgos Trading Protocol und kann daher wie ein vollautomatisches Handelssystem funktionieren. Personen, die nicht an einer Automatisierung des Handels interessiert sind, können die Regeln der Strategie (Situationen, Bedingungen und Formeln) aus dem Design Space beziehen und das Regelwerk nach eigenem Ermessen nutzen.",
+                    "text": "Das Handelssystem entspricht dem JulioBotPro Trading Protocol und kann daher wie ein vollautomatisches Handelssystem funktionieren. Personen, die nicht an einer Automatisierung des Handels interessiert sind, können die Regeln der Strategie (Situationen, Bedingungen und Formeln) aus dem Design Space beziehen und das Regelwerk nach eigenem Ermessen nutzen.",
                     "updated": 1651092056726
                 }
             ]
         },
         {
             "style": "Note",
-            "text": "BB Top Bounce is available on the BB-Top-Bounce.json Native Workspaces hipping with Superalgos.",
+            "text": "BB Top Bounce is available on the BB-Top-Bounce.json Native Workspaces hipping with JulioBotPro.",
             "updated": 1611678276521,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Not: BB Top Bounce, Superalgos ile birlikte gönderilen BB-Top-Bounce.json eklenti çalışma alanında mevcuttur.",
+                    "text": "Not: BB Top Bounce, JulioBotPro ile birlikte gönderilen BB-Top-Bounce.json eklenti çalışma alanında mevcuttur.",
                     "updated": 1644670912525
                 },
                 {
                     "language": "DE",
-                    "text": "BB Top Bounce ist im Plugin-Arbeitsbereich BB-Top-Bounce.json verfügbar, der mit Superalgos ausgeliefert wird.",
+                    "text": "BB Top Bounce ist im Plugin-Arbeitsbereich BB-Top-Bounce.json verfügbar, der mit JulioBotPro ausgeliefert wird.",
                     "updated": 1651092072301
                 }
             ]
@@ -516,16 +516,16 @@
         },
         {
             "style": "Text",
-            "text": "The strategy is designed with the one-hour time frame as the main decision-making instance, meaning that it makes trigger and take position decisions upon the closing of the one-hour candle. That said, when running live on Superalgos, it should be run on the 1-minute time frame to allow quick reactions when evaluating take profit and stop loss targets.",
+            "text": "The strategy is designed with the one-hour time frame as the main decision-making instance, meaning that it makes trigger and take position decisions upon the closing of the one-hour candle. That said, when running live on JulioBotPro, it should be run on the 1-minute time frame to allow quick reactions when evaluating take profit and stop loss targets.",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Strateji, ana karar verme örneği olarak bir saatlik zaman çerçevesi ile tasarlanmıştır, yani bir saatlik mumun kapanması üzerine tetikleme yapar ve pozisyon kararları alır. Bununla birlikte, Superalgos'ta canlı yayınlanırken, kar al ve zararı durdur hedeflerini değerlendirirken hızlı tepkilere izin vermek için 1 dakikalık zaman çerçevesinde çalıştırılmalıdır.",
+                    "text": "Strateji, ana karar verme örneği olarak bir saatlik zaman çerçevesi ile tasarlanmıştır, yani bir saatlik mumun kapanması üzerine tetikleme yapar ve pozisyon kararları alır. Bununla birlikte, JulioBotPro'ta canlı yayınlanırken, kar al ve zararı durdur hedeflerini değerlendirirken hızlı tepkilere izin vermek için 1 dakikalık zaman çerçevesinde çalıştırılmalıdır.",
                     "updated": 1644671366898
                 },
                 {
                     "language": "DE",
-                    "text": "Die Strategie wurde mit dem 1-Stunden-Zeitrahmen als Hauptentscheidungsinstanz entwickelt, was bedeutet, dass sie Trigger- und Positionsentscheidungen beim Schließen der 1-Stunden-Kerze trifft. Das heißt, wenn sie live auf Superalgos läuft, sollte sie auf dem 1-Minuten-Zeitrahmen ausgeführt werden, um schnelle Reaktionen bei der Bewertung von Take-Profit- und Stop-Loss-Zielen zu ermöglichen.",
+                    "text": "Die Strategie wurde mit dem 1-Stunden-Zeitrahmen als Hauptentscheidungsinstanz entwickelt, was bedeutet, dass sie Trigger- und Positionsentscheidungen beim Schließen der 1-Stunden-Kerze trifft. Das heißt, wenn sie live auf JulioBotPro läuft, sollte sie auf dem 1-Minuten-Zeitrahmen ausgeführt werden, um schnelle Reaktionen bei der Bewertung von Take-Profit- und Stop-Loss-Zielen zu ermöglichen.",
                     "updated": 1651092774053
                 }
             ]

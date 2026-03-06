@@ -27,7 +27,7 @@ const http = axios.create({
     };
 
 
-    // Used at the Sign Up process when to create a new Superalgos User Profile or to use an existing one.
+    // Used at the Sign Up process when to create a new JulioBotPro User Profile or to use an existing one.
     async function createProfile(profileData, personaName) {
         return http.post('/users/create-profile', profileData)
                 .then(async response => {

@@ -34,7 +34,7 @@
         "compatibleTypes": "->Available Storage->"
     },
     "referencingRules": {
-        "compatibleTypes": "->Github Storage Container->Superalgos Storage Container->"
+        "compatibleTypes": "->Github Storage Container->JulioBotPro Storage Container->"
     },
     "propertyNameAtParent": "storageContainerReferences",
     "childrenNodesProperties": [],

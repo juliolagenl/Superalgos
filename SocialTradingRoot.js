@@ -12,13 +12,13 @@ exports.newSocialTradingRoot = function newSocialTradingRoot() {
 
     async function run(debugSettings, uiType) {
         /* 
-        The ST object is accessible everywhere at the Superalgos Social Trading App.
+        The ST object is accessible everywhere at the JulioBotPro Social Trading App.
         It provides access to all modules built for this App.
         */
         global.ST = {}
         /* 
-        The SA object is accessible everywhere at the Superalgos Social Trading App.
-        It provides access to all modules built for Superalgos in general.
+        The SA object is accessible everywhere at the JulioBotPro Social Trading App.
+        It provides access to all modules built for JulioBotPro in general.
         */
         global.SA = {}
         
@@ -32,7 +32,7 @@ exports.newSocialTradingRoot = function newSocialTradingRoot() {
         }
         /*
         Here we are defining the cryptographic identity which will be used by this App to
-        identify itself with the Superalgos P2P Network.
+        identify itself with the JulioBotPro P2P Network.
         */
         if (debugSettings !== undefined && debugSettings.SOCIALTRADING_APP_SIGNING_ACCOUNT !== undefined) {
             global.env.SOCIALTRADING_APP_SIGNING_ACCOUNT = debugSettings.SOCIALTRADING_APP_SIGNING_ACCOUNT
@@ -86,7 +86,7 @@ exports.newSocialTradingRoot = function newSocialTradingRoot() {
         let SECRETS = require('./Secrets.js').newSecrets()
         SECRETS.initialize()
         /*
-        The UI Object is accessible everywhere at the Superalgos Social Trading App.
+        The UI Object is accessible everywhere at the JulioBotPro Social Trading App.
         It provides access to all UI helper modules.
         */
         global.UI = {
@@ -106,7 +106,7 @@ exports.newSocialTradingRoot = function newSocialTradingRoot() {
         async function run() {
             ST.app = require('./Social-Trading/SocialTradingApp.js').newSocialTradingApp()
             await ST.app.run()
-            console.log('Superalgos Social Trading App is Running!')
+            console.log('JulioBotPro Social Trading App is Running!')
         }
     
         function setupRootObject(rootObject, rootObjectName) {

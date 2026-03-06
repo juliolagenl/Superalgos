@@ -1,4 +1,4 @@
-package com.devosonder.superalgostranslate.app.util;
+package com.devosonder.juliobotprotranslate.app.util;
 
 import java.util.List;
 

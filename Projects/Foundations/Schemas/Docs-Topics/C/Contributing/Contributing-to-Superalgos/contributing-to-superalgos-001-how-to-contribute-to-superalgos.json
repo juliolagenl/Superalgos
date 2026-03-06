@@ -1,7 +1,7 @@
 {
-    "topic": "Contributing to Superalgos",
+    "topic": "Contributing to JulioBotPro",
     "pageNumber": 1,
-    "type": "How to Contribute to Superalgos",
+    "type": "How to Contribute to JulioBotPro",
     "definition": {
         "text": "This topic covers the logistics and details of how to contribute different kinds of assets to the project, including a Trading System, a Data Mine, icons, documentation, translations, tutorials, and so on.",
         "updated": 1618323854276,
@@ -58,41 +58,41 @@
         },
         {
             "style": "Success",
-            "text": "If there is no explanation about the type of asset you wish to contribute, please reach out to the team in the Superalgos Community Group!",
+            "text": "If there is no explanation about the type of asset you wish to contribute, please reach out to the team in the JulioBotPro Community Group!",
             "updated": 1617032427271,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Si no hay una explicación sobre el tipo de activo que desea contribuir, comuníquese con el equipo en el Superalgos Community Group!",
+                    "text": "Si no hay una explicación sobre el tipo de activo que desea contribuir, comuníquese con el equipo en el JulioBotPro Community Group!",
                     "updated": 1636726430146
                 },
                 {
                     "language": "TR",
-                    "text": "İpucu: Katkıda bulunmak istediğiniz varlığın türü hakkında herhangi bir açıklama yoksa, lütfen Superalgos Topluluk Grubundaki ( Community Group ) ekibe ulaşın!",
+                    "text": "İpucu: Katkıda bulunmak istediğiniz varlığın türü hakkında herhangi bir açıklama yoksa, lütfen JulioBotPro Topluluk Grubundaki ( Community Group ) ekibe ulaşın!",
                     "updated": 1645289649757
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn es keine Erklärung für die Art des assets gibt, das Sie beitragen möchten, wenden Sie sich bitte an das Team in der Superalgos Community Group!",
+                    "text": "Wenn es keine Erklärung für die Art des assets gibt, das Sie beitragen möchten, wenden Sie sich bitte an das Team in der JulioBotPro Community Group!",
                     "updated": 1681493878158
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "For a general overview of what contributing to the Superalgos Project works, please check the following page on the website:",
+            "text": "For a general overview of what contributing to the JulioBotPro Project works, please check the following page on the website:",
             "updated": 1660465537443,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Einen allgemeinen Überblick darüber, wie ein Beitrag zum Superalgos-Projekt (Superalgos Project) funktioniert, finden Sie auf der folgenden Seite der Website:",
+                    "text": "Einen allgemeinen Überblick darüber, wie ein Beitrag zum JulioBotPro-Projekt (JulioBotPro Project) funktioniert, finden Sie auf der folgenden Seite der Website:",
                     "updated": 1681493899809
                 }
             ]
         },
         {
             "style": "Link",
-            "text": "Contribute to Superalgos->superalgos.org/community-contribute.shtml",
+            "text": "Contribute to JulioBotPro->juliobotpro.org/community-contribute.shtml",
             "updated": 1660465584835
         }
     ]

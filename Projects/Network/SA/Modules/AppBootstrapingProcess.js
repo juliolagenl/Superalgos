@@ -355,7 +355,7 @@ exports.newNetworkModulesAppBootstrapingProcess = function newNetworkModulesAppB
 
                     storageContainers = SA.projects.visualScripting.utilities.nodeFunctions.nodeBranchToArray(userProfile.userStorage, 'Github Storage Container')
                     addContainersToMemoryMap()
-                    storageContainers = SA.projects.visualScripting.utilities.nodeFunctions.nodeBranchToArray(userProfile.userStorage, 'Superalgos Storage Container')
+                    storageContainers = SA.projects.visualScripting.utilities.nodeFunctions.nodeBranchToArray(userProfile.userStorage, 'JulioBotPro Storage Container')
                     addContainersToMemoryMap()
 
                     function addContainersToMemoryMap() {

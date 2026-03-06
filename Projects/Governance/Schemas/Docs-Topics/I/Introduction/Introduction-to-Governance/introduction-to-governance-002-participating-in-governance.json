@@ -58,26 +58,26 @@
         },
         {
             "style": "Text",
-            "text": "Your User Profile points to a Superalgos SA Token address you create from within Superalgos. You validate your address by signing a cryptographic proof, also from within Superalgos, so that the system becomes aware of the number of tokens in the address, and assigns your profile an equivalent amount of Token Power.",
+            "text": "Your User Profile points to a JulioBotPro SA Token address you create from within JulioBotPro. You validate your address by signing a cryptographic proof, also from within JulioBotPro, so that the system becomes aware of the number of tokens in the address, and assigns your profile an equivalent amount of Token Power.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Tus puntos del User Profile marcan una dirección de Superalgos SA Token que creas desde dentro de Superalgos. Valida tu dirección confirmando una prueba de firma criptográfica, también desde Superalgos, entonces el sistema se da cuenta de la cantidad de tokens en tu dirección, y te asigna a tu profile el monto equivalente de Token Power.",
+                    "text": "Tus puntos del User Profile marcan una dirección de JulioBotPro SA Token que creas desde dentro de JulioBotPro. Valida tu dirección confirmando una prueba de firma criptográfica, también desde JulioBotPro, entonces el sistema se da cuenta de la cantidad de tokens en tu dirección, y te asigna a tu profile el monto equivalente de Token Power.",
                     "updated": 1682594264020
                 },
                 {
                     "language": "RU",
-                    "text": "Ваш профиль пользователя User Profile указывает на адрес Superalgos SA Token, который вы создаете в Superalgos. Вы подтверждаете свой адрес, подписывая криптографическое доказательство, также из Superalgos, чтобы система знала количество токенов в адресе и присваивала вашему профилю эквивалентное количество Token Power.",
+                    "text": "Ваш профиль пользователя User Profile указывает на адрес JulioBotPro SA Token, который вы создаете в JulioBotPro. Вы подтверждаете свой адрес, подписывая криптографическое доказательство, также из JulioBotPro, чтобы система знала количество токенов в адресе и присваивала вашему профилю эквивалентное количество Token Power.",
                     "updated": 1638978834505
                 },
                 {
                     "language": "TR",
-                    "text": "Kullanıcı Profiliniz (User Profile), Superalgos içinden oluşturduğunuz bir Superalgos SA Token adresini işaret eder. Sistemin adresteki jeton sayısından haberdar olması ve profilinize eşdeğer miktarda Token Gücü ataması için Superalgos içinden de bir kriptografik kanıt imzalayarak adresinizi doğrularsınız.",
+                    "text": "Kullanıcı Profiliniz (User Profile), JulioBotPro içinden oluşturduğunuz bir JulioBotPro SA Token adresini işaret eder. Sistemin adresteki jeton sayısından haberdar olması ve profilinize eşdeğer miktarda Token Gücü ataması için JulioBotPro içinden de bir kriptografik kanıt imzalayarak adresinizi doğrularsınız.",
                     "updated": 1645181863350
                 },
                 {
                     "language": "DE",
-                    "text": "Ihr Benutzerprofil (User Profile) verweist auf eine Superalgos SA Token Adresse, die Sie innerhalb von Superalgos erstellen. Sie validieren Ihre Adresse, indem Sie einen kryptografischen Beweis unterschreiben, ebenfalls von Superalgos aus, so dass das System die Anzahl der Token in der Adresse erkennt und Ihrem Profil eine entsprechende Menge an Token Power zuweist.",
+                    "text": "Ihr Benutzerprofil (User Profile) verweist auf eine JulioBotPro SA Token Adresse, die Sie innerhalb von JulioBotPro erstellen. Sie validieren Ihre Adresse, indem Sie einen kryptografischen Beweis unterschreiben, ebenfalls von JulioBotPro aus, so dass das System die Anzahl der Token in der Adresse erkennt und Ihrem Profil eine entsprechende Menge an Token Power zuweist.",
                     "updated": 1676839479796
                 }
             ]

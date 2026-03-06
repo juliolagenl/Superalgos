@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 110,
     "type": "Tutorial Step - Monitoring the Fun Way!",
     "definition": {
@@ -52,44 +52,44 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Superalgos produces the same kind of simulations you fell in love with for live sessions too, in realtime!",
+            "text": "JulioBotPro produces the same kind of simulations you fell in love with for live sessions too, in realtime!",
             "updated": 1616435345542,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos produce lo stesso tipo di simulazioni di cui ti sei innamorato anche per le live sessions, e lo fa in tempo reale!",
+                    "text": "JulioBotPro produce lo stesso tipo di simulazioni di cui ti sei innamorato anche per le live sessions, e lo fa in tempo reale!",
                     "updated": 1618071876792,
                     "style": "Text"
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos también produce el mismo tipo de simulaciones que te enamoraron para las sesiones en vivo, ¡en tiempo real!",
+                    "text": "JulioBotPro también produce el mismo tipo de simulaciones que te enamoraron para las sesiones en vivo, ¡en tiempo real!",
                     "updated": 1624485018498,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos produziert die gleiche Art von Simulationen, in die Sie sich verliebt haben, auch für Live-Sessions, in Echtzeit!",
+                    "text": "JulioBotPro produziert die gleiche Art von Simulationen, in die Sie sich verliebt haben, auch für Live-Sessions, in Echtzeit!",
                     "updated": 1634245526070
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, gerçek zamanlı olarak canlı oturumlar için de aşık olduğunuz simülasyonları üretir!",
+                    "text": "JulioBotPro, gerçek zamanlı olarak canlı oturumlar için de aşık olduğunuz simülasyonları üretir!",
                     "updated": 1636632876142
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos menghasilkan simulasi yang akan kamu cintai serta live sessions juga, secara realtime!",
+                    "text": "JulioBotPro menghasilkan simulasi yang akan kamu cintai serta live sessions juga, secara realtime!",
                     "updated": 1640596334283
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos производит те ж�� симуляции, в которые вы влюбились, и для живых сессий, в реальном времени!",
+                    "text": "JulioBotPro производит те ж�� симуляции, в которые вы влюбились, и для живых сессий, в реальном времени!",
                     "updated": 1642771958690
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos produceert hetzelfde soort simulaties waar je verliefd op werd, ook voor live sessies, in realtime!",
+                    "text": "JulioBotPro produceert hetzelfde soort simulaties waar je verliefd op werd, ook voor live sessies, in realtime!",
                     "updated": 1667135923524
                 }
             ]

@@ -11,7 +11,7 @@ exports.runCommands = function runCommands() {
 
     const message = `
 USAGE:
-    ${chalk.red('superalgos run')} ${chalk.italic.red('[command] [options]')}
+    ${chalk.red('juliobotpro run')} ${chalk.italic.red('[command] [options]')}
         
 COMMANDS:
     - ${chalk.red('platform')}

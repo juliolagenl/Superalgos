@@ -19,7 +19,7 @@ const forkPluginReposPromise = async (resolve) => {
   }
   const octokit = new Octokit({
     auth: token,
-    userAgent: 'Superalgos'
+    userAgent: 'JulioBotPro'
   })
   let reponsesCount = 0
   for (const propertyName in global.env.PROJECT_PLUGIN_MAP) {
@@ -30,16 +30,16 @@ const forkPluginReposPromise = async (resolve) => {
       repo: repo,
     })
       .then(async () => {
-        console.log('[INFO] Dont need to fork plugin repo Superalgos/' + repo + ' because a fork already exists at the ' + username + ' account.')
+        console.log('[INFO] Dont need to fork plugin repo JulioBotPro/' + repo + ' because a fork already exists at the ' + username + ' account.')
         reponsesCount++
         if (reponsesCount === Object.keys(global.env.PROJECT_PLUGIN_MAP).length) { resolve() }
       })
       .catch(async () => {
         await octokit.repos.createFork({
-          owner: 'Superalgos',
+          owner: 'JulioBotPro',
           repo: repo
         })
-        console.log('[INFO] Plugin repo Superalgos/' + repo + ' forked into the ' + username + ' account.')
+        console.log('[INFO] Plugin repo JulioBotPro/' + repo + ' forked into the ' + username + ' account.')
         reponsesCount++
         if (reponsesCount === Object.keys(global.env.PROJECT_PLUGIN_MAP).length) { resolve() }
       })
@@ -85,7 +85,7 @@ const cloneTheRepoPromise = async (resolve) => {
         } else {
           console.log('[INFO] Cloning repo ' + global.env.PROJECT_PLUGIN_MAP[propertyName].repo + ' succeed.')
           /*
-          Final step is to set the remote to the main Superalgos account.
+          Final step is to set the remote to the main JulioBotPro account.
           */
           const options = {
             baseDir: cloneDir,
@@ -94,7 +94,7 @@ const cloneTheRepoPromise = async (resolve) => {
           }
           const git = simpleGit(options)
 
-          await git.addRemote('upstream', `https://github.com/Superalgos/${global.env.PROJECT_PLUGIN_MAP[propertyName].repo}`)
+          await git.addRemote('upstream', `https://github.com/JulioBotPro/${global.env.PROJECT_PLUGIN_MAP[propertyName].repo}`)
             .then(() => {
               console.log('[INFO] Setup of repo ' + global.env.PROJECT_PLUGIN_MAP[propertyName].repo + ' succeed.')
               resolve()

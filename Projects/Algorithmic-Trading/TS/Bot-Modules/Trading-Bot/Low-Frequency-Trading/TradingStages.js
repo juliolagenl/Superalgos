@@ -88,6 +88,7 @@ exports.newAlgorithmicTradingBotModulesTradingStages = function (processIndex) {
 
     function updateChart(pChart, pExchange, pMarket) {
         snapshotsModuleObject.updateChart(pChart, pExchange, pMarket)
+        tradingPositionModuleObject.updateChart(pChart)
     }
 
     function mantain() {
@@ -916,7 +917,7 @@ exports.newAlgorithmicTradingBotModulesTradingStages = function (processIndex) {
                 /* Exit Position size and rate */
                 await tradingSystem.evalFormulas(tradingSystemStage.initialTargets, 'Initial Targets')
                 if (tradingPositionModuleObject.initialTargets(tradingSystemStage, tradingEngineStage) === false) {
-                    changeStageStatus('Close Stage', 'Opem')
+                    changeStageStatus('Close Stage', 'Open')
                     changeStageStatus('Close Stage', 'Closed', 'Position Size Zero')
                     return
                 }
@@ -1035,7 +1036,6 @@ exports.newAlgorithmicTradingBotModulesTradingStages = function (processIndex) {
         initialized to their defaults.
         */
         if (tradingEngine.tradingCurrent.position.status.value !== 'Open' && tradingEngine.tradingCurrent.position.status.value !== 'Closing') { return }
-        if (tradingEngine.tradingCurrent.position.status.value !== 'Close' && tradingEngine.tradingCurrent.position.status.value !== 'Closing') { return }
         if (
             (
                 tradingEngine.tradingCurrent.strategyTriggerStage.status.value === 'Closed' ||

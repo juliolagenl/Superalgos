@@ -7,7 +7,7 @@ const fatalErrorHelp = () => {
   console.log('* If your device does not have MORE than 8GB of RAM then please use the minMemo option.')
   console.log('* Do not use this app if your OS does not have a user interface.')
   console.log('')
-  console.log('If you continue having trouble starting the Superalgos Dashboards Client try:')
+  console.log('If you continue having trouble starting the JulioBotPro Dashboards Client try:')
   console.log('')
   console.log('node dashboards minMemo')
   return 'fatal error help message displayed'
@@ -24,15 +24,15 @@ const runDashboards = () => {
     process.argv.includes("/h") ||
     process.argv.includes("/help")) {
 
-    console.log('Superalgos Dashboard App')
+    console.log('JulioBotPro Dashboard App')
     console.log('')
     console.log('VERSION:               ' + require('../package.json').version)
     console.log('')
-    console.log('WEB:                   https://www.superalgos.org')
+    console.log('WEB:                   https://www.juliobotpro.org')
     console.log('')
-    console.log('GITHUB:                https://www.github.com/Superalgos')
+    console.log('GITHUB:                https://www.github.com/JulioBotPro')
     console.log('')
-    console.log('TELEGRAM COMMUNITY:    https://t.me/superalgoscommunity')
+    console.log('TELEGRAM COMMUNITY:    https://t.me/juliobotprocommunity')
     console.log('')
     console.log('USAGE:                 node dashboards [options]')
     console.log('')
@@ -59,13 +59,13 @@ const runDashboards = () => {
     options = {
         stdio: 'inherit'
     }
-    console.log("Total RAM available for Superalgos Dashboards App is ....................... 512 MB")
+    console.log("Total RAM available for JulioBotPro Dashboards App is ....................... 512 MB")
   } else {
     options = {
         execArgv: [maxOldSpaceSize],
         stdio: 'inherit'
     }
-    console.log("Total RAM available for Superalgos Dashboard App is ....................... " + (optimalRAM / 1024).toFixed(2) + " GB")
+    console.log("Total RAM available for JulioBotPro Dashboard App is ....................... " + (optimalRAM / 1024).toFixed(2) + " GB")
     console.log('')
     console.log('If you would like to enable less RAM than that, use the minMemo flag. Note: RAM will be allocated only if needed.')
   }
@@ -101,7 +101,7 @@ const runDashboards = () => {
         return 'client running'
     } catch (err) {
         console.log('')
-        console.log('Failed to create Superalgos Dashboards Client Process.')
+        console.log('Failed to create JulioBotPro Dashboards Client Process.')
         console.log('')
 
         fatalErrorHelp()

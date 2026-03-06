@@ -3,17 +3,17 @@
     "pageNumber": "2",
     "type": "Trading Farms - Set Up a Network of Nodes",
     "definition": {
-        "text": "Install Superalgos on each machine, to then create and set up a network node for each machine. ",
+        "text": "Install JulioBotPro on each machine, to then create and set up a network node for each machine. ",
         "updated": 1614352888183,
         "translations": [
             {
                 "language": "DE",
-                "text": "Installieren Sie Superalgos auf jedem Rechner, um dann für jeden Rechner eine Netzwerknode (Netzwerk Knoten) zu erstellen und einzurichten.",
+                "text": "Installieren Sie JulioBotPro auf jedem Rechner, um dann für jeden Rechner eine Netzwerknode (Netzwerk Knoten) zu erstellen und einzurichten.",
                 "updated": 1678055068912
             },
             {
                 "language": "RU",
-                "text": "Установите Superalgos на каждую машину, чтобы затем создать и настроить сетевой узел для каждой машины.",
+                "text": "Установите JulioBotPro на каждую машину, чтобы затем создать и настроить сетевой узел для каждой машины.",
                 "updated": 1640364746482
             }
         ]
@@ -502,16 +502,16 @@
         },
         {
             "style": "Text",
-            "text": "1. Set up Superalgos on each machine. Once Superalgos is installed, run the system for the first time using the node run noBrowser command. The noBrowser parameter runs the Client without firing up the UI.",
+            "text": "1. Set up JulioBotPro on each machine. Once JulioBotPro is installed, run the system for the first time using the node run noBrowser command. The noBrowser parameter runs the Client without firing up the UI.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "1. Richten Sie Superalgos den Rechnern die sie dafür nutzen möchten. Sobald Superalgos installiert ist, starten Sie das System zum ersten Mal mit dem \" node run noBrowser \" Befehl. Der Parameter noBrowser führt den Client aus, ohne die Benutzeroberfläche (UI) zu starten.",
+                    "text": "1. Richten Sie JulioBotPro den Rechnern die sie dafür nutzen möchten. Sobald JulioBotPro installiert ist, starten Sie das System zum ersten Mal mit dem \" node run noBrowser \" Befehl. Der Parameter noBrowser führt den Client aus, ohne die Benutzeroberfläche (UI) zu starten.",
                     "updated": 1638029478889
                 },
                 {
                     "language": "RU",
-                    "text": "1. Установите Superalgos на каждой машине. После установки Superalgos запустите систему в первый раз с помощью команды node run noBrowser. Параметр noBrowser запускает клиент без запуска пользовательского интерфейса.",
+                    "text": "1. Установите JulioBotPro на каждой машине. После установки JulioBotPro запустите систему в первый раз с помощью команды node run noBrowser. Параметр noBrowser запускает клиент без запуска пользовательского интерфейса.",
                     "updated": 1640367889174
                 }
             ]
@@ -534,16 +534,16 @@
         },
         {
             "style": "Text",
-            "text": "You may access the home node locally, that is, running the browser on the machine where the home node is running, or you may run the browser on any other machine in the physical network—even one not running Superalgos—by navigating to the home node’s IP address.",
+            "text": "You may access the home node locally, that is, running the browser on the machine where the home node is running, or you may run the browser on any other machine in the physical network—even one not running JulioBotPro—by navigating to the home node’s IP address.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Sie können auf die home node lokal zugreifen, d. h. den Browser auf dem Rechner ausführen, auf dem die home node läuft, oder Sie können den Browser auf einem beliebigen anderen Rechner im physischen Netzwerk ausführen - auch auf einem, auf dem Superalgos nicht läuft , indem Sie zur IP-Adresse der home node navigieren.",
+                    "text": "Sie können auf die home node lokal zugreifen, d. h. den Browser auf dem Rechner ausführen, auf dem die home node läuft, oder Sie können den Browser auf einem beliebigen anderen Rechner im physischen Netzwerk ausführen - auch auf einem, auf dem JulioBotPro nicht läuft , indem Sie zur IP-Adresse der home node navigieren.",
                     "updated": 1638029674761
                 },
                 {
                     "language": "RU",
-                    "text": "Вы можете получить доступ к узлу home локально, то есть запустив браузер на машине, на которой запущен узел home, или вы можете запустить браузер на любой другой машине в физической сети - даже на той, на которой не запущен Superalgos - перейдя на IP-адрес узла home.",
+                    "text": "Вы можете получить доступ к узлу home локально, то есть запустив браузер на машине, на которой запущен узел home, или вы можете запустить браузер на любой другой машине в физической сети - даже на той, на которой не запущен JulioBotPro - перейдя на IP-адрес узла home.",
                     "updated": 1640368045668
                 }
             ]
@@ -632,16 +632,16 @@
         },
         {
             "style": "Text",
-            "text": "To add a network node, select Add LAN Network Node on the Superalgos Network node menu. A network node is added along with the basic structure of nodes to set up a node.",
+            "text": "To add a network node, select Add LAN Network Node on the JulioBotPro Network node menu. A network node is added along with the basic structure of nodes to set up a node.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Um eine Network Node hinzuzufügen, wählen Sie die Add LAN Network Node im Superalgos Network Node Menü. Eine Network Node wird zusammen mit der Grundstruktur der Nodes zum Einrichten einer Node hinzugefügt.",
+                    "text": "Um eine Network Node hinzuzufügen, wählen Sie die Add LAN Network Node im JulioBotPro Network Node Menü. Eine Network Node wird zusammen mit der Grundstruktur der Nodes zum Einrichten einer Node hinzugefügt.",
                     "updated": 1638030176456
                 },
                 {
                     "language": "RU",
-                    "text": "Чтобы добавить сетевой узел, выберите Add LAN Network Node в меню узла Superalgos Network. Сетевой узел добавляется вместе с базовой структурой узлов для настройки узла.",
+                    "text": "Чтобы добавить сетевой узел, выберите Add LAN Network Node в меню узла JulioBotPro Network. Сетевой узел добавляется вместе с базовой структурой узлов для настройки узла.",
                     "updated": 1640368305563
                 }
             ]

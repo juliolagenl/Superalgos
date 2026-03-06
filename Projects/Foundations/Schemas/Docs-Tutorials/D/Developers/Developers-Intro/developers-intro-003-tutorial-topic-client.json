@@ -32,11 +32,11 @@
         },
         {
             "style": "Note",
-            "text": "The system holds all of its data and logs in the installation folder. The system does not modify&mdash;in any way&mdash;anything outside the installation folder. Deleting this folder completely removes Superalgos from the computer.",
+            "text": "The system holds all of its data and logs in the installation folder. The system does not modify&mdash;in any way&mdash;anything outside the installation folder. Deleting this folder completely removes JulioBotPro from the computer.",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Sistem tüm verilerini ve günlüklerini kurulum klasöründe tutar. Sistem, kurulum klasörü dışındaki hiçbir şeyi değiştirmez&mdash;hiçbir şekilde&mdash;değiştirmez. Bu klasörün silinmesi Superalgos'u bilgisayardan tamamen kaldırır.",
+                    "text": "Sistem tüm verilerini ve günlüklerini kurulum klasöründe tutar. Sistem, kurulum klasörü dışındaki hiçbir şeyi değiştirmez&mdash;hiçbir şekilde&mdash;değiştirmez. Bu klasörün silinmesi JulioBotPro'u bilgisayardan tamamen kaldırır.",
                     "updated": 1654393986671,
                     "style": "Note"
                 }

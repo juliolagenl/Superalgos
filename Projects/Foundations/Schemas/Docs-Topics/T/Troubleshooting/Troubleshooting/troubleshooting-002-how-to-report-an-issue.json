@@ -92,21 +92,21 @@
         },
         {
             "style": "Text",
-            "text": "Go to the Issues page in the Superalgos repository and use the search box to find issues that may be similar to yours.",
+            "text": "Go to the Issues page in the JulioBotPro repository and use the search box to find issues that may be similar to yours.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Перейдите на страницу Issues в репозитории Superalgos в GitHub.com и используйте поле поиска, чтобы найти проблемы, которые могут быть похожи на вашу.",
+                    "text": "Перейдите на страницу Issues в репозитории JulioBotPro в GitHub.com и используйте поле поиска, чтобы найти проблемы, которые могут быть похожи на вашу.",
                     "updated": 1640443410845
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos deposundaki Sorunlar sayfasına gidin ve sizinkine benzer olabilecek sorunları bulmak için arama kutusunu kullanın.",
+                    "text": "JulioBotPro deposundaki Sorunlar sayfasına gidin ve sizinkine benzer olabilecek sorunları bulmak için arama kutusunu kullanın.",
                     "updated": 1647857323801
                 },
                 {
                     "language": "DE",
-                    "text": "Gehen Sie auf die Seite \"Issues\" im Superalgos-Repository und verwenden Sie das Suchfeld, um Fehler zu finden, die Ihrem ähnlich sind. ",
+                    "text": "Gehen Sie auf die Seite \"Issues\" im JulioBotPro-Repository und verwenden Sie das Suchfeld, um Fehler zu finden, die Ihrem ähnlich sind. ",
                     "updated": 1678643208983
                 }
             ]
@@ -1010,21 +1010,21 @@
         },
         {
             "style": "Text",
-            "text": "In case the issue does not happen at the browser, for example, if it happens at the console, LICEcap is a lightweight, simple system that can help you capture GIF videos outside of Superalgos.",
+            "text": "In case the issue does not happen at the browser, for example, if it happens at the console, LICEcap is a lightweight, simple system that can help you capture GIF videos outside of JulioBotPro.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "В случае если проблема возникает не в браузере, а, например, в консоли, LICEcap - это легкая и простая система, которая поможет вам захватить GIF-видео вне Superalgos.",
+                    "text": "В случае если проблема возникает не в браузере, а, например, в консоли, LICEcap - это легкая и простая система, которая поможет вам захватить GIF-видео вне JulioBotPro.",
                     "updated": 1640444797164
                 },
                 {
                     "language": "TR",
-                    "text": "Sorunun tarayıcıda olmaması durumunda, örneğin konsolda olması durumunda LICEcap, Superalgos dışında GIF videoları çekmenize yardımcı olabilecek hafif ve basit bir sistemdir.",
+                    "text": "Sorunun tarayıcıda olmaması durumunda, örneğin konsolda olması durumunda LICEcap, JulioBotPro dışında GIF videoları çekmenize yardımcı olabilecek hafif ve basit bir sistemdir.",
                     "updated": 1647859151780
                 },
                 {
                     "language": "DE",
-                    "text": "Falls das Problem nicht im Browser auftritt, sondern z. B. an der Konsole, ist LICEcap ein leichtes, einfaches System, mit dem Sie GIF-Videos außerhalb von Superalgos aufnehmen können.",
+                    "text": "Falls das Problem nicht im Browser auftritt, sondern z. B. an der Konsole, ist LICEcap ein leichtes, einfaches System, mit dem Sie GIF-Videos außerhalb von JulioBotPro aufnehmen können.",
                     "updated": 1678644057687
                 }
             ]

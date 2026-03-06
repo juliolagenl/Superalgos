@@ -3,22 +3,22 @@
     "pageNumber": 3,
     "type": "Data Mining - Dataset Types",
     "definition": {
-        "text": "Superalgos organizes data into datasets. These datasets are standardized across the system using different type definitions.",
+        "text": "JulioBotPro organizes data into datasets. These datasets are standardized across the system using different type definitions.",
         "updated": 1622204454559,
         "translations": [
             {
                 "language": "DE",
-                "text": "Zusammenfassung: Superalgos organisiert Daten in Datasets (Datensätze). Diese Datensätze sind systemübergreifend durch unterschiedliche Typdefinitionen standardisiert.",
+                "text": "Zusammenfassung: JulioBotPro organisiert Daten in Datasets (Datensätze). Diese Datensätze sind systemübergreifend durch unterschiedliche Typdefinitionen standardisiert.",
                 "updated": 1634586751277
             },
             {
                 "language": "RU",
-                "text": "Superalgos организует данные в наборы данных Dataset. Эти наборы данных стандартизированы по всей системе с использованием различных определений типов.",
+                "text": "JulioBotPro организует данные в наборы данных Dataset. Эти наборы данных стандартизированы по всей системе с использованием различных определений типов.",
                 "updated": 1639392223361
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos, verileri veri kümeleri halinde düzenler. Bu veri kümeleri, farklı tür tanımları kullanılarak sistem genelinde standartlaştırılır.",
+                "text": "Özet: JulioBotPro, verileri veri kümeleri halinde düzenler. Bu veri kümeleri, farklı tür tanımları kullanılarak sistem genelinde standartlaştırılır.",
                 "updated": 1645366582822
             }
         ]
@@ -101,7 +101,7 @@
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Der Datentyp \"Single-File Dataset\" wird nicht häufig verwendet. Derzeit wird dieser Datentyp zum Speichern von Daten verwendet, die von Webhooks stammen. Er wird auf diese Weise gespeichert, weil davon ausgegangen wird, dass nicht viele Daten über diese Leitung eingehen, sondern nur Signale, die von externen Systemen erzeugt werden. Es wird erwartet, dass sich die Webhooks-Funktion in Zukunft weiterentwickelt und die eingehenden Daten in einem anderen Dataset-Typ verwaltet werden. In Superalgos ist ein Dataset eine Sammlung von JSON-/Textdateien, die auf eine bestimmte Weise organisiert sind.",
+                    "text": "Der Datentyp \"Single-File Dataset\" wird nicht häufig verwendet. Derzeit wird dieser Datentyp zum Speichern von Daten verwendet, die von Webhooks stammen. Er wird auf diese Weise gespeichert, weil davon ausgegangen wird, dass nicht viele Daten über diese Leitung eingehen, sondern nur Signale, die von externen Systemen erzeugt werden. Es wird erwartet, dass sich die Webhooks-Funktion in Zukunft weiterentwickelt und die eingehenden Daten in einem anderen Dataset-Typ verwaltet werden. In JulioBotPro ist ein Dataset eine Sammlung von JSON-/Textdateien, die auf eine bestimmte Weise organisiert sind.",
                     "updated": 1634997365650
                 },
                 {

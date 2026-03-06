@@ -3,23 +3,23 @@
     "pageNumber": "1",
     "type": "Beta 11 Claim - Governance System",
     "definition": {
-        "text": "Governance of the Superalgos Project is distributed among all members of the Superalgos Community willing to participate. The Governance System is built-in the Superalgos Platform, so participating is quite straightforward.",
+        "text": "Governance of the JulioBotPro Project is distributed among all members of the JulioBotPro Community willing to participate. The Governance System is built-in the JulioBotPro Platform, so participating is quite straightforward.",
         "updated": 1628249171408,
         "translations": [
             {
                 "language": "ES",
-                "text": "La gobernanza del proyecto de Superalgos Project es distribuída entre todos los miembros de la Superalgos Community que deseen participar. El Governance System ( sistema de gobernanza) se construye en la Superalgos Platform, por lo que es bastante sencillo participar.",
+                "text": "La gobernanza del proyecto de JulioBotPro Project es distribuída entre todos los miembros de la JulioBotPro Community que deseen participar. El Governance System ( sistema de gobernanza) se construye en la JulioBotPro Platform, por lo que es bastante sencillo participar.",
                 "updated": 1636038871200,
                 "style": "Definition"
             },
             {
                 "language": "TR",
-                "text": "Superalgos Projesi'nin (Superalgos Project) yönetimi, Superalgos Topluluğunun katılmaya istekli tüm üyeleri arasında dağıtılır. Yönetim Sistemi, Superalgos Platformunda yerleşiktir, bu nedenle katılım oldukça basittir.",
+                "text": "JulioBotPro Projesi'nin (JulioBotPro Project) yönetimi, JulioBotPro Topluluğunun katılmaya istekli tüm üyeleri arasında dağıtılır. Yönetim Sistemi, JulioBotPro Platformunda yerleşiktir, bu nedenle katılım oldukça basittir.",
                 "updated": 1645185517546
             },
             {
                 "language": "DE",
-                "text": "Die Leitung des Superalgos Project ist auf alle Mitglieder der Superalgos-Gemeinschaft (Superalgos Community) verteilt, die sich daran beteiligen wollen. Das Governance-System ist in die Superalgos-Plattform integriert, so dass die Teilnahme recht einfach ist.",
+                "text": "Die Leitung des JulioBotPro Project ist auf alle Mitglieder der JulioBotPro-Gemeinschaft (JulioBotPro Community) verteilt, die sich daran beteiligen wollen. Das Governance-System ist in die JulioBotPro-Plattform integriert, so dass die Teilnahme recht einfach ist.",
                 "updated": 1691358963063
             }
         ]
@@ -60,22 +60,22 @@
         },
         {
             "style": "Text",
-            "text": "To participate in governance, community members leverage their Superalgos SA Token holdings, exerting influence proportional to their Token Power. The combined influence of all token holders participating in governance determines how the token is distributed upon each release.",
+            "text": "To participate in governance, community members leverage their JulioBotPro SA Token holdings, exerting influence proportional to their Token Power. The combined influence of all token holders participating in governance determines how the token is distributed upon each release.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Para participar en la gobernanza, los miembros de la comunidad, promedian su tentencia de  Superalgos SA Token, ejerciendo una influencia proporcional a su Token Power. La influencia combinada de todos los que tienen token participando en la gobernanza determina como el token se distribuye encada liberación.",
+                    "text": "Para participar en la gobernanza, los miembros de la comunidad, promedian su tentencia de  JulioBotPro SA Token, ejerciendo una influencia proporcional a su Token Power. La influencia combinada de todos los que tienen token participando en la gobernanza determina como el token se distribuye encada liberación.",
                     "updated": 1633533342249,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetime katılmak için topluluk üyeleri, Token Güçleriyle orantılı etki uygulayarak Superalgos SA Token varlıklarını kullanır. Yönetime katılan tüm token sahiplerinin birleşik etkisi, token'ın her sürümde nasıl dağıtılacağını belirler.",
+                    "text": "Yönetime katılmak için topluluk üyeleri, Token Güçleriyle orantılı etki uygulayarak JulioBotPro SA Token varlıklarını kullanır. Yönetime katılan tüm token sahiplerinin birleşik etkisi, token'ın her sürümde nasıl dağıtılacağını belirler.",
                     "updated": 1645185596479
                 },
                 {
                     "language": "DE",
-                    "text": "Um an der Governance teilzunehmen, nutzen die Community-Mitglieder ihren Besitz an Superalgos SA Token und üben ihren Einfluss proportional zu ihrer Token Power aus. Der kombinierte Einfluss aller Token-Inhaber, die an der Governance teilnehmen, bestimmt, wie der Token bei jeder Veröffentlichung verteilt wird.",
+                    "text": "Um an der Governance teilzunehmen, nutzen die Community-Mitglieder ihren Besitz an JulioBotPro SA Token und üben ihren Einfluss proportional zu ihrer Token Power aus. Der kombinierte Einfluss aller Token-Inhaber, die an der Governance teilnehmen, bestimmt, wie der Token bei jeder Veröffentlichung verteilt wird.",
                     "updated": 1691359009705
                 }
             ]
@@ -226,22 +226,22 @@
         },
         {
             "style": "Text",
-            "text": "A Community engaged in governance is crucial for the development of the project, therefore participation is incentivized. In other words, you will earn Superalgos SA Tokens simply by taking part in the governance of Superalgos.",
+            "text": "A Community engaged in governance is crucial for the development of the project, therefore participation is incentivized. In other words, you will earn JulioBotPro SA Tokens simply by taking part in the governance of JulioBotPro.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Una Community comprometida en la gobernanza es crucial para el desarrollo del proyecto, por lo tanto se incentiva la participación. En otras palabras, ganará Superalgos SA Tokens simplemente por ser parte de la gobernanza de Superalgos.",
+                    "text": "Una Community comprometida en la gobernanza es crucial para el desarrollo del proyecto, por lo tanto se incentiva la participación. En otras palabras, ganará JulioBotPro SA Tokens simplemente por ser parte de la gobernanza de JulioBotPro.",
                     "updated": 1633542770033,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetişim ile ilgilenen bir Topluluk, projenin gelişimi için çok önemlidir, bu nedenle katılım teşvik edilir. Başka bir deyişle, sadece Superalgos'un yönetiminde yer alarak Superalgos SA Jetonları kazanabilirsiniz",
+                    "text": "Yönetişim ile ilgilenen bir Topluluk, projenin gelişimi için çok önemlidir, bu nedenle katılım teşvik edilir. Başka bir deyişle, sadece JulioBotPro'un yönetiminde yer alarak JulioBotPro SA Jetonları kazanabilirsiniz",
                     "updated": 1645185929745
                 },
                 {
                     "language": "DE",
-                    "text": "Eine Gemeinschaft (Community), die sich an der Governance beteiligt, ist entscheidend für die Entwicklung des Projekts, daher wird die Teilnahme gefördert. Mit anderen Worten, Sie verdienen Superalgos SA Token, indem Sie sich einfach an der Governance von Superalgos beteiligen.",
+                    "text": "Eine Gemeinschaft (Community), die sich an der Governance beteiligt, ist entscheidend für die Entwicklung des Projekts, daher wird die Teilnahme gefördert. Mit anderen Worten, Sie verdienen JulioBotPro SA Token, indem Sie sich einfach an der Governance von JulioBotPro beteiligen.",
                     "updated": 1691359253103
                 }
             ]
@@ -286,22 +286,22 @@
         },
         {
             "style": "Text",
-            "text": "The Governance System was built from scracth as a new Software Project within the Superalgos Codebase.",
+            "text": "The Governance System was built from scracth as a new Software Project within the JulioBotPro Codebase.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El sistema de gobierno fue construído sobre los bocetos de un nuevo proyecto de Software incluído en el código de base de Superalgos.",
+                    "text": "El sistema de gobierno fue construído sobre los bocetos de un nuevo proyecto de Software incluído en el código de base de JulioBotPro.",
                     "updated": 1633543179992,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetim Sistemi, Superalgos Codebase içinde yeni bir Yazılım Projesi olarak sıfırdan inşa edilmiştir.",
+                    "text": "Yönetim Sistemi, JulioBotPro Codebase içinde yeni bir Yazılım Projesi olarak sıfırdan inşa edilmiştir.",
                     "updated": 1645186186771
                 },
                 {
                     "language": "DE",
-                    "text": "Das Governance System wurde von Anfang an als ein neues Software Projekt innerhalb der Superalgos Codebase entwickelt.",
+                    "text": "Das Governance System wurde von Anfang an als ein neues Software Projekt innerhalb der JulioBotPro Codebase entwickelt.",
                     "updated": 1691359312088
                 }
             ]

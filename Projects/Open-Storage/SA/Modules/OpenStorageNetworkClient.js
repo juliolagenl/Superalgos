@@ -122,8 +122,8 @@ exports.newOpenStorageModulesOpenStorageNetworkClient = function newOpenStorageM
                             .catch(onFileNotLoaded)
                         break
                     }
-                    case 'Superalgos Storage': {
-                        // TODO Build the Superalgos Storage Provider
+                    case 'JulioBotPro Storage': {
+                        // TODO Build the JulioBotPro Storage Provider
                         break
                     }
                 }
@@ -216,8 +216,8 @@ exports.newOpenStorageModulesOpenStorageNetworkClient = function newOpenStorageM
                         .catch(onFileNotSaved)
                     break
                 }
-                case 'Superalgos Storage Container': {
-                    // TODO Build the Superalgos Storage Provider
+                case 'JulioBotPro Storage Container': {
+                    // TODO Build the JulioBotPro Storage Provider
                     break
                 }
             }

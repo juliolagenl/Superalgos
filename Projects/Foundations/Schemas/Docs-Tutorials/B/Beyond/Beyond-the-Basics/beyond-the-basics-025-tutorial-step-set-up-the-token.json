@@ -96,44 +96,44 @@
         },
         {
             "style": "Note",
-            "text": "Superalgos stores the token in a JSON file in the My-Secrets folder. The token is used to authenticate with GitHub.com's API to create the Pull Request. It is never sent or stored anywhere else.",
+            "text": "JulioBotPro stores the token in a JSON file in the My-Secrets folder. The token is used to authenticate with GitHub.com's API to create the Pull Request. It is never sent or stored anywhere else.",
             "updated": 1687972521470,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos salva il token nel file workspace, come la tua Exchange Account Key. Il token viene usato per autenticarti con l'API di GitHub.com e creare la Pull Request. Non è mai inviato nè salvato altrove.",
+                    "text": "JulioBotPro salva il token nel file workspace, come la tua Exchange Account Key. Il token viene usato per autenticarti con l'API di GitHub.com e creare la Pull Request. Non è mai inviato nè salvato altrove.",
                     "updated": 1619638547007,
                     "style": "Note"
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos almacena el token en el archivo del workspace al igual que tu Exchange Account Key. El token se utiliza para autenticar con GitHub.com's API para crear el Pull Request. Nunca se envía ni se almacena en ningún otro lugar.",
+                    "text": "JulioBotPro almacena el token en el archivo del workspace al igual que tu Exchange Account Key. El token se utiliza para autenticar con GitHub.com's API para crear el Pull Request. Nunca se envía ni se almacena en ningún otro lugar.",
                     "updated": 1628195820811,
                     "style": "Note"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos speichert das Token in der Workspace-Datei, genau wie Ihren Exchange Account Key. Das Token wird zur Authentifizierung mit der API von GitHub.com verwendet, um den Pull Request zu erstellen. Es wird niemals an eine andere Stelle gesendet oder gespeichert.",
+                    "text": "JulioBotPro speichert das Token in der Workspace-Datei, genau wie Ihren Exchange Account Key. Das Token wird zur Authentifizierung mit der API von GitHub.com verwendet, um den Pull Request zu erstellen. Es wird niemals an eine andere Stelle gesendet oder gespeichert.",
                     "updated": 1635151165009
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, belirteci tıpkı Exchange Hesap Anahtarınız ( Exchange Account Key ) gibi çalışma alanı dosyasında saklar. Belirteç, Çekme İsteği oluşturmak için GitHub.com'un API'si ile kimlik doğrulaması yapmak için kullanılır. Asla başka bir yere gönderilmez veya saklanmaz.",
+                    "text": "JulioBotPro, belirteci tıpkı Exchange Hesap Anahtarınız ( Exchange Account Key ) gibi çalışma alanı dosyasında saklar. Belirteç, Çekme İsteği oluşturmak için GitHub.com'un API'si ile kimlik doğrulaması yapmak için kullanılır. Asla başka bir yere gönderilmez veya saklanmaz.",
                     "updated": 1640001610620
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos хранит токен в файле рабочего пространства, как и ключ учетной записи Exchange Account Key. Токен используется для аутентификации с API GitHub.com для создания Pull Request. Он никогда не отправляется и не хранится где-либо еще.",
+                    "text": "JulioBotPro хранит токен в файле рабочего пространства, как и ключ учетной записи Exchange Account Key. Токен используется для аутентификации с API GitHub.com для создания Pull Request. Он никогда не отправляется и не хранится где-либо еще.",
                     "updated": 1640163090881
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos menyimpan token pada file workflow, seperti Exchange Account Key kamu. token ini digunakan untuk memberikan autentikasi dengan API Github.com untuk membuat Pull Request. Itu tidak pernah dikirim atau disimpan pada tempat lain.",
+                    "text": "JulioBotPro menyimpan token pada file workflow, seperti Exchange Account Key kamu. token ini digunakan untuk memberikan autentikasi dengan API Github.com untuk membuat Pull Request. Itu tidak pernah dikirim atau disimpan pada tempat lain.",
                     "updated": 1668950350964
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos slaat het token op in het werkruimtebestand, net als uw Exchange Account Key. Het token wordt gebruikt om te verifiëren met de API van GitHub.com om het Pull Request te maken. Het wordt nooit ergens anders verzonden of opgeslagen.",
+                    "text": "JulioBotPro slaat het token op in het werkruimtebestand, net als uw Exchange Account Key. Het token wordt gebruikt om te verifiëren met de API van GitHub.com om het Pull Request te maken. Het wordt nooit ergens anders verzonden of opgeslagen.",
                     "updated": 1669749725393
                 }
             ]

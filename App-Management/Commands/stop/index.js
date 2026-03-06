@@ -10,7 +10,7 @@ exports.stopCommands = function stopCommands() {
     }
     const message = `
 USAGE:
-    ${chalk.red('superalgos stop')} ${chalk.italic.red('[command] [options]')}
+    ${chalk.red('juliobotpro stop')} ${chalk.italic.red('[command] [options]')}
         
 COMMANDS:
     - ${chalk.red('platform')}

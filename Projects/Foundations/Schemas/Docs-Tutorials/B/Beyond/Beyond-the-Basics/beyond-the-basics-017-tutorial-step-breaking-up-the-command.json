@@ -189,13 +189,13 @@
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos: il progetto a cui verrà aggiunta la pagina",
+                    "text": "JulioBotPro: il progetto a cui verrà aggiunta la pagina",
                     "updated": 1619635908258,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos: das Projekt, zu dem die Seite hinzugefügt wird.",
+                    "text": "JulioBotPro: das Projekt, zu dem die Seite hinzugefügt wird.",
                     "updated": 1635148976136
                 },
                 {
@@ -227,44 +227,44 @@
         },
         {
             "style": "List",
-            "text": "Superalgos Project Review: the name of the collection of pages the review belongs to.",
+            "text": "JulioBotPro Project Review: the name of the collection of pages the review belongs to.",
             "updated": 1622026700473,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos Project Review: il nome della raccolta di pagine a cui la recensione appartiene",
+                    "text": "JulioBotPro Project Review: il nome della raccolta di pagine a cui la recensione appartiene",
                     "updated": 1619635928719,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos Project Review: El nombre de la colección de páginas a la que pertenece la reseña.",
+                    "text": "JulioBotPro Project Review: El nombre de la colección de páginas a la que pertenece la reseña.",
                     "updated": 1628187652957,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos Project Review: der Name der Seitensammlung, zu der die Review gehört.",
+                    "text": "JulioBotPro Project Review: der Name der Seitensammlung, zu der die Review gehört.",
                     "updated": 1635148984696
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos Project Review: название коллекции страниц, к которой относится обзор.",
+                    "text": "JulioBotPro Project Review: название коллекции страниц, к которой относится обзор.",
                     "updated": 1640160379654
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Project Review: Superalgos Proje İncelemesi: İncelemenin ait olduğu sayfa koleksiyonunun adı.",
+                    "text": "JulioBotPro Project Review: JulioBotPro Proje İncelemesi: İncelemenin ait olduğu sayfa koleksiyonunun adı.",
                     "updated": 1640609778188
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos Project Review: nama dari kumpulan halaman tempat review tersebut berada.",
+                    "text": "JulioBotPro Project Review: nama dari kumpulan halaman tempat review tersebut berada.",
                     "updated": 1668848385662
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos Project Review: de naam van de verzameling pagina's waartoe de recensie behoort.",
+                    "text": "JulioBotPro Project Review: de naam van de verzameling pagina's waartoe de recensie behoort.",
                     "updated": 1669747596255
                 }
             ]
@@ -315,44 +315,44 @@
         },
         {
             "style": "List",
-            "text": "Superalgos Review - Your Review Title: this is the Docs Page Name; we repeat Superalgos Review in the page name to lower the odds of duplicate names",
+            "text": "JulioBotPro Review - Your Review Title: this is the Docs Page Name; we repeat JulioBotPro Review in the page name to lower the odds of duplicate names",
             "updated": 1622026771878,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos Review - Your Review Title: il nome della pagina nei Docs. Ripetiamo Superalgos Review nel nome per evitare il più possibile nomi duplicati.",
+                    "text": "JulioBotPro Review - Your Review Title: il nome della pagina nei Docs. Ripetiamo JulioBotPro Review nel nome per evitare il più possibile nomi duplicati.",
                     "updated": 1619636023226,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos Review - Your Review Title: Es el Docs Page Name; repetimos Superalgos Review en el nombre de la página para reducir las probabilidades de nombres duplicados.",
+                    "text": "JulioBotPro Review - Your Review Title: Es el Docs Page Name; repetimos JulioBotPro Review en el nombre de la página para reducir las probabilidades de nombres duplicados.",
                     "updated": 1628188140031,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos Review - Your Review Title: dies ist der Docs Page Name; wir wiederholen Superalgos Review im Seitennamen, um die Wahrscheinlichkeit doppelter Namen zu verringern",
+                    "text": "JulioBotPro Review - Your Review Title: dies ist der Docs Page Name; wir wiederholen JulioBotPro Review im Seitennamen, um die Wahrscheinlichkeit doppelter Namen zu verringern",
                     "updated": 1635149022701
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos Review - Your Review Title: это название страницы (Docs Page Name); мы повторяем Superalgos Review в названии страницы, чтобы снизить вероятность дублирования названий.",
+                    "text": "JulioBotPro Review - Your Review Title: это название страницы (Docs Page Name); мы повторяем JulioBotPro Review в названии страницы, чтобы снизить вероятность дублирования названий.",
                     "updated": 1640160523658
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Review - Your Review Title: Superalgos İncelemesi - İnceleme Başlığınız: bu, Dokümanlar Sayfa Adıdır; Yinelenen adların olasılığını azaltmak için sayfa adında Superalgos İncelemesini tekrarlıyoruz",
+                    "text": "JulioBotPro Review - Your Review Title: JulioBotPro İncelemesi - İnceleme Başlığınız: bu, Dokümanlar Sayfa Adıdır; Yinelenen adların olasılığını azaltmak için sayfa adında JulioBotPro İncelemesini tekrarlıyoruz",
                     "updated": 1640609834844
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos Review - Your Review Title: inilah Docs Page Name: kami ulangi Superalgos Review di nama halaman untuk menurunkan kemungkinan nama duplikat",
+                    "text": "JulioBotPro Review - Your Review Title: inilah Docs Page Name: kami ulangi JulioBotPro Review di nama halaman untuk menurunkan kemungkinan nama duplikat",
                     "updated": 1668848410468
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos Review - Your Review Title: dit is de naam van de Docs Page Name; we herhalen Superalgos Review in de paginanaam om de kans op dubbele namen te verkleinen",
+                    "text": "JulioBotPro Review - Your Review Title: dit is de naam van de Docs Page Name; we herhalen JulioBotPro Review in de paginanaam om de kans op dubbele namen te verkleinen",
                     "updated": 1669747687986
                 }
             ]

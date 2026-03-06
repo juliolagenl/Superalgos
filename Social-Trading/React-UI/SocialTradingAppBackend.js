@@ -1,12 +1,12 @@
 exports.newSocialTradingAppBackend = function newSocialTradingAppBackend() {
     /*
-The ST object is accessible everywhere at the Superalgos Social Trading App.
+The ST object is accessible everywhere at the JulioBotPro Social Trading App.
 It provides access to all modules built for this App.
 */
     global.ST = {}
     /*
-    The SA object is accessible everywhere at the Superalgos Social Trading App.
-    It provides access to all modules built for Superalgos in general.
+    The SA object is accessible everywhere at the JulioBotPro Social Trading App.
+    It provides access to all modules built for JulioBotPro in general.
     */
     global.SA = {}
 

@@ -1,6 +1,6 @@
-package com.devosonder.superalgostranslate;
+package com.devosonder.juliobotprotranslate;
 
-import com.devosonder.superalgostranslate.app.config.TranslatorRunBean;
+import com.devosonder.juliobotprotranslate.app.config.TranslatorRunBean;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication

@@ -129,7 +129,7 @@ line-height: inherit;
 }
 
 /* Tooltip Settings */
-.tippy-box[data-theme~='superalgos'] {
+.tippy-box[data-theme~='juliobotpro'] {
     background-color: #0295aa;
     color: #fff;
     font: normal normal normal 14px/1 "segoeui";
@@ -142,16 +142,16 @@ line-height: inherit;
     text-align: center;
 }
 
-.tippy-box[data-theme~='superalgos'][data-placement^='top'] > .tippy-arrow::before {
+.tippy-box[data-theme~='juliobotpro'][data-placement^='top'] > .tippy-arrow::before {
     border-top-color: #0295aa;
 }
-.tippy-box[data-theme~='superalgos'][data-placement^='bottom'] > .tippy-arrow::before {
+.tippy-box[data-theme~='juliobotpro'][data-placement^='bottom'] > .tippy-arrow::before {
     border-bottom-color: #0295aa;
 }
-.tippy-box[data-theme~='superalgos'][data-placement^='left'] > .tippy-arrow::before {
+.tippy-box[data-theme~='juliobotpro'][data-placement^='left'] > .tippy-arrow::before {
     border-left-color: #0295aa;
 }
-.tippy-box[data-theme~='superalgos'][data-placement^='right'] > .tippy-arrow::before {
+.tippy-box[data-theme~='juliobotpro'][data-placement^='right'] > .tippy-arrow::before {
     border-right-color: #0295aa;
 }
 

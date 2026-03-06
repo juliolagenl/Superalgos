@@ -70,22 +70,22 @@
         },
         {
             "style": "List",
-            "text": "Trading Capability [**]: Yes - but with restrictions. The ability to run strategies in live-trading mode is now possible. Ensure that the version of the CCXT library being used by Superalgos is 1.42.77 or better - earlier versions of this library did not correctly apply the precision settings of the exchange in the amounts specified for creating orders.",
+            "text": "Trading Capability [**]: Yes - but with restrictions. The ability to run strategies in live-trading mode is now possible. Ensure that the version of the CCXT library being used by JulioBotPro is 1.42.77 or better - earlier versions of this library did not correctly apply the precision settings of the exchange in the amounts specified for creating orders.",
             "updated": 1621587760053,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Возможность торговли [**]: Да - но с ограничениями. Появилась возможность запускать стратегии в режиме реальной торговли. Убедитесь, что версия библиотеки CCXT, используемой Superalgos, составляет 1.42.77 или лучше - более ранние версии этой библиотеки некорректно применяли настройки точности биржи в объемах, указанных для создания ордеров.",
+                    "text": "Возможность торговли [**]: Да - но с ограничениями. Появилась возможность запускать стратегии в режиме реальной торговли. Убедитесь, что версия библиотеки CCXT, используемой JulioBotPro, составляет 1.42.77 или лучше - более ранние версии этой библиотеки некорректно применяли настройки точности биржи в объемах, указанных для создания ордеров.",
                     "updated": 1646902345017
                 },
                 {
                     "language": "TR",
-                    "text": "Ticaret Yeteneği [**]: Evet - ancak kısıtlamalarla. Canlı ticaret modunda stratejiler yürütme yeteneği artık mümkün. Superalgos tarafından kullanılan CCXT kitaplığının sürümünün 1.42.77 veya daha iyi olduğundan emin olun - bu kitaplığın önceki sürümleri, sipariş oluşturmak için belirtilen miktarlarda borsanın hassas ayarlarını doğru şekilde uygulamadı.",
+                    "text": "Ticaret Yeteneği [**]: Evet - ancak kısıtlamalarla. Canlı ticaret modunda stratejiler yürütme yeteneği artık mümkün. JulioBotPro tarafından kullanılan CCXT kitaplığının sürümünün 1.42.77 veya daha iyi olduğundan emin olun - bu kitaplığın önceki sürümleri, sipariş oluşturmak için belirtilen miktarlarda borsanın hassas ayarlarını doğru şekilde uygulamadı.",
                     "updated": 1650571332292
                 },
                 {
                     "language": "DE",
-                    "text": "Handelsfähigkeit (Trading Capability) [**]: Ja - aber mit Einschränkungen. Die Fähigkeit, Strategien im Live-Handelsmodus auszuführen, ist jetzt möglich. Stellen Sie sicher, dass die Version der CCXT -Bibliothek, die von Superalgos verwendet wird, 1.42.77 oder besser ist - frühere Versionen dieser Bibliothek wendeten die Präzisionseinstellungen der Börse nicht korrekt in den für die Erstellung von Aufträgen angegebenen Beträgen an.",
+                    "text": "Handelsfähigkeit (Trading Capability) [**]: Ja - aber mit Einschränkungen. Die Fähigkeit, Strategien im Live-Handelsmodus auszuführen, ist jetzt möglich. Stellen Sie sicher, dass die Version der CCXT -Bibliothek, die von JulioBotPro verwendet wird, 1.42.77 oder besser ist - frühere Versionen dieser Bibliothek wendeten die Präzisionseinstellungen der Börse nicht korrekt in den für die Erstellung von Aufträgen angegebenen Beträgen an.",
                     "updated": 1690357298625
                 }
             ]
@@ -114,22 +114,22 @@
         },
         {
             "style": "Subtitle",
-            "text": "RECOMMENDATION: Luno is no longer suitable for use with SuperAlgos until such time that the Luno developers implement the correct API for retrieving OHLCV data.",
+            "text": "RECOMMENDATION: Luno is no longer suitable for use with JulioBotPro until such time that the Luno developers implement the correct API for retrieving OHLCV data.",
             "updated": 1621588017824,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "РЕКОМЕНДАЦИЯ: Luno больше не подходит для использования с SuperAlgos до тех пор, пока разработчики Luno не реализуют правильный API для получения данных OHLCV.",
+                    "text": "РЕКОМЕНДАЦИЯ: Luno больше не подходит для использования с JulioBotPro до тех пор, пока разработчики Luno не реализуют правильный API для получения данных OHLCV.",
                     "updated": 1646902423300
                 },
                 {
                     "language": "TR",
-                    "text": "ÖNERİ: Luno geliştiricileri, OHLCV verilerini almak için doğru API'yi uygulayana kadar, Luno artık SuperAlgos ile kullanım için uygun değildir.",
+                    "text": "ÖNERİ: Luno geliştiricileri, OHLCV verilerini almak için doğru API'yi uygulayana kadar, Luno artık JulioBotPro ile kullanım için uygun değildir.",
                     "updated": 1650571370331
                 },
                 {
                     "language": "DE",
-                    "text": "EMPFEHLUNG: Luno ist nicht mehr für die Verwendung mit SuperAlgos geeignet, bis die Luno-Entwickler die korrekte API für den Abruf von OHLCV-Daten implementieren.",
+                    "text": "EMPFEHLUNG: Luno ist nicht mehr für die Verwendung mit JulioBotPro geeignet, bis die Luno-Entwickler die korrekte API für den Abruf von OHLCV-Daten implementieren.",
                     "updated": 1690357325531
                 }
             ]

@@ -4,7 +4,7 @@ const { pm2m } = global.SAM
 exports.allCommand = function allCommand() {
     const thisObject = {
         name: 'all',
-        description: chalk.bold('Reads the all the Superalgos processes returning them as a name list'),
+        description: chalk.bold('Reads the all the JulioBotPro processes returning them as a name list'),
         options: options,
         runner: runner
     }

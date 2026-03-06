@@ -21,17 +21,17 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Weak-hands Buster was released in the Superalgos Community Telegram group in August 2019 and has been trading live since. An evolution of the system is currently available as version 2. This page explains the trading system and analyzes its performance.",
+            "text": "Weak-hands Buster was released in the JulioBotPro Community Telegram group in August 2019 and has been trading live since. An evolution of the system is currently available as version 2. This page explains the trading system and analyzes its performance.",
             "updated": 1611675468833,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Weak-hands Buster, Ağustos 2019'da Superalgos Community Telegram grubunda piyasaya sürüldü ve o zamandan beri canlı ticaret yapıyor. Sistemin bir evrimi şu anda sürüm 2 olarak mevcuttur. Bu sayfa ticaret sistemini açıklar ve performansını analiz eder.",
+                    "text": "Weak-hands Buster, Ağustos 2019'da JulioBotPro Community Telegram grubunda piyasaya sürüldü ve o zamandan beri canlı ticaret yapıyor. Sistemin bir evrimi şu anda sürüm 2 olarak mevcuttur. Bu sayfa ticaret sistemini açıklar ve performansını analiz eder.",
                     "updated": 1644668536800
                 },
                 {
                     "language": "DE",
-                    "text": "Weak-hands Buster wurde im August 2019 in der Superalgos Community Telegram Gruppe veröffentlicht und ist seitdem im Live-Handel. Eine Weiterentwicklung des Systems ist derzeit als Version 2 verfügbar. Diese Seite erklärt das Handelssystem und analysiert seine Performance.",
+                    "text": "Weak-hands Buster wurde im August 2019 in der JulioBotPro Community Telegram Gruppe veröffentlicht und ist seitdem im Live-Handel. Eine Weiterentwicklung des Systems ist derzeit als Version 2 verfügbar. Diese Seite erklärt das Handelssystem und analysiert seine Performance.",
                     "updated": 1651089419065
                 }
             ]
@@ -55,33 +55,33 @@
         },
         {
             "style": "Text",
-            "text": "The trading system conforms to the Superalgos Trading Protocol, therefore, it may function as a fully automated trading system. People not interested in trading automation may still obtain the strategy’s rules (situations, conditions, and formulas) from the design space and use the set of rules as they see fit.",
+            "text": "The trading system conforms to the JulioBotPro Trading Protocol, therefore, it may function as a fully automated trading system. People not interested in trading automation may still obtain the strategy’s rules (situations, conditions, and formulas) from the design space and use the set of rules as they see fit.",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Ticaret sistemi Superalgos Ticaret Protokolüne uygundur, bu nedenle tam otomatik bir ticaret sistemi olarak işlev görebilir. Ticaret otomasyonu ile ilgilenmeyen kişiler yine de stratejinin kurallarını (durumlar, koşullar ve formüller) tasarım alanından alabilir ve uygun gördükleri şekilde kurallar dizisini kullanabilirler.",
+                    "text": "Ticaret sistemi JulioBotPro Ticaret Protokolüne uygundur, bu nedenle tam otomatik bir ticaret sistemi olarak işlev görebilir. Ticaret otomasyonu ile ilgilenmeyen kişiler yine de stratejinin kurallarını (durumlar, koşullar ve formüller) tasarım alanından alabilir ve uygun gördükleri şekilde kurallar dizisini kullanabilirler.",
                     "updated": 1644668489990
                 },
                 {
                     "language": "DE",
-                    "text": "Das Handelssystem entspricht dem Superalgos Trading Protocol und kann daher wie ein vollautomatisches Handelssystem funktionieren. Personen, die nicht an einer Automatisierung des Handels interessiert sind, können die Regeln der Strategie (Situationen, Bedingungen und Formeln) aus dem Design Space beziehen und das Regelwerk nach eigenem Ermessen nutzen.",
+                    "text": "Das Handelssystem entspricht dem JulioBotPro Trading Protocol und kann daher wie ein vollautomatisches Handelssystem funktionieren. Personen, die nicht an einer Automatisierung des Handels interessiert sind, können die Regeln der Strategie (Situationen, Bedingungen und Formeln) aus dem Design Space beziehen und das Regelwerk nach eigenem Ermessen nutzen.",
                     "updated": 1651089636037
                 }
             ]
         },
         {
             "style": "Note",
-            "text": "Weak-hands Buster v2 is available on the Weak-Hands-Buster v2.json Native Workspaces hipping with Superalgos.",
+            "text": "Weak-hands Buster v2 is available on the Weak-Hands-Buster v2.json Native Workspaces hipping with JulioBotPro.",
             "updated": 1611675482499,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Not: Weak-hands Buster v2, Superalgos ile birlikte gelen Weak-Hands-Buster v2.json eklenti çalışma alanında mevcuttur.",
+                    "text": "Not: Weak-hands Buster v2, JulioBotPro ile birlikte gelen Weak-Hands-Buster v2.json eklenti çalışma alanında mevcuttur.",
                     "updated": 1644668509103
                 },
                 {
                     "language": "DE",
-                    "text": "Weak-hands Buster v2 ist im Weak-Hands-Buster v2.json Native Workspace verfügbar, der mit Superalgos ausgeliefert wird.",
+                    "text": "Weak-hands Buster v2 ist im Weak-Hands-Buster v2.json Native Workspace verfügbar, der mit JulioBotPro ausgeliefert wird.",
                     "updated": 1651089666181
                 }
             ]
@@ -553,16 +553,16 @@
         },
         {
             "style": "Text",
-            "text": "That said, when running live on Superalgos, it should be run on the one-minute time frame to allow it to react fast to market moves when evaluating take profit and stop loss targets.",
+            "text": "That said, when running live on JulioBotPro, it should be run on the one-minute time frame to allow it to react fast to market moves when evaluating take profit and stop loss targets.",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bununla birlikte, Superalgos'ta canlı yayınlanırken, kâr al ve zararı durdur hedeflerini değerlendirirken piyasa hareketlerine hızlı tepki vermesine izin vermek için bir dakikalık zaman çerçevesinde çalıştırılmalıdır.",
+                    "text": "Bununla birlikte, JulioBotPro'ta canlı yayınlanırken, kâr al ve zararı durdur hedeflerini değerlendirirken piyasa hareketlerine hızlı tepki vermesine izin vermek için bir dakikalık zaman çerçevesinde çalıştırılmalıdır.",
                     "updated": 1644669576375
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie Superalgos im Live-Betrieb einsetzen, sollten Sie es auf dem einminütigen Zeitrahmen laufen lassen, damit es bei der Bewertung von Take-Profit- und Stop-Loss-Zielen schnell auf Marktbewegungen reagieren kann.",
+                    "text": "Wenn Sie JulioBotPro im Live-Betrieb einsetzen, sollten Sie es auf dem einminütigen Zeitrahmen laufen lassen, damit es bei der Bewertung von Take-Profit- und Stop-Loss-Zielen schnell auf Marktbewegungen reagieren kann.",
                     "updated": 1651090826112
                 }
             ]

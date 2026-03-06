@@ -52,7 +52,7 @@ function getUserInfo() {
     read -p '(UserName): ' username
     echo " Welcome "$username" "
     sleep 2s
-    echo " What Is The URL Of Your Superalgos Fork?"
+    echo " What Is The URL Of Your JulioBotPro Fork?"
     read -p '(ForkURL): ' fork
     sleep 2s
     echo " What Github Token Would You Like To Use?"
@@ -113,7 +113,7 @@ then
 fi
 }
 #
-# Here We Will Clone Superalgos To The Home Directory.
+# Here We Will Clone JulioBotPro To The Home Directory.
 function cloneFork() {
     echo "## Preparing To Clone Your Fork............................"
     echo "# First We Move To The Home Directory......................"
@@ -128,10 +128,10 @@ function cloneFork() {
     sleep 3s
 }
 #
-## Here We Setup Superalgos By Utilizing The Existing Install Scripts.
+## Here We Setup JulioBotPro By Utilizing The Existing Install Scripts.
 function initSetup() {
-    echo "## Preparing To Setup Superalgos..........................."
-    homeS='cd ~/Superalgos'
+    echo "## Preparing To Setup JulioBotPro..........................."
+    homeS='cd ~/JulioBotPro'
     eval $homeS
     wait
     echo "## Switching To Develop Branch............................."
@@ -196,17 +196,17 @@ clear
 #
 # Welcome Message
 echo "----------------------------------------"
-echo "|  Welcome To The Superalgos Install   |"
+echo "|  Welcome To The JulioBotPro Install   |"
 echo "----------------------------------------"
 echo " "
 echo " "
 sleep 2s
-echo "This Script is Intened To Be Used To Install Superalgos on Ubuntu and *Should* Work On Any Debain Based Distro"
+echo "This Script is Intened To Be Used To Install JulioBotPro on Ubuntu and *Should* Work On Any Debain Based Distro"
 echo "This is A Convience Installation Method"
 echo "After A Few Questions This Script Will:"
 echo " "
-echo " .........Clone Your Superalgos Fork To This Machine"
-echo " .........Setup Superalgos Plugins"
+echo " .........Clone Your JulioBotPro Fork To This Machine"
+echo " .........Setup JulioBotPro Plugins"
 echo " .........Optional Docker Install Option For Bitcoin-Factory"
 echo " "
 echo " "
@@ -214,8 +214,8 @@ echo " "
 sleep 12s
 clear
 # Here We Will Find Out What All The User Would Like Us To Do.
-echo " Would You Like Us To Install Superalgos?"
-echo " ***Note: Superalgos will be installed inside the home directory***"
+echo " Would You Like Us To Install JulioBotPro?"
+echo " ***Note: JulioBotPro will be installed inside the home directory***"
 read -p '(y/n): ' choice
 if [ "$choice" = "y" ]
 then
@@ -242,10 +242,10 @@ else
     echo " OK"
     sleep 2s
     clear
-    echo " This Script Is Only Intended To Install Superalgos."
+    echo " This Script Is Only Intended To Install JulioBotPro."
     echo " We Are Not Sure What You Would Like Us To Do."
     sleep 1s
-    echo " Please Manually Install Superalgos For Custom Install Options."
+    echo " Please Manually Install JulioBotPro For Custom Install Options."
     echo "  "
     echo "  "
 fi

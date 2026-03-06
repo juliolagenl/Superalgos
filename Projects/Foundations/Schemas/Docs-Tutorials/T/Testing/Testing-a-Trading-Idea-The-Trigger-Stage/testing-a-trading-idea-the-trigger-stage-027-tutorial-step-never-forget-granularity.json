@@ -7,26 +7,26 @@
             "project": "Foundations",
             "name": "situation"
         },
-        "text": "Superalgos strives to keep things simple, and so should you, as it is the best way to handle mounting complexity!",
+        "text": "JulioBotPro strives to keep things simple, and so should you, as it is the best way to handle mounting complexity!",
         "translations": [
             {
                 "language": "DE",
-                "text": "Superalgos strebt danach, die Dinge einfach zu halten, und das sollten Sie auch tun, denn das ist der beste Weg, um die zunehmende Komplexität zu bewältigen!",
+                "text": "JulioBotPro strebt danach, die Dinge einfach zu halten, und das sollten Sie auch tun, denn das ist der beste Weg, um die zunehmende Komplexität zu bewältigen!",
                 "updated": 1639265605790
             },
             {
                 "language": "RU",
-                "text": "Superalgos стремится к простоте, как и вы, ведь это лучший способ справиться со сложностью!",
+                "text": "JulioBotPro стремится к простоте, как и вы, ведь это лучший способ справиться со сложностью!",
                 "updated": 1640944539611
             },
             {
                 "language": "TR",
-                "text": "Superalgos işleri basit tutmaya çalışır ve siz de böyle yapmalısınız çünkü artan karmaşıklıkla başa çıkmanın en iyi yolu budur!",
+                "text": "JulioBotPro işleri basit tutmaya çalışır ve siz de böyle yapmalısınız çünkü artan karmaşıklıkla başa çıkmanın en iyi yolu budur!",
                 "updated": 1641654461543
             },
             {
                 "language": "ES",
-                "text": "Superalgos se esfuerza por simplificar las cosas, y tú también deberías hacerlo, ya que es la mejor manera de gestionar la complejidad del sistema.",
+                "text": "JulioBotPro se esfuerza por simplificar las cosas, y tú también deberías hacerlo, ya que es la mejor manera de gestionar la complejidad del sistema.",
                 "updated": 1677100764758
             }
         ]

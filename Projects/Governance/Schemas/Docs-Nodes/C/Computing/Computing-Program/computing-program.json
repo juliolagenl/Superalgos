@@ -53,12 +53,12 @@
         },
         {
             "style": "Text",
-            "text": "Users spawning a Computing Program node will be rewarded with Superalgos Tokens from the Computing Program Rewards pool. The reward will be based on the share of test cases the user has executed in relation to all executed test cases of the reward period.",
+            "text": "Users spawning a Computing Program node will be rewarded with JulioBotPro Tokens from the Computing Program Rewards pool. The reward will be based on the share of test cases the user has executed in relation to all executed test cases of the reward period.",
             "updated": 1653672922184,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bir Bilgi İşlem Programı düğümü oluşturan kullanıcılar, Bilgi İşlem Programı Ödülleri havuzundan Superalgos Jetonları ile ödüllendirilecektir. Ödül, kullanıcının ödül döneminde yürüttüğü tüm test vakalarına göre yürüttüğü test vakalarının payına dayanacaktır.",
+                    "text": "Bir Bilgi İşlem Programı düğümü oluşturan kullanıcılar, Bilgi İşlem Programı Ödülleri havuzundan JulioBotPro Jetonları ile ödüllendirilecektir. Ödül, kullanıcının ödül döneminde yürüttüğü tüm test vakalarına göre yürüttüğü test vakalarının payına dayanacaktır.",
                     "updated": 1654394637235,
                     "style": "Text"
                 }
@@ -78,12 +78,12 @@
         },
         {
             "style": "Note",
-            "text": "Do you want to learn more about how to get started with the Bitcoin Factory? Check the Readme in the /Bitcoin-Factory subfolder of your Superalgos installation!",
+            "text": "Do you want to learn more about how to get started with the Bitcoin Factory? Check the Readme in the /Bitcoin-Factory subfolder of your JulioBotPro installation!",
             "updated": 1653673046621,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bitcoin Factory'ye nasıl başlayacağınız hakkında daha fazla bilgi edinmek ister misiniz? Superalgos kurulumunuzun /Bitcoin-Factory alt klasöründeki Benioku'yu kontrol edin!",
+                    "text": "Bitcoin Factory'ye nasıl başlayacağınız hakkında daha fazla bilgi edinmek ister misiniz? JulioBotPro kurulumunuzun /Bitcoin-Factory alt klasöründeki Benioku'yu kontrol edin!",
                     "updated": 1654394648962,
                     "style": "Note"
                 }

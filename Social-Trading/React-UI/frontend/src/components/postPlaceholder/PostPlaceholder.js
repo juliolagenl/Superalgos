@@ -1,7 +1,7 @@
 import "./PostPlaceholder.css"
 import React, {useState} from 'react';
 import {Alert, Avatar, Button, Snackbar, Stack, TextField, Typography} from "@mui/material";
-import pic from "../../images/superalgos.png"
+import pic from "../../images/juliobotpro.png"
 import {STATUS_OK} from "../../api/httpConfig";
 import {createPost} from "../../api/post.httpService"
 import {useSelector} from "react-redux";

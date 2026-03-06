@@ -2,7 +2,7 @@
 <div>
     <!-- Menu Header Logo -->
     <div id="menu-head-logo-div">
-        <img class="logo" src="../../assets/superalgos-logo.png" >
+        <img class="logo" src="../../assets/juliobotpro-logo.png" >
     </div>
     <div class="menu-btns-div">
         <!-- Home Menu Button -->

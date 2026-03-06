@@ -96,12 +96,12 @@
         },
         {
             "style": "Note",
-            "text": "Two instances of Superalgos running from different folders are completely independent. They run distinct workspaces and output unique data.",
+            "text": "Two instances of JulioBotPro running from different folders are completely independent. They run distinct workspaces and output unique data.",
             "updated": 1621286961563,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Due istanze di Superalgos eseguite da cartelle diverse sono completamente indipendenti. Contengono workspace separati e output diversi.",
+                    "text": "Due istanze di JulioBotPro eseguite da cartelle diverse sono completamente indipendenti. Contengono workspace separati e output diversi.",
                     "updated": 1619634452638,
                     "style": "Note"
                 },
@@ -113,27 +113,27 @@
                 },
                 {
                     "language": "DE",
-                    "text": "Zwei Instanzen von Superalgos, die in verschiedenen Verzeichnissen laufen, sind völlig unabhängig. Sie führen unterschiedliche Workspaces aus und geben eindeutige Daten aus.",
+                    "text": "Zwei Instanzen von JulioBotPro, die in verschiedenen Verzeichnissen laufen, sind völlig unabhängig. Sie führen unterschiedliche Workspaces aus und geben eindeutige Daten aus.",
                     "updated": 1635147722794
                 },
                 {
                     "language": "RU",
-                    "text": "Два экземпляра Superalgos, запущенные из разных папок, полностью независимы. Они запускают разные рабочие пространства и выводят отдельные данные.",
+                    "text": "Два экземпляра JulioBotPro, запущенные из разных папок, полностью независимы. Они запускают разные рабочие пространства и выводят отдельные данные.",
                     "updated": 1640158425678
                 },
                 {
                     "language": "TR",
-                    "text": "Farklı klasörlerden çalışan iki Superalgos örneği tamamen bağımsızdır. Farklı çalışma alanları çalıştırırlar ve benzersiz veriler üretirler.",
+                    "text": "Farklı klasörlerden çalışan iki JulioBotPro örneği tamamen bağımsızdır. Farklı çalışma alanları çalıştırırlar ve benzersiz veriler üretirler.",
                     "updated": 1640418034665
                 },
                 {
                     "language": "ID",
-                    "text": "Dua instance dari Superalgos yang berjalan dari folder yang berbeda berjalan masing-masing. Mereka berjalan dengan workspace yang berbeda dan menghasilkan data yang unik.",
+                    "text": "Dua instance dari JulioBotPro yang berjalan dari folder yang berbeda berjalan masing-masing. Mereka berjalan dengan workspace yang berbeda dan menghasilkan data yang unik.",
                     "updated": 1668505930418
                 },
                 {
                     "language": "NL",
-                    "text": "Twee exemplaren van Superalgos die vanuit verschillende mappen worden uitgevoerd, zijn volledig onafhankelijk. Ze voeren verschillende werkruimten uit en voeren unieke gegevens uit.",
+                    "text": "Twee exemplaren van JulioBotPro die vanuit verschillende mappen worden uitgevoerd, zijn volledig onafhankelijk. Ze voeren verschillende werkruimten uit en voeren unieke gegevens uit.",
                     "updated": 1669746673894
                 }
             ]

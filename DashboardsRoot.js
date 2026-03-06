@@ -8,13 +8,13 @@ async function runRoot() {
   */
 
   /*
-  The DS object is accessible everywhere at the Superalgos Dashboards Client.
+  The DS object is accessible everywhere at the JulioBotPro Dashboards Client.
   It provides access to all modules built for this Client.
   */
   global.DS = {}
   /*
-  The SA object is accessible everywhere at the Superalgos Social Trading App.
-  It provides access to all modules built for Superalgos in general.
+  The SA object is accessible everywhere at the JulioBotPro Social Trading App.
+  It provides access to all modules built for JulioBotPro in general.
   */
   global.SA = {}
 
@@ -76,7 +76,7 @@ async function runRoot() {
   async function run(mode) {
     DS.app = require('./Dashboards/DashboardsApp.js').newDashboardsApp()
     await DS.app.run(mode)
-    console.log('Superalgos Dashboards App is Running!')
+    console.log('JulioBotPro Dashboards App is Running!')
     if (process.send) {
       process.send('Running')
     }

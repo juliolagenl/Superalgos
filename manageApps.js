@@ -54,7 +54,7 @@ global.SAM = {
 function stdBoxedMessage(message) {
     return boxen(message, {
         borderColor: 'yellow',
-        title: 'Welcome to Superalgos Ecosystem App Management',
+        title: 'Welcome to JulioBotPro Ecosystem App Management',
         titleAlignment: 'center',
         padding: 1,
         margin: 1

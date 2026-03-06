@@ -1,24 +1,24 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 11,
-    "type": "Superalgos Review - Complex but Well Documented",
+    "type": "JulioBotPro Review - Complex but Well Documented",
     "definition": {
-        "text": "Superalgos is quite complex and challenging for a beginner, but the built in tutorials help ease some of the difficulty getting started.",
+        "text": "JulioBotPro is quite complex and challenging for a beginner, but the built in tutorials help ease some of the difficulty getting started.",
         "updated": 1619353795599,
         "translations": [
             {
                 "language": "RU",
-                "text": "Superalgos довольно сложный и трудный для новичка, но встроенные учебники помогают облегчить некоторые трудности в начале работы.",
+                "text": "JulioBotPro довольно сложный и трудный для новичка, но встроенные учебники помогают облегчить некоторые трудности в начале работы.",
                 "updated": 1640411852956
             },
             {
                 "language": "TR",
-                "text": "Superalgos, yeni başlayanlar için oldukça karmaşık ve zorlayıcıdır, ancak yerleşik öğreticiler, başlamanın bazı zorluklarını hafifletmeye yardımcı olur.",
+                "text": "JulioBotPro, yeni başlayanlar için oldukça karmaşık ve zorlayıcıdır, ancak yerleşik öğreticiler, başlamanın bazı zorluklarını hafifletmeye yardımcı olur.",
                 "updated": 1669195081044
             },
             {
                 "language": "DE",
-                "text": "Superalgos ist ziemlich komplex und anspruchsvoll für einen Anfänger, aber die eingebauten Tutorials helfen dabei, den Einstieg etwas zu erleichtern.",
+                "text": "JulioBotPro ist ziemlich komplex und anspruchsvoll für einen Anfänger, aber die eingebauten Tutorials helfen dabei, den Einstieg etwas zu erleichtern.",
                 "updated": 1685392466423
             }
         ]

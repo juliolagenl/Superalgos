@@ -1,7 +1,7 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 15,
-    "type": "Superalgos Review - Spodeian's Review",
+    "type": "JulioBotPro Review - Spodeian's Review",
     "definition": {
         "text": "A sophisticated program for making \"Low Frequency\" Trades. With some understandable hiccups and a world of potential.",
         "updated": 1621419973729,
@@ -106,17 +106,17 @@
         },
         {
             "style": "Text",
-            "text": "Lastly I am so far quite impressed with the abillities of Superalgos, however I would be excited to see that at some point the functionality required to support more exchanges is added, even if their data isn't avialble in 1-minute candlesticks for example or they use API that does not comply to CCXT, and I'm not sure yet if this is viable with the current build of Superalgos, but consolidating data from multiple exchanges for use with one cryptocurrency and having seperate computers dedicated to data mining and trading within one network would be an important step.",
+            "text": "Lastly I am so far quite impressed with the abillities of JulioBotPro, however I would be excited to see that at some point the functionality required to support more exchanges is added, even if their data isn't avialble in 1-minute candlesticks for example or they use API that does not comply to CCXT, and I'm not sure yet if this is viable with the current build of JulioBotPro, but consolidating data from multiple exchanges for use with one cryptocurrency and having seperate computers dedicated to data mining and trading within one network would be an important step.",
             "updated": 1621419831746,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Наконец, пока что я весьма впечатлен возможностями Superalgos, однако я был бы рад увидеть, что в какой-то момент будет добавлена функциональность, необходимая для поддержки большего количества бирж, даже если их данные не доступны, например, на 1-минутных свечах или они используют API, который не соответствует CCXT, Я пока не уверен, что это возможно в текущей версии Superalgos, но консолидация данных с нескольких бирж для использования с одной криптовалютой и наличие отдельных компьютеров, предназначенных для сбора данных и торговли в рамках одной сети, было бы важным шагом.",
+                    "text": "Наконец, пока что я весьма впечатлен возможностями JulioBotPro, однако я был бы рад увидеть, что в какой-то момент будет добавлена функциональность, необходимая для поддержки большего количества бирж, даже если их данные не доступны, например, на 1-минутных свечах или они используют API, который не соответствует CCXT, Я пока не уверен, что это возможно в текущей версии JulioBotPro, но консолидация данных с нескольких бирж для использования с одной криптовалютой и наличие отдельных компьютеров, предназначенных для сбора данных и торговли в рамках одной сети, было бы важным шагом.",
                     "updated": 1640413370946
                 },
                 {
                     "language": "DE",
-                    "text": "Schließlich bin ich bisher ziemlich beeindruckt von den Fähigkeiten von Superalgos, aber ich würde mich freuen zu sehen, dass irgendwann die Funktionalität, die für die Unterstützung weiterer Börsen erforderlich ist, hinzugefügt wird, selbst wenn ihre Daten zum Beispiel nicht in 1-Minuten-Candlesticks verfügbar sind oder sie eine API verwenden, die nicht CCXT-konform ist, und ich bin mir noch nicht sicher, ob dies mit dem aktuellen Build von Superalgos machbar ist, aber die Konsolidierung von Daten von mehreren Börsen für die Verwendung mit einer Kryptowährung und mit separaten Computern, die sich dem Data Mining und dem Handel innerhalb eines Netzwerks widmen, wäre ein wichtiger Schritt.",
+                    "text": "Schließlich bin ich bisher ziemlich beeindruckt von den Fähigkeiten von JulioBotPro, aber ich würde mich freuen zu sehen, dass irgendwann die Funktionalität, die für die Unterstützung weiterer Börsen erforderlich ist, hinzugefügt wird, selbst wenn ihre Daten zum Beispiel nicht in 1-Minuten-Candlesticks verfügbar sind oder sie eine API verwenden, die nicht CCXT-konform ist, und ich bin mir noch nicht sicher, ob dies mit dem aktuellen Build von JulioBotPro machbar ist, aber die Konsolidierung von Daten von mehreren Börsen für die Verwendung mit einer Kryptowährung und mit separaten Computern, die sich dem Data Mining und dem Handel innerhalb eines Netzwerks widmen, wäre ein wichtiger Schritt.",
                     "updated": 1686339276121
                 }
             ]

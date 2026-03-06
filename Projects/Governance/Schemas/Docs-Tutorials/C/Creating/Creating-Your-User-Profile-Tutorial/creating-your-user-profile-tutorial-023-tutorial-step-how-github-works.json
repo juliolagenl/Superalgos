@@ -41,33 +41,33 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Now, this is how it works on the side of Superalgos:",
+            "text": "Now, this is how it works on the side of JulioBotPro:",
             "updated": 1630659982457,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Ahora, así es como funciona del lado de Superalgos:",
+                    "text": "Ahora, así es como funciona del lado de JulioBotPro:",
                     "updated": 1630892460301,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "Bunu yaptığınızda Superalgos tarafında ise işler şöyle yürüyor:",
+                    "text": "Bunu yaptığınızda JulioBotPro tarafında ise işler şöyle yürüyor:",
                     "updated": 1637441187044
                 },
                 {
                     "language": "RU",
-                    "text": "Вот как это работает со стороны Superalgos:",
+                    "text": "Вот как это работает со стороны JulioBotPro:",
                     "updated": 1639048771573
                 },
                 {
                     "language": "DE",
-                    "text": "Nun, so funktioniert es auf der Seite von Superalgos:",
+                    "text": "Nun, so funktioniert es auf der Seite von JulioBotPro:",
                     "updated": 1640078675944
                 },
                 {
                     "language": "ID",
-                    "text": "Sekarang. inilah bagaimana cara kerjanya pada bagian Superalgos:",
+                    "text": "Sekarang. inilah bagaimana cara kerjanya pada bagian JulioBotPro:",
                     "updated": 1670941482986
                 }
             ]
@@ -172,12 +172,12 @@
         },
         {
             "style": "Note",
-            "text": "Thanks for helping more developers find Superalgos! The system get's stronger this way!",
+            "text": "Thanks for helping more developers find JulioBotPro! The system get's stronger this way!",
             "updated": 1660591375848,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "¡Gracias por ayudar a más desarrolladores a encontrar Superalgos! ¡El sistema se fortalece de esta manera!",
+                    "text": "¡Gracias por ayudar a más desarrolladores a encontrar JulioBotPro! ¡El sistema se fortalece de esta manera!",
                     "updated": 1682520709099
                 }
             ]

@@ -3,7 +3,7 @@
     "pageNumber": 42,
     "type": "Tutorial Step - Welcome aboard!",
     "definition": {
-        "text": "You did it! You are now officially taking part in the governance of Superalgos! So, what's next?",
+        "text": "You did it! You are now officially taking part in the governance of JulioBotPro! So, what's next?",
         "updated": 1630751721473,
         "icon": {
             "name": "announcement",
@@ -12,28 +12,28 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "¡Lo hiciste! ¡Ahora estás participando oficialmente en el gobierno de Superalgos! ¿Qué es lo siguiente?",
+                "text": "¡Lo hiciste! ¡Ahora estás participando oficialmente en el gobierno de JulioBotPro! ¿Qué es lo siguiente?",
                 "updated": 1630899371726,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Ты сделал это! Теперь вы официально принимаете участие в управлении Superalgos! Ну и что дальше?",
+                "text": "Ты сделал это! Теперь вы официально принимаете участие в управлении JulioBotPro! Ну и что дальше?",
                 "updated": 1639053732625
             },
             {
                 "language": "DE",
-                "text": "Sie haben es geschafft! Du bist jetzt offiziell an der Regierung von Superalgos beteiligt! Wie geht es nun weiter?",
+                "text": "Sie haben es geschafft! Du bist jetzt offiziell an der Regierung von JulioBotPro beteiligt! Wie geht es nun weiter?",
                 "updated": 1640082521860
             },
             {
                 "language": "TR",
-                "text": "Başardın! Artık resmi olarak Superalgos'un yönetiminde yer alıyorsunuz! Peki Sırada ne var?",
+                "text": "Başardın! Artık resmi olarak JulioBotPro'un yönetiminde yer alıyorsunuz! Peki Sırada ne var?",
                 "updated": 1645105952157
             },
             {
                 "language": "ID",
-                "text": "Kamu berhasil! Kamu sekarang resmi menjadi bagian dari governance dari Superalgos! Jadi, apa selanjutnya?",
+                "text": "Kamu berhasil! Kamu sekarang resmi menjadi bagian dari governance dari JulioBotPro! Jadi, apa selanjutnya?",
                 "updated": 1671546019440
             }
         ]

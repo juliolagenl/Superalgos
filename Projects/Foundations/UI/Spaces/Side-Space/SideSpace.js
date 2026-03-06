@@ -118,7 +118,16 @@ function newFoundationsSideSpace() {
     }
 
     function getContainer(point, purpose) {
+        let container
+        existingTabs.forEach(checkTabs)
 
+        function checkTabs(sideTab, key, map) {
+            let tabContainer = sideTab.getContainer(point, purpose)
+            if (tabContainer !== undefined) {
+                container = tabContainer
+            }
+        }
+        return container
     }
 
     function physics() {

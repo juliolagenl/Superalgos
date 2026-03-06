@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 122,
     "type": "Tutorial Step - Get In Touch!",
     "definition": {
@@ -131,26 +131,26 @@
         },
         {
             "style": "List",
-            "text": "Community Group — Let's talk Superalgos!",
+            "text": "Community Group — Let's talk JulioBotPro!",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Community Group - Lasst uns über Superalgos reden!",
+                    "text": "Community Group - Lasst uns über JulioBotPro reden!",
                     "updated": 1634247474003
                 },
                 {
                     "language": "TR",
-                    "text": "Topluluk Grubu ( Community Group ) — Haydi Superalgos hakkında konuşalım!",
+                    "text": "Topluluk Grubu ( Community Group ) — Haydi JulioBotPro hakkında konuşalım!",
                     "updated": 1638914076141
                 },
                 {
                     "language": "ID",
-                    "text": "Community Group — Mari biacara tentang Superalgos!",
+                    "text": "Community Group — Mari biacara tentang JulioBotPro!",
                     "updated": 1640600316779
                 },
                 {
                     "language": "RU",
-                    "text": "Community Group — Давайте поговорим о Superalgos!",
+                    "text": "Community Group — Давайте поговорим о JulioBotPro!",
                     "updated": 1642774367244
                 },
                 {
@@ -160,12 +160,12 @@
                 },
                 {
                     "language": "NL",
-                    "text": "Community Group — Laten we het hebben over Superalgos!",
+                    "text": "Community Group — Laten we het hebben over JulioBotPro!",
                     "updated": 1667138308403
                 },
                 {
                     "language": "ES",
-                    "text": "Community Group — ¡Hablemos de Superalgos!",
+                    "text": "Community Group — ¡Hablemos de JulioBotPro!",
                     "updated": 1675364807960
                 }
             ]

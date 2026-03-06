@@ -28,7 +28,7 @@ Click the 'Generate Key Pair' button. This will create 2 new keys in the input b
 
 These keys can now be saved to your trading server.
 
-Our advise is to put these in the **My-Secrets** folder of your Superalgos directory, but you may stored them where-ever you like.
+Our advise is to put these in the **My-Secrets** folder of your JulioBotPro directory, but you may stored them where-ever you like.
 
 ![Save public key](./Projects/Foundations/PNGs/Docs/rsa-keys/binance/binance-create-rsa-key-06.png)
 
@@ -58,6 +58,6 @@ Now copy the API key hash Binance provides.
 
 And paste this into the Exchange account key node's config as the **codeName** value. Then set the path to the provate key as the **secret** value.
 
-![Save details to Superalgos](./Projects/Foundations/PNGs/Docs/rsa-keys/binance/binance-create-rsa-key-13.png)
+![Save details to JulioBotPro](./Projects/Foundations/PNGs/Docs/rsa-keys/binance/binance-create-rsa-key-13.png)
 
 *It is import to note that the private key needs to be stored on the same server that the tasks run on and the path to the file must be valid. The path value can be either relative or absolute*

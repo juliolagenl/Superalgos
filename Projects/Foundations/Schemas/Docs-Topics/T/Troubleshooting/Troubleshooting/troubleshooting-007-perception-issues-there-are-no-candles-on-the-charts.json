@@ -79,21 +79,21 @@
         },
         {
             "style": "Text",
-            "text": "If you are just getting started with Superalgos, still following the getting started guide, bear in mind it takes time for data to be downloaded from the exchange. Depending on the power of your hardware and the speed of your internet connection, it may take anything from half an hour to several hours to see the first few candles, particularly those of the Binance exchange, as the market spans back to September 2017.",
+            "text": "If you are just getting started with JulioBotPro, still following the getting started guide, bear in mind it takes time for data to be downloaded from the exchange. Depending on the power of your hardware and the speed of your internet connection, it may take anything from half an hour to several hours to see the first few candles, particularly those of the Binance exchange, as the market spans back to September 2017.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Если вы только начинаете работать с Superalgos, продолжая следовать руководству по началу работы, имейте в виду, что для загрузки данных с биржи требуется время. В зависимости от мощности вашего оборудования и скорости вашего интернет-соединения может потребоваться от получаса до нескольких часов, чтобы увидеть несколько первых свечей, особенно на бирже Binance, поскольку рынок охватывает период с сентября 2017 года.",
+                    "text": "Если вы только начинаете работать с JulioBotPro, продолжая следовать руководству по началу работы, имейте в виду, что для загрузки данных с биржи требуется время. В зависимости от мощности вашего оборудования и скорости вашего интернет-соединения может потребоваться от получаса до нескольких часов, чтобы увидеть несколько первых свечей, особенно на бирже Binance, поскольку рынок охватывает период с сентября 2017 года.",
                     "updated": 1640458949104
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'a yeni başlıyorsanız ve hala başlangıç kılavuzunu takip ediyorsanız, borsadan verilerin indirilmesinin zaman aldığını unutmayın. Donanımınızın gücüne ve internet bağlantınızın hızına bağlı olarak, Market'in Eylül 2017'ye kadar uzanması nedeniyle ilk birkaç mumun, özellikle Binance borsasının mumlarının görülmesi yarım saatten birkaç saate kadar sürebilir.",
+                    "text": "JulioBotPro'a yeni başlıyorsanız ve hala başlangıç kılavuzunu takip ediyorsanız, borsadan verilerin indirilmesinin zaman aldığını unutmayın. Donanımınızın gücüne ve internet bağlantınızın hızına bağlı olarak, Market'in Eylül 2017'ye kadar uzanması nedeniyle ilk birkaç mumun, özellikle Binance borsasının mumlarının görülmesi yarım saatten birkaç saate kadar sürebilir.",
                     "updated": 1647865085193
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie gerade erst mit Superalgos anfangen und immer noch der Anleitung zum Einstieg folgen, bedenken Sie, dass es einige Zeit dauert, bis die Daten von der Börse heruntergeladen werden. Je nach Leistung Ihrer Hardware und der Geschwindigkeit Ihrer Internetverbindung kann es zwischen einer halben Stunde und mehreren Stunden dauern, bis Sie die ersten Kerzen sehen, insbesondere die der Binance-Börse, da der Markt bis September 2017 zurückreicht.",
+                    "text": "Wenn Sie gerade erst mit JulioBotPro anfangen und immer noch der Anleitung zum Einstieg folgen, bedenken Sie, dass es einige Zeit dauert, bis die Daten von der Börse heruntergeladen werden. Je nach Leistung Ihrer Hardware und der Geschwindigkeit Ihrer Internetverbindung kann es zwischen einer halben Stunde und mehreren Stunden dauern, bis Sie die ersten Kerzen sehen, insbesondere die der Binance-Börse, da der Markt bis September 2017 zurückreicht.",
                     "updated": 1678646381473
                 }
             ]
@@ -294,26 +294,26 @@
         },
         {
             "style": "Text",
-            "text": "Your PC may have been forcefully shut down or you may have closed the console running the Superalgos backend while running a data-mining operation. Such situations may cause some data to become corrupt.",
+            "text": "Your PC may have been forcefully shut down or you may have closed the console running the JulioBotPro backend while running a data-mining operation. Such situations may cause some data to become corrupt.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Es posible que su PC se haya apagado a la fuerza o que haya cerrado la consola que ejecuta el backend de Superalgos mientras se ejecuta una operación de extracción de datos. Tales situaciones pueden hacer que algunos datos se corrompan.",
+                    "text": "Es posible que su PC se haya apagado a la fuerza o que haya cerrado la consola que ejecuta el backend de JulioBotPro mientras se ejecuta una operación de extracción de datos. Tales situaciones pueden hacer que algunos datos se corrompan.",
                     "updated": 1636727077473
                 },
                 {
                     "language": "RU",
-                    "text": "Возможно, ваш компьютер был принудительно выключен или вы закрыли консоль, на которой был запущен бэкэнд Superalgos, во время выполнения операции по добыче данных. Такие ситуации могут привести к повреждению некоторых данных.",
+                    "text": "Возможно, ваш компьютер был принудительно выключен или вы закрыли консоль, на которой был запущен бэкэнд JulioBotPro, во время выполнения операции по добыче данных. Такие ситуации могут привести к повреждению некоторых данных.",
                     "updated": 1640459632599
                 },
                 {
                     "language": "TR",
-                    "text": "Bilgisayarınız zorla kapatılmış olabilir veya bir veri madenciliği işlemi yürütürken Superalgos arka ucunu çalıştıran konsolu kapatmış olabilirsiniz. Bu tür durumlar bazı verilerin bozulmasına neden olabilir.",
+                    "text": "Bilgisayarınız zorla kapatılmış olabilir veya bir veri madenciliği işlemi yürütürken JulioBotPro arka ucunu çalıştıran konsolu kapatmış olabilirsiniz. Bu tür durumlar bazı verilerin bozulmasına neden olabilir.",
                     "updated": 1647865336423
                 },
                 {
                     "language": "DE",
-                    "text": "Möglicherweise wurde Ihr PC während der Ausführung eines Data-Mining-Vorgangs unfreiwillig heruntergefahren oder Sie haben die Konsole, auf der das Superalgos-Backend läuft, geschlossen. Solche Situationen können dazu führen, dass einige Daten beschädigt werden.",
+                    "text": "Möglicherweise wurde Ihr PC während der Ausführung eines Data-Mining-Vorgangs unfreiwillig heruntergefahren oder Sie haben die Konsole, auf der das JulioBotPro-Backend läuft, geschlossen. Solche Situationen können dazu führen, dass einige Daten beschädigt werden.",
                     "updated": 1678646591607
                 }
             ]
@@ -582,26 +582,26 @@
         },
         {
             "style": "Text",
-            "text": "Open Chrome’s DevTools with the F12 key (when the browser is in focus) and click the Console tab. Then go back to Superalgos and reproduce the issue. The console may display network errors and warnings of different sorts. Those are not important and you may safely ignore them.",
+            "text": "Open Chrome’s DevTools with the F12 key (when the browser is in focus) and click the Console tab. Then go back to JulioBotPro and reproduce the issue. The console may display network errors and warnings of different sorts. Those are not important and you may safely ignore them.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Open Chrome’s DevTools con la tecla F12  (cuando el navegador está en foco) y clickee el tab de la consola. Luego regrese a Superalgos y reproduzca el problema. La consola puede mostrar errores de red y advertencias de diferentes tipos. Esos no son importantes y puede ignorarlos con seguridad.",
+                    "text": "Open Chrome’s DevTools con la tecla F12  (cuando el navegador está en foco) y clickee el tab de la consola. Luego regrese a JulioBotPro y reproduzca el problema. La consola puede mostrar errores de red y advertencias de diferentes tipos. Esos no son importantes y puede ignorarlos con seguridad.",
                     "updated": 1636727744906
                 },
                 {
                     "language": "RU",
-                    "text": "Откройте DevTools в Chrome с помощью клавиши F12 (когда браузер находится в фокусе) и перейдите на вкладку Console. Затем вернитесь в Superalgos и воспроизведите проблему. В консоли могут отображаться сетевые ошибки и предупреждения различного рода. Они не важны, и вы можете смело игнорировать их.",
+                    "text": "Откройте DevTools в Chrome с помощью клавиши F12 (когда браузер находится в фокусе) и перейдите на вкладку Console. Затем вернитесь в JulioBotPro и воспроизведите проблему. В консоли могут отображаться сетевые ошибки и предупреждения различного рода. Они не важны, и вы можете смело игнорировать их.",
                     "updated": 1640460354719
                 },
                 {
                     "language": "TR",
-                    "text": "F12 tuşuyla Chrome'un DevTools'unu açın (tarayıcı odaktayken) ve Konsol sekmesini tıklayın. Ardından Superalgos'a geri dönün ve sorunu yeniden oluşturun. Konsol, ağ hatalarını ve farklı türden uyarıları görüntüleyebilir. Bunlar önemli değildir ve bunları güvenle görmezden gelebilirsiniz.",
+                    "text": "F12 tuşuyla Chrome'un DevTools'unu açın (tarayıcı odaktayken) ve Konsol sekmesini tıklayın. Ardından JulioBotPro'a geri dönün ve sorunu yeniden oluşturun. Konsol, ağ hatalarını ve farklı türden uyarıları görüntüleyebilir. Bunlar önemli değildir ve bunları güvenle görmezden gelebilirsiniz.",
                     "updated": 1647865862421
                 },
                 {
                     "language": "DE",
-                    "text": "Öffnen (Open) Sie die DevTools von Chrome mit der Taste F12 (wenn der Browser im Vordergrund ist) und klicken Sie auf die Registerkarte Konsole. Gehen Sie dann zurück zu Superalgos und reproduzieren Sie das Problem. Die Konsole kann Netzwerkfehler und Warnungen verschiedener Art anzeigen. Diese sind nicht wichtig und Sie können sie getrost ignorieren.",
+                    "text": "Öffnen (Open) Sie die DevTools von Chrome mit der Taste F12 (wenn der Browser im Vordergrund ist) und klicken Sie auf die Registerkarte Konsole. Gehen Sie dann zurück zu JulioBotPro und reproduzieren Sie das Problem. Die Konsole kann Netzwerkfehler und Warnungen verschiedener Art anzeigen. Diese sind nicht wichtig und Sie können sie getrost ignorieren.",
                     "updated": 1678647114540
                 }
             ]

@@ -1,6 +1,7 @@
 {
   "env": {
     "node": true,
+    "browser": true,
     "commonjs": true,
     "es2021": true
   },
@@ -8,6 +9,53 @@
   "parserOptions": {
     "ecmaVersion": "latest"
   },
+  "globals": {
+    "UI": "readonly",
+    "SA": "readonly",
+    "TS": "readonly",
+    "PL": "readonly",
+    "NT": "readonly",
+    "ST": "readonly",
+    "ED": "readonly",
+    "DS": "readonly",
+    "SAM": "readonly",
+    "PROJECTS_SCHEMA": "readonly",
+    "PROJECTS_SCHEMA_MAP": "readonly",
+    "SCHEMAS_BY_PROJECT": "readonly",
+    "canvas": "readonly",
+    "env": "readonly",
+    "browserCanvas": "readonly",
+    "browserCanvasContext": "readonly",
+    "httpRequest": "readonly",
+    "newWebDebugLog": "readonly",
+    "newEventHandler": "readonly",
+    "newAnimation": "readonly",
+    "newCanvas": "readonly",
+    "newContainer": "readonly",
+    "newAppPostLoader": "readonly",
+    "REQUIREJS": "readonly",
+    "CAN_SPACES_DRAW": "readonly",
+    "ARE_WE_RECORDING_A_VIDEO": "readonly",
+    "CURRENT_TOP_MARGIN": "readonly",
+    "TOP_SPACE_HEIGHT": "readonly",
+    "COCKPIT_SPACE_HEIGHT": "readonly",
+    "EDITOR_ON_FOCUS": "readonly",
+    "DOCS_PAGE_ON_FOCUS": "readonly",
+    "MENU_ITEM_ON_FOCUS": "readonly",
+    "DISABLE_BROWSER_RESIZE_EVENT": "readonly",
+    "VERY_LARGE_NUMBER": "readonly",
+    "GET_CONTAINER_PURPOSE": "readonly",
+    "UI_COLOR": "readonly",
+    "UI_FONT": "readonly",
+    "GLOBAL": "readonly",
+    "i18next": "readonly",
+    "getTextWidth": "readonly",
+    "newSidePanelTab": "readonly",
+    "newFullScreen": "readonly"
+  },
   "rules": {
+    "no-inner-declarations": "off",
+    "no-unused-vars": "warn",
+    "no-undef": "error"
   }
 }

@@ -1,7 +1,7 @@
-package com.devosonder.superalgostranslate.app.model.review;
+package com.devosonder.juliobotprotranslate.app.model.review;
 
-import com.devosonder.superalgostranslate.app.model.common.Definition;
-import com.devosonder.superalgostranslate.app.model.common.Paragraph;
+import com.devosonder.juliobotprotranslate.app.model.common.Definition;
+import com.devosonder.juliobotprotranslate.app.model.common.Paragraph;
 import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import lombok.Getter;
 import lombok.Setter;

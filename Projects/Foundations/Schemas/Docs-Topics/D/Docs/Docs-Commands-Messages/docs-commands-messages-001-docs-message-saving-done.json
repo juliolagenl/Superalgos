@@ -3,12 +3,12 @@
     "pageNumber": 1,
     "type": "Docs Message - Saving Done",
     "definition": {
-        "text": "The docs.save command was successful and all changes were saved at the Superalgos Client.",
+        "text": "The docs.save command was successful and all changes were saved at the JulioBotPro Client.",
         "updated": 1611937734586,
         "translations": [
             {
                 "language": "ID",
-                "text": "Perintah docs.save telah selesai dan setiap perubahan telah tersimpan di Client Superalgos.",
+                "text": "Perintah docs.save telah selesai dan setiap perubahan telah tersimpan di Client JulioBotPro.",
                 "updated": 1613861161653,
                 "style": "Definition"
             },
@@ -20,33 +20,33 @@
             },
             {
                 "language": "ES",
-                "text": "El comando docs.save tuvo éxito y todos los cambios se guardaron en el Cliente Superalgos.",
+                "text": "El comando docs.save tuvo éxito y todos los cambios se guardaron en el Cliente JulioBotPro.",
                 "updated": 1680708765419,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Der Befehl docs.save war erfolgreich und alle Änderungen wurden auf dem Superalgos Client gespeichert.",
+                "text": "Der Befehl docs.save war erfolgreich und alle Änderungen wurden auf dem JulioBotPro Client gespeichert.",
                 "updated": 1633901325278
             },
             {
                 "language": "RU",
-                "text": "Команда docs.save была выполнена успешно, и все изменения были сохранены в клиенте Superalgos Client.",
+                "text": "Команда docs.save была выполнена успешно, и все изменения были сохранены в клиенте JulioBotPro Client.",
                 "updated": 1637925175363
             },
             {
                 "language": "TR",
-                "text": "docs.save komutu başarılı oldu ve tüm değişiklikler Superalgos İstemcisine kaydedildi",
+                "text": "docs.save komutu başarılı oldu ve tüm değişiklikler JulioBotPro İstemcisine kaydedildi",
                 "updated": 1640002778163
             },
             {
                 "language": "NL",
-                "text": "De opdracht docs.save is gelukt en alle wijzigingen zijn opgeslagen in de Superalgos-client.",
+                "text": "De opdracht docs.save is gelukt en alle wijzigingen zijn opgeslagen in de JulioBotPro-client.",
                 "updated": 1669749167457
             },
             {
                 "language": "PT",
-                "text": "O comando docs.save foi bem-sucedido e todas as alterações foram guardadas no Cliente Superalgos.",
+                "text": "O comando docs.save foi bem-sucedido e todas as alterações foram guardadas no Cliente JulioBotPro.",
                 "updated": 1711479834565
             }
         ]

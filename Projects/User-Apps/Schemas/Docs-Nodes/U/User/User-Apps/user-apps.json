@@ -24,21 +24,21 @@
         },
         {
             "style": "Text",
-            "text": "These apps are used to access the Superalgos Peer to Peer Network.",
+            "text": "These apps are used to access the JulioBotPro Peer to Peer Network.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Эти приложения используются для доступа к одноранговой сети Superalgos.",
+                    "text": "Эти приложения используются для доступа к одноранговой сети JulioBotPro.",
                     "updated": 1645254021386
                 },
                 {
                     "language": "TR",
-                    "text": "Bu uygulamalar Superalgos eşler arası bağlantıya erişmek için kullanılır.",
+                    "text": "Bu uygulamalar JulioBotPro eşler arası bağlantıya erişmek için kullanılır.",
                     "updated": 1666687531742
                 },
                 {
                     "language": "DE",
-                    "text": "Diese Anwendungen werden für den Zugriff auf das Superalgos Peer-to-Peer-Netzwerk verwendet.",
+                    "text": "Diese Anwendungen werden für den Zugriff auf das JulioBotPro Peer-to-Peer-Netzwerk verwendet.",
                     "updated": 1704578280380
                 }
             ]

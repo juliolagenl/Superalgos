@@ -31,27 +31,27 @@
     "paragraphs": [
         {
             "style": "Warning",
-            "text": "Make sure you consult with the Superalgos Documentation Group before using the Docs Repaginate Command on existing topics or tutorials. The repagination changes all files in the collection. For that reason, the command may be prone to creating conflicts with other users that may be working on those files too.",
+            "text": "Make sure you consult with the JulioBotPro Documentation Group before using the Docs Repaginate Command on existing topics or tutorials. The repagination changes all files in the collection. For that reason, the command may be prone to creating conflicts with other users that may be working on those files too.",
             "updated": 1616705086396,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Konsultieren Sie unbedingt die Superalgos Documentation Group, bevor Sie den Befehl Docs Repaginate für bestehende Themen oder Tutorials verwenden. Die Repaginierung ändert alle Dateien in der Sammlung. Aus diesem Grund kann der Befehl zu Konflikten mit anderen Benutzern führen, die ebenfalls an diesen Dateien arbeiten.",
+                    "text": "Konsultieren Sie unbedingt die JulioBotPro Documentation Group, bevor Sie den Befehl Docs Repaginate für bestehende Themen oder Tutorials verwenden. Die Repaginierung ändert alle Dateien in der Sammlung. Aus diesem Grund kann der Befehl zu Konflikten mit anderen Benutzern führen, die ebenfalls an diesen Dateien arbeiten.",
                     "updated": 1681417139813
                 },
                 {
                     "language": "RU",
-                    "text": "Обязательно проконсультируйтесь с группой по документации Superalgos (Superalgos Documentation Group), прежде чем использовать команду Docs Repaginate для существующих тем или учебных пособий. При повторной компоновке изменяются все файлы в коллекции. По этой причине команда может быть подвержена конфликтам с другими пользователями, которые также могут работать с этими файлами.",
+                    "text": "Обязательно проконсультируйтесь с группой по документации JulioBotPro (JulioBotPro Documentation Group), прежде чем использовать команду Docs Repaginate для существующих тем или учебных пособий. При повторной компоновке изменяются все файлы в коллекции. По этой причине команда может быть подвержена конфликтам с другими пользователями, которые также могут работать с этими файлами.",
                     "updated": 1638466508210
                 },
                 {
                     "language": "TR",
-                    "text": "Varolan konular veya öğreticiler üzerinde Dokümanlar Yeniden Sayfalandır Komutunu kullanmadan önce Superalgos Dokümantasyon Grubunu bildiğinizden  emin olun. Yeniden sayfalama, koleksiyondaki tüm dosyaları değiştirir. Bu nedenle, komut, bu dosyalar üzerinde de çalışabilecek diğer kullanıcılarla çakışmalar oluşturmaya eğilimli olabilir.",
+                    "text": "Varolan konular veya öğreticiler üzerinde Dokümanlar Yeniden Sayfalandır Komutunu kullanmadan önce JulioBotPro Dokümantasyon Grubunu bildiğinizden  emin olun. Yeniden sayfalama, koleksiyondaki tüm dosyaları değiştirir. Bu nedenle, komut, bu dosyalar üzerinde de çalışabilecek diğer kullanıcılarla çakışmalar oluşturmaya eğilimli olabilir.",
                     "updated": 1652198725610
                 },
                 {
                     "language": "PT",
-                    "text": "Tenha a certeza que consultou e entendeu toda a documentação contida no Grupo de Documentação do Superalgos antes de usar o Comando Repaginar Docs nos títulos ou tutoriais existentes. A repaginação afeta todos os arquivos na categoria. Por este motivo, o comando pode gerar conflitos com outros utilizadores que também podem estar a trabalhar nesses arquivos.",
+                    "text": "Tenha a certeza que consultou e entendeu toda a documentação contida no Grupo de Documentação do JulioBotPro antes de usar o Comando Repaginar Docs nos títulos ou tutoriais existentes. A repaginação afeta todos os arquivos na categoria. Por este motivo, o comando pode gerar conflitos com outros utilizadores que também podem estar a trabalhar nesses arquivos.",
                     "updated": 1711317656791
                 }
             ]
@@ -209,7 +209,7 @@
         },
         {
             "style": "Javascript",
-            "text": "docs.repaginate Topic from Superalgos: Docs Commands"
+            "text": "docs.repaginate Topic from JulioBotPro: Docs Commands"
         },
         {
             "style": "Title",

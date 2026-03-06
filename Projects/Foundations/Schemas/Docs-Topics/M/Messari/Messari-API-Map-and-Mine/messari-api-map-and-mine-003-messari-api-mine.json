@@ -59,21 +59,21 @@
         },
         {
             "style": "Text",
-            "text": "Saves raw API data into Superalgos compatible Multi-Time-Frame-Daily and Multi-Time-Frame-Market files.",
+            "text": "Saves raw API data into JulioBotPro compatible Multi-Time-Frame-Daily and Multi-Time-Frame-Market files.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Сохраняет необработанные данные API в совместимые с Superalgos файлы Multi-Time-Frame-Daily и Multi-Time-Frame-Market.",
+                    "text": "Сохраняет необработанные данные API в совместимые с JulioBotPro файлы Multi-Time-Frame-Daily и Multi-Time-Frame-Market.",
                     "updated": 1643528116945
                 },
                 {
                     "language": "TR",
-                    "text": "Ham API verilerini Superalgos uyumlu Çok Zamanlı Çerçeve Günlük ve Çok Zamanlı Çerçeve Pazarı dosyalarına kaydeder. ( Multi-Time-Frame-Daily and Multi-Time-Frame-Market )",
+                    "text": "Ham API verilerini JulioBotPro uyumlu Çok Zamanlı Çerçeve Günlük ve Çok Zamanlı Çerçeve Pazarı dosyalarına kaydeder. ( Multi-Time-Frame-Daily and Multi-Time-Frame-Market )",
                     "updated": 1650625937419
                 },
                 {
                     "language": "DE",
-                    "text": "Speichert API-Rohdaten in Superalgos-kompatible Multi-Time-Frame-Daily und Multi-Time-Frame-Market Dateien.",
+                    "text": "Speichert API-Rohdaten in JulioBotPro-kompatible Multi-Time-Frame-Daily und Multi-Time-Frame-Market Dateien.",
                     "updated": 1693334479675
                 }
             ]

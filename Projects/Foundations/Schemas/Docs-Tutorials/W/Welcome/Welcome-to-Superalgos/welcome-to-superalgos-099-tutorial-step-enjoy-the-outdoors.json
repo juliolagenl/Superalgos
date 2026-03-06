@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 99,
     "type": "Tutorial Step - Enjoy the Outdoors!",
     "definition": {
@@ -96,44 +96,44 @@
         },
         {
             "style": "List",
-            "text": "Exclusive for Superalgos: Create a key to use excusively with Superalgos. This will help you track what Superalgos does with your account and prevent conflicts with other bots you may be using.",
+            "text": "Exclusive for JulioBotPro: Create a key to use excusively with JulioBotPro. This will help you track what JulioBotPro does with your account and prevent conflicts with other bots you may be using.",
             "updated": 1616434392105,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Solo per Superalgos: crea una key che userai solo per Superalgos. Questo ti aiuterà a tenere traccia di ciò che Superalgos fa con il tuo account e prevenire conflitti con altri bot che magari usi.",
+                    "text": "Solo per JulioBotPro: crea una key che userai solo per JulioBotPro. Questo ti aiuterà a tenere traccia di ciò che JulioBotPro fa con il tuo account e prevenire conflitti con altri bot che magari usi.",
                     "updated": 1618070656250,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Exclusiva para Superalgos: Crea una clave para usar excusivamente con Superalgos. Te ayudará a rastrear lo que Superalgos hace con tu cuenta y evitar conflictos con otros bots que puedas estar usando.",
+                    "text": "Exclusiva para JulioBotPro: Crea una clave para usar excusivamente con JulioBotPro. Te ayudará a rastrear lo que JulioBotPro hace con tu cuenta y evitar conflictos con otros bots que puedas estar usando.",
                     "updated": 1675361947292,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Exklusiv für Superalgos: Erstellen Sie einen Schlüssel, den Sie ausschließlich mit Superalgos verwenden. So können Sie verfolgen, was Superalgos mit Ihrem Konto macht, und Konflikte mit anderen Bots, die Sie möglicherweise verwenden, vermeiden.",
+                    "text": "Exklusiv für JulioBotPro: Erstellen Sie einen Schlüssel, den Sie ausschließlich mit JulioBotPro verwenden. So können Sie verfolgen, was JulioBotPro mit Ihrem Konto macht, und Konflikte mit anderen Bots, die Sie möglicherweise verwenden, vermeiden.",
                     "updated": 1634244244822
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'a Özel: Yalnızca Superalgos ile kullanmak için bir anahtar oluşturun. Bu, Superalgos'un hesabınızla ne yaptığını izlemenize ve kullanıyor olabileceğiniz diğer botlarla çakışmaları önlemenize yardımcı olacaktır.",
+                    "text": "JulioBotPro'a Özel: Yalnızca JulioBotPro ile kullanmak için bir anahtar oluşturun. Bu, JulioBotPro'un hesabınızla ne yaptığını izlemenize ve kullanıyor olabileceğiniz diğer botlarla çakışmaları önlemenize yardımcı olacaktır.",
                     "updated": 1636568972458
                 },
                 {
                     "language": "ID",
-                    "text": "Exclusive for Superalgos: Buat kunci untuk digunakan secara eksklusif dengan Superalgos. Ini akan membantu kamu melacak apa yang Superalgos lakukan dengan akun kamu dan mencegah konflik dengan bot lain yang mungkin kamu gunakan.",
+                    "text": "Exclusive for JulioBotPro: Buat kunci untuk digunakan secara eksklusif dengan JulioBotPro. Ini akan membantu kamu melacak apa yang JulioBotPro lakukan dengan akun kamu dan mencegah konflik dengan bot lain yang mungkin kamu gunakan.",
                     "updated": 1640575777910
                 },
                 {
                     "language": "RU",
-                    "text": "Эксклюзив для Superalgos: Создайте ключ для исключительного использования Superalgos. Это поможет вам отслеживать, что Superalgos делает с вашим аккаунтом, и предотвратить конфликты с другими ботами, которые вы можете использовать.",
+                    "text": "Эксклюзив для JulioBotPro: Создайте ключ для исключительного использования JulioBotPro. Это поможет вам отслеживать, что JulioBotPro делает с вашим аккаунтом, и предотвратить конфликты с другими ботами, которые вы можете использовать.",
                     "updated": 1642770790804
                 },
                 {
                     "language": "NL",
-                    "text": "<b>Exclusief voor Superalgos:</b> maak een sleutel om exclusief te gebruiken met Superalgos. Dit zal u helpen bij te houden wat Superalgos met uw account doet en conflicten te voorkomen met andere bots die u mogelijk gebruikt.",
+                    "text": "<b>Exclusief voor JulioBotPro:</b> maak een sleutel om exclusief te gebruiken met JulioBotPro. Dit zal u helpen bij te houden wat JulioBotPro met uw account doet en conflicten te voorkomen met andere bots die u mogelijk gebruikt.",
                     "updated": 1667126925530
                 }
             ]
@@ -184,44 +184,44 @@
         },
         {
             "style": "List",
-            "text": "No Withdrawals: Superalgos does not yet handle funds transfers so there is no point in allowing withdrawals. Remove withdrawals for safety reasons.",
+            "text": "No Withdrawals: JulioBotPro does not yet handle funds transfers so there is no point in allowing withdrawals. Remove withdrawals for safety reasons.",
             "updated": 1616434684243,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Niente prelievi: Superalgos non gestisce ancora il trasferimento di fondi, quindi è meglio disabilitarli per ragioni di sicurezza.",
+                    "text": "Niente prelievi: JulioBotPro non gestisce ancora il trasferimento di fondi, quindi è meglio disabilitarli per ragioni di sicurezza.",
                     "updated": 1618070747185,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Sin Retiradas: Superalgos aún no maneja transferencias de fondos, por lo que no tiene sentido permitir retiros. Eliminar retiros por razones de seguridad.",
+                    "text": "Sin Retiradas: JulioBotPro aún no maneja transferencias de fondos, por lo que no tiene sentido permitir retiros. Eliminar retiros por razones de seguridad.",
                     "updated": 1675362037279,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Keine Abhebungen: Superalgos wickelt noch keine Geldtransfers ab, so dass es keinen Sinn macht, Auszahlungen zuzulassen. Entfernen Sie Abhebungen aus Sicherheitsgründen.",
+                    "text": "Keine Abhebungen: JulioBotPro wickelt noch keine Geldtransfers ab, so dass es keinen Sinn macht, Auszahlungen zuzulassen. Entfernen Sie Abhebungen aus Sicherheitsgründen.",
                     "updated": 1634244261064
                 },
                 {
                     "language": "TR",
-                    "text": "Para Çekme Yok: Superalgos henüz para transferlerini işlememektedir, bu nedenle para çekme işlemlerine izin vermenin bir anlamı yoktur. Güvenlik nedeniyle para çekme işlemlerini kaldırın.",
+                    "text": "Para Çekme Yok: JulioBotPro henüz para transferlerini işlememektedir, bu nedenle para çekme işlemlerine izin vermenin bir anlamı yoktur. Güvenlik nedeniyle para çekme işlemlerini kaldırın.",
                     "updated": 1636569041603
                 },
                 {
                     "language": "ID",
-                    "text": "No Withdrawals: Superalgos belum menangani transfer dana sehingga tidak ada gunanya mengizinkan withdrawals. Hapus withdrawals untuk alasan keamanan.",
+                    "text": "No Withdrawals: JulioBotPro belum menangani transfer dana sehingga tidak ada gunanya mengizinkan withdrawals. Hapus withdrawals untuk alasan keamanan.",
                     "updated": 1640575879210
                 },
                 {
                     "language": "RU",
-                    "text": "Без вывода средств: Superalgos еще не осуществляет переводы средств, поэтому нет смысла разрешать снятие денег. Запретите вывод средств по соображениям безопасности.",
+                    "text": "Без вывода средств: JulioBotPro еще не осуществляет переводы средств, поэтому нет смысла разрешать снятие денег. Запретите вывод средств по соображениям безопасности.",
                     "updated": 1642770915764
                 },
                 {
                     "language": "NL",
-                    "text": "Geen geld opnames: Superalgos verwerkt nog geen overboekingen, dus het heeft geen zin om geld opnames toe te staan. Verwijder geld opnames om veiligheidsredenen.",
+                    "text": "Geen geld opnames: JulioBotPro verwerkt nog geen overboekingen, dus het heeft geen zin om geld opnames toe te staan. Verwijder geld opnames om veiligheidsredenen.",
                     "updated": 1667127052577
                 }
             ]

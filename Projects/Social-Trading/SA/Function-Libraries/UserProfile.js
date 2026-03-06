@@ -102,8 +102,8 @@ exports.newSocialTradingFunctionLibrariesUserProfile = function () {
                             .catch(onFileNotLoaded)
                         break
                     }
-                    case 'Superalgos Storage': {
-                        // TODO Build the Superalgos Storage Provider
+                    case 'JulioBotPro Storage': {
+                        // TODO Build the JulioBotPro Storage Provider
                         break
                     }
                 }
@@ -153,7 +153,7 @@ exports.newSocialTradingFunctionLibrariesUserProfile = function () {
                   
             At this function we are going to:
     
-            1. We will check if the storageProviderName has a fork of Superalgos already created. If not, we will create the fork.
+            1. We will check if the storageProviderName has a fork of JulioBotPro already created. If not, we will create the fork.
             2. We will check for the User Profile and read that file if exists. 
             3. If the user profile file does not exist, then we are going to create it. 
                 3.1. Create a wallet and sign the User Profile.
@@ -161,7 +161,7 @@ exports.newSocialTradingFunctionLibrariesUserProfile = function () {
             4. Add to the User Profile the User App based on userAppType.
             5. Create a Storage Container for "My-Social-Trading-Data".
             6. Create the Signing Accounts and sign them.
-            7. Auto merge new profile into the main superalgos governance repo
+            7. Auto merge new profile into the main juliobotpro governance repo
             */
             /* Load some helper to create the user profile nodes */
 
@@ -217,7 +217,7 @@ exports.newSocialTradingFunctionLibrariesUserProfile = function () {
                 return
             }
 
-            const SUPERALGOS_ORGANIZATION_NAME = 'Superalgos'
+            const SUPERALGOS_ORGANIZATION_NAME = 'JulioBotPro'
             const GOVERNANCE_PLUGINS_REPO_NAME = 'Governance-Plugins'
             const GOVERNANCE_PLUGINS_REPO_BRANCH = 'develop'
             const {Octokit} = SA.nodeModules.octokit
@@ -225,7 +225,7 @@ exports.newSocialTradingFunctionLibrariesUserProfile = function () {
             const RetryOctokit = Octokit.plugin(retry)
             const octokit = new RetryOctokit({
                 auth: profileMessage.storageProviderToken,
-                userAgent: 'Superalgos ' + SA.version
+                userAgent: 'JulioBotPro ' + SA.version
             })
             let userProfile
             let targetNode
@@ -304,7 +304,7 @@ exports.newSocialTradingFunctionLibrariesUserProfile = function () {
 
             async function checkCreateFork() {
                 /*
-                We will check if the storageProviderName has a fork of Superalgos already created. If not, we will create the fork.
+                We will check if the storageProviderName has a fork of JulioBotPro already created. If not, we will create the fork.
                 */
                 await octokit.rest.repos.get({
                     owner: profileMessage.storageProviderUsername,

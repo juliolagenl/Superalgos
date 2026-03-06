@@ -120,17 +120,17 @@
         },
         {
             "style": "Note",
-            "text": "Notice that a Pool node gets Token Rewards allocated to the hierarchy it belongs to. The aforementioned Weight value is in relation to the said hierarchy, and not necessarily to the top-level Superalgos Pools hierarchy.",
+            "text": "Notice that a Pool node gets Token Rewards allocated to the hierarchy it belongs to. The aforementioned Weight value is in relation to the said hierarchy, and not necessarily to the top-level JulioBotPro Pools hierarchy.",
             "updated": 1630427153739,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Обратите внимание, что узел Pool получает Token Rewards, распределенные по иерархии, к которой он принадлежит. Вышеупомянутое значение Weight относится к указанной иерархии, а не обязательно к иерархии верхнего уровня Superalgos Pools.",
+                    "text": "Обратите внимание, что узел Pool получает Token Rewards, распределенные по иерархии, к которой он принадлежит. Вышеупомянутое значение Weight относится к указанной иерархии, а не обязательно к иерархии верхнего уровня JulioBotPro Pools.",
                     "updated": 1640283899498
                 },
                 {
                     "language": "TR",
-                    "text": "Bir Havuz düğümünün ait olduğu hiyerarşiye tahsis edilen Token Ödüllerini aldığına dikkat edin. Yukarıda bahsedilen Ağırlık (Weight) değeri, söz konusu hiyerarşi ile ilgilidir ve sadece üst düzey Superalgos Havuzları hiyerarşisi ile ilgili olmayabilir.",
+                    "text": "Bir Havuz düğümünün ait olduğu hiyerarşiye tahsis edilen Token Ödüllerini aldığına dikkat edin. Yukarıda bahsedilen Ağırlık (Weight) değeri, söz konusu hiyerarşi ile ilgilidir ve sadece üst düzey JulioBotPro Havuzları hiyerarşisi ile ilgili olmayabilir.",
                     "updated": 1645191868462
                 }
             ]

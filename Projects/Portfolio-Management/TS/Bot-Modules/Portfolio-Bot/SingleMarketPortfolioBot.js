@@ -63,7 +63,7 @@
                     /* We tell the UI that we are running. */
                     TS.projects.foundations.functionLibraries.processFunctions.processHeartBeat(processIndex, undefined, undefined, "Running...")
 
-                    /* We define the datetime for the process that we are running now. This will be the official processing time for both the infraestructure and the bot. */
+                    /* We define the datetime for the process that we are running now. This will be the official processing time for both the infrastructure and the bot. */
                     TS.projects.foundations.globals.processVariables.VARIABLES_BY_PROCESS_INDEX_MAP.get(processIndex).PROCESS_DATETIME = new Date();           // This will be considered the process date and time, so as to have it consistenly all over the execution.
 
                     /* Main Loop Console Logging */
@@ -95,7 +95,7 @@
                         return
                     }
 
-                    /* We will prepare first the infraestructure needed for the bot to run. There are 3 modules we need to sucessfullly initialize first. */
+                    /* We will prepare first the infrastructure needed for the bot to run. There are 3 modules we need to successfully initialize first. */
 
                     let processExecutionEvents
                     let userBot;
@@ -525,7 +525,7 @@
                                                 waitTime = TS.projects.foundations.globals.processConstants.CONSTANTS_BY_PROCESS_INDEX_MAP.get(processIndex).SESSION_NODE.portfolioParameters.timeFrame.config.value
                                                 break
                                             }
-                                            case 'Fordward Tessting Session': {
+                                            case 'Forward Testing Session': {
                                                 waitTime = TS.projects.foundations.globals.processConstants.CONSTANTS_BY_PROCESS_INDEX_MAP.get(processIndex).SESSION_NODE.portfolioParameters.timeFrame.config.value
                                                 break
                                             }

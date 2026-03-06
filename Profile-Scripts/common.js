@@ -50,7 +50,7 @@ exports.commonProfileFunctions = function commonProfileFunctions() {
         if(!dir.endsWith('/')) {
             dir += '/'
         }
-        return dir + '.superalgos/profiles'
+        return dir + '.juliobotpro/profiles'
     }
 
     /**

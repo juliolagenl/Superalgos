@@ -1,27 +1,27 @@
 {
     "type": "Trading Session",
     "definition": {
-        "text": "Superalgos features four types of trading sessions: Backtesting Session, Paper Trading Session, Forward Testing Session, and Live Trading Session. ",
+        "text": "JulioBotPro features four types of trading sessions: Backtesting Session, Paper Trading Session, Forward Testing Session, and Live Trading Session. ",
         "updated": 1611937769498,
         "translations": [
             {
                 "language": "ES",
-                "text": "Superalgos presenta cuatro tipos de sesiones de trading: Backtesting Session, Paper Trading Session, Forward Testing Session, y Live Trading Session.",
+                "text": "JulioBotPro presenta cuatro tipos de sesiones de trading: Backtesting Session, Paper Trading Session, Forward Testing Session, y Live Trading Session.",
                 "updated": 1624452309505
             },
             {
                 "language": "RU",
-                "text": "Superalgos предлагает четыре типа торговых сессий: Backtesting Session, Paper Trading Session, Forward Testing Session, и Live Trading Session.",
+                "text": "JulioBotPro предлагает четыре типа торговых сессий: Backtesting Session, Paper Trading Session, Forward Testing Session, и Live Trading Session.",
                 "updated": 1638299574296
             },
             {
                 "language": "TR",
-                "text": "Superalgos dört tür ticaret oturumu sunar: Geriye Dönük Test Oturumu ( Backtesting Session ) , Gerçekte Olmayan (Kağıt Üzeri) Ticaret Oturumu ( Paper Trading Session ) , İleriye Dönük Test Oturumu ( Forward Testing Session )  ve Canlı Ticaret Oturumu ( Live Trading Session ).",
+                "text": "JulioBotPro dört tür ticaret oturumu sunar: Geriye Dönük Test Oturumu ( Backtesting Session ) , Gerçekte Olmayan (Kağıt Üzeri) Ticaret Oturumu ( Paper Trading Session ) , İleriye Dönük Test Oturumu ( Forward Testing Session )  ve Canlı Ticaret Oturumu ( Live Trading Session ).",
                 "updated": 1666875819701
             },
             {
                 "language": "DE",
-                "text": "Superalgos bietet vier Arten von Handelssitzungen: Backtesting Session, Paper Trading Session, Forward Testing Session und Live Trading Session.",
+                "text": "JulioBotPro bietet vier Arten von Handelssitzungen: Backtesting Session, Paper Trading Session, Forward Testing Session und Live Trading Session.",
                 "updated": 1698614186711
             }
         ]

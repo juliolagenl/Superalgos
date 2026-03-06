@@ -1,9 +1,9 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 14,
     "type": "Tutorial Step - Repository Branches",
     "definition": {
-        "text": "The Superalgos repository features two main branches: master and develop.",
+        "text": "The JulioBotPro repository features two main branches: master and develop.",
         "updated": 1636912658939,
         "icon": {
             "name": "github",
@@ -12,51 +12,51 @@
         "translations": [
             {
                 "language": "IT",
-                "text": "La repository di Superalgos ha tree branches principali: master, develop e quella che cerchiamo noi, plugins-docs.",
+                "text": "La repository di JulioBotPro ha tree branches principali: master, develop e quella che cerchiamo noi, plugins-docs.",
                 "updated": 1619633110033,
                 "style": "Definition"
             },
             {
                 "language": "FR",
-                "text": "L'entrepôt Superalgos comporte trois sections principales : master, develop, et celle que nous recherchons, plugins-docs.",
+                "text": "L'entrepôt JulioBotPro comporte trois sections principales : master, develop, et celle que nous recherchons, plugins-docs.",
                 "updated": 1623952696128,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "El repositorio de Superalgos presenta dos ramas principales: Master y Develop.",
+                "text": "El repositorio de JulioBotPro presenta dos ramas principales: Master y Develop.",
                 "updated": 1667508718420,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Das Superalgos-Repository hat zwei Hauptzweige: master und develop.",
+                "text": "Das JulioBotPro-Repository hat zwei Hauptzweige: master und develop.",
                 "updated": 1638832363730,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Репозиторий Superalgos имеет две основные ветви: Master и Develop.",
+                "text": "Репозиторий JulioBotPro имеет две основные ветви: Master и Develop.",
                 "updated": 1662032270767
             },
             {
                 "language": "TR",
-                "text": "Superalgos deposu iki ana dala sahiptir: Master ve Develop.",
+                "text": "JulioBotPro deposu iki ana dala sahiptir: Master ve Develop.",
                 "updated": 1639942169332
             },
             {
                 "language": "NL",
-                "text": "De Superalgos-repository heeft twee hoofd branches: Master en Develop.",
+                "text": "De JulioBotPro-repository heeft twee hoofd branches: Master en Develop.",
                 "updated": 1669573989936
             },
             {
                 "language": "PL",
-                "text": "Repozytorium Superalgos posiada dwie główne gałęzie: master i develop.",
+                "text": "Repozytorium JulioBotPro posiada dwie główne gałęzie: master i develop.",
                 "updated": 1674835421245
             },
             {
                 "language": "PT",
-                "text": "O repositório do Superalgos tem duas principais ramificações: master e develop.",
+                "text": "O repositório do JulioBotPro tem duas principais ramificações: master e develop.",
                 "updated": 1712262308779
             }
         ]

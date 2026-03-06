@@ -140,8 +140,8 @@
                             allGood = startLivePortfolio(message)
                             break
                         }
-                        case 'Fordward Testing Session': {
-                            allGood = startFordwardTesting(message)
+                        case 'Forward Testing Session': {
+                            allGood = startForwardTesting(message)
                             break
                         }
                         case 'Paper Portfolio Session': {
@@ -317,7 +317,7 @@
                         useDefaultDatetimes(today, aYearFromNow)
                         break
                     }
-                    case 'Fordward Testing Session': {
+                    case 'Forward Testing Session': {
                         useDefaultDatetimes(today, aYearFromNow)
                         break
                     }
@@ -521,7 +521,7 @@
                 return checkKey()
             }
 
-            function startFordwardTesting(message) {
+            function startForwardTesting(message) {
                 if (checkKey() === false) { return false }
 
                 TS.projects.foundations.globals.taskConstants.TASK_NODE.bot.processes[processIndex].referenceParent.config.normalWaitTime = TS.projects.foundations.globals.processConstants.CONSTANTS_BY_PROCESS_INDEX_MAP.get(processIndex).SESSION_NODE.portfolioParameters.timeFrame.config.value

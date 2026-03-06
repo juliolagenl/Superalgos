@@ -13,7 +13,7 @@ const createShortcut = () => {
   if (os.platform() == "win32") {
     // Paths and Icon for Windows shortcuts
     let target = path.join( __dirname, "launch-windows.bat")
-    let icon = path.join( __dirname, "superalgos.ico")
+    let icon = path.join( __dirname, "juliobotpro.ico")
     let shortcutPaths = [
       path.join(os.homedir(), "SocialTrading", `${name}.lnk`),
       path.join(os.homedir(), 
@@ -60,7 +60,7 @@ const createShortcut = () => {
 
     if (version.includes("Ubuntu")) {
       // Paths and Icon for Ubuntu shortcuts
-      let icon = path.join( __dirname,"..", "/Projects/Foundations/Icons/superalgos.png")
+      let icon = path.join( __dirname,"..", "/Projects/Foundations/Icons/juliobotpro.png")
 
       // Create .desktop shortcut file
       fs.writeFileSync( `${name}.desktop`,
@@ -68,7 +68,7 @@ const createShortcut = () => {
         Type=Application
         Encoding=UTF-8
         Name=${name}
-        Comment=Launch Shortcut for Superalgos
+        Comment=Launch Shortcut for JulioBotPro
         Path=${__dirname}
         Exec=${__dirname}/launch-linux-mac.sh
         Terminal=true
@@ -107,10 +107,10 @@ const createShortcut = () => {
 
   // Mac Shortcuts
   } else if (os.platform() == "darwin") {
-    path.join( __dirname,"/superalgos.ico")
+    path.join( __dirname,"/juliobotpro.ico")
     const createShortcutCommand = `chmod +x ${name}.command & cp ${name}.command ~/Desktop/${name}.command`
     const installFileIconcommand = `npm install -g fileicon`
-    const changeIconCommand = `./node_modules/fileicon/bin/fileicon set ~/Desktop/${name}.command ./Launch-Scripts/superalgos.ico`
+    const changeIconCommand = `./node_modules/fileicon/bin/fileicon set ~/Desktop/${name}.command ./Launch-Scripts/juliobotpro.ico`
     const unInstallFileIconcommand = `npm uninstall -g fileicon`
 
     try {

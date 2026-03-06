@@ -54,27 +54,27 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos uses the CCXT library to communicate with exchanges. CCXT is an open-source project attempting to standardize access to exchanges APIs.",
+            "text": "JulioBotPro uses the CCXT library to communicate with exchanges. CCXT is an open-source project attempting to standardize access to exchanges APIs.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Superalgos utiliza el  CCXT library para comunicarse con los exchanges. CCXT es proyecto de código abierto que intenta estandarizar el acceso a las APIs de los exchanges .",
+                    "text": "JulioBotPro utiliza el  CCXT library para comunicarse con los exchanges. CCXT es proyecto de código abierto que intenta estandarizar el acceso a las APIs de los exchanges .",
                     "updated": 1633284193717,
                     "style": "Text"
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, borsalarla iletişim kurmak için CCXT kitaplığını kullanır. CCXT, değişim API 'lerine erişimi standartlaştırmaya çalışan açık kaynaklı bir projedir.",
+                    "text": "JulioBotPro, borsalarla iletişim kurmak için CCXT kitaplığını kullanır. CCXT, değişim API 'lerine erişimi standartlaştırmaya çalışan açık kaynaklı bir projedir.",
                     "updated": 1639819978823
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos использует библиотеку CCXT для взаимодействия с биржами. CCXT - это проект с открытым исходным кодом, пытающийся стандартизировать доступ к API бирж.",
+                    "text": "JulioBotPro использует библиотеку CCXT для взаимодействия с биржами. CCXT - это проект с открытым исходным кодом, пытающийся стандартизировать доступ к API бирж.",
                     "updated": 1646899981637
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos verwendet die CCXT -Bibliothek für die Kommunikation mit Börsen. CCXT ist ein Open-Source-Projekt, das versucht, den Zugang zu den API ´s der Börsen zu standardisieren.",
+                    "text": "JulioBotPro verwendet die CCXT -Bibliothek für die Kommunikation mit Börsen. CCXT ist ein Open-Source-Projekt, das versucht, den Zugang zu den API ´s der Börsen zu standardisieren.",
                     "updated": 1690355926921
                 }
             ]
@@ -142,28 +142,28 @@
         },
         {
             "style": "Success",
-            "text": "To know if your preferred exchange is ready to be used in Superalgos, consult the corresponding page in this topic.",
+            "text": "To know if your preferred exchange is ready to be used in JulioBotPro, consult the corresponding page in this topic.",
             "updated": 1616006719622,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Para saber si su exchange preferido está listo para ser utiliado por Superalgos, consulte la página correspondiente a este tópico.",
+                    "text": "Para saber si su exchange preferido está listo para ser utiliado por JulioBotPro, consulte la página correspondiente a este tópico.",
                     "updated": 1633284553628,
                     "style": "Success"
                 },
                 {
                     "language": "TR",
-                    "text": "Tercih ettiğiniz borsanın Superalgos'ta kullanılmaya hazır olup olmadığını öğrenmek için bu konudaki ilgili sayfaya bakın.",
+                    "text": "Tercih ettiğiniz borsanın JulioBotPro'ta kullanılmaya hazır olup olmadığını öğrenmek için bu konudaki ilgili sayfaya bakın.",
                     "updated": 1639820067403
                 },
                 {
                     "language": "RU",
-                    "text": "Чтобы узнать, готов ли предпочитаемый вами биржа к использованию в Superalgos, обратитесь к соответствующей странице в этой теме.",
+                    "text": "Чтобы узнать, готов ли предпочитаемый вами биржа к использованию в JulioBotPro, обратитесь к соответствующей странице в этой теме.",
                     "updated": 1646900058639
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie wissen möchten, ob Ihre bevorzugte Börse für die Verwendung in Superalgos bereit ist, lesen Sie die entsprechende Seite in diesem Thema.",
+                    "text": "Wenn Sie wissen möchten, ob Ihre bevorzugte Börse für die Verwendung in JulioBotPro bereit ist, lesen Sie die entsprechende Seite in diesem Thema.",
                     "updated": 1690355970370
                 }
             ]

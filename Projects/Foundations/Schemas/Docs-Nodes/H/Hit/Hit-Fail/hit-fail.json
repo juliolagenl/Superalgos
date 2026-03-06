@@ -27,21 +27,21 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos marks positions and even entire episodes as hits or fails, by evaluating profit loss for the corresponding context. If profit loss is positive, then the position or episode is a hit. If profit loss is negative, it is a fail.",
+            "text": "JulioBotPro marks positions and even entire episodes as hits or fails, by evaluating profit loss for the corresponding context. If profit loss is positive, then the position or episode is a hit. If profit loss is negative, it is a fail.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos отмечает позиции и даже целые эпизоды как успешные или неудачные, оценивая прибыль / убыток для соответствующего контекста. Если прибыль, то позиция или эпизод - Hit. Если убыток, это Fail.",
+                    "text": "JulioBotPro отмечает позиции и даже целые эпизоды как успешные или неудачные, оценивая прибыль / убыток для соответствующего контекста. Если прибыль, то позиция или эпизод - Hit. Если убыток, это Fail.",
                     "updated": 1638967352120
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos kennzeichnet Positionen und sogar ganze Episoden als hits (Treffer) oder fails (Fehlschlag), indem es den profit loss für den entsprechenden Kontext auswertet. Ist der profit loss positiv, so ist die Position oder Episode ein Hit. Wenn der profit loss negativ ist, handelt es sich um einen Fail.",
+                    "text": "JulioBotPro kennzeichnet Positionen und sogar ganze Episoden als hits (Treffer) oder fails (Fehlschlag), indem es den profit loss für den entsprechenden Kontext auswertet. Ist der profit loss positiv, so ist die Position oder Episode ein Hit. Wenn der profit loss negativ ist, handelt es sich um einen Fail.",
                     "updated": 1641857318476
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, ilgili bağlam için kar kaybını değerlendirerek pozisyonları ve hatta tüm bölümleri isabet veya başarısız olarak işaretler. Kâr kaybı pozitifse, pozisyon veya bölüm isabetlidir. Kâr kaybı negatifse, başarısızdır.",
+                    "text": "JulioBotPro, ilgili bağlam için kar kaybını değerlendirerek pozisyonları ve hatta tüm bölümleri isabet veya başarısız olarak işaretler. Kâr kaybı pozitifse, pozisyon veya bölüm isabetlidir. Kâr kaybı negatifse, başarısızdır.",
                     "updated": 1654419342078,
                     "style": "Text"
                 }

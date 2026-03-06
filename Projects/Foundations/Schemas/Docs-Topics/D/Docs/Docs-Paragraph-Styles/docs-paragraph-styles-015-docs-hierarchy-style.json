@@ -50,21 +50,21 @@
         },
         {
             "style": "List",
-            "text": "Project: refers to any of the projects already integrated into Superalgos, including Superalgos itself.",
+            "text": "Project: refers to any of the projects already integrated into JulioBotPro, including JulioBotPro itself.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "project: bezieht sich auf jedes der bereits in Superalgos integrierten Projekte, einschließlich Superalgos selbst.",
+                    "text": "project: bezieht sich auf jedes der bereits in JulioBotPro integrierten Projekte, einschließlich JulioBotPro selbst.",
                     "updated": 1633956542609
                 },
                 {
                     "language": "RU",
-                    "text": "Project: относится к любому из проектов, уже интегрированных в Superalgos, включая сам Superalgos.",
+                    "text": "Project: относится к любому из проектов, уже интегрированных в JulioBotPro, включая сам JulioBotPro.",
                     "updated": 1638540469634
                 },
                 {
                     "language": "TR",
-                    "text": "Project: Superalgos'un kendisi de dahil olmak üzere, halihazırda Superalgos'a entegre edilmiş herhangi bir projeyi ifade eder.",
+                    "text": "Project: JulioBotPro'un kendisi de dahil olmak üzere, halihazırda JulioBotPro'a entegre edilmiş herhangi bir projeyi ifade eder.",
                     "updated": 1652385787818
                 }
             ]

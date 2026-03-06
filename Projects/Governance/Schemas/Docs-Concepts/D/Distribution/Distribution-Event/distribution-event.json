@@ -1,22 +1,22 @@
 {
     "type": "Distribution Event",
     "definition": {
-        "text": "The Superalgos Project distributes its native Superalgos SA Tokens after each release to reward contributions and incentivize desirable behaviors. The Distribution Event represents the moment in time and the act of running the process that distributes tokens from the Treasury Account to the Governance Address associated with each User Profile that participates in governance.",
+        "text": "The JulioBotPro Project distributes its native JulioBotPro SA Tokens after each release to reward contributions and incentivize desirable behaviors. The Distribution Event represents the moment in time and the act of running the process that distributes tokens from the Treasury Account to the Governance Address associated with each User Profile that participates in governance.",
         "updated": 1630570602251,
         "translations": [
             {
                 "language": "ES",
-                "text": "El Superalgos Project distribuye sus tokens nativos de Superalgos SA después de cada lanzamiento para recompensar las contribuciones e incentivar los comportamientos deseables. El evento de distribución representa el momento en el tiempo y el acto de ejecutar el proceso que distribuye los tokens fdesde la Treasury Account ( Cuenta del tesoro) a la Governance Address asociada con cada User Profile  que participa en la gobernanza.",
+                "text": "El JulioBotPro Project distribuye sus tokens nativos de JulioBotPro SA después de cada lanzamiento para recompensar las contribuciones e incentivar los comportamientos deseables. El evento de distribución representa el momento en el tiempo y el acto de ejecutar el proceso que distribuye los tokens fdesde la Treasury Account ( Cuenta del tesoro) a la Governance Address asociada con cada User Profile  que participa en la gobernanza.",
                 "updated": 1637851695478
             },
             {
                 "language": "TR",
-                "text": "Superalgos Projesi, katkıları ödüllendirmek ve istenen davranışları teşvik etmek için her sürümden sonra kendine ait Superalgos SA Tokens dağıtır. Dağıtım Etkinliği, Hazine Hesabından (Treasury Account) yönetişime katılan her Kullanıcı Profili ile ilişkili Yönetim Adresine jeton dağıtan süreci yürütme eylemini ve zamanını temsil eder.",
+                "text": "JulioBotPro Projesi, katkıları ödüllendirmek ve istenen davranışları teşvik etmek için her sürümden sonra kendine ait JulioBotPro SA Tokens dağıtır. Dağıtım Etkinliği, Hazine Hesabından (Treasury Account) yönetişime katılan her Kullanıcı Profili ile ilişkili Yönetim Adresine jeton dağıtan süreci yürütme eylemini ve zamanını temsil eder.",
                 "updated": 1644578543030
              },
              {
                 "language": "RU",
-                "text": "Проект Superalgos распределяет свои собственные токены Superalgos SA после каждого релиза, чтобы вознаградить вклады и стимулировать желаемое поведение. Событие распределения (Distribution Event) представляет собой момент времени и акт запуска процесса, который распределяет токены со счета казначейства (Treasury Account) на адрес управления (Governance Address), связанный с каждым профилем пользователя, участвующим в управлении.",
+                "text": "Проект JulioBotPro распределяет свои собственные токены JulioBotPro SA после каждого релиза, чтобы вознаградить вклады и стимулировать желаемое поведение. Событие распределения (Distribution Event) представляет собой момент времени и акт запуска процесса, который распределяет токены со счета казначейства (Treasury Account) на адрес управления (Governance Address), связанный с каждым профилем пользователя, участвующим в управлении.",
                 "updated": 1645082663327
             }
         ]
@@ -29,22 +29,22 @@
         },
         {
             "style": "Text",
-            "text": "The Superalgos Project announces each release through all official channels, including the Telegram Announcements channel and the Superalgos Medium Blog.",
+            "text": "The JulioBotPro Project announces each release through all official channels, including the Telegram Announcements channel and the JulioBotPro Medium Blog.",
             "updated": 1630235099973,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El Superalgos Project anuncia cada lanzamiento a través de todos los canales oficiales, incluido el canal de Anuncios de Telegram y el Blog de Superalgos Medium.",
+                    "text": "El JulioBotPro Project anuncia cada lanzamiento a través de todos los canales oficiales, incluido el canal de Anuncios de Telegram y el Blog de JulioBotPro Medium.",
                     "updated": 1637851873356
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Projesi, her sürümü Telegram Duyuruları kanalı (Telegram Announcements) ve Superalgos Medium Blog da dahil olmak üzere tüm resmi kanallar aracılığıyla duyurur.",
+                    "text": "JulioBotPro Projesi, her sürümü Telegram Duyuruları kanalı (Telegram Announcements) ve JulioBotPro Medium Blog da dahil olmak üzere tüm resmi kanallar aracılığıyla duyurur.",
                     "updated": 1644578697103
                 },
                 {
                     "language": "RU",
-                    "text": "Проект Superalgos объявляет о каждом релизе через все официальные каналы, включая канал объявлений Telegram и блог Superalgos Medium.",
+                    "text": "Проект JulioBotPro объявляет о каждом релизе через все официальные каналы, включая канал объявлений Telegram и блог JulioBotPro Medium.",
                     "updated": 1645082679811
                 }
             ]

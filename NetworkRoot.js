@@ -12,13 +12,13 @@ exports.newNetworkRoot = function newNetworkRoot() {
 
     async function run(debugSettings, networkFilters) {
         /* 
-        The NT object is accessible everywhere at the Superalgos Network.
+        The NT object is accessible everywhere at the JulioBotPro Network.
         It provides access to all modules built for this Network.
         */
         global.NT = {}
         /* 
-        The SA object is accessible everywhere at the Superalgos Network.
-        It provides access to all modules built for Superalgos in general.
+        The SA object is accessible everywhere at the JulioBotPro Network.
+        It provides access to all modules built for JulioBotPro in general.
         */
         global.SA = {networkFilters}
         /* Load Environment Variables */
@@ -83,7 +83,7 @@ exports.newNetworkRoot = function newNetworkRoot() {
                 .then(() => SA.logger.info('Database migrations have run'))
         }
 
-        NT.app = require('./Network/NetwokApp.js').newNetworkApp()
+        NT.app = require('./Network/NetworkApp.js').newNetworkApp()
         NT.app.run()
     }
 }

@@ -1,27 +1,27 @@
 {
     "type": "Claims Program",
     "definition": {
-        "text": "When you contribute to Superalgos, you must produce a claim for your contribution, and you must harness the support of people working close to you, who will vouch or vote for your claims.",
+        "text": "When you contribute to JulioBotPro, you must produce a claim for your contribution, and you must harness the support of people working close to you, who will vouch or vote for your claims.",
         "updated": 1630256293740,
         "translations": [
             {
                 "language": "ES",
-                "text": "cuando contribuye con Superalgos, debe producir una solicitud por dicha contribución, y debeand you must aprovechar el apoyo de las personas que trabajan cerca de usted, quienes responderá o votará por sus solicitudes.",
+                "text": "cuando contribuye con JulioBotPro, debe producir una solicitud por dicha contribución, y debeand you must aprovechar el apoyo de las personas que trabajan cerca de usted, quienes responderá o votará por sus solicitudes.",
                 "updated": 1636041066589
             },
             {
                 "language": "RU",
-                "text": "Когда вы вносите свой вклад в Superalgos, вы должны подать заявку на свой вклад и заручиться поддержкой близких вам людей, которые подтвердят или проголосуют за это.",
+                "text": "Когда вы вносите свой вклад в JulioBotPro, вы должны подать заявку на свой вклад и заручиться поддержкой близких вам людей, которые подтвердят или проголосуют за это.",
                 "updated": 1638990396697
             },
             {
                 "language": "TR",
-                "text": "Superalgos'a katkıda bulunduğunuzda, katkınız için bir talepte bulunmalı ve size yakın çalışan, iddialarınıza kefil olacak veya oy verecek kişilerin desteğini istemelisiniz.",
+                "text": "JulioBotPro'a katkıda bulunduğunuzda, katkınız için bir talepte bulunmalı ve size yakın çalışan, iddialarınıza kefil olacak veya oy verecek kişilerin desteğini istemelisiniz.",
                 "updated": 1644495276016
             },
             {
                 "language": "DE",
-                "text": "Wenn Sie einen Beitrag zu Superalgos leisten, müssen Sie eine Forderung für Ihren Beitrag vorlegen, und Sie müssen sich die Unterstützung von Personen sichern, die in Ihrer Nähe arbeiten und für Ihre Forderungen bürgen oder abstimmen.  ",
+                "text": "Wenn Sie einen Beitrag zu JulioBotPro leisten, müssen Sie eine Forderung für Ihren Beitrag vorlegen, und Sie müssen sich die Unterstützung von Personen sichern, die in Ihrer Nähe arbeiten und für Ihre Forderungen bürgen oder abstimmen.  ",
                 "updated": 1708628907732
             }
         ]
@@ -61,26 +61,26 @@
         },
         {
             "style": "Text",
-            "text": "As such, governance is a social system. When you get involved with Superalgos, you interact with the Community and find ways to contribute. While doing so, you relate to or associate with community members that have similar interests or are focused on the same areas of the project you may be working in. It is these people that will vouch for your claims!",
+            "text": "As such, governance is a social system. When you get involved with JulioBotPro, you interact with the Community and find ways to contribute. While doing so, you relate to or associate with community members that have similar interests or are focused on the same areas of the project you may be working in. It is these people that will vouch for your claims!",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Como tal, la gobernanza es un sistema social. Cuando se involucra con Superalgos,  interactúa con la comunidad y encuentra modos de contribuir. Mientras hace eso, entra en relación o se asocia con miembros de la comunidad que tienen intereses similares o que están focalizados en las mismas áreas del proyecto en las que está trabajando. Esta es la gente que los respaldará en sus solicitudes!",
+                    "text": "Como tal, la gobernanza es un sistema social. Cuando se involucra con JulioBotPro,  interactúa con la comunidad y encuentra modos de contribuir. Mientras hace eso, entra en relación o se asocia con miembros de la comunidad que tienen intereses similares o que están focalizados en las mismas áreas del proyecto en las que está trabajando. Esta es la gente que los respaldará en sus solicitudes!",
                     "updated": 1636041930754
                 },
                 {
                     "language": "RU",
-                    "text": "Как таковое, управление - это социальная система. Когда вы участвуете в Superalgos, вы взаимодействуете с Сообществом и находите способы внести свой вклад. При этом вы общаетесь или общаетесь с членами сообщества, которые имеют схожие интересы или сосредоточены на тех же областях проекта, в котором вы, возможно, работаете. Именно эти люди подтвердят ваши заявления!",
+                    "text": "Как таковое, управление - это социальная система. Когда вы участвуете в JulioBotPro, вы взаимодействуете с Сообществом и находите способы внести свой вклад. При этом вы общаетесь или общаетесь с членами сообщества, которые имеют схожие интересы или сосредоточены на тех же областях проекта, в котором вы, возможно, работаете. Именно эти люди подтвердят ваши заявления!",
                     "updated": 1638990541765
                 },
                 {
                     "language": "TR",
-                    "text": "Dolayısıyla yönetim sosyal bir sistemdir. Superalgos'a dahil olduğunuzda, Topluluk (Community) ile etkileşime girer ve katkıda bulunmanın yollarını bulursunuz. Bunu yaparken, benzer ilgi alanlarına sahip veya üzerinde çalıştığınız projenin aynı alanlarına odaklanmış topluluk üyeleriyle ilişki kurarsınız. İddialarınıza kefil olacak olan bu insanlardır!",
+                    "text": "Dolayısıyla yönetim sosyal bir sistemdir. JulioBotPro'a dahil olduğunuzda, Topluluk (Community) ile etkileşime girer ve katkıda bulunmanın yollarını bulursunuz. Bunu yaparken, benzer ilgi alanlarına sahip veya üzerinde çalıştığınız projenin aynı alanlarına odaklanmış topluluk üyeleriyle ilişki kurarsınız. İddialarınıza kefil olacak olan bu insanlardır!",
                     "updated": 1644495444067
                 },
                 {
                     "language": "DE",
-                    "text": "Daher ist die Governance ein soziales System. Wenn Sie sich bei Superalgos engagieren, interagieren Sie mit der Gemeinschaft (Community) und finden Wege, um einen Beitrag zu leisten. Dabei knüpfen Sie Beziehungen zu Mitgliedern der Gemeinschaft, die ähnliche Interessen haben oder sich auf die gleichen Bereiche des Projekts konzentrieren, an dem Sie vielleicht arbeiten. Es sind diese Leute, die für Ihre Ansprüche bürgen werden!",
+                    "text": "Daher ist die Governance ein soziales System. Wenn Sie sich bei JulioBotPro engagieren, interagieren Sie mit der Gemeinschaft (Community) und finden Wege, um einen Beitrag zu leisten. Dabei knüpfen Sie Beziehungen zu Mitgliedern der Gemeinschaft, die ähnliche Interessen haben oder sich auf die gleichen Bereiche des Projekts konzentrieren, an dem Sie vielleicht arbeiten. Es sind diese Leute, die für Ihre Ansprüche bürgen werden!",
                     "updated": 1708374741514
                 }
             ]

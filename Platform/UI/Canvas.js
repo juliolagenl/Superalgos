@@ -54,7 +54,7 @@ function newCanvas() {
             UI.projects.education.spaces.tutorialSpace.finalize()
             UI.projects.education.spaces.docsSpace.finalize()
             //thisObject.chatSpace.finalize()
-            UI.projects.foundations.sdsfsgfdpaces.sideSpace.finalize()
+            UI.projects.foundations.spaces.sideSpace.finalize()
             UI.projects.foundations.spaces.chartingSpace.finalize()
             UI.projects.foundations.spaces.floatingSpace.finalize()
             UI.projects.foundations.spaces.codeEditorSpace.finalize()
@@ -344,23 +344,23 @@ function newCanvas() {
                     break
                 }
                 case 118: { //  F7
-                    UI.projects.foundations.utilities.download.downloadPanorama('Superalgos.Market.Panorama')
+                    UI.projects.foundations.utilities.download.downloadPanorama('JulioBotPro.Market.Panorama')
                     return
                     break
                 }
                 case 119: { //  F8
-                    UI.projects.foundations.utilities.download.downloadCanvas('Superalgos.Image.Capture', browserCanvas)
+                    UI.projects.foundations.utilities.download.downloadCanvas('JulioBotPro.Image.Capture', browserCanvas)
                     return
                     break
                 }
                 case 120: { //  F9
                     console.log('Recording gid with framerate = ' + 24)
-                    constructorParams = { format: 'gif', workersPath: 'externalScripts/', framerate: 24, name: 'Superalgos.Video.Capture' }
+                    constructorParams = { format: 'gif', workersPath: 'externalScripts/', framerate: 24, name: 'JulioBotPro.Video.Capture' }
                     break
                 }
                 case 121: { //  F10
                     console.log('Recording gid with framerate = ' + 24)
-                    constructorParams = { format: 'webm', framerate: 24, name: 'Superalgos.Video.Capture' }
+                    constructorParams = { format: 'webm', framerate: 24, name: 'JulioBotPro.Video.Capture' }
                     break
                 }
                 default: return

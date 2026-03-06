@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 13,
     "type": "Tutorial Step - Remote Access!",
     "definition": {
@@ -7,62 +7,62 @@
             "project": "Foundations",
             "name": "network-node"
         },
-        "text": "Superalgos allows running the Client on a machine and accessing it via the browser from another machine in the network.",
+        "text": "JulioBotPro allows running the Client on a machine and accessing it via the browser from another machine in the network.",
         "translations": [
             {
                 "language": "ID",
-                "text": "Superalgos memungkinkan menjalankan Client pada mesin dan mengaksesnya melalui browser dari mesin lain di jaringan.",
+                "text": "JulioBotPro memungkinkan menjalankan Client pada mesin dan mengaksesnya melalui browser dari mesin lain di jaringan.",
                 "updated": 1640568321973,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "Es posible ejecutar Superalgos en una máquina, y acceder desde el navegador de otra maquina en la misma red.",
+                "text": "Es posible ejecutar JulioBotPro en una máquina, y acceder desde el navegador de otra maquina en la misma red.",
                 "updated": 1667508527286,
                 "style": "Definition"
             },
             {
                 "language": "IT",
-                "text": "Superalgos permette di accedere al Client in esecuzione su un dispositivo collegandosi attraverso il browser da un'altra macchina della rete.",
+                "text": "JulioBotPro permette di accedere al Client in esecuzione su un dispositivo collegandosi attraverso il browser da un'altra macchina della rete.",
                 "updated": 1614717921223,
                 "style": "Definition"
             },
             {
                 "language": "FR",
-                "text": "Superalgos permet d'exécuter le Client sur une machine et d'y accéder via le navigateur depuis une autre machine du réseau.",
+                "text": "JulioBotPro permet d'exécuter le Client sur une machine et d'y accéder via le navigateur depuis une autre machine du réseau.",
                 "updated": 1623952405992,
                 "style": "Definition"
             },
             {
                 "language": "NL",
-                "text": "De Superalgos Client kan op afstand draaien en benaderd worden via de browser op een ander apparaat in het netwerk.",
+                "text": "De JulioBotPro Client kan op afstand draaien en benaderd worden via de browser op een ander apparaat in het netwerk.",
                 "updated": 1633853950991,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Superalgos ermöglicht es, den Client auf einem Rechner auszuführen und über den Browser von einem anderen Rechner im Netzwerk darauf zuzugreifen.",
+                "text": "JulioBotPro ermöglicht es, den Client auf einem Rechner auszuführen und über den Browser von einem anderen Rechner im Netzwerk darauf zuzugreifen.",
                 "updated": 1634160581763,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Superalgos позволяет запустить Client на машине и получать к нему доступ через браузер с другого компьютера в сети.",
+                "text": "JulioBotPro позволяет запустить Client на машине и получать к нему доступ через браузер с другого компьютера в сети.",
                 "updated": 1635581826996
             },
             {
                 "language": "TR",
-                "text": "Superalgos, İstemciyi bir makinede çalıştırmaya ve ağdaki başka bir makineden tarayıcı aracılığıyla ona erişmeye izin verir.",
+                "text": "JulioBotPro, İstemciyi bir makinede çalıştırmaya ve ağdaki başka bir makineden tarayıcı aracılığıyla ona erişmeye izin verir.",
                 "updated": 1635577594164
             },
             {
                 "language": "PL",
-                "text": "Superalgos umożliwia uruchomienie Client na jednej maszynie i dostęp do niego przez przeglądarkę z innej maszyny w sieci.",
+                "text": "JulioBotPro umożliwia uruchomienie Client na jednej maszynie i dostęp do niego przez przeglądarkę z innej maszyny w sieci.",
                 "updated": 1674835028959
             },
             {
                 "language": "PT",
-                "text": "O Superalgos permite executar o Cliente (Client) numa máquina e aceder-lhe através do navegador a partir de outra máquina na rede.",
+                "text": "O JulioBotPro permite executar o Cliente (Client) numa máquina e aceder-lhe através do navegador a partir de outra máquina na rede.",
                 "updated": 1712261991239
             }
         ],
@@ -134,62 +134,62 @@
         },
         {
             "style": "Warning",
-            "text": "At this stage, Superalgos does not implement any form of security. You should use the system in the context of a restricted Local Area Network only. If you chose to run the Client in the cloud, you must implement your own security.",
+            "text": "At this stage, JulioBotPro does not implement any form of security. You should use the system in the context of a restricted Local Area Network only. If you chose to run the Client in the cloud, you must implement your own security.",
             "updated": 1611076067427,
             "translations": [
                 {
                     "language": "ID",
-                    "text": "Saat ini, Superalgos tidak menerapkan keamanan dalam bentuk apa pun. Kamu harus menggunakan sistem dalam konteks Jaringan Restricted Local Area Network saja. Jika kamu memilih untuk menjalankan Client di cloud, Kamu harus mensetup keamanan kamu sendiri.",
+                    "text": "Saat ini, JulioBotPro tidak menerapkan keamanan dalam bentuk apa pun. Kamu harus menggunakan sistem dalam konteks Jaringan Restricted Local Area Network saja. Jika kamu memilih untuk menjalankan Client di cloud, Kamu harus mensetup keamanan kamu sendiri.",
                     "updated": 1614426920839,
                     "style": "Warning"
                 },
                 {
                     "language": "ES",
-                    "text": "En este momento, Superalgos no implementa ninguna forma de seguridad. Debes utilizar el sistema únicamente en el contexto de una red de área local restringida. Si decides ejecutar el Cliente en la nube, deberás implementar tu propia seguridad.",
+                    "text": "En este momento, JulioBotPro no implementa ninguna forma de seguridad. Debes utilizar el sistema únicamente en el contexto de una red de área local restringida. Si decides ejecutar el Cliente en la nube, deberás implementar tu propia seguridad.",
                     "updated": 1675206589704,
                     "style": "Warning"
                 },
                 {
                     "language": "IT",
-                    "text": "Al momento, Superalgos non implementa alcuna forma di sicurezza. Dovresti usarlo soltanto in un contesto sicuro, come una LAN riservata. Se scegli di eseguire il Client nel cloud, devi implementare da te i meccanismi di sicurezza.",
+                    "text": "Al momento, JulioBotPro non implementa alcuna forma di sicurezza. Dovresti usarlo soltanto in un contesto sicuro, come una LAN riservata. Se scegli di eseguire il Client nel cloud, devi implementare da te i meccanismi di sicurezza.",
                     "updated": 1614718058273,
                     "style": "Warning"
                 },
                 {
                     "language": "NL",
-                    "text": "Op dit moment implementeert Superalgos nog geen enkele vorm van beveiliging. Gebruik het systeem alleen in een afgeschermd lokaal netwerk. Als je ervoor kiest om de Client in de cloud te draaien, moet je jouw eigen beveiliging implementeren!",
+                    "text": "Op dit moment implementeert JulioBotPro nog geen enkele vorm van beveiliging. Gebruik het systeem alleen in een afgeschermd lokaal netwerk. Als je ervoor kiest om de Client in de cloud te draaien, moet je jouw eigen beveiliging implementeren!",
                     "updated": 1666610343426,
                     "style": "Warning"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos hat derzeit keine Form der Sicherheit implementiert. Sie sollten das System nur im Rahmen eines beschränkten LANs verwenden. Wenn Sie sich dafür entscheiden, den Client in der Cloud laufen zu lassen, müssen Sie Ihre eigene Sicherheit implementieren.",
+                    "text": "JulioBotPro hat derzeit keine Form der Sicherheit implementiert. Sie sollten das System nur im Rahmen eines beschränkten LANs verwenden. Wenn Sie sich dafür entscheiden, den Client in der Cloud laufen zu lassen, müssen Sie Ihre eigene Sicherheit implementieren.",
                     "updated": 1634160832892,
                     "style": "Warning"
                 },
                 {
                     "language": "RU",
-                    "text": "На данном этапе Superalgos не гарантирует никакой формы безопасности. Вам следует использовать систему только в контексте местной сети с ограниченным доступом. Если Вы выбрали запустить Client в облаке, вам необходимо осуществить свою собственную систему безопасности.",
+                    "text": "На данном этапе JulioBotPro не гарантирует никакой формы безопасности. Вам следует использовать систему только в контексте местной сети с ограниченным доступом. Если Вы выбрали запустить Client в облаке, вам необходимо осуществить свою собственную систему безопасности.",
                     "updated": 1635581868732
                 },
                 {
                     "language": "TR",
-                    "text": "Bu aşamada Superalgos herhangi bir güvenlik önlemi uygulamamaktadır. Sistemi yalnızca kısıtlı bir Yerel Alan Ağı bağlamında kullanmalısınız. İstemciyi bulutta çalıştırmayı seçtiyseniz, kendi güvenliğinizi uygulamanız gerekir.",
+                    "text": "Bu aşamada JulioBotPro herhangi bir güvenlik önlemi uygulamamaktadır. Sistemi yalnızca kısıtlı bir Yerel Alan Ağı bağlamında kullanmalısınız. İstemciyi bulutta çalıştırmayı seçtiyseniz, kendi güvenliğinizi uygulamanız gerekir.",
                     "updated": 1669758075607
                 },
                 {
                     "language": "FR",
-                    "text": "A ce stade, Superalgos ne met en œuvre aucune forme de sécurité. Vous devez utiliser le système uniquement dans le contexte d'un réseau local restreint. Si vous choisissez d'exécuter le client dans le cloud, vous devez mettre en œuvre votre propre sécurité.",
+                    "text": "A ce stade, JulioBotPro ne met en œuvre aucune forme de sécurité. Vous devez utiliser le système uniquement dans le contexte d'un réseau local restreint. Si vous choisissez d'exécuter le client dans le cloud, vous devez mettre en œuvre votre propre sécurité.",
                     "updated": 1666253562613
                 },
                 {
                     "language": "PL",
-                    "text": "Na ten moment Superalgos nie implementuje żadnych form zabezpieczeń. Powinieneś używać systemu tylko w zabezpieczonej sieci lokalnej. Jeśli zdecydowałeś się na uruchomienie Client w chmurze, musisz sam zadbać o odpowiednie zabezpieczenia.",
+                    "text": "Na ten moment JulioBotPro nie implementuje żadnych form zabezpieczeń. Powinieneś używać systemu tylko w zabezpieczonej sieci lokalnej. Jeśli zdecydowałeś się na uruchomienie Client w chmurze, musisz sam zadbać o odpowiednie zabezpieczenia.",
                     "updated": 1674909462369
                 },
                 {
                     "language": "PT",
-                    "text": "Por enquanto, o Superalgos não tem qualquer forma de segurança. Assim, deve utilizar o sistema apenas no contexto de uma Rede Local (Local Area Network) restrita. Se optar por executar o Cliente na nuvem, sugerimos que implemente a sua própria segurança. ",
+                    "text": "Por enquanto, o JulioBotPro não tem qualquer forma de segurança. Assim, deve utilizar o sistema apenas no contexto de uma Rede Local (Local Area Network) restrita. Se optar por executar o Cliente na nuvem, sugerimos que implemente a sua própria segurança. ",
                     "updated": 1713260883455
                 }
             ]

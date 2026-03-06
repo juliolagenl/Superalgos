@@ -25,17 +25,17 @@ exports.platformCommand = function platformCommand() {
     }
 
     function runner(args) {
-        const arguments = []
-        if(args.minMemo) { arguments.push('minMemo') }
-        if(args.noBrowser) { arguments.push('noBrowser') }
+        const runArguments = []
+        if(args.minMemo) { runArguments.push('minMemo') }
+        if(args.noBrowser) { runArguments.push('noBrowser') }
 
         const name = args.profile !== undefined ? 'sa-' + args.profile + '-platform' : 'sa-default-platform'
         const startProcess = {
             script: 'platform.js',
             name,
-            args: arguments,
-            cwd: SAM.cwd,
-            log_file: path.join(SAM.cwd, 'My-Log-Files', 'pm2', 'platform-console.log')
+            args: runArguments,
+            cwd: global.SAM.cwd,
+            log_file: path.join(global.SAM.cwd, 'My-Log-Files', 'pm2', 'platform-console.log')
         }
 
         if(args.profile !== undefined) {
@@ -49,7 +49,7 @@ exports.platformCommand = function platformCommand() {
             console.log('[INFO] Platform using profile: ' + args.profile)
         }
         
-        console.log('[INFO] Platform app starting with the following options: ', JSON.stringify(arguments))
+        console.log('[INFO] Platform app starting with the following options: ', JSON.stringify(runArguments))
         console.log('[INFO] Platform app pm2 logs location: ' + startProcess.log_file)
 
         pm2m.connect()

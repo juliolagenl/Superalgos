@@ -96,56 +96,56 @@
         },
         {
             "style": "Callout",
-            "text": "You'll also be able submit a review about your experience with Superalgos up to this point!",
+            "text": "You'll also be able submit a review about your experience with JulioBotPro up to this point!",
             "updated": 1616262935170,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Potrai anche scrivere una recensione sulla tua esperienza in Superalgos finora!",
+                    "text": "Potrai anche scrivere una recensione sulla tua esperienza in JulioBotPro finora!",
                     "updated": 1619593027426,
                     "style": "Callout"
                 },
                 {
                     "language": "ES",
-                    "text": "¡También podrás enviar una reseña sobre tu experiencia con Superalgos hasta este momento!",
+                    "text": "¡También podrás enviar una reseña sobre tu experiencia con JulioBotPro hasta este momento!",
                     "updated": 1628033856097,
                     "style": "Callout"
                 },
                 {
                     "language": "DE",
-                    "text": "Sie werden auch die Möglichkeit haben, einen Bericht über Ihre bisherigen Erfahrungen mit Superalgos zu verfassen!",
+                    "text": "Sie werden auch die Möglichkeit haben, einen Bericht über Ihre bisherigen Erfahrungen mit JulioBotPro zu verfassen!",
                     "updated": 1634590998253
                 },
                 {
                     "language": "TR",
-                    "text": "Ayrıca bu noktaya kadar Superalgos ile olan deneyiminiz hakkında bir inceleme gönderebileceksiniz!",
+                    "text": "Ayrıca bu noktaya kadar JulioBotPro ile olan deneyiminiz hakkında bir inceleme gönderebileceksiniz!",
                     "updated": 1639837576185
                 },
                 {
                     "language": "RU",
-                    "text": "Вы также сможете оставить отзыв о своем опыте работы с Superalgos на данный момент!",
+                    "text": "Вы также сможете оставить отзыв о своем опыте работы с JulioBotPro на данный момент!",
                     "updated": 1640877621521
                 },
                 {
                     "language": "ID",
-                    "text": "Kamu juga dapat mengirimkan ulasan tentang pengalaman Kamu dengan Superalgos hingga saat ini!",
+                    "text": "Kamu juga dapat mengirimkan ulasan tentang pengalaman Kamu dengan JulioBotPro hingga saat ini!",
                     "updated": 1645562541153
                 },
                 {
                     "language": "NL",
-                    "text": "Je kunt ook een beoordeling geven over je ervaring met Superalgos tot nu toe!",
+                    "text": "Je kunt ook een beoordeling geven over je ervaring met JulioBotPro tot nu toe!",
                     "updated": 1669553271901
                 }
             ]
         },
         {
             "style": "Success",
-            "text": "As you progress with Superalgos, you may need a refresher on the topics covered in this tutorial or the one before! That is a standard practice, so do come back until you learn all tricks!",
+            "text": "As you progress with JulioBotPro, you may need a refresher on the topics covered in this tutorial or the one before! That is a standard practice, so do come back until you learn all tricks!",
             "updated": 1616263081822,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Man mano che procedi in Superalgos, potresti aver bisogno di un ripasso sui topic affrontati in questo tutorial o in quello prima. È normale, puoi tornare quando vuoi finchè non impari tutti i trucchi!",
+                    "text": "Man mano che procedi in JulioBotPro, potresti aver bisogno di un ripasso sui topic affrontati in questo tutorial o in quello prima. È normale, puoi tornare quando vuoi finchè non impari tutti i trucchi!",
                     "updated": 1619593078538,
                     "style": "Success"
                 },
@@ -157,27 +157,27 @@
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie mit Superalgos weiterkommen, brauchen Sie vielleicht eine Auffrischung der Themen, die in diesem oder dem vorherigen Tutorial behandelt wurden! Das ist eine gängige Praxis, also kommen Sie wieder, bis Sie alle Tricks gelernt haben!",
+                    "text": "Wenn Sie mit JulioBotPro weiterkommen, brauchen Sie vielleicht eine Auffrischung der Themen, die in diesem oder dem vorherigen Tutorial behandelt wurden! Das ist eine gängige Praxis, also kommen Sie wieder, bis Sie alle Tricks gelernt haben!",
                     "updated": 1634591004640
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos ile ilerlerken, bu eğitimde veya bir öncekinde ele alınan konularda tazelemeye ihtiyacınız olabilir! Bu standart bir uygulamadır, bu yüzden tüm püf noktalarını öğrenene kadar tekrar etmeyi ihmal etmeyin!",
+                    "text": "JulioBotPro ile ilerlerken, bu eğitimde veya bir öncekinde ele alınan konularda tazelemeye ihtiyacınız olabilir! Bu standart bir uygulamadır, bu yüzden tüm püf noktalarını öğrenene kadar tekrar etmeyi ihmal etmeyin!",
                     "updated": 1639837606771
                 },
                 {
                     "language": "RU",
-                    "text": "По мере освоения Superalgos вам может понадобиться освежить в памяти темы, затронутые в этом или предыдущем уроке! Это обычная практика, так что возвращайтесь, пока не выучите все хитрости!",
+                    "text": "По мере освоения JulioBotPro вам может понадобиться освежить в памяти темы, затронутые в этом или предыдущем уроке! Это обычная практика, так что возвращайтесь, пока не выучите все хитрости!",
                     "updated": 1640877652521
                 },
                 {
                     "language": "ID",
-                    "text": "Saat berprogress maju dengan Superalgos, kamu mungkin perlu merefresh pada topik yang dibahas dalam tutorial ini atau yang sebelumnya! Itu adalah praktik standar, jadi kembalilah sampai kamu mempelajari semua trik!",
+                    "text": "Saat berprogress maju dengan JulioBotPro, kamu mungkin perlu merefresh pada topik yang dibahas dalam tutorial ini atau yang sebelumnya! Itu adalah praktik standar, jadi kembalilah sampai kamu mempelajari semua trik!",
                     "updated": 1645562599862
                 },
                 {
                     "language": "NL",
-                    "text": "Naarmate je vordert met Superalgos, heb je misschien een opfriscursus nodig over de onderwerpen die in deze zelfstudie of de vorige worden behandeld! Dat is een standaardpraktijk, dus kom terug totdat je alle trucs hebt geleerd!",
+                    "text": "Naarmate je vordert met JulioBotPro, heb je misschien een opfriscursus nodig over de onderwerpen die in deze zelfstudie of de vorige worden behandeld! Dat is een standaardpraktijk, dus kom terug totdat je alle trucs hebt geleerd!",
                     "updated": 1669553307966
                 }
             ]

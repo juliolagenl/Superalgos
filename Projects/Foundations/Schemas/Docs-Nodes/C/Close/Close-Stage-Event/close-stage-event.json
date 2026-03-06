@@ -49,21 +49,21 @@
         },
         {
             "style": "Text",
-            "text": "However, Superalgos allows an extra level of control so that the user may choose to close either stage given specific market situations. Such is the intent of the close stage event.",
+            "text": "However, JulioBotPro allows an extra level of control so that the user may choose to close either stage given specific market situations. Such is the intent of the close stage event.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Однако Superalgos предоставляет дополнительный уровень контроля, так что пользователь может выбрать закрытие любого этапа в конкретных рыночных ситуациях. Такова цель Close Stage Event.",
+                    "text": "Однако JulioBotPro предоставляет дополнительный уровень контроля, так что пользователь может выбрать закрытие любого этапа в конкретных рыночных ситуациях. Такова цель Close Stage Event.",
                     "updated": 1638647790431
                 },
                 {
                     "language": "TR",
-                    "text": "Bununla birlikte, Superalgos, kullanıcının belirli piyasa durumlarına göre herhangi bir aşamayı kapatmayı seçebilmesi için ekstra bir kontrol düzeyi sağlar. Yakın sahne olayının amacı budur.",
+                    "text": "Bununla birlikte, JulioBotPro, kullanıcının belirli piyasa durumlarına göre herhangi bir aşamayı kapatmayı seçebilmesi için ekstra bir kontrol düzeyi sağlar. Yakın sahne olayının amacı budur.",
                     "updated": 1652798053898
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos bietet jedoch eine zusätzliche Kontrollebene, so dass der Benutzer in bestimmten Marktsituationen eine der beiden Phasen schließen kann. Dies ist die Absicht des Ereignisses \"Abschlussphase\".",
+                    "text": "JulioBotPro bietet jedoch eine zusätzliche Kontrollebene, so dass der Benutzer in bestimmten Marktsituationen eine der beiden Phasen schließen kann. Dies ist die Absicht des Ereignisses \"Abschlussphase\".",
                     "updated": 1708272498418,
                     "style": "Text"
                 }

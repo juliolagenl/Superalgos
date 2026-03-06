@@ -35,7 +35,7 @@ function newGovernanceUserProfileSpace() {
         UI.projects.governance.functionLibraries.distributionProcess.initialize()
         /*
         Here we will get a list of all github usernames who have a star or fork and are watching the
-        Superalgos Repository. This will later be used to know which user profiles are participating
+        JulioBotPro Repository. This will later be used to know which user profiles are participating
         at the Github Program. 
         */
         thisObject.githubStars = new Map()
@@ -326,7 +326,7 @@ function newGovernanceUserProfileSpace() {
 
             let params = {
                 method: 'getGithubStars',
-                repository: 'Superalgos',
+                repository: 'JulioBotPro',
                 username: config.username,
                 token: config.token
             }
@@ -371,7 +371,7 @@ function newGovernanceUserProfileSpace() {
 
             let params = {
                 method: 'getGithubWatchers',
-                repository: 'Superalgos',
+                repository: 'JulioBotPro',
                 username: config.username,
                 token: config.token
             }
@@ -416,7 +416,7 @@ function newGovernanceUserProfileSpace() {
 
             let params = {
                 method: 'getGithubForks',
-                repository: 'Superalgos',
+                repository: 'JulioBotPro',
                 username: config.username,
                 token: config.token
             }

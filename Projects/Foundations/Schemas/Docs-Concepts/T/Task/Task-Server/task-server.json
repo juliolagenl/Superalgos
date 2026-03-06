@@ -1,27 +1,27 @@
 {
     "type": "Task Server",
     "definition": {
-        "text": "The Task Server is one of the 3 main software components of Superalgos. The purpose of the Task Server is to run a Task. Tasks are defined at a Workspace at the UI. For running a Task, the Task Server receives at runtime all the needed definitions from the UI.",
+        "text": "The Task Server is one of the 3 main software components of JulioBotPro. The purpose of the Task Server is to run a Task. Tasks are defined at a Workspace at the UI. For running a Task, the Task Server receives at runtime all the needed definitions from the UI.",
         "updated": 1621954996474,
         "translations": [
             {
                 "language": "RU",
-                "text": "Task Server - один из трех основных программных компонентов Superalgos. Назначение сервера задач - запустить задачу Task. Задачи определяются в рабочем пространстве Workspace пользовательского интерфейса UI. Для выполнения задачи сервер задач Task Server получает во время выполнения все необходимые определения из пользовательского интерфейса UI. ",
+                "text": "Task Server - один из трех основных программных компонентов JulioBotPro. Назначение сервера задач - запустить задачу Task. Задачи определяются в рабочем пространстве Workspace пользовательского интерфейса UI. Для выполнения задачи сервер задач Task Server получает во время выполнения все необходимые определения из пользовательского интерфейса UI. ",
                 "updated": 1638299320450
             },
             {
                 "language": "TR",
-                "text": "Görev Sunucusu, Superalgos'un 3 ana yazılım bileşeninden birisidir. Görev Sunucusunun amacı bir Görevi çalıştırmaktır ( Task ). Görevler kullanıcı arayüzündeki ( UI ) bir Çalışma Alanında ( Workspace )  tanımlanır. Bir Görevi çalıştırmak ( Task ) için, Görev Sunucusu çalışma zamanında kullanıcı arayüzündeki ( UI ) gerekli tüm tanımları alır.",
+                "text": "Görev Sunucusu, JulioBotPro'un 3 ana yazılım bileşeninden birisidir. Görev Sunucusunun amacı bir Görevi çalıştırmaktır ( Task ). Görevler kullanıcı arayüzündeki ( UI ) bir Çalışma Alanında ( Workspace )  tanımlanır. Bir Görevi çalıştırmak ( Task ) için, Görev Sunucusu çalışma zamanında kullanıcı arayüzündeki ( UI ) gerekli tüm tanımları alır.",
                 "updated": 1666873964930
             },
             {
                 "language": "DE",
-                "text": "Der Task Server ist eine der 3 Haupt-Softwarekomponenten von Superalgos. Der Zweck des Task Servers ist es, einen Task auszuführen. Tasks werden in einem Workspace auf der UI definiert. Um einen Task auszuführen, erhält der Task Server zur Laufzeit alle benötigten Definitionen von der Benutzeroberfläche (UI).",
+                "text": "Der Task Server ist eine der 3 Haupt-Softwarekomponenten von JulioBotPro. Der Zweck des Task Servers ist es, einen Task auszuführen. Tasks werden in einem Workspace auf der UI definiert. Um einen Task auszuführen, erhält der Task Server zur Laufzeit alle benötigten Definitionen von der Benutzeroberfläche (UI).",
                 "updated": 1698613567456
             },
             {
                 "language": "PT",
-                "text": "O Servidor de Tarefas (Task Server) é um dos 3 principais componentes do software Superalgos. O objetivo do Servidor de Tarefas (Task Server) é executar uma Tarefa (Task). As tarefas são definidas na Área de Trabalho (Workspace) no interface do utilizador (UI). Para executar uma Tarefa (Task), o Servidor de Tarefas (Task Server) recebe, durante o tempo de processamento (runtime), todas as definições necessárias do UI.",
+                "text": "O Servidor de Tarefas (Task Server) é um dos 3 principais componentes do software JulioBotPro. O objetivo do Servidor de Tarefas (Task Server) é executar uma Tarefa (Task). As tarefas são definidas na Área de Trabalho (Workspace) no interface do utilizador (UI). Para executar uma Tarefa (Task), o Servidor de Tarefas (Task Server) recebe, durante o tempo de processamento (runtime), todas as definições necessárias do UI.",
                 "updated": 1711387462089
             }
         ]

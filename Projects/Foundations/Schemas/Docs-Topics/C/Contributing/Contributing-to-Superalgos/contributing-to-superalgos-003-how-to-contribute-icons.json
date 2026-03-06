@@ -1,25 +1,25 @@
 {
-    "topic": "Contributing to Superalgos",
+    "topic": "Contributing to JulioBotPro",
     "pageNumber": 3,
     "type": "How to Contribute Icons",
     "definition": {
-        "text": "Superalgos visual interface features hundreds of icons and many more icons are required with each release, as new functionality is rolled out. Designing icons is a great way to leave your mark, as it puts your work directly in front of every user!",
+        "text": "JulioBotPro visual interface features hundreds of icons and many more icons are required with each release, as new functionality is rolled out. Designing icons is a great way to leave your mark, as it puts your work directly in front of every user!",
         "updated": 1638485927150,
         "translations": [
             {
                 "language": "DE",
-                "text": "Die visuelle Schnittstelle von Superalgos enthält Hunderte von Icons, und mit jeder neuen Version werden viele weitere Icons benötigt, da neue Funktionen eingeführt werden. Das Entwerfen von Icons ist eine großartige Möglichkeit, Ihre Spuren zu hinterlassen, da Sie Ihre Arbeit jedem Benutzer direkt vor Augen führen können!",
+                "text": "Die visuelle Schnittstelle von JulioBotPro enthält Hunderte von Icons, und mit jeder neuen Version werden viele weitere Icons benötigt, da neue Funktionen eingeführt werden. Das Entwerfen von Icons ist eine großartige Möglichkeit, Ihre Spuren zu hinterlassen, da Sie Ihre Arbeit jedem Benutzer direkt vor Augen führen können!",
                 "updated": 1634068601269,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Визуальный интерфейс Superalgos включает в себя сотни иконок, и с каждым релизом требуется все больше и больше иконок по мере развертывания новой функциональности. Разработка иконок - это отличный способ оставить свой след, ведь благодаря этому ваша работа оказывается прямо перед глазами каждого пользователя!",
+                "text": "Визуальный интерфейс JulioBotPro включает в себя сотни иконок, и с каждым релизом требуется все больше и больше иконок по мере развертывания новой функциональности. Разработка иконок - это отличный способ оставить свой след, ведь благодаря этому ваша работа оказывается прямо перед глазами каждого пользователя!",
                 "updated": 1640263639080
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos görsel arayüzünde yüzlerce simge bulunur ve yeni işlevler kullanıma sunulurken her sürümde daha birçok simge gerekir. Simgeler tasarlamak, işinizi doğrudan her kullanıcının önüne koyduğu için izinizi bırakmanın harika bir yoludur!",
+                "text": "Özet: JulioBotPro görsel arayüzünde yüzlerce simge bulunur ve yeni işlevler kullanıma sunulurken her sürümde daha birçok simge gerekir. Simgeler tasarlamak, işinizi doğrudan her kullanıcının önüne koyduğu için izinizi bırakmanın harika bir yoludur!",
                 "updated": 1645291977613
             }
         ]
@@ -173,7 +173,7 @@
         },
         {
             "style": "Link",
-            "text": "UX/UI Design Group->https://t.me/superalgosuxui",
+            "text": "UX/UI Design Group->https://t.me/juliobotprouxui",
             "updated": 1613591786900
         },
         {
@@ -297,22 +297,22 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos is a large and rather complex system aimed at all sorts of user profiles. The ultimate goal of the project is to massify the use of the system, thus, Superalgos should be accessible to a wide user base: from professional traders to crypto-holders, and everything in between.",
+            "text": "JulioBotPro is a large and rather complex system aimed at all sorts of user profiles. The ultimate goal of the project is to massify the use of the system, thus, JulioBotPro should be accessible to a wide user base: from professional traders to crypto-holders, and everything in between.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos ist ein großes und ziemlich komplexes System, das sich an alle Arten von Nutzerprofilen richtet. Das ultimative Ziel des Projekts ist es, die Nutzung des Systems zu verbreiten. Daher sollte Superalgos für eine breite Nutzerbasis zugänglich sein: von professionellen Händlern bis hin zu Krypto-Besitzern und allem dazwischen.",
+                    "text": "JulioBotPro ist ein großes und ziemlich komplexes System, das sich an alle Arten von Nutzerprofilen richtet. Das ultimative Ziel des Projekts ist es, die Nutzung des Systems zu verbreiten. Daher sollte JulioBotPro für eine breite Nutzerbasis zugänglich sein: von professionellen Händlern bis hin zu Krypto-Besitzern und allem dazwischen.",
                     "updated": 1634039263684,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos - это большая и довольно сложная система, ориентированная на всевозможные профили пользователей. Конечной целью проекта является массовое использование системы, поэтому Superalgos должен быть доступен широкому кругу пользователей: от профессиональных трейдеров до держателей криптовалют и всего, что между ними.",
+                    "text": "JulioBotPro - это большая и довольно сложная система, ориентированная на всевозможные профили пользователей. Конечной целью проекта является массовое использование системы, поэтому JulioBotPro должен быть доступен широкому кругу пользователей: от профессиональных трейдеров до держателей криптовалют и всего, что между ними.",
                     "updated": 1640264007186
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, her türlü kullanıcı profiline yönelik büyük ve oldukça karmaşık bir sistemdir. Projenin nihai amacı, sistemin kullanımını yaygınlaştırmaktır, bu nedenle Superalgos, profesyonel tüccarlardan kripto sahiplerine ve aradaki her şeye kadar geniş bir kullanıcı tabanına erişilebilir olmalıdır.",
+                    "text": "JulioBotPro, her türlü kullanıcı profiline yönelik büyük ve oldukça karmaşık bir sistemdir. Projenin nihai amacı, sistemin kullanımını yaygınlaştırmaktır, bu nedenle JulioBotPro, profesyonel tüccarlardan kripto sahiplerine ve aradaki her şeye kadar geniş bir kullanıcı tabanına erişilebilir olmalıdır.",
                     "updated": 1645292299887
                 }
             ]
@@ -1384,23 +1384,23 @@
         },
         {
             "style": "Text",
-            "text": "In the case of the Superalgos project, SVG source files are organized in subfolders, under the following directory:",
+            "text": "In the case of the JulioBotPro project, SVG source files are organized in subfolders, under the following directory:",
             "updated": 1614854522604,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Im Fall des Superalgos-Projekts sind die SVG-Quelldateien in Unterordnern organisiert, die sich im folgenden Verzeichnis befinden:",
+                    "text": "Im Fall des JulioBotPro-Projekts sind die SVG-Quelldateien in Unterordnern organisiert, die sich im folgenden Verzeichnis befinden:",
                     "updated": 1634040421592,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "В случае проекта Superalgos исходные файлы SVG организованы во вложенных папках в следующем каталоге:",
+                    "text": "В случае проекта JulioBotPro исходные файлы SVG организованы во вложенных папках в следующем каталоге:",
                     "updated": 1640265198656
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos projesi durumunda, SVG kaynak dosyaları aşağıdaki dizin altında alt klasörlerde düzenlenir:",
+                    "text": "JulioBotPro projesi durumunda, SVG kaynak dosyaları aşağıdaki dizin altında alt klasörlerde düzenlenir:",
                     "updated": 1645294117546
                 }
             ]

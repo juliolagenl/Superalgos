@@ -15,14 +15,14 @@ When you are running a Test Client App, you are testing certain combinations of 
 The crowd-sourced forecasts you receive after each test, are the ones belonging to ML models with the lowest % error for a certain Asset / Time-Frame.
 
 ## How to setup Forecast Client?
-This section describes how to install the Farecast Client. It is assumed that docker and Superalgos are already installed and running on the server where Forecast Client will be run.
+This section describes how to install the Farecast Client. It is assumed that docker and JulioBotPro are already installed and running on the server where Forecast Client will be run.
 
 ### Running Docker Container
 
-1. Navigate to the `cd Superalgos/Bitcoin-Factory/DockerBuild` folder.
+1. Navigate to the `cd JulioBotPro/Bitcoin-Factory/DockerBuild` folder.
 2. `docker build -t bitcoin-factory-machine-learning .` command to build the docker image.
 **Note:** If you have previously run the Bitcoin Factory Test Client on the server where you will run the Forecast Client, you have probably built the doker image. If you have done this process before, you do not need to do it again.
-3. `docker run -it --rm --shm-size=4.37gb --name Bitcoin-Factory-ML-Forecasting -v /Superalgos/Bitcoin-Factory/Forecast-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning` Let's run the docker container using the command. `/Superalgos/Bitcoin-Factory/Forecast-Client/notebooks` Remember to set the specified folder to the Superalgos folder on your own server.
+3. `docker run -it --rm --shm-size=4.37gb --name Bitcoin-Factory-ML-Forecasting -v /JulioBotPro/Bitcoin-Factory/Forecast-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning` Let's run the docker container using the command. `/JulioBotPro/Bitcoin-Factory/Forecast-Client/notebooks` Remember to set the specified folder to the JulioBotPro folder on your own server.
    Once the docker container is running correctly you will see at the first terminal an output similar to this:
 
 ```text
@@ -46,7 +46,7 @@ This section describes how to install the Farecast Client. It is assumed that do
 For your Forecast Client App to work and be able to connect to the Test Server you need to:
 
 1. Update your User Profile with several nodes that today you might not have.
-2. Create the Signing Account node to allow your Forecast Client app to run with an identity that the Superalgos Network can recognize.
+2. Create the Signing Account node to allow your Forecast Client app to run with an identity that the JulioBotPro Network can recognize.
 3. Reference from the Task -> Task Server App Reference one of the nodes you added to your profile.
 4. Change a config to specify the name of your Forecast Client, so that you can recognize it among other forecast clients on the execution reports.
 
@@ -54,7 +54,7 @@ Continue reading this section for detailed step by step instructions of how to d
 
 ***Update your User Profile***
 
-Before you can participate within the Superalgos P2P network, You need to add a few nodes to your User Profile. Once these nodes are added and configured properly you will need to contribute your updated profile to the Governance repo and make sure that it is merged by the PR merging bot.
+Before you can participate within the JulioBotPro P2P network, You need to add a few nodes to your User Profile. Once these nodes are added and configured properly you will need to contribute your updated profile to the Governance repo and make sure that it is merged by the PR merging bot.
 
 Here is the complete list of nodes you need to add to your profile and how to configure them.
 
@@ -96,7 +96,7 @@ Congratulations! Now you are done with your profile.
 
 Remember to save your User Profile plugin, contribute it and check that it was merged at the Governance repository.
 
-**IMPORTANT:** It takes a few minutes for your profile to be auto-merged into the Governance repository and another 5 minutes to be picked up by the running Network Node. After changes to your profile, wait for around 10 minutes before expecting it to be able to connect to the Superalgos Network node.
+**IMPORTANT:** It takes a few minutes for your profile to be auto-merged into the Governance repository and another 5 minutes to be picked up by the running Network Node. After changes to your profile, wait for around 10 minutes before expecting it to be able to connect to the JulioBotPro Network node.
 
 ***Reference the Task Server App***
 

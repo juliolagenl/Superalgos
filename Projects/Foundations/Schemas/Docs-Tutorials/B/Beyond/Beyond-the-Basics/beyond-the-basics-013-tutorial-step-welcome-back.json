@@ -52,44 +52,44 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The software you are currently running is the version of Superalgos that was at the Develop branch the second you switched branches! This is good, as you now know you have the latest version of the software!",
+            "text": "The software you are currently running is the version of JulioBotPro that was at the Develop branch the second you switched branches! This is good, as you now know you have the latest version of the software!",
             "updated": 1636913978584,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Il software corrente è la versione di Superalgos che si trovava nel branch plugins-docs il giorno che hai fatto il fork del progetto! Questo perchè cambiando branch scarichi il software dal tuo fork e non dalla repo originale.",
+                    "text": "Il software corrente è la versione di JulioBotPro che si trovava nel branch plugins-docs il giorno che hai fatto il fork del progetto! Questo perchè cambiando branch scarichi il software dal tuo fork e non dalla repo originale.",
                     "updated": 1619635036896,
                     "style": "Text"
                 },
                 {
                     "language": "ES",
-                    "text": "El software que estás ejecutando actualmente es la versión de Superalgos que estaba en la rama de Desarrollo en el momento en que cambiaste de rama. Esto es bueno, ya que ahora sabes que tienes la última versión del software.",
+                    "text": "El software que estás ejecutando actualmente es la versión de JulioBotPro que estaba en la rama de Desarrollo en el momento en que cambiaste de rama. Esto es bueno, ya que ahora sabes que tienes la última versión del software.",
                     "updated": 1675451687889,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Die Software, die Sie gerade ausführen, ist die Version von Superalgos, die sich im develop branch befand, als Sie das Projekt geforkt haben! Das liegt daran, dass der Prozess des Wechselns der branches die Software von Ihrem Fork herunterlädt und nicht vom Upstream-Repository.  ",
+                    "text": "Die Software, die Sie gerade ausführen, ist die Version von JulioBotPro, die sich im develop branch befand, als Sie das Projekt geforkt haben! Das liegt daran, dass der Prozess des Wechselns der branches die Software von Ihrem Fork herunterlädt und nicht vom Upstream-Repository.  ",
                     "updated": 1638831659018
                 },
                 {
                     "language": "RU",
-                    "text": "Программное обеспечение, которое вы сейчас используете, - это версия Superalgos, которая была в ветке Develop в тот момент, когда вы переключили ветку! Это хорошо, так как теперь вы знаете, что у вас самая последняя версия программного обеспечения!",
+                    "text": "Программное обеспечение, которое вы сейчас используете, - это версия JulioBotPro, которая была в ветке Develop в тот момент, когда вы переключили ветку! Это хорошо, так как теперь вы знаете, что у вас самая последняя версия программного обеспечения!",
                     "updated": 1640158884107
                 },
                 {
                     "language": "TR",
-                    "text": "Şu anda çalıştırmakta olduğunuz yazılım, şube değiştirdiğiniz anda Develop şubesinde bulunan Superalgos'un sürümüdür! Bu iyi, çünkü artık yazılımın en son sürümüne sahip olduğunuzu biliyorsunuz!",
+                    "text": "Şu anda çalıştırmakta olduğunuz yazılım, şube değiştirdiğiniz anda Develop şubesinde bulunan JulioBotPro'un sürümüdür! Bu iyi, çünkü artık yazılımın en son sürümüne sahip olduğunuzu biliyorsunuz!",
                     "updated": 1640554149760
                 },
                 {
                     "language": "ID",
-                    "text": "Software yang kamu jalankan sekarang berada di versi terkini Superalgos yang ada di Develop branch setelah kamu mengubah branch! Itu baik, seperti yang kamu ketahui sekarang kamu memiliki software versi terbaru!",
+                    "text": "Software yang kamu jalankan sekarang berada di versi terkini JulioBotPro yang ada di Develop branch setelah kamu mengubah branch! Itu baik, seperti yang kamu ketahui sekarang kamu memiliki software versi terbaru!",
                     "updated": 1668786740430
                 },
                 {
                     "language": "NL",
-                    "text": "De software die u momenteel gebruikt, is de versie van Superalgos die in de Develop branch stond op het moment dat u van branch wisselde! Dit is goed, want je weet nu dat je de nieuwste versie van de software hebt!",
+                    "text": "De software die u momenteel gebruikt, is de versie van JulioBotPro die in de Develop branch stond op het moment dat u van branch wisselde! Dit is goed, want je weet nu dat je de nieuwste versie van de software hebt!",
                     "updated": 1669747001468
                 }
             ]

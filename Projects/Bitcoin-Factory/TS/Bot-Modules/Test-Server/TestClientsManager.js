@@ -14,7 +14,7 @@ exports.newTestClientsManager = function newTestClientsManager(processIndex, net
 
     async function initialize() {
 
-        await scanSuperalgosUserProfiles()
+        await scanJulioBotProUserProfiles()
         SA.logger.info('Starting Network "' + networkCodeName + '" with these Test Clients:')
         console.table(testClients)
 
@@ -24,7 +24,7 @@ exports.newTestClientsManager = function newTestClientsManager(processIndex, net
 
     }
 
-    async function scanSuperalgosUserProfiles() {
+    async function scanJulioBotProUserProfiles() {
         testClients = []
         let userProfileFIleList = await TS.projects.foundations.globals.taskConstants.TEST_SERVER.utilities.getUserProfileFilesList()
 

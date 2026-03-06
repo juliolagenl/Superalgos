@@ -72,7 +72,7 @@ exports.newBitcoinFactoryServer = function newBitcoinFactoryServer() {
                 }
                 try {
                     /*
-                    Read Current File from Superalgos Storage
+                    Read Current File from JulioBotPro Storage
                     */
                     forecastedCandlesFileContent = SA.nodeModules.fs.readFileSync(global.env.PATH_TO_DATA_STORAGE + '/Project/Data-Mining/Data-Mine/Bitcoin-Factory/Test-Client/binance/' + bestPrediction.mainAsset + '-USDT/Output/Forecasted-Candles/Multi-Time-Frame-Market/' + bestPrediction.mainTimeFrame + '/Data.json')   
                     let forecastedCandlesFile = JSON.parse(forecastedCandlesFileContent)    
@@ -113,12 +113,12 @@ exports.newBitcoinFactoryServer = function newBitcoinFactoryServer() {
                         */
                         newForecastedCandles.push(newForecastedCandle)
                     } else {
-                        SA.logger.error('Cound not update Superalgos. ' + err.stack)
+                        SA.logger.error('Cound not update JulioBotPro. ' + err.stack)
                         return
                     }
                 }  
                 /*
-                Write Updated File into Superalgos Storage
+                Write Updated File into JulioBotPro Storage
                 */
                 let newForecastedCandlesFileContent = ""
                 newForecastedCandlesFileContent = newForecastedCandlesFileContent + "["
@@ -173,7 +173,7 @@ exports.newBitcoinFactoryServer = function newBitcoinFactoryServer() {
                 }      
                 try {   
                     /*
-                    Read Current File from Superalgos Storage
+                    Read Current File from JulioBotPro Storage
                     */
                     RLPredictionsFileContent = SA.nodeModules.fs.readFileSync(global.env.PATH_TO_DATA_STORAGE + '/Project/Data-Mining/Data-Mine/Bitcoin-Factory/Test-Server/binance/' + bestPrediction.mainAsset + '-USDT/Output/RL-Predictions/Multi-Time-Frame-Market/' + bestPrediction.mainTimeFrame + '/Data.json')
                     let RLPredictionsFile = JSON.parse(RLPredictionsFileContent)
@@ -208,13 +208,13 @@ exports.newBitcoinFactoryServer = function newBitcoinFactoryServer() {
                         */
                         newRLPredictions.push(newRLPrediction)
                     } else {
-                        SA.logger.error('{BitcoinFactoryServer} Cound not update Superalgos. Error-Code: ' +err.code)
+                        SA.logger.error('{BitcoinFactoryServer} Cound not update JulioBotPro. Error-Code: ' +err.code)
                         SA.logger.error('{BitcoinFactoryServer} Error-Stack' + err.stack)
                         return
                     }
                 }
                 /*
-                Write Updated File into Superalgos Storage
+                Write Updated File into JulioBotPro Storage
                 */
                 let newRLPredictionsFileContent = ""      
                 newRLPredictionsFileContent += "["        

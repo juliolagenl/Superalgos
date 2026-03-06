@@ -38,16 +38,16 @@
         },
         {
             "style": "Text",
-            "text": "The system for managing the stop loss provided by Superalgos is highly flexible. It may start as simple as a constant value at a certain rate, but may switch to a trailing stop as soon as the price moves away from the target rate by a certain percentage, or when a certain market situation arises.",
+            "text": "The system for managing the stop loss provided by JulioBotPro is highly flexible. It may start as simple as a constant value at a certain rate, but may switch to a trailing stop as soon as the price moves away from the target rate by a certain percentage, or when a certain market situation arises.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Система управления стоп-лоссом, предоставляемая Superalgos, очень гибкая. Она может начинаться просто как постоянная величина при определенном курсе, но может переключиться на трейлинг-стоп, как только цена отойдет от целевого курса на определенный процент, или при возникновении определенной рыночной ситуации.",
+                    "text": "Система управления стоп-лоссом, предоставляемая JulioBotPro, очень гибкая. Она может начинаться просто как постоянная величина при определенном курсе, но может переключиться на трейлинг-стоп, как только цена отойдет от целевого курса на определенный процент, или при возникновении определенной рыночной ситуации.",
                     "updated": 1639847075670
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos tarafından sağlanan stop loss yönetim sistemi son derece esnektir. Belirli bir oranda sabit bir değer olarak basit bir şekilde başlayabilir, ancak fiyat hedef orandan belirli bir yüzde uzaklaşır uzaklaşmaz veya belirli bir piyasa durumu ortaya çıktığında takip eden bir durdurmaya geçebilir.",
+                    "text": "JulioBotPro tarafından sağlanan stop loss yönetim sistemi son derece esnektir. Belirli bir oranda sabit bir değer olarak basit bir şekilde başlayabilir, ancak fiyat hedef orandan belirli bir yüzde uzaklaşır uzaklaşmaz veya belirli bir piyasa durumu ortaya çıktığında takip eden bir durdurmaya geçebilir.",
                     "updated": 1656081562141
                 }
             ]

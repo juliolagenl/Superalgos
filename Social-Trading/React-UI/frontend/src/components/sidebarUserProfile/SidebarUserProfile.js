@@ -1,7 +1,7 @@
 import React from "react";
 import {Avatar, Card, CardContent, Typography} from "@mui/material";
 import {useSelector} from "react-redux";
-import pfp from "../../images/superalgos.png";
+import pfp from "../../images/juliobotpro.png";
 import "./SidebarUserProfile.css"
 
 const SidebarUserProfile = () => {

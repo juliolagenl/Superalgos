@@ -481,16 +481,16 @@
         },
         {
             "style": "Note",
-            "text": "As you see, flexibility is a key design feature in Superalgos.",
+            "text": "As you see, flexibility is a key design feature in JulioBotPro.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Как видите, гибкость - ключевая конструктивная особенность Superalgos.",
+                    "text": "Как видите, гибкость - ключевая конструктивная особенность JulioBotPro.",
                     "updated": 1639822015714
                 },
                 {
                     "language": "TR",
-                    "text": "Gördüğünüz gibi, esneklik Superalgos'ta önemli bir tasarım özelliğidir.",
+                    "text": "Gördüğünüz gibi, esneklik JulioBotPro'ta önemli bir tasarım özelliğidir.",
                     "updated": 1654696889431
                 }
             ]

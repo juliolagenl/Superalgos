@@ -1,6 +1,6 @@
 ## What is it?
 
-It automatically translates the language translation files in the Superalgos project into a language of your choice. The translation files are located in the following folders.
+It automatically translates the language translation files in the JulioBotPro project into a language of your choice. The translation files are located in the following folders.
 
 * Docs-Tutorials
 * Docs-Nodes
@@ -43,16 +43,16 @@ No. In the project, many checks are made to ensure that the json file structure 
 * Run `cd .\bin`
 * `java -jar translator.jar` command to see the usage and list of supported languages.
 * Start the translate process with `java -jar translator.jar <root folder> <language code>` command.
-* Example: `java -jar translator.jar C:\Superalgos pl`
+* Example: `java -jar translator.jar C:\JulioBotPro pl`
 * If you want, you can translate only for a specific module.
-* Example: `java -jar translator.jar C:\Superalgos\Projects\Foundations pl`
+* Example: `java -jar translator.jar C:\JulioBotPro\Projects\Foundations pl`
 * Depending on the folder you give as a parameter, the process may take longer.
 * During the translation process, "<original_name>_translated.json" files are added where the original files are located.
 
   ![File structure](./doc-resources/files.png)
 * Perform your translation checks in the file with the suffix "_translated.json" and correct the necessary parts.
   ![Control](./doc-resources/control.png)
-* After all checks are completed, run `java -jar translator.jar C:\Superalgos apply-translations` to replace the "_translated.json" files with the original files.
+* After all checks are completed, run `java -jar translator.jar C:\JulioBotPro apply-translations` to replace the "_translated.json" files with the original files.
 * Translator does not use "git" commands in any way.
 * If you have no problems, you can now commit and create a Pull Request. :-) Good job!
 

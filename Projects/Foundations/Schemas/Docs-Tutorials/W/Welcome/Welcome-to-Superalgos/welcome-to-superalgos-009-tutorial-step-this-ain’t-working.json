@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 9,
     "type": "Tutorial Step - This Ain’t Working!",
     "definition": {
@@ -56,12 +56,12 @@
         },
         {
             "style": "Link",
-            "text": "Superalgos Support Group->t.me/superalgossupport",
+            "text": "JulioBotPro Support Group->t.me/juliobotprosupport",
             "updated": 1687721770906,
             "translations": [
                 {
                     "language": "PT",
-                    "text": "Grupo de Apoio (Superalgos Support Group)->t.me/superalgossupport",
+                    "text": "Grupo de Apoio (JulioBotPro Support Group)->t.me/juliobotprosupport",
                     "updated": 1711385831474
                 }
             ]

@@ -17,6 +17,17 @@
             "actionProject": "Visual-Scripting",
             "disableIfPropertyIsDefined": true,
             "propertyToCheckFor": "backend",
+            "label": "Add GPU Backend",
+            "translationKey": "add.gpuBackend",
+            "relatedUiObject": "GPU Backend",
+            "actionFunction": "payload.executeAction",
+            "relatedUiObjectProject": "TensorFlow"
+        },
+        {
+            "action": "Add UI Object",
+            "actionProject": "Visual-Scripting",
+            "disableIfPropertyIsDefined": true,
+            "propertyToCheckFor": "backend",
             "label": "Add NodeJS Backend",
             "translationKey": "add.nodejsBackend",
             "relatedUiObject": "NodeJS Backend",
@@ -95,6 +106,11 @@
             "name": "backend",
             "type": "node",
             "childType": "CPU Backend"
+        },
+        {
+            "name": "backend",
+            "type": "node",
+            "childType": "GPU Backend"
         },
         {
             "name": "environmentFlags",

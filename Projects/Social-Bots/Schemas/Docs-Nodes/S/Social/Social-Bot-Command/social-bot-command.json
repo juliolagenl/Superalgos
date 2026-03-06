@@ -1,22 +1,22 @@
 {
     "type": "Social Bot Command",
     "definition": {
-        "text": "The Social Bot Command node is used to configure slash commands to be interpreted and executed by Superalgos.",
+        "text": "The Social Bot Command node is used to configure slash commands to be interpreted and executed by JulioBotPro.",
         "updated": 1622960246688,
         "translations": [
             {
                 "language": "RU",
-                "text": "Узел Social Bot Command используется для настройки слэш-команд, которые будут интерпретироваться и выполняться Superalgos.",
+                "text": "Узел Social Bot Command используется для настройки слэш-команд, которые будут интерпретироваться и выполняться JulioBotPro.",
                 "updated": 1645194196847
             },
             {
                 "language": "TR",
-                "text": "Sosyal Bot Komut düğümü, Superalgos tarafından yorumlanacak ve yürütülecek eğik çizgi komutlarını yapılandırmak için kullanılır.",
+                "text": "Sosyal Bot Komut düğümü, JulioBotPro tarafından yorumlanacak ve yürütülecek eğik çizgi komutlarını yapılandırmak için kullanılır.",
                 "updated": 1654396295781
             },
             {
                 "language": "DE",
-                "text": "Der Knoten Social Bot Command wird verwendet, um Slash-Befehle zu konfigurieren, die von Superalgos interpretiert und ausgeführt werden sollen.",
+                "text": "Der Knoten Social Bot Command wird verwendet, um Slash-Befehle zu konfigurieren, die von JulioBotPro interpretiert und ausgeführt werden sollen.",
                 "updated": 1705872712433
             }
         ]
@@ -47,23 +47,23 @@
         },
         {
             "style": "Text",
-            "text": "The Social Bot Command node is used to configure slash commands which when triggered by a user from the messaging application will be interpreted and executed by Superalgos.",
+            "text": "The Social Bot Command node is used to configure slash commands which when triggered by a user from the messaging application will be interpreted and executed by JulioBotPro.",
             "updated": 1622960239968,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Узел Social Bot Command используется для настройки слэш-команд, которые при запуске пользователем из приложения для обмена сообщениями будут интерпретированы и выполнены Superalgos.",
+                    "text": "Узел Social Bot Command используется для настройки слэш-команд, которые при запуске пользователем из приложения для обмена сообщениями будут интерпретированы и выполнены JulioBotPro.",
                     "updated": 1645194214666
                 },
                 {
                     "language": "TR",
-                    "text": "Sosyal Bot Komut düğümü, bir kullanıcı tarafından mesajlaşma uygulamasından tetiklendiğinde Superalgos tarafından yorumlanacak ve yürütülecek eğik çizgi komutlarını yapılandırmak için kullanılır.",
+                    "text": "Sosyal Bot Komut düğümü, bir kullanıcı tarafından mesajlaşma uygulamasından tetiklendiğinde JulioBotPro tarafından yorumlanacak ve yürütülecek eğik çizgi komutlarını yapılandırmak için kullanılır.",
                     "updated": 1654396308324,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Der Knoten Social Bot Command wird verwendet, um Slash-Befehle zu konfigurieren, die, wenn sie von einem Benutzer aus der Messaging-Anwendung ausgelöst werden, von Superalgos interpretiert und ausgeführt werden.",
+                    "text": "Der Knoten Social Bot Command wird verwendet, um Slash-Befehle zu konfigurieren, die, wenn sie von einem Benutzer aus der Messaging-Anwendung ausgelöst werden, von JulioBotPro interpretiert und ausgeführt werden.",
                     "updated": 1705872737947
                 }
             ]

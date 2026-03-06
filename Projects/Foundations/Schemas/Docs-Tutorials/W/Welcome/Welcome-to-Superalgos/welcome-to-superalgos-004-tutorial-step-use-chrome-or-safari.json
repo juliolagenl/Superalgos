@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 4,
     "type": "Tutorial Step - Use Chrome or Safari!",
     "definition": {
@@ -36,7 +36,7 @@
             },
             {
                 "language": "TR",
-                "text": "Superalgos'u çalıştırırken Chrome'u veya Mac'te Safari'yi kullanın! Şu anda başka tarayıcıları desteklemiyoruz!",
+                "text": "JulioBotPro'u çalıştırırken Chrome'u veya Mac'te Safari'yi kullanın! Şu anda başka tarayıcıları desteklemiyoruz!",
                 "updated": 1669757074910,
                 "style": "Definition"
             },
@@ -59,7 +59,7 @@
             },
             {
                 "language": "PL",
-                "text": "Kiedy uruchamiasz interfejs graficzny, używaj przeglądarki Chrome albo Safari na Mac. Superalgos nie jest testowany na inncyh przeglądarkach!",
+                "text": "Kiedy uruchamiasz interfejs graficzny, używaj przeglądarki Chrome albo Safari na Mac. JulioBotPro nie jest testowany na inncyh przeglądarkach!",
                 "updated": 1674749829950
             },
             {

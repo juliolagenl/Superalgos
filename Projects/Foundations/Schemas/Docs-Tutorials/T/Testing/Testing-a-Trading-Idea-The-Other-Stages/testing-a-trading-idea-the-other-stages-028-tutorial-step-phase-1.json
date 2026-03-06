@@ -7,26 +7,26 @@
             "project": "Foundations",
             "name": "phase-0"
         },
-        "text": "There is enormous depth to the concept of managing positions and Superalgos offers robust and flexible tools for that matter!",
+        "text": "There is enormous depth to the concept of managing positions and JulioBotPro offers robust and flexible tools for that matter!",
         "translations": [
             {
                 "language": "DE",
-                "text": "Das Konzept der Positionsverwaltung hat eine enorme Tiefe, und Superalgos bietet dafür robuste und flexible Werkzeuge!",
+                "text": "Das Konzept der Positionsverwaltung hat eine enorme Tiefe, und JulioBotPro bietet dafür robuste und flexible Werkzeuge!",
                 "updated": 1639400014179
             },
             {
                 "language": "TR",
-                "text": "Pozisyon yönetim kavramının muazzam bir derinliği vardır ve Superalgos bunun için sağlam ve esnek araçlar sunar!",
+                "text": "Pozisyon yönetim kavramının muazzam bir derinliği vardır ve JulioBotPro bunun için sağlam ve esnek araçlar sunar!",
                 "updated": 1641748646950
             },
             {
                 "language": "RU",
-                "text": "Концепция управления позициями имеет огромную глубину, и Superalgos предлагает надежные и гибкие инструменты для этого!",
+                "text": "Концепция управления позициями имеет огромную глубину, и JulioBotPro предлагает надежные и гибкие инструменты для этого!",
                 "updated": 1642941786265
             },
             {
                 "language": "ES",
-                "text": "El concepto de gestión de posiciones tiene una enorme profundidad y Superalgos ofrece herramientas robustas y flexibles para ello.",
+                "text": "El concepto de gestión de posiciones tiene una enorme profundidad y JulioBotPro ofrece herramientas robustas y flexibles para ello.",
                 "updated": 1680811228294
             }
         ]

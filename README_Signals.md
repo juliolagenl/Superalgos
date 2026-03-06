@@ -8,7 +8,7 @@ Table of Content:
 
 - Getting Ready
 - Set up your [User Profile](#set-up-your-user-profile)
-- Set up Superalgos [P2P Environment](#note)
+- Set up JulioBotPro [P2P Environment](#note)
 - Set up a Workspace for [SENDING](#outgoing-signals) Signals
 - Set up a Workspace for [RECEIVING](#incoming-signals) Signals
 - [Troubleshoots](#troubleshooting-errors)
@@ -17,9 +17,9 @@ Table of Content:
 
 ## GETTING READY
 
-This Readme covers the set up of Superalgos in order to be able to send or receive *signals* from the Superalgos P2P Network.
+This Readme covers the set up of JulioBotPro in order to be able to send or receive *signals* from the JulioBotPro P2P Network.
 
-It's supposed that you're familiar with Superalgos. But if you don't feel ready about it, follow the instructions in the main README file for developers and contributors. 
+It's supposed that you're familiar with JulioBotPro. But if you don't feel ready about it, follow the instructions in the main README file for developers and contributors.
 
 You can get help from videos about installation https://youtu.be/Q4HVdfNdHbk or how to make a User Profile https://youtu.be/Sa5B-bwg81A.
 
@@ -69,14 +69,14 @@ N.B. Under the Social Trading Bot node in your profile, you must:
 
 ### Github Storage Container
 
-In order to be able to send signals, *Senders* must have a Storage Container. In this current development Superalgos makes use of Github repositories that will host the files, don't worry they are encrypted :)
+In order to be able to send signals, *Senders* must have a Storage Container. In this current development JulioBotPro makes use of Github repositories that will host the files, don't worry they are encrypted :)
 
 Under the Github Storage Container:
 - Edit codeName to a unique identifier
 - Edit githubUserName to your github user account
 - Edit repositoryName to your github repository where you'll save the trading signals
 
-You must also add a JSON-file to your Superalgos folder, under Superalgos/My-Secrets create a file called "ApisSecrets.json", enter the following details in the following format.
+You must also add a JSON-file to your JulioBotPro folder, under JulioBotPro/My-Secrets create a file called "ApisSecrets.json", enter the following details in the following format.
 
 ```js
 {
@@ -108,7 +108,7 @@ After you are done with your changes to your user profile, you must sign them. T
 
 Remember to save your User Profile plugin, contribute it and check that it was merged at the Governance repository.
 
-**IMPORTANT**: It takes a few minutes for your profile to be auto-merged into the Governance repository and another 5 minutes to be picked up by the running Network Node. After changes to your profile, wait for around 10 minutes before expecting it to be able to connect to the Superalgos Network node.
+**IMPORTANT**: It takes a few minutes for your profile to be auto-merged into the Governance repository and another 5 minutes to be picked up by the running Network Node. After changes to your profile, wait for around 10 minutes before expecting it to be able to connect to the JulioBotPro Network node.
 
 
 
@@ -147,7 +147,7 @@ node network-node-2
 ---
 ## OUTGOING SIGNALS
 
-To be able to send signals using the built in features of Superalgos, you must add your User Profile with specific nodes to the Workspace with the Trading System you want to use. At minimal your workspace should looks like the screenshot below with your User Profiles.
+To be able to send signals using the built in features of JulioBotPro, you must add your User Profile with specific nodes to the Workspace with the Trading System you want to use. At minimal your workspace should looks like the screenshot below with your User Profiles.
 
 ![image](https://user-images.githubusercontent.com/93773753/184310271-fd0d171f-a414-4518-af35-2bd806546cd6.png)
 
@@ -180,9 +180,9 @@ Almost there, you need to add a couple of nodes before you run your trading task
 ---
 
 # INCOMING SINGALS 
-Set up a Workspace for *receiving* signals from a Superalgos User.
+Set up a Workspace for *receiving* signals from a JulioBotPro User.
 
-To be able to receive signals using the built in features of Superalgos, you must add the User Profile which sends the signgals to a Workspace with the Trading System you want to use. At minimal your workspace should looks like the screenshot below with your User Profiles.
+To be able to receive signals using the built in features of JulioBotPro, you must add the User Profile which sends the signgals to a Workspace with the Trading System you want to use. At minimal your workspace should looks like the screenshot below with your User Profiles.
 
 ![image](https://user-images.githubusercontent.com/38046064/184152474-3231b3e1-1cc8-4bc6-bdca-354ae594ff9f.png)
 
