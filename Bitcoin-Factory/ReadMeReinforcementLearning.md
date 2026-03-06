@@ -140,4 +140,4 @@ Furthermore, some statistical evaluations are carried out using [quantstats](htt
 
 Contributions, issues, and feature requests are welcome!
 
-Give a ⭐️ if you like this project or even better become a part of the Superalgos community!
+Give a ⭐️ if you like this project or even better become a part of the JulioBotPro community!

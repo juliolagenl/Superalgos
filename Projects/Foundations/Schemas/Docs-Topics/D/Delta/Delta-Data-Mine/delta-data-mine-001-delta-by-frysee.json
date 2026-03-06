@@ -43,16 +43,16 @@
         },
         {
             "style": "Success",
-            "text": "Collaborate with this data mine and report issues directly at the Superalgos repository.",
+            "text": "Collaborate with this data mine and report issues directly at the JulioBotPro repository.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Arbeiten Sie mit dieser Datenmine zusammen und melden Sie Probleme direkt an das Superalgos Repository.",
+                    "text": "Arbeiten Sie mit dieser Datenmine zusammen und melden Sie Probleme direkt an das JulioBotPro Repository.",
                     "updated": 1644721811654
                 },
                 {
                     "language": "RU",
-                    "text": "Участвуйте в работе с этим источником данных и сообщайте о проблемах непосредственно в хранилище Superalgos.",
+                    "text": "Участвуйте в работе с этим источником данных и сообщайте о проблемах непосредственно в хранилище JulioBotPro.",
                     "updated": 1646896909742
                 }
             ]

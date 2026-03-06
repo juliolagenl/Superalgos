@@ -34,26 +34,26 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "A quick refresher about the hypothesis we came up with during the previous tutorial: In the context of a downtrend in the daily chart, a breakdown of the Bollinger Bands in the 1H chart may predict an acceleration of the downtrend. A breakdown means a candle closing below the lower band, so, let's find out how a close of a candle is described in Superalgos.",
+            "text": "A quick refresher about the hypothesis we came up with during the previous tutorial: In the context of a downtrend in the daily chart, a breakdown of the Bollinger Bands in the 1H chart may predict an acceleration of the downtrend. A breakdown means a candle closing below the lower band, so, let's find out how a close of a candle is described in JulioBotPro.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Eine kurze Auffrischung der Hypothese, die wir während des letzten Tutorials aufgestellt haben: Im Zusammenhang mit einem Abwärtstrend im Tages-Chart kann ein Durchbruch der Bollinger Bands im 1H-Chart eine Beschleunigung des Abwärtstrends vorhersagen. Ein Durchbruch bedeutet, dass eine Kerze unterhalb des unteren Bandes schließt. Lassen Sie uns also herausfinden, wie ein Kerzenschluss in Superalgos beschrieben wird.",
+                    "text": "Eine kurze Auffrischung der Hypothese, die wir während des letzten Tutorials aufgestellt haben: Im Zusammenhang mit einem Abwärtstrend im Tages-Chart kann ein Durchbruch der Bollinger Bands im 1H-Chart eine Beschleunigung des Abwärtstrends vorhersagen. Ein Durchbruch bedeutet, dass eine Kerze unterhalb des unteren Bandes schließt. Lassen Sie uns also herausfinden, wie ein Kerzenschluss in JulioBotPro beschrieben wird.",
                     "updated": 1639389052334
                 },
                 {
                     "language": "TR",
-                    "text": "Bir önceki eğitimde ortaya attığımız hipotez hakkında kısa bir bilgi tazeleyelim: Günlük grafikteki bir düşüş trendi bağlamında, 1H grafiğindeki Bollinger Bantlarının bozulması düşüş trendinin hızlanacağını öngörebilir. Bir arıza, alt bandın altında bir mum kapanışı anlamına gelir, bu yüzden Superalgos'ta bir mum kapanışının nasıl tanımlandığını öğrenelim.",
+                    "text": "Bir önceki eğitimde ortaya attığımız hipotez hakkında kısa bir bilgi tazeleyelim: Günlük grafikteki bir düşüş trendi bağlamında, 1H grafiğindeki Bollinger Bantlarının bozulması düşüş trendinin hızlanacağını öngörebilir. Bir arıza, alt bandın altında bir mum kapanışı anlamına gelir, bu yüzden JulioBotPro'ta bir mum kapanışının nasıl tanımlandığını öğrenelim.",
                     "updated": 1669663517807
                 },
                 {
                     "language": "RU",
-                    "text": "Кратко напомним о гипотезе, которую мы выдвинули в предыдущем уроке: В контексте нисходящего тренда на дневном графике, пробой полос Боллинджера на графике 1H может предсказать ускорение нисходящего тренда. Пробой означает закрытие свечи ниже нижней полосы, поэтому давайте выясним, как закрытие свечи описывается в Superalgos.",
+                    "text": "Кратко напомним о гипотезе, которую мы выдвинули в предыдущем уроке: В контексте нисходящего тренда на дневном графике, пробой полос Боллинджера на графике 1H может предсказать ускорение нисходящего тренда. Пробой означает закрытие свечи ниже нижней полосы, поэтому давайте выясним, как закрытие свечи описывается в JulioBotPro.",
                     "updated": 1642659553056
                 },
                 {
                     "language": "ES",
-                    "text": "Un rápido repaso a la hipótesis que planteamos en el tutorial anterior: En el contexto de una tendencia bajista en el gráfico diario, una ruptura de las Bandas de Bollinger en el gráfico 1H puede predecir una aceleración de la tendencia bajista. Una ruptura significa un cierre de vela por debajo de la banda inferior, así que, vamos a ver cómo se describe un cierre de vela en Superalgos.",
+                    "text": "Un rápido repaso a la hipótesis que planteamos en el tutorial anterior: En el contexto de una tendencia bajista en el gráfico diario, una ruptura de las Bandas de Bollinger en el gráfico 1H puede predecir una aceleración de la tendencia bajista. Una ruptura significa un cierre de vela por debajo de la banda inferior, así que, vamos a ver cómo se describe un cierre de vela en JulioBotPro.",
                     "updated": 1679100095211
                 }
             ]

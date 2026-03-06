@@ -5,7 +5,7 @@
         <img class="image" :src="dashboardIcon">
       </div>
       <div  class="col-9">
-        <h2><strong>Welcome to the Superalgos Bitcoin-Factory Dashboard!</strong></h2>
+        <h2><strong>Welcome to the JulioBotPro Bitcoin-Factory Dashboard!</strong></h2>
       </div>
     </div>
     <div class="row col-12">

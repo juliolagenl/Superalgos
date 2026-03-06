@@ -37,7 +37,7 @@ function spacePad(str, max) {
     return str.length < max ? spacePad(" " + str, max) : str
 }
 
-function loadSuperalgos() {
+function loadJulioBotPro() {
 
     const MODULE_NAME = "App Pre-Loader"
     const INFO_LOG = false
@@ -50,7 +50,7 @@ function loadSuperalgos() {
     loadDebugModule()
 
     if ((browser.name !== "Chrome" && browser.name !== "Safari") || (browser.name === "Chrome" && parseInt(browser.version) < 85) || (browser.name === "Safari" && parseInt(browser.version) < 13)) {
-        alert("Superalgos is officially supported on Google Chrome 85 or Safari 13.1 and above. Your browser version has been detected as potentially beneath this. If you continue you may experience some functionality issues.\n\nDetected Browser: " + browser.name + "\nVersion: " + browser.version)
+        alert("JulioBotPro is officially supported on Google Chrome 85 or Safari 13.1 and above. Your browser version has been detected as potentially beneath this. If you continue you may experience some functionality issues.\n\nDetected Browser: " + browser.name + "\nVersion: " + browser.version)
     }
 
     function checkBrowserVersion() {

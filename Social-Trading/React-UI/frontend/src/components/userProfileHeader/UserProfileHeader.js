@@ -3,7 +3,7 @@ import {Button, CardContent, CardMedia, Typography} from "@mui/material";
 import "./UserProfileHeader.css"
 import UserProfileModal from "../userProfileModal/UserProfileModal";
 import {DateRangeOutlined, LocationOnOutlined} from "@mui/icons-material";
-import pfp from "../../images/superalgos.png";
+import pfp from "../../images/juliobotpro.png";
 import {followUser} from "../../api/follow.httpService";
 import {STATUS_OK} from "../../api/httpConfig";
 

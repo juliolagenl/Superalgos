@@ -24,23 +24,23 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Each integrated project might have Function Libraries at the 3 different levels possible: Client, TS, and UI. In the case of Superalgos, at the UI it features, for instance, these Function Libraries:",
+            "text": "Each integrated project might have Function Libraries at the 3 different levels possible: Client, TS, and UI. In the case of JulioBotPro, at the UI it features, for instance, these Function Libraries:",
             "updated": 1614788012945,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Каждый интегрированный проект может иметь библиотеки функций на трех возможных уровнях: Client, TS и UI. В случае Superalgos в UI он включает, например, следующие библиотеки функций:",
+                    "text": "Каждый интегрированный проект может иметь библиотеки функций на трех возможных уровнях: Client, TS и UI. В случае JulioBotPro в UI он включает, например, следующие библиотеки функций:",
                     "updated": 1638283707248
                 },
                 {
                     "language": "TR",
-                    "text": "Her entegre proje, mümkün olan 3 farklı seviyede Fonksiyon Kütüphanelerine sahip olabilir: İstemci ( Client ), TS ve UI. Superalgos söz konusu olduğunda, UI'de örneğin bu Fonksiyon Kitaplıkları bulunur:",
+                    "text": "Her entegre proje, mümkün olan 3 farklı seviyede Fonksiyon Kütüphanelerine sahip olabilir: İstemci ( Client ), TS ve UI. JulioBotPro söz konusu olduğunda, UI'de örneğin bu Fonksiyon Kitaplıkları bulunur:",
                     "updated": 1670781046205,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Jedes integrierte Projekt kann Funktionsbibliotheken auf den 3 möglichen Ebenen haben: Client, TS und UI. Im Fall von Superalgos gibt es auf der Benutzeroberfläche beispielsweise diese Funktionsbibliotheken:",
+                    "text": "Jedes integrierte Projekt kann Funktionsbibliotheken auf den 3 möglichen Ebenen haben: Client, TS und UI. Im Fall von JulioBotPro gibt es auf der Benutzeroberfläche beispielsweise diese Funktionsbibliotheken:",
                     "updated": 1696955469417,
                     "style": "Text"
                 }

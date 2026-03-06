@@ -1,4 +1,4 @@
-package com.devosonder.superalgostranslate.app.config;
+package com.devosonder.juliobotprotranslate.app.config;
 
 import com.fasterxml.jackson.core.JsonGenerator;
 
@@ -11,7 +11,7 @@ import java.io.IOException;
  * @since 2.5
  */
 public class SuparalgosDefaultIndenter
-        extends SuperalgosDefaultPrettyPrinter.NopIndenter {
+        extends JulioBotProDefaultPrettyPrinter.NopIndenter {
     private static final long serialVersionUID = 1L;
 
     public final static String SYS_LF;

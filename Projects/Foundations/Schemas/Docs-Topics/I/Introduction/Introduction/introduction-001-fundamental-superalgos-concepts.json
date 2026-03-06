@@ -1,39 +1,39 @@
 {
     "topic": "Introduction",
     "pageNumber": "1",
-    "type": "Fundamental Superalgos Concepts",
+    "type": "Fundamental JulioBotPro Concepts",
     "definition": {
-        "text": "Superalgos breaks up complexity and describes the fundamental concepts that make up trading intelligence in hierarchies of nodes. Nodes may reference other nodes to access information in other hierarchies.",
+        "text": "JulioBotPro breaks up complexity and describes the fundamental concepts that make up trading intelligence in hierarchies of nodes. Nodes may reference other nodes to access information in other hierarchies.",
         "updated": 1609943915544,
         "translations": [
             {
                 "language": "RU",
-                "text": "Superalgos разделяет сложность и описывает фундаментальные концепции, составляющие торговый интеллект в иерархиях узлов. Узлы могут ссылаться на другие узлы для доступа к информации в других иерархиях.",
+                "text": "JulioBotPro разделяет сложность и описывает фундаментальные концепции, составляющие торговый интеллект в иерархиях узлов. Узлы могут ссылаться на другие узлы для доступа к информации в других иерархиях.",
                 "updated": 1637936649473
             },
             {
                 "language": "EL",
-                "text": "Το Superalgos διασπά την πολυπλοκότητα και εξηγεί τις θεμελιώδεις έννοιες που συνθέτουν την τεχνητή νοημοσύνη συναλλαγών σε ιεραρχίες κόμβων. Οι κόμβοι μπορεί να παραπέμπουν σε άλλους κόμβους για πρόσβαση σε πληροφορίες από άλλες ιεραρχίες.",
+                "text": "Το JulioBotPro διασπά την πολυπλοκότητα και εξηγεί τις θεμελιώδεις έννοιες που συνθέτουν την τεχνητή νοημοσύνη συναλλαγών σε ιεραρχίες κόμβων. Οι κόμβοι μπορεί να παραπέμπουν σε άλλους κόμβους για πρόσβαση σε πληροφορίες από άλλες ιεραρχίες.",
                 "updated": 1638960620231
             },
             {
                 "language": "ES",
-                "text": "Superalgos simplifica y describe mediante jerarquías de nodos los conceptos fundamentales del Trading Inteligente. Los nodos pueden hacer referencia a otros nodos para acceder a información en otras jerarquías.",
+                "text": "JulioBotPro simplifica y describe mediante jerarquías de nodos los conceptos fundamentales del Trading Inteligente. Los nodos pueden hacer referencia a otros nodos para acceder a información en otras jerarquías.",
                 "updated": 1641092262506
             },
             {
                 "language": "DE",
-                "text": "Superalgos bricht die Komplexität auf und beschreibt die grundlegenden Konzepte, die die Handelsintelligenz in Hierarchien von Nodes aufbauen. Nodes können auf andere Nodes verweisen, um auf Informationen in anderen Hierarchien zuzugreifen.",
+                "text": "JulioBotPro bricht die Komplexität auf und beschreibt die grundlegenden Konzepte, die die Handelsintelligenz in Hierarchien von Nodes aufbauen. Nodes können auf andere Nodes verweisen, um auf Informationen in anderen Hierarchien zuzugreifen.",
                 "updated": 1641740211253
             },
             {
                 "language": "TR",
-                "text": "Superalgos karmaşıklığı parçalara ayırır ve düğüm hiyerarşilerinde ticari zekayı oluşturan temel kavramları tanımlar. Düğümler, diğer hiyerarşilerdeki bilgilere erişmek için diğer düğümlere referans verebilir.",
+                "text": "JulioBotPro karmaşıklığı parçalara ayırır ve düğüm hiyerarşilerinde ticari zekayı oluşturan temel kavramları tanımlar. Düğümler, diğer hiyerarşilerdeki bilgilere erişmek için diğer düğümlere referans verebilir.",
                 "updated": 1698698747813
             },
             {
                 "language": "PT",
-                "text": "O Superalgos retira a complexidade e descreve os conceitos fundamentais que compõem a inteligência de negociação em hierarquias de Nós (Node). Estes Nós (Node) podem fazer referência a outros Nós (Node) para aceder informações noutras hierarquias. ",
+                "text": "O JulioBotPro retira a complexidade e descreve os conceitos fundamentais que compõem a inteligência de negociação em hierarquias de Nós (Node). Estes Nós (Node) podem fazer referência a outros Nós (Node) para aceder informações noutras hierarquias. ",
                 "updated": 1711655460728
             }
         ]
@@ -150,36 +150,36 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos is a software infrastructure that contributes to harnessing those concepts and interactions by breaking complexity into small units of information called nodes and arranging them into larger data structures called hierarchies.",
+            "text": "JulioBotPro is a software infrastructure that contributes to harnessing those concepts and interactions by breaking complexity into small units of information called nodes and arranging them into larger data structures called hierarchies.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos - это программная инфраструктура, которая способствует использованию этих концепций и взаимодействий, разбивая сложность на небольшие единицы информации, называемые узлами, и упорядочивая их в более крупные структуры данных, называемые иерархиями.",
+                    "text": "JulioBotPro - это программная инфраструктура, которая способствует использованию этих концепций и взаимодействий, разбивая сложность на небольшие единицы информации, называемые узлами, и упорядочивая их в более крупные структуры данных, называемые иерархиями.",
                     "updated": 1637938069788
                 },
                 {
                     "language": "EL",
-                    "text": "Το Superalgos είναι μια υποδομή λογισμικού που συμβάλλει στην αξιοποίηση αυτών των εννοιών και αλληλεπιδράσεων σπάζοντας την πολυπλοκότητα σε μικρές μονάδες πληροφοριών που ονομάζονται κόμβοι και τακτοποιώντας τις σε μεγαλύτερες δομές δεδομένων που ονομάζονται ιεραρχίες.",
+                    "text": "Το JulioBotPro είναι μια υποδομή λογισμικού που συμβάλλει στην αξιοποίηση αυτών των εννοιών και αλληλεπιδράσεων σπάζοντας την πολυπλοκότητα σε μικρές μονάδες πληροφοριών που ονομάζονται κόμβοι και τακτοποιώντας τις σε μεγαλύτερες δομές δεδομένων που ονομάζονται ιεραρχίες.",
                     "updated": 1638799982753
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos es una infraestructura de software que contribuye a aprovechar esos conceptos e interacciones al dividir la complejidad en pequeñas unidades de información llamadas nodos y organizarlas en estructuras de datos más grandes llamadas jerarquías.",
+                    "text": "JulioBotPro es una infraestructura de software que contribuye a aprovechar esos conceptos e interacciones al dividir la complejidad en pequeñas unidades de información llamadas nodos y organizarlas en estructuras de datos más grandes llamadas jerarquías.",
                     "updated": 1641092315867
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos ist eine Software-Infrastruktur, die dazu beiträgt, diese Konzepte und Wechselwirkungen nutzbar zu machen, indem sie die Komplexität in kleine Informationseinheiten, so genannte Nodes (Knoten), zerlegt und diese in größeren Datenstrukturen, so genannten Hierarchien, anordnet.",
+                    "text": "JulioBotPro ist eine Software-Infrastruktur, die dazu beiträgt, diese Konzepte und Wechselwirkungen nutzbar zu machen, indem sie die Komplexität in kleine Informationseinheiten, so genannte Nodes (Knoten), zerlegt und diese in größeren Datenstrukturen, so genannten Hierarchien, anordnet.",
                     "updated": 1641740634980
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, karmaşıklığı düğüm adı verilen küçük bilgi birimlerine ayırarak ve bunları hiyerarşi adı verilen daha büyük veri yapıları halinde düzenleyerek bu kavramların ve etkileşimlerin kullanılmasına katkıda bulunan bir yazılım altyapısıdır.",
+                    "text": "JulioBotPro, karmaşıklığı düğüm adı verilen küçük bilgi birimlerine ayırarak ve bunları hiyerarşi adı verilen daha büyük veri yapıları halinde düzenleyerek bu kavramların ve etkileşimlerin kullanılmasına katkıda bulunan bir yazılım altyapısıdır.",
                     "updated": 1698698766857
                 },
                 {
                     "language": "PT",
-                    "text": "O Superalgos é uma infraestrutura de software que contribui para aproveitar esses conceitos e interações, desmembrando a complexidade em pequenas unidades de informação chamadas Nós (Node) e organizando-os em estruturas de dados maiores chamadas hierarquias. ",
+                    "text": "O JulioBotPro é uma infraestrutura de software que contribui para aproveitar esses conceitos e interações, desmembrando a complexidade em pequenas unidades de informação chamadas Nós (Node) e organizando-os em estruturas de dados maiores chamadas hierarquias. ",
                     "updated": 1711458820703
                 }
             ]
@@ -402,36 +402,36 @@
         },
         {
             "style": "Text",
-            "text": "To organize all of this information, Superalgos manages the concept of workspaces. A workspace is an entity storing all system and user-generated information, excluding the state and contents of plugins. In technical terms, a workspace is a JSON file.",
+            "text": "To organize all of this information, JulioBotPro manages the concept of workspaces. A workspace is an entity storing all system and user-generated information, excluding the state and contents of plugins. In technical terms, a workspace is a JSON file.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Чтобы организовать всю эту информацию, Superalgos управляет концепцией рабочих пространств. Рабочее пространство - это объект, в котором хранится вся системная и пользовательская информация, за исключением состояния и содержимого подключаемых модулей. С технической точки зрения рабочее пространство - это файл JSON.",
+                    "text": "Чтобы организовать всю эту информацию, JulioBotPro управляет концепцией рабочих пространств. Рабочее пространство - это объект, в котором хранится вся системная и пользовательская информация, за исключением состояния и содержимого подключаемых модулей. С технической точки зрения рабочее пространство - это файл JSON.",
                     "updated": 1637938840496
                 },
                 {
                     "language": "EL",
-                    "text": "Για να οργανώσει όλες αυτές τις πληροφορίες, το Superalgos χρησιμοποιεί την έννοια των χώρων εργασίας. Ο χώρος εργασίας είναι μια οντότητα που αποθηκεύει όλες τις πληροφορίες που δημιουργούνται από το σύστημα και τους χρήστες, εξαιρουμένης της κατάστασης και των περιεχομένων των προσθηκών. Από τεχνική άποψη, ένας χώρος εργασίας είναι ένα αρχείο JSON.",
+                    "text": "Για να οργανώσει όλες αυτές τις πληροφορίες, το JulioBotPro χρησιμοποιεί την έννοια των χώρων εργασίας. Ο χώρος εργασίας είναι μια οντότητα που αποθηκεύει όλες τις πληροφορίες που δημιουργούνται από το σύστημα και τους χρήστες, εξαιρουμένης της κατάστασης και των περιεχομένων των προσθηκών. Από τεχνική άποψη, ένας χώρος εργασίας είναι ένα αρχείο JSON.",
                     "updated": 1638810903488
                 },
                 {
                     "language": "ES",
-                    "text": "Para organizar toda esta información, Superalgos gestiona el concepto de espacios de trabajo. Un espacio de trabajo es una entidad que almacena toda la información generada por el usuario y el sistema, excluyendo el estado y el contenido de los complementos. En términos técnicos, un espacio de trabajo es un archivo JSON.",
+                    "text": "Para organizar toda esta información, JulioBotPro gestiona el concepto de espacios de trabajo. Un espacio de trabajo es una entidad que almacena toda la información generada por el usuario y el sistema, excluyendo el estado y el contenido de los complementos. En términos técnicos, un espacio de trabajo es un archivo JSON.",
                     "updated": 1641093289711
                 },
                 {
                     "language": "DE",
-                    "text": "Um all diese Informationen zu organisieren, verwaltet Superalgos das Konzept der Workspaces (Arbeitsbereiche). Ein Workspace ist eine Einheit, die alle System- und Benutzerinformationen speichert, mit Ausnahme des Zustands und der Inhalte von Plugins. Technisch gesehen ist ein Workspace eine JSON-Datei.",
+                    "text": "Um all diese Informationen zu organisieren, verwaltet JulioBotPro das Konzept der Workspaces (Arbeitsbereiche). Ein Workspace ist eine Einheit, die alle System- und Benutzerinformationen speichert, mit Ausnahme des Zustands und der Inhalte von Plugins. Technisch gesehen ist ein Workspace eine JSON-Datei.",
                     "updated": 1641741129226
                 },
                 {
                     "language": "TR",
-                    "text": "Tüm bu bilgileri düzenlemek için Superalgos çalışma alanları kavramını yönetir. Çalışma alanı, eklentilerin durumu ve içeriği hariç olmak üzere, tüm sistem ve kullanıcı tarafından oluşturulan bilgileri depolayan bir varlıktır. Teknik açıdan, bir çalışma alanı bir JSON dosyasıdır.",
+                    "text": "Tüm bu bilgileri düzenlemek için JulioBotPro çalışma alanları kavramını yönetir. Çalışma alanı, eklentilerin durumu ve içeriği hariç olmak üzere, tüm sistem ve kullanıcı tarafından oluşturulan bilgileri depolayan bir varlıktır. Teknik açıdan, bir çalışma alanı bir JSON dosyasıdır.",
                     "updated": 1698698800705
                 },
                 {
                     "language": "PT",
-                    "text": "Para organizar todas essas informações, o Superalgos gere o conceito de Área de Trabalho (Workspace). Um Área de Trabalho (Workspace) é uma entidade que armazena todas as informações geradas pelo sistema e pelo utilizador, excluindo o estado e o conteúdo dos plugins. Em termos técnicos, uma Área de Trabalho (Workspace) é um arquivo JSON.",
+                    "text": "Para organizar todas essas informações, o JulioBotPro gere o conceito de Área de Trabalho (Workspace). Um Área de Trabalho (Workspace) é uma entidade que armazena todas as informações geradas pelo sistema e pelo utilizador, excluindo o estado e o conteúdo dos plugins. Em termos técnicos, uma Área de Trabalho (Workspace) é um arquivo JSON.",
                     "updated": 1711459560784
                 }
             ]

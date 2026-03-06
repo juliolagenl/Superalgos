@@ -27,7 +27,7 @@ function newFoundationsChatSpace() {
     let openingEventSubscriptionId
     let closingEventSubscriptionId
 
-    const DEFAULT_URL = 'https://web.telegram.org/#/im?p=@superalgoscommunity'
+    const DEFAULT_URL = 'https://web.telegram.org/#/im?p=@juliobotprocommunity'
     return thisObject
 
     function initialize() {

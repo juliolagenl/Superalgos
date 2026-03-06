@@ -29,11 +29,11 @@
         },
         {
             "style": "Text",
-            "text": "In Superalgos, the Net Return on Investment is the profit loss, as defined elsewhere. The Cost of Investment is solely the begin balance, as the fees are subtracted from the balance to calculate the profit loss, so we don’t need to account for them in the divisor side of the ratio.",
+            "text": "In JulioBotPro, the Net Return on Investment is the profit loss, as defined elsewhere. The Cost of Investment is solely the begin balance, as the fees are subtracted from the balance to calculate the profit loss, so we don’t need to account for them in the divisor side of the ratio.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "В Superalgos понятие Net Return on Investment - это убыток от прибыли, как определено в другом месте. Стоимость инвестиций - это исключительно начальный баланс, так как комиссии вычитаются из баланса для расчета убытка от прибыли, поэтому нам не нужно учитывать их в делителе коэффициента.",
+                    "text": "В JulioBotPro понятие Net Return on Investment - это убыток от прибыли, как определено в другом месте. Стоимость инвестиций - это исключительно начальный баланс, так как комиссии вычитаются из баланса для расчета убытка от прибыли, поэтому нам не нужно учитывать их в делителе коэффициента.",
                     "updated": 1640348488608
                 }
             ]

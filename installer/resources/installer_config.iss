@@ -1,13 +1,13 @@
 ; -- installer_config.iss --
-; Superalgos installer configuration
+; JulioBotPro installer configuration
 ; install https://jrsoftware.org/isinfo.php to generate the exe file
 
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING .ISS SCRIPT FILES!
 
-#define MyAppName "Superalgos"
+#define MyAppName "JulioBotPro"
 #define MyAppVersion "1.30"
-#define MyAppPublisher "Superalgos"
-#define MyAppURL "https://www.superalgos.org"
+#define MyAppPublisher "JulioBotPro"
+#define MyAppURL "https://www.juliobotpro.org"
 #define MyAppIcon ".\icon.ico"
 
 [Setup]
@@ -33,13 +33,13 @@ PrivilegesRequired=lowest
 DisableDirPage=no
 DisableProgramGroupPage=no
 OutputDir=..\
-OutputBaseFilename=superalgos
+OutputBaseFilename=juliobotpro
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}"
 
 [Files]
-Source: "clone_superalgos.bat"; DestDir: "{app}"; Flags: deleteafterinstall
+Source: "clone_juliobotpro.bat"; DestDir: "{app}"; Flags: deleteafterinstall
 
 [Code]
 // Helper function to support both 32 and 64 bit Windows
@@ -111,7 +111,7 @@ begin
 
   AfterID := wpSelectDir;
      
-  GithubInfoPage := CreateInputQueryPage(AfterID, 'Github information', 'This information is needed to proper clone and initialize the Superalgos repository.', 'Make sure that you have already forked a Superalgos repository before continue the installation.');
+  GithubInfoPage := CreateInputQueryPage(AfterID, 'Github information', 'This information is needed to proper clone and initialize the JulioBotPro repository.', 'Make sure that you have already forked a JulioBotPro repository before continue the installation.');
   GithubInfoPage.OnActivate := @GithubInfoPageActivate;
   GithubInfoPage.Add('Github username:', False);
   GithubInfoPage.Add('Github personal access token:', False);
@@ -184,24 +184,24 @@ begin
   OutputProgressWizardPage.SetProgress(0, 0);
 end;
 
-function InstallSuperalgosRepository(): Boolean;
+function InstallJulioBotProRepository(): Boolean;
 var
   ProgressFileName, BatchPath, Command, Params: String;
   ErrorCode: Integer;
 begin
-  BatchPath := ExpandConstant('{app}') + '\clone_superalgos.bat';
+  BatchPath := ExpandConstant('{app}') + '\clone_juliobotpro.bat';
   Params := ExpandConstant('{app}') + ' "' + GetGitInstallationPath() + '" ' + GithubInfoPage.Values[0] + ' "' + GetNodejsInstallationPath() + '" ' + GithubInfoPage.Values[1];
   ProgressFileName := ExpandConstant('{app}') + '\repo_progress.txt';
   Command := Format('%s %s', [BatchPath, Params]);
     Log('Command: ' + Command);
   if Exec(ExpandConstant('{cmd}'), '/C ' + Command, '', SW_SHOW, ewWaitUntilTerminated, ErrorCode) then
   begin
-    Log('Superalgos repository cloned');
+    Log('JulioBotPro repository cloned');
     Result := True;
   end
   else
   begin
-    Log('Failed to clone Superalgos repository. Setup will now exit.');
+    Log('Failed to clone JulioBotPro repository. Setup will now exit.');
     Result := False;
     Exit;
   end;
@@ -250,6 +250,6 @@ procedure CurStepChanged(CurStep: TSetupStep);
 begin
   if CurStep = ssPostInstall then
   begin
-    InstallSuperalgosRepository();
+    InstallJulioBotProRepository();
   end;
 end;

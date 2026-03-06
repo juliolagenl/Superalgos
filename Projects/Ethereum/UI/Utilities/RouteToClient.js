@@ -34,11 +34,11 @@ function newEthereumUtilitiesRouteToClient() {
         }
 
         /*
-        Next, we will check which Superalgos Network Node we need as a gateway
+        Next, we will check which JulioBotPro Network Node we need as a gateway
         to the Ethereum Client. We will use the current node reference parent for that. 
         */
         if (networkClient.payload.referenceParent === undefined) {
-            networkClient.payload.uiObject.setErrorMessage('You need to reference a Superalgos Network Node so that it acts as a gateway to the Ethereum Client.')
+            networkClient.payload.uiObject.setErrorMessage('You need to reference a JulioBotPro Network Node so that it acts as a gateway to the Ethereum Client.')
             return
         }
 

@@ -487,7 +487,7 @@ function newVisualScritingFunctionLibraryUiObjectsFromNodes() {
 
         if (
             node.project === undefined ||
-            node.project === 'Superalgos'
+            node.project === 'JulioBotPro'
         ) {
             node.project = 'Foundations'
         }

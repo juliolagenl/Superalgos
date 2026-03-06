@@ -1,22 +1,22 @@
 {
-    "type": "Superalgos Project",
+    "type": "JulioBotPro Project",
     "definition": {
-        "text": "The Superalgos Project is the open Community, together with its body of work.",
+        "text": "The JulioBotPro Project is the open Community, together with its body of work.",
         "updated": 1637684804458,
         "translations": [
             {
                 "language": "RU",
-                "text": "Superalgos Project - это открытое сообщество (Community), вместе с его основной деятельностью.",
+                "text": "JulioBotPro Project - это открытое сообщество (Community), вместе с его основной деятельностью.",
                 "updated": 1638298647232
             },
             {
                 "language": "TR",
-                "text": "Superalgos Projesi, açık Topluluktur.",
+                "text": "JulioBotPro Projesi, açık Topluluktur.",
                 "updated": 1642712290455
             },
             {
                 "language": "DE",
-                "text": "Das Superalgos-Projekt ist die offene Gemeinschaft (Community), zusammen mit ihrem Werk.",
+                "text": "Das JulioBotPro-Projekt ist die offene Gemeinschaft (Community), zusammen mit ihrem Werk.",
                 "updated": 1701031268283
             }
         ]

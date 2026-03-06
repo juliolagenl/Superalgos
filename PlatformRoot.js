@@ -8,13 +8,13 @@ async function runRoot() {
   */
 
   /*
-  The PL object is accessible everywhere at the Superalgos Platform Client.
+  The PL object is accessible everywhere at the JulioBotPro Platform Client.
   It provides access to all modules built for this Client.
   */
   global.PL = {}
   /*
-  The SA object is accessible everywhere at the Superalgos Platform App.
-  It provides access to all modules built for Superalgos in general.
+  The SA object is accessible everywhere at the JulioBotPro Platform App.
+  It provides access to all modules built for JulioBotPro in general.
   */
   global.SA = {}
 
@@ -111,7 +111,7 @@ async function runRoot() {
   async function run(initialWorkspace) {
     PL.app = require('./Platform/PlatformApp.js').newPlatformApp()
     await PL.app.run(initialWorkspace)
-    SA.logger.info('Superalgos Platform App is Running!')
+    SA.logger.info('JulioBotPro Platform App is Running!')
     if (process.send) {
       process.send('Running')
     }

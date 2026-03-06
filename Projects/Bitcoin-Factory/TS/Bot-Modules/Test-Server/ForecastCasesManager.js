@@ -278,7 +278,7 @@ exports.newForecastCasesManager = function newForecastCasesManager(processIndex,
                     forecastCase.std_validate = (forecastResult["2"].stdNetWorthAtEnd  / forecastResult["2"].NetWorthAtBegin).toFixed(4)   
                 }
                 
-                updateSuperalgos(forecastCase)
+                updateJulioBotPro(forecastCase)
 
                 //update forecastCasesArray
                 for (let i = 0; i < thisObject.forecastCasesArray.length; i++) {
@@ -310,7 +310,7 @@ exports.newForecastCasesManager = function newForecastCasesManager(processIndex,
             return percentageErrorRMSE.toFixed(2)
         }
 
-        function updateSuperalgos(bestPredictions) {
+        function updateJulioBotPro(bestPredictions) {
 
             for (let i = 0; i < bestPredictions.length; i++) {
                 let prediction = bestPredictions[i]
@@ -324,12 +324,12 @@ exports.newForecastCasesManager = function newForecastCasesManager(processIndex,
     
             const axios = require("axios")
             axios
-                .post('http://' + Test_Server_BOT_CONFIG.targetSuperalgosHost + ':' + Test_Server_BOT_CONFIG.targetSuperalgosHttpPort + '/Bitcoin-Factory', params)
+                .post('http://' + Test_Server_BOT_CONFIG.targetJulioBotProHost + ':' + Test_Server_BOT_CONFIG.targetJulioBotProHttpPort + '/Bitcoin-Factory', params)
                 .then(res => {
-                    SA.logger.info('Updating Superalgos...', 'Response from Superalgos Bitcoin Factory Server: ' + JSON.stringify(res.data))
+                    SA.logger.info('Updating JulioBotPro...', 'Response from JulioBotPro Bitcoin Factory Server: ' + JSON.stringify(res.data))
                 })
                 .catch(error => {
-                    SA.logger.error('Updating Superalgos...', 'Could not update Superalgos. Had this error: ' + error)
+                    SA.logger.error('Updating JulioBotPro...', 'Could not update JulioBotPro. Had this error: ' + error)
                 })
         }
 

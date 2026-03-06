@@ -1,27 +1,27 @@
 {
     "type": "Github Program",
     "definition": {
-        "text": "This program incentivizes users to fork the Superalgos repository, a necessary step to contribute. It also incentivizes users to give a star and watch the repository, which helps developers find the project when searching on Github.com.",
+        "text": "This program incentivizes users to fork the JulioBotPro repository, a necessary step to contribute. It also incentivizes users to give a star and watch the repository, which helps developers find the project when searching on Github.com.",
         "updated": 1630221291041,
         "translations": [
             {
                 "language": "ES",
-                "text": "Este programa incentiva a los usuarios a bifurcar el repositorio de Superalgos, un paso necesario para contribuir. También incentiva a los usuarios a dar una estrella y ver el repositorio, lo que ayuda a los desarrolladores a encontrar el proyecto cuando buscan en Github.com.",
+                "text": "Este programa incentiva a los usuarios a bifurcar el repositorio de JulioBotPro, un paso necesario para contribuir. También incentiva a los usuarios a dar una estrella y ver el repositorio, lo que ayuda a los desarrolladores a encontrar el proyecto cuando buscan en Github.com.",
                 "updated": 1637844555204
             },
             {
                 "language": "RU",
-                "text": "Эта программа побуждает пользователей создать форк репозитория Superalgos, что является необходимым шагом для внесения своего вклада. Это также побуждает пользователей поставить звездочку и добавить репозиторий в список наблюдения, что помогает разработчикам находить проект при поиске на Github.com.",
+                "text": "Эта программа побуждает пользователей создать форк репозитория JulioBotPro, что является необходимым шагом для внесения своего вклада. Это также побуждает пользователей поставить звездочку и добавить репозиторий в список наблюдения, что помогает разработчикам находить проект при поиске на Github.com.",
                 "updated": 1638979847768
             },
             {
                 "language": "DE",
-                "text": "Dieses Programm bietet Nutzern einen Anreiz, das Superalgos-Repository zu forken, ein notwendiger Schritt, um einen Beitrag zu leisten (contribute). Es bietet auch einen Anreiz für Nutzer, einen Stern zu vergeben und das Repository zu beobachten, was Entwicklern hilft, das Projekt bei der Suche auf Github.com zu finden.",
+                "text": "Dieses Programm bietet Nutzern einen Anreiz, das JulioBotPro-Repository zu forken, ein notwendiger Schritt, um einen Beitrag zu leisten (contribute). Es bietet auch einen Anreiz für Nutzer, einen Stern zu vergeben und das Repository zu beobachten, was Entwicklern hilft, das Projekt bei der Suche auf Github.com zu finden.",
                 "updated": 1641768486881
             },
             {
                 "language": "TR",
-                "text": "Bu program, kullanıcıları, katkıda bulunmak için gerekli bir adım olan Superalgos deposunu çatallamaya teşvik eder. Ayrıca kullanıcıları Superalgos'a bir yıldız vermeye ve depoyu izlemeye teşvik eder, bu da geliştiricilerin Github.com'da arama yaparken projeyi bulmasına yardımcı olur.",
+                "text": "Bu program, kullanıcıları, katkıda bulunmak için gerekli bir adım olan JulioBotPro deposunu çatallamaya teşvik eder. Ayrıca kullanıcıları JulioBotPro'a bir yıldız vermeye ve depoyu izlemeye teşvik eder, bu da geliştiricilerin Github.com'da arama yaparken projeyi bulmasına yardımcı olur.",
                 "updated": 1644481662277
             }
         ]
@@ -34,27 +34,27 @@
         },
         {
             "style": "Text",
-            "text": "The Github Program distributes the Rewards Pool defined under the Governance Programs > Onboarding Programs section of the Superalgos Pools hierarchy.",
+            "text": "The Github Program distributes the Rewards Pool defined under the Governance Programs > Onboarding Programs section of the JulioBotPro Pools hierarchy.",
             "updated": 1630221340561,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "The Github Program distribuye los Rewards Pool definidos debajo de los Governance Programs > Onboarding Programssección de la jerarquía de Superalgos Pools.",
+                    "text": "The Github Program distribuye los Rewards Pool definidos debajo de los Governance Programs > Onboarding Programssección de la jerarquía de JulioBotPro Pools.",
                     "updated": 1637844639051
                 },
                 {
                     "language": "RU",
-                    "text": "Программа Github распределяет пул вознаграждений Rewards Pool, определенный в разделе Governance Programs > Onboarding Programs иерархии пулов Superalgos.",
+                    "text": "Программа Github распределяет пул вознаграждений Rewards Pool, определенный в разделе Governance Programs > Onboarding Programs иерархии пулов JulioBotPro.",
                     "updated": 1638979968656
                 },
                 {
                     "language": "DE",
-                    "text": "Das Github Program verteilt den Rewards Pool, der unter dem Abschnitt Governance Programs > Onboarding Programs in der Superalgos Pool hierarchy definiert ist.",
+                    "text": "Das Github Program verteilt den Rewards Pool, der unter dem Abschnitt Governance Programs > Onboarding Programs in der JulioBotPro Pool hierarchy definiert ist.",
                     "updated": 1641768601946
                 },
                 {
                     "language": "TR",
-                    "text": "Github Programı, Superalgos Pools hiyerarşisinin Governance Programs > Onboarding Programs bölümünde tanımlanan Rewards Pool'u dağıtır.",
+                    "text": "Github Programı, JulioBotPro Pools hiyerarşisinin Governance Programs > Onboarding Programs bölümünde tanımlanan Rewards Pool'u dağıtır.",
                     "updated": 1644481706835
                 }
             ]

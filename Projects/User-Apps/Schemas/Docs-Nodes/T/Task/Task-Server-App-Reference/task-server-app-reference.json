@@ -19,17 +19,17 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Connecting to a Task Server App allows the current Task node to identify itself on the Superalgos Peer to Peer network.",
+            "text": "Connecting to a Task Server App allows the current Task node to identify itself on the JulioBotPro Peer to Peer network.",
             "updated": 1644029748910,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Подключение к Task Server App позволяет текущему узлу Task идентифицировать себя в сети Superalgos Peer to Peer.",
+                    "text": "Подключение к Task Server App позволяет текущему узлу Task идентифицировать себя в сети JulioBotPro Peer to Peer.",
                     "updated": 1645183687408
                 },
                 {
                     "language": "TR",
-                    "text": "Bir Görev Sunucusu Uygulamasına (Task Server App) bağlanmak, mevcut Görev (Task) düğümünün Superalgos Eşler Arası ağda kendisini tanımlamasına izin verir.",
+                    "text": "Bir Görev Sunucusu Uygulamasına (Task Server App) bağlanmak, mevcut Görev (Task) düğümünün JulioBotPro Eşler Arası ağda kendisini tanımlamasına izin verir.",
                     "updated": 1666689842311
                 }
             ]

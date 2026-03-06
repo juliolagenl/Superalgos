@@ -3,7 +3,7 @@
     "pageNumber": 3,
     "type": "Tutorial Step - Are You Ready?",
     "definition": {
-        "text": "Before you jump into governance, it’s important you know how Superalgos works!",
+        "text": "Before you jump into governance, it’s important you know how JulioBotPro works!",
         "updated": 1629720525960,
         "icon": {
             "name": "Pool\\pools",
@@ -12,28 +12,28 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "Antes de pasar a la gobernanza, es importante que sepas cómo funciona Superalgos.",
+                "text": "Antes de pasar a la gobernanza, es importante que sepas cómo funciona JulioBotPro.",
                 "updated": 1630871065288,
                 "style": "Definition"
             },
             {
                 "language": "TR",
-                "text": "Yönetime geçmeden önce Superalgos'un nasıl çalıştığını bilmeniz önemlidir!",
+                "text": "Yönetime geçmeden önce JulioBotPro'un nasıl çalıştığını bilmeniz önemlidir!",
                 "updated": 1637146291519
             },
             {
                 "language": "RU",
-                "text": "Прежде чем приступить к управлению, важно знать, как работает Superalgos!",
+                "text": "Прежде чем приступить к управлению, важно знать, как работает JulioBotPro!",
                 "updated": 1639044437637
             },
             {
                 "language": "DE",
-                "text": "Bevor Sie in die Verwaltung einsteigen, ist es wichtig, dass Sie wissen, wie Superalgos funktioniert!",
+                "text": "Bevor Sie in die Verwaltung einsteigen, ist es wichtig, dass Sie wissen, wie JulioBotPro funktioniert!",
                 "updated": 1640072083243
             },
             {
                 "language": "ID",
-                "text": "Sebelum kamu pindah ke governance, sangat penting bagi kamu untuk mengetahui cara kerja Superalgos!",
+                "text": "Sebelum kamu pindah ke governance, sangat penting bagi kamu untuk mengetahui cara kerja JulioBotPro!",
                 "updated": 1670672314708
             }
         ]

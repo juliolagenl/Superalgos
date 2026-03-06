@@ -28,7 +28,7 @@ function newGovernanceReportsFooter() {
         HTML = HTML + '<div height="100%" class="governance-footer-row">'
 
         HTML = HTML + '<div class="governance-footer-cell">'
-        HTML = HTML + '<img src="Images/superalgos-logo-white.png" width="200 px" style="margin-bottom: 500px">'
+        HTML = HTML + '<img src="Images/juliobotpro-logo-white.png" width="200 px" style="margin-bottom: 500px">'
         HTML = HTML + '</div>'
 
         HTML = HTML + '</div>'

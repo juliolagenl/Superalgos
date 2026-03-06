@@ -88,6 +88,7 @@ exports.newAlgorithmicTradingBotModulesTradingStages = function (processIndex) {
 
     function updateChart(pChart, pExchange, pMarket) {
         snapshotsModuleObject.updateChart(pChart, pExchange, pMarket)
+        tradingPositionModuleObject.updateChart(pChart)
     }
 
     function mantain() {

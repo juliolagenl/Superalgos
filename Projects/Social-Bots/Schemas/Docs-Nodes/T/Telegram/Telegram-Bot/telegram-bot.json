@@ -1,23 +1,23 @@
 {
     "type": "Telegram Bot",
     "definition": {
-        "text": "The Telegram Bot node is used to define the parameters used to connect to the Telegram API. This allows Superalgos to interact with Telegram to send announcements and receive incoming commands.",
+        "text": "The Telegram Bot node is used to define the parameters used to connect to the Telegram API. This allows JulioBotPro to interact with Telegram to send announcements and receive incoming commands.",
         "updated": 1618220722404,
         "translations": [
             {
                 "language": "DE",
-                "text": "Der Telegram Bot-Knoten (Bot node) wird verwendet, um die Parameter für die Verbindung mit der Telegram API zu definieren. Dies ermöglicht Superalgos, mit Telegram zu interagieren, um Ankündigungen zu senden und eingehende Befehle zu empfangen.",
+                "text": "Der Telegram Bot-Knoten (Bot node) wird verwendet, um die Parameter für die Verbindung mit der Telegram API zu definieren. Dies ermöglicht JulioBotPro, mit Telegram zu interagieren, um Ankündigungen zu senden und eingehende Befehle zu empfangen.",
                 "updated": 1705957039662,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Узел Telegram Bot используется для определения параметров, используемых для подключения к API Telegram. Это позволяет Superalgos взаимодействовать с Telegram для отправки объявлений и получения входящих команд.",
+                "text": "Узел Telegram Bot используется для определения параметров, используемых для подключения к API Telegram. Это позволяет JulioBotPro взаимодействовать с Telegram для отправки объявлений и получения входящих команд.",
                 "updated": 1645194528202
             },
             {
                 "language": "TR",
-                "text": "Telegram Bot düğümü, Telegram API'sine bağlanmak için kullanılan parametreleri tanımlamak için kullanılır. Bu, Superalgos'un duyuru göndermek ve gelen komutları almak için Telegram ile etkileşime girmesini sağlar.",
+                "text": "Telegram Bot düğümü, Telegram API'sine bağlanmak için kullanılan parametreleri tanımlamak için kullanılır. Bu, JulioBotPro'un duyuru göndermek ve gelen komutları almak için Telegram ile etkileşime girmesini sağlar.",
                 "updated": 1654396407075
             }
         ]
@@ -25,23 +25,23 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The Telegram Bot node is used to define the botToken and chatId parameters which are required by Superalgos to interact with the Telegram API.",
+            "text": "The Telegram Bot node is used to define the botToken and chatId parameters which are required by JulioBotPro to interact with the Telegram API.",
             "updated": 1618224117691,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Der Telegram-Bot-Knoten wird verwendet, um die Parameter botToken und chatId zu definieren, die von Superalgos für die Interaktion mit der Telegram-API benötigt werden.",
+                    "text": "Der Telegram-Bot-Knoten wird verwendet, um die Parameter botToken und chatId zu definieren, die von JulioBotPro für die Interaktion mit der Telegram-API benötigt werden.",
                     "updated": 1705957056821,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Узел Telegram Bot используется для определения параметров botToken и chatId, которые необходимы Superalgos для взаимодействия с API Telegram.",
+                    "text": "Узел Telegram Bot используется для определения параметров botToken и chatId, которые необходимы JulioBotPro для взаимодействия с API Telegram.",
                     "updated": 1645194539743
                 },
                 {
                     "language": "TR",
-                    "text": "Telegram Bot düğümü, Superalgos tarafından Telegram API ile etkileşim için gerekli olan botToken ve chatId parametrelerini tanımlamak için kullanılır.",
+                    "text": "Telegram Bot düğümü, JulioBotPro tarafından Telegram API ile etkileşim için gerekli olan botToken ve chatId parametrelerini tanımlamak için kullanılır.",
                     "updated": 1654396413862,
                     "style": "Text"
                 }

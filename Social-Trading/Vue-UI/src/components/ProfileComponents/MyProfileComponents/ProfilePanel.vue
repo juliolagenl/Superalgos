@@ -90,7 +90,7 @@ import UploadImagePanel from '../../UploaderComponents/UploadImagePanel.vue';
 import { getProfileStats } from '../../../services/ProfileService'
 import GithubInfoComponent from './GithubInfoComponent.vue';
 import UpdateProfileComponent from './UpdateProfileComponent.vue';
-import superalgos from '../../../assets/superalgos.png'
+import juliobotpro from '../../../assets/juliobotpro.png'
 
 
 export default {
@@ -129,7 +129,7 @@ export default {
         },
         imageSrc() {
             if (store.state.profile.profilePic === '') {
-                return superalgos
+                return juliobotpro
             } else {
                 return store.state.profile.profilePic;
             }

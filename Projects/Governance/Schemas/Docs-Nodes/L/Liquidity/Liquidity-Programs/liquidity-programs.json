@@ -1,22 +1,22 @@
 {
     "type": "Liquidity Programs",
     "definition": {
-        "text": "Liquidity Programs reward the provision of liquidity for the Superalgos Token on decentralized exchanges. Providing liquidity is a valuable contribution to the community. It supports the token's reputation and price stability.",
+        "text": "Liquidity Programs reward the provision of liquidity for the JulioBotPro Token on decentralized exchanges. Providing liquidity is a valuable contribution to the community. It supports the token's reputation and price stability.",
         "updated": 1644161784628,
         "translations": [
             {
                 "language": "DE",
-                "text": "Liquidity Programs belohnen die Bereitstellung von Liquidität für das Superalgos Token auf dezentralisierten Börsen. Das Bereitstellen von Liquidität ist ein wertvoller Beitrag zur Community. Es unterstützt die Reputation und die Preisstabilität des Superalgos Tokens.",
+                "text": "Liquidity Programs belohnen die Bereitstellung von Liquidität für das JulioBotPro Token auf dezentralisierten Börsen. Das Bereitstellen von Liquidität ist ein wertvoller Beitrag zur Community. Es unterstützt die Reputation und die Preisstabilität des JulioBotPro Tokens.",
                 "updated": 1644742104131
             },
             {
                 "language": "RU",
-                "text": "Liquidity Programs вознаграждают за предоставление ликвидности для токена Superalgos на децентрализованных биржах. Предоставление ликвидности - это ценный вклад в сообщество. Это поддерживает репутацию токена и стабильность цены.",
+                "text": "Liquidity Programs вознаграждают за предоставление ликвидности для токена JulioBotPro на децентрализованных биржах. Предоставление ликвидности - это ценный вклад в сообщество. Это поддерживает репутацию токена и стабильность цены.",
                 "updated": 1645181350236
             },
             {
                 "language": "TR",
-                "text": "Likidite Programları, merkezi olmayan borsalarda Superalgos Token için likidite sağlanmasını ödüllendirir. Likidite sağlamak, topluluğa değerli bir katkıdır. Token'ın itibarını ve fiyat istikrarını destekler.",
+                "text": "Likidite Programları, merkezi olmayan borsalarda JulioBotPro Token için likidite sağlanmasını ödüllendirir. Likidite sağlamak, topluluğa değerli bir katkıdır. Token'ın itibarını ve fiyat istikrarını destekler.",
                 "updated": 1672155119605
             }
         ]
@@ -24,22 +24,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Decentralized exchanges allow to provide liquidity to the Superalgos Token. The token is paired into a liquidity pool with another asset. This enables interested buyers to trade the paired tokens against each other.",
+            "text": "Decentralized exchanges allow to provide liquidity to the JulioBotPro Token. The token is paired into a liquidity pool with another asset. This enables interested buyers to trade the paired tokens against each other.",
             "updated": 1644171631261,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Dezentralisierte Börsen ermöglichen es, Liquidität für das Superalgos Token bereitzustellen. Dort wird ein Liquidity Pool mit dem Token und einem weiteren Asset gebildet. Dies ermöglicht es interessierten Käufern, die Token im Pool zu handeln.",
+                    "text": "Dezentralisierte Börsen ermöglichen es, Liquidität für das JulioBotPro Token bereitzustellen. Dort wird ein Liquidity Pool mit dem Token und einem weiteren Asset gebildet. Dies ermöglicht es interessierten Käufern, die Token im Pool zu handeln.",
                     "updated": 1644742304728
                 },
                 {
                     "language": "RU",
-                    "text": "Децентрализованные биржи позволяют обеспечить ликвидность токена Superalgos. Токен объединяется в пул ликвидности с другим активом. Это позволяет заинтересованным покупателям торговать парными токенами друг с другом.",
+                    "text": "Децентрализованные биржи позволяют обеспечить ликвидность токена JulioBotPro. Токен объединяется в пул ликвидности с другим активом. Это позволяет заинтересованным покупателям торговать парными токенами друг с другом.",
                     "updated": 1645181361633
                 },
                 {
                     "language": "TR",
-                    "text": "Merkezi olmayan borsalar Superalgos Token'a likidite sağlamaya izin verir. Token, başka bir varlıkla bir likidite havuzunda eşleştirilir. Bu, ilgilenen alıcıların eşleştirilmiş tokenleri birbirlerine karşı takas etmelerini sağlar.",
+                    "text": "Merkezi olmayan borsalar JulioBotPro Token'a likidite sağlamaya izin verir. Token, başka bir varlıkla bir likidite havuzunda eşleştirilir. Bu, ilgilenen alıcıların eşleştirilmiş tokenleri birbirlerine karşı takas etmelerini sağlar.",
                     "updated": 1672155193658
                 }
             ]
@@ -153,22 +153,22 @@
         },
         {
             "style": "Success",
-            "text": "If the Superalgos Token is not automatically found at the exchange of your choice, you can add it by using its token addresses: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd (BSC) or 0xc17272c3e15074c55b810bceba02ba0c4481cd79 (ETH)",
+            "text": "If the JulioBotPro Token is not automatically found at the exchange of your choice, you can add it by using its token addresses: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd (BSC) or 0xc17272c3e15074c55b810bceba02ba0c4481cd79 (ETH)",
             "updated": 1664113978301,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Wenn das Superalgos Token auf der gewählten Börse nicht automatisch gefunden wird, kann es über seine Token-Adresse hinzugefügt werden: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd (BSC) oder 0xc17272c3e15074c55b810bceba02ba0c4481cd79 (ETH).",
+                    "text": "Wenn das JulioBotPro Token auf der gewählten Börse nicht automatisch gefunden wird, kann es über seine Token-Adresse hinzugefügt werden: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd (BSC) oder 0xc17272c3e15074c55b810bceba02ba0c4481cd79 (ETH).",
                     "updated": 1664114950793
                 },
                 {
                     "language": "RU",
-                    "text": "Если токен Superalgos не находится автоматически на выбранной вами бирже, вы можете добавить его, используя адрес токена: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd",
+                    "text": "Если токен JulioBotPro не находится автоматически на выбранной вами бирже, вы можете добавить его, используя адрес токена: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd",
                     "updated": 1645181427494
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Token seçtiğiniz borsada otomatik olarak bulunmazsa, token adreslerini kullanarak ekleyebilirsiniz: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd (BSC) veya 0xc17272c3e15074c55b810bceba02ba0c4481cd79 (ETH)",
+                    "text": "JulioBotPro Token seçtiğiniz borsada otomatik olarak bulunmazsa, token adreslerini kullanarak ekleyebilirsiniz: 0xfb981ed9a92377ca4d75d924b9ca06df163924fd (BSC) veya 0xc17272c3e15074c55b810bceba02ba0c4481cd79 (ETH)",
                     "updated": 1672155834247
                 }
             ]
@@ -202,7 +202,7 @@
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Klicken Sie auf \"Add Liquidity Program\" und fügen Sie eine Liquidity Program Node für jedes Asset hinzu (BTCB, BNB...), über das Sie auf einer unterstützten Börse Liquidität für das Superalgos Token bereitstellen. Falls Sie dasselbe Asset auf mehreren Börsen halten, legen Sie auch für jede Börse eine separate Node an.",
+                    "text": "Klicken Sie auf \"Add Liquidity Program\" und fügen Sie eine Liquidity Program Node für jedes Asset hinzu (BTCB, BNB...), über das Sie auf einer unterstützten Börse Liquidität für das JulioBotPro Token bereitstellen. Falls Sie dasselbe Asset auf mehreren Börsen halten, legen Sie auch für jede Börse eine separate Node an.",
                     "updated": 1648996624630
                 },
                 {

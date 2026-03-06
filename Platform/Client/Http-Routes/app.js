@@ -213,8 +213,8 @@ exports.newAppRoute = function newAppRoute() {
                             binary: 'git',
                             maxConcurrentProcesses: 6,
                         }
-                        let repoURL = 'https://github.com/Superalgos/Superalgos'
-                        let repoName = 'Superalgos'
+                        let repoURL = 'https://github.com/JulioBotPro/JulioBotPro'
+                        let repoName = 'JulioBotPro'
                         SA.logger.info('Starting process of uploading changes (if any) to ' + repoURL)
                         let git = simpleGit(options)
 
@@ -230,7 +230,7 @@ exports.newAppRoute = function newAppRoute() {
                                 maxConcurrentProcesses: 6,
                             }
                             git = simpleGit(options)
-                            repoURL = 'https://github.com/Superalgos/' + global.env.PROJECT_PLUGIN_MAP[propertyName].repo
+                            repoURL = 'https://github.com/JulioBotPro/' + global.env.PROJECT_PLUGIN_MAP[propertyName].repo
                             repoName = global.env.PROJECT_PLUGIN_MAP[propertyName].repo.replace('-Plugins', '')
                             SA.logger.info('Starting process of uploading changes (if any) to ' + repoURL)
                             await pushFiles(git)
@@ -271,7 +271,7 @@ exports.newAppRoute = function newAppRoute() {
                                 SA.logger.error('')
                                 SA.logger.error('1. Make sure that you have set up your Github Username and Token at the APIs -> Github API node at the workspace.')
                                 SA.logger.error('2. Make sure you are running the latest version of Git available for your OS.')
-                                SA.logger.error('3. Make sure that you have cloned your Superalgos repository fork, and not the main Superalgos repository.')
+                                SA.logger.error('3. Make sure that you have cloned your JulioBotPro repository fork, and not the main JulioBotPro repository.')
                                 SA.logger.error('4. If your fork is old, you might need to do an app.update and also a node setup at every branch. If you just reforked all is good.')
 
                                 error = err
@@ -285,12 +285,12 @@ exports.newAppRoute = function newAppRoute() {
 
                         const octokit = new Octokit({
                             auth: token,
-                            userAgent: 'Superalgos ' + SA.version
+                            userAgent: 'JulioBotPro ' + SA.version
                         })
 
-                        let repo = 'Superalgos'
-                        let repoName = 'Superalgos'
-                        const owner = 'Superalgos'
+                        let repo = 'JulioBotPro'
+                        let repoName = 'JulioBotPro'
+                        const owner = 'JulioBotPro'
                         const head = username + ':' + contributionsBranch
                         const base = currentBranch
 
@@ -456,8 +456,8 @@ exports.newAppRoute = function newAppRoute() {
                         }
 
                         // Check if we are commiting to main repo 
-                        if(repoName === 'Superalgos') {
-                            let repoURL = 'https://github.com/Superalgos/Superalgos'
+                        if(repoName === 'JulioBotPro') {
+                            let repoURL = 'https://github.com/JulioBotPro/JulioBotPro'
                             SA.logger.info('Starting process of uploading changes (if any) to ' + repoURL)
                             let git = simpleGit(options)
 
@@ -470,7 +470,7 @@ exports.newAppRoute = function newAppRoute() {
                                 maxConcurrentProcesses: 6,
                             }
                             git = simpleGit(options)
-                            repoURL = 'https://github.com/Superalgos/' + global.env.PROJECT_PLUGIN_MAP[repoName].repo
+                            repoURL = 'https://github.com/JulioBotPro/' + global.env.PROJECT_PLUGIN_MAP[repoName].repo
                             SA.logger.info('Starting process of uploading changes (if any) to ' + repoURL)
                             await pushFiles(git)
                         }
@@ -496,7 +496,7 @@ exports.newAppRoute = function newAppRoute() {
                                 SA.logger.error('')
                                 SA.logger.error('1. Make sure that you have set up your Github Username and Token at the APIs -> Github API node at the workspace.')
                                 SA.logger.error('2. Make sure you are running the latest version of Git available for your OS.')
-                                SA.logger.error('3. Make sure that you have cloned your Superalgos repository fork, and not the main Superalgos repository.')
+                                SA.logger.error('3. Make sure that you have cloned your JulioBotPro repository fork, and not the main JulioBotPro repository.')
                                 SA.logger.error('4. If your fork is old, you might need to do an app.update and also a node setup at every branch. If you just reforked all is good.')
 
                                 error = err
@@ -510,15 +510,15 @@ exports.newAppRoute = function newAppRoute() {
 
                         const octokit = new Octokit({
                             auth: token,
-                            userAgent: 'Superalgos ' + SA.version
+                            userAgent: 'JulioBotPro ' + SA.version
                         })
 
-                        const owner = 'Superalgos'
+                        const owner = 'JulioBotPro'
                         const head = username + ':' + contributionsBranch
                         const base = currentBranch
                         const title = 'Contribution: ' + commitMessage
 
-                        if(repoName === 'Superalgos') {
+                        if(repoName === 'JulioBotPro') {
                             await createPullRequest(repoName)
                         } else {
                             await createPullRequest(global.env.PROJECT_PLUGIN_MAP[repoName].repo)
@@ -641,7 +641,7 @@ exports.newAppRoute = function newAppRoute() {
                         const simpleGit = SA.nodeModules.simpleGit
                         try {
                             /*
-                            Update the Main Superalgos Repository.
+                            Update the Main JulioBotPro Repository.
                             */
                             let reposUpdated = false
                             let options = {
@@ -650,12 +650,12 @@ exports.newAppRoute = function newAppRoute() {
                                 maxConcurrentProcesses: 6,
                             }
                             let git = simpleGit(options)
-                            let repoURL = 'https://github.com/Superalgos/Superalgos'
+                            let repoURL = 'https://github.com/JulioBotPro/JulioBotPro'
                             SA.logger.info('Downloading from ' + repoURL)
                             let message = await git.pull(repoURL, currentBranch)
 
                             if(message.error === undefined) {
-                                addToReposUpdated(message, 'Superalgos')
+                                addToReposUpdated(message, 'JulioBotPro')
 
                                 for(const propertyName in global.env.PROJECT_PLUGIN_MAP) {
                                     /*
@@ -667,7 +667,7 @@ exports.newAppRoute = function newAppRoute() {
                                         maxConcurrentProcesses: 6,
                                     }
                                     git = simpleGit(options)
-                                    repoURL = 'https://github.com/Superalgos/' + global.env.PROJECT_PLUGIN_MAP[propertyName].repo
+                                    repoURL = 'https://github.com/JulioBotPro/' + global.env.PROJECT_PLUGIN_MAP[propertyName].repo
                                     SA.logger.info('Downloading from ' + repoURL)
                                     message = await git.pull(repoURL, currentBranch)
                                     if(message.error === undefined) {
@@ -779,14 +779,14 @@ exports.newAppRoute = function newAppRoute() {
                         }
                     }
 
-                    async function doGit(dir, repo = 'Superalgos') {
+                    async function doGit(dir, repo = 'JulioBotPro') {
                         const simpleGit = SA.nodeModules.simpleGit
                         const options = {
                             binary: 'git',
                             maxConcurrentProcesses: 6,
                         }
                         // main app repo should be the working directory
-                        if(repo === 'Superalgos') options.baseDir = dir || process.cwd()
+                        if(repo === 'JulioBotPro') options.baseDir = dir || process.cwd()
                         // if repo is not main app repo, assume it is a plugin, in ./Plugins.
                         else options.baseDir = SA.nodeModules.path.join(process.cwd(), 'Plugins', dir)
                         const git = simpleGit(options)
@@ -897,14 +897,14 @@ exports.newAppRoute = function newAppRoute() {
                         }
                     }
 
-                    async function doGit(dir, repo = 'Superalgos') {
+                    async function doGit(dir, repo = 'JulioBotPro') {
                         const simpleGit = SA.nodeModules.simpleGit
                         const options = {
                             binary: 'git',
                             maxConcurrentProcesses: 6,
                         }
                         // main app repo should be the working directory
-                        if(repo === 'Superalgos') options.baseDir = dir || process.cwd()
+                        if(repo === 'JulioBotPro') options.baseDir = dir || process.cwd()
                         // if repo is not main app repo, assume it is a plugin, in ./Plugins.
                         else options.baseDir = SA.nodeModules.path.join(process.cwd(), 'Plugins', dir)
                         const git = simpleGit(options)
@@ -1059,14 +1059,14 @@ exports.newAppRoute = function newAppRoute() {
                         }
                     }
 
-                    async function doGit(repo = 'Superalgos') {
+                    async function doGit(repo = 'JulioBotPro') {
                         const simpleGit = SA.nodeModules.simpleGit
                         const options = {
                             binary: 'git',
                             maxConcurrentProcesses: 6,
                         }
                         // main app repo should be the working directory
-                        if(repo === 'Superalgos') options.baseDir = process.cwd()
+                        if(repo === 'JulioBotPro') options.baseDir = process.cwd()
                         // if repo is not main app repo, assume it is a plugin, in ./Plugins.
                         else options.baseDir = SA.nodeModules.path.join(process.cwd(), 'Plugins', repo)
 
@@ -1154,14 +1154,14 @@ exports.newAppRoute = function newAppRoute() {
                         }
                     }
 
-                    async function doGit(dir, repo = 'Superalgos') {
+                    async function doGit(dir, repo = 'JulioBotPro') {
                         const simpleGit = SA.nodeModules.simpleGit
                         const options = {
                             binary: 'git',
                             maxConcurrentProcesses: 6,
                         }
                         // main app repo should be the working directory
-                        if(repo === 'Superalgos') options.baseDir = dir || process.cwd()
+                        if(repo === 'JulioBotPro') options.baseDir = dir || process.cwd()
                         // if repo is not main app repo, assume it is a plugin, in ./Plugins.
                         else options.baseDir = SA.nodeModules.path.join(process.cwd(), 'Plugins', dir)
                         const git = simpleGit(options)
@@ -1180,7 +1180,7 @@ exports.newAppRoute = function newAppRoute() {
 
                             // If upstream has not been set. Set it now
                             if(isUpstreamSet === false) {
-                                await git.addRemote('upstream', `https://github.com/Superalgos/${repo}`).catch(errorResp);
+                                await git.addRemote('upstream', `https://github.com/JulioBotPro/${repo}`).catch(errorResp);
                             }
 
                             // Pull branch from upstream repo

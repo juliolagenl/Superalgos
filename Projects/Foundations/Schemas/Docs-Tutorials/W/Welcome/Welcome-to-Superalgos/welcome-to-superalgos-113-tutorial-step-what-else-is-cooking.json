@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 113,
     "type": "Tutorial Step - What Else Is Cooking?",
     "definition": {
@@ -34,7 +34,7 @@
             },
             {
                 "language": "ID",
-                "text": "Superalgos adalah platform multi-proyek, dan — setelah TensorFlow — integrasi Ethereum adalah yang berikutnya...",
+                "text": "JulioBotPro adalah platform multi-proyek, dan — setelah TensorFlow — integrasi Ethereum adalah yang berikutnya...",
                 "updated": 1640598195833
             },
             {
@@ -52,43 +52,43 @@
     "paragraphs": [
         {
             "style": "List",
-            "text": "Mine the Superalgos SA Token by running the Bitcoin Factory ML-Test-Client to contribute computation!",
+            "text": "Mine the JulioBotPro SA Token by running the Bitcoin Factory ML-Test-Client to contribute computation!",
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Estrai il token Superalgos SA eseguendo il client di test ML di Bitcoin Factory per contribuire al calcolo!",
+                    "text": "Estrai il token JulioBotPro SA eseguendo il client di test ML di Bitcoin Factory per contribuire al calcolo!",
                     "updated": 1666392005832,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Mina el token Superalgos SA ejecutando el cliente de prueba ML de Bitcoin Factory para contribuir al cálculo.",
+                    "text": "Mina el token JulioBotPro SA ejecutando el cliente de prueba ML de Bitcoin Factory para contribuir al cálculo.",
                     "updated": 1675363052866,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Erhalten Sie das Superalgos SA Token, indem Sie den Bitcoin Factory ML Test-Client ausführen und Rechenkapazität beisteuern!",
+                    "text": "Erhalten Sie das JulioBotPro SA Token, indem Sie den Bitcoin Factory ML Test-Client ausführen und Rechenkapazität beisteuern!",
                     "updated": 1660477117518
                 },
                 {
                     "language": "TR",
-                    "text": "Hesaplamaya katkıda bulunmak için Bitcoin Factory ML-Test-Client'ı çalıştırarak Superalgos SA Token madenciliği yapın!",
+                    "text": "Hesaplamaya katkıda bulunmak için Bitcoin Factory ML-Test-Client'ı çalıştırarak JulioBotPro SA Token madenciliği yapın!",
                     "updated": 1670014043789
                 },
                 {
                     "language": "ID",
-                    "text": "Terhubung ke Ethereum node langsung dari dalam Superalgos menggunakan interface visual.",
+                    "text": "Terhubung ke Ethereum node langsung dari dalam JulioBotPro menggunakan interface visual.",
                     "updated": 1640598284459
                 },
                 {
                     "language": "RU",
-                    "text": "Добывайте токен Superalgos SA, запустив ML-Test-Client для Bitcoin Factory, чтобы внести свой вклад в вычисления!",
+                    "text": "Добывайте токен JulioBotPro SA, запустив ML-Test-Client для Bitcoin Factory, чтобы внести свой вклад в вычисления!",
                     "updated": 1662034611413
                 },
                 {
                     "language": "NL",
-                    "text": "Mine de Superalgos SA Token door de Bitcoin Factory ML-Test-Client uit te voeren om bij te dragen aan de berekening!",
+                    "text": "Mine de JulioBotPro SA Token door de Bitcoin Factory ML-Test-Client uit te voeren om bij te dragen aan de berekening!",
                     "updated": 1667136490906
                 }
             ],
@@ -123,7 +123,7 @@
                 },
                 {
                     "language": "ID",
-                    "text": "Tambang data blockchain untuk mengakses informasi koin dan kontrak untuk semua proyek berbasis Ethereum, termasuk De-Fi atau apa pun yang kamu miliki, memvisualisasikan data pada charts, membangun indikator, dan memanfaatkan sisa infrastruktur Superalgos.",
+                    "text": "Tambang data blockchain untuk mengakses informasi koin dan kontrak untuk semua proyek berbasis Ethereum, termasuk De-Fi atau apa pun yang kamu miliki, memvisualisasikan data pada charts, membangun indikator, dan memanfaatkan sisa infrastruktur JulioBotPro.",
                     "updated": 1640598383369
                 },
                 {
@@ -184,42 +184,42 @@
         },
         {
             "style": "Link",
-            "text": "Superalgos Machine Learning Group->t.me/superalgosmachinelearning",
+            "text": "JulioBotPro Machine Learning Group->t.me/juliobotpromachinelearning",
             "updated": 1682747864752
         },
         {
             "style": "Success",
-            "text": "Once the beta phase is over, you will need to hold a certain balance of Superalgos SA Tokens to access Bitcoin Factory predictions, as it's a premium community service.",
+            "text": "Once the beta phase is over, you will need to hold a certain balance of JulioBotPro SA Tokens to access Bitcoin Factory predictions, as it's a premium community service.",
             "updated": 1660157821896,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Nach Beendigung der Beta-Phase wird es erforderlich sein, eine gewisse Menge Superalgos SA Tokens zu besitzen, um Bitcoin Factory-Voraussagen zu erhalten. Dabei handelt es sich um einen Premium Community-Service.",
+                    "text": "Nach Beendigung der Beta-Phase wird es erforderlich sein, eine gewisse Menge JulioBotPro SA Tokens zu besitzen, um Bitcoin Factory-Voraussagen zu erhalten. Dabei handelt es sich um einen Premium Community-Service.",
                     "updated": 1660479331875
                 },
                 {
                     "language": "RU",
-                    "text": "После завершения бета-фазы вам нужно будет иметь определенный баланс Superalgos SA Tokens, чтобы получить доступ к прогнозам Bitcoin Factory, поскольку это премиум-сервис сообщества.",
+                    "text": "После завершения бета-фазы вам нужно будет иметь определенный баланс JulioBotPro SA Tokens, чтобы получить доступ к прогнозам Bitcoin Factory, поскольку это премиум-сервис сообщества.",
                     "updated": 1662034727340
                 },
                 {
                     "language": "IT",
-                    "text": "Una volta terminata la fase beta, dovrai mantenere un certo saldo di token Superalgos SA per accedere alle previsioni di Bitcoin Factory, poiché è un servizio di community premium.",
+                    "text": "Una volta terminata la fase beta, dovrai mantenere un certo saldo di token JulioBotPro SA per accedere alle previsioni di Bitcoin Factory, poiché è un servizio di community premium.",
                     "updated": 1666392147802
                 },
                 {
                     "language": "NL",
-                    "text": "Zodra de bètafase voorbij is, moet u een bepaald saldo van Superalgos SA-tokens hebben om toegang te krijgen tot Bitcoin Factory-voorspellingen, omdat het een premium community-service is.",
+                    "text": "Zodra de bètafase voorbij is, moet u een bepaald saldo van JulioBotPro SA-tokens hebben om toegang te krijgen tot Bitcoin Factory-voorspellingen, omdat het een premium community-service is.",
                     "updated": 1667136591937
                 },
                 {
                     "language": "TR",
-                    "text": "Beta aşaması sona erdiğinde, premium bir topluluk hizmeti olan Bitcoin Factory tahminlerine erişmek için belirli bir Superalgos SA Token bakiyesine sahip olmanız gerekecektir.",
+                    "text": "Beta aşaması sona erdiğinde, premium bir topluluk hizmeti olan Bitcoin Factory tahminlerine erişmek için belirli bir JulioBotPro SA Token bakiyesine sahip olmanız gerekecektir.",
                     "updated": 1670014167149
                 },
                 {
                     "language": "ES",
-                    "text": "Una vez finalizada la fase beta, será necesario disponer de un cierto saldo de Fichas Superalgos SA para acceder a las predicciones de Bitcoin Factory, ya que se trata de un servicio premium de la comunidad.",
+                    "text": "Una vez finalizada la fase beta, será necesario disponer de un cierto saldo de Fichas JulioBotPro SA para acceder a las predicciones de Bitcoin Factory, ya que se trata de un servicio premium de la comunidad.",
                     "updated": 1675363323538
                 }
             ]

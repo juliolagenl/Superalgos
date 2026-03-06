@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 42,
     "type": "Tutorial Step - Talkin' Time Travel",
     "definition": {
@@ -7,60 +7,60 @@
             "name": "Time\\time-machine",
             "project": "Foundations"
         },
-        "text": "I mentioned earlier there are two charts in this workspace. In Superalgos, we call each of these a Time Machine.",
+        "text": "I mentioned earlier there are two charts in this workspace. In JulioBotPro, we call each of these a Time Machine.",
         "translations": [
             {
                 "language": "IT",
-                "text": "Poco fa ho detto che ci sono due grafici in questo workspace. In Superalgos, chiamiamo ognuno di questi grafici una Time Machine.",
+                "text": "Poco fa ho detto che ci sono due grafici in questo workspace. In JulioBotPro, chiamiamo ognuno di questi grafici una Time Machine.",
                 "updated": 1614847393489,
                 "style": "Definition"
             },
             {
                 "language": "ID",
-                "text": "Aku telah memberitahumu duluan ada dua charts di workspace ini. Dalam Superalgos, kam memanggilnya dengan Time Machine.",
+                "text": "Aku telah memberitahumu duluan ada dua charts di workspace ini. Dalam JulioBotPro, kam memanggilnya dengan Time Machine.",
                 "updated": 1616935192130,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "Mencioné anteriormente que hay dos gráficos en este espacio de trabajo. En Superalgos, llamamos a cada uno de estos un Time Machine.",
+                "text": "Mencioné anteriormente que hay dos gráficos en este espacio de trabajo. En JulioBotPro, llamamos a cada uno de estos un Time Machine.",
                 "updated": 1624381357850,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Ich habe bereits erwähnt, dass es in diesem Workspace zwei Diagramme gibt. In Superalgos nennen wir jedes dieser Diagramme eine Time Machine.",
+                "text": "Ich habe bereits erwähnt, dass es in diesem Workspace zwei Diagramme gibt. In JulioBotPro nennen wir jedes dieser Diagramme eine Time Machine.",
                 "updated": 1634205940397,
                 "style": "Definition"
             },
             {
                 "language": "TR",
-                "text": "Daha önce bahsetmiştim, bu çalışma alanında iki grafik var. Superalgos'ta bu grafiklerin her birine bir Zaman Makinesi ( Time Machine ) diyoruz.",
+                "text": "Daha önce bahsetmiştim, bu çalışma alanında iki grafik var. JulioBotPro'ta bu grafiklerin her birine bir Zaman Makinesi ( Time Machine ) diyoruz.",
                 "updated": 1644911532637
             },
             {
                 "language": "RU",
-                "text": "Я упоминал ранее, что в этом рабочем пространстве имеется две диаграммы. В Superalgos мы называем каждую из них - Time Machine.",
+                "text": "Я упоминал ранее, что в этом рабочем пространстве имеется две диаграммы. В JulioBotPro мы называем каждую из них - Time Machine.",
                 "updated": 1636199639429
             },
             {
                 "language": "NL",
-                "text": "Ik heb eerder gezegd dat er twee grafieken in deze werkruimte zijn. In Superalgos noemen we elk van deze een Time Machine.",
+                "text": "Ik heb eerder gezegd dat er twee grafieken in deze werkruimte zijn. In JulioBotPro noemen we elk van deze een Time Machine.",
                 "updated": 1666698742920
             },
             {
                 "language": "FR",
-                "text": "J'ai mentionné plus tôt qu'il y a deux graphiques dans cet espace de travail. Dans Superalgos, nous appelons chacun d'eux une Time Machine.",
+                "text": "J'ai mentionné plus tôt qu'il y a deux graphiques dans cet espace de travail. Dans JulioBotPro, nous appelons chacun d'eux une Time Machine.",
                 "updated": 1668067979518
             },
             {
                 "language": "PL",
-                "text": "Wspomniałem wcześniej, że w tym obszarze roboczym znajdują się dwa wykresy. W Superalgos każdy z nich nazywamy Time Machine.",
+                "text": "Wspomniałem wcześniej, że w tym obszarze roboczym znajdują się dwa wykresy. W JulioBotPro każdy z nich nazywamy Time Machine.",
                 "updated": 1675081116687
             },
             {
                 "language": "PT",
-                "text": "Anteriormente mencionei que existem apenas dois gráficos neste Área de Trabalho (Workspace). No Superalgos, chamamos a cada um deles de Máquina do Tempo (Time Machine). ",
+                "text": "Anteriormente mencionei que existem apenas dois gráficos neste Área de Trabalho (Workspace). No JulioBotPro, chamamos a cada um deles de Máquina do Tempo (Time Machine). ",
                 "updated": 1713261186758
             }
         ]

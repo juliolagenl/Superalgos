@@ -1,24 +1,24 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 7,
-    "type": "Superalgos Review - Feature-rich platform for algorithmic trading",
+    "type": "JulioBotPro Review - Feature-rich platform for algorithmic trading",
     "definition": {
-        "text": "The possibilities are endless when you are in control of the platform. Superalgos allows the end-user to create sophisticated trading strategies through a visual designer with built-in backtesting capabilities based on historical market data.",
+        "text": "The possibilities are endless when you are in control of the platform. JulioBotPro allows the end-user to create sophisticated trading strategies through a visual designer with built-in backtesting capabilities based on historical market data.",
         "updated": 1618174871748,
         "translations": [
             {
                 "language": "RU",
-                "text": "Возможности безграничны, когда вы контролируете платформу. Superalgos позволяет конечному пользователю создавать сложные торговые стратегии с помощью визуального конструктора со встроенными возможностями бэктестинга на основе исторических рыночных данных.",
+                "text": "Возможности безграничны, когда вы контролируете платформу. JulioBotPro позволяет конечному пользователю создавать сложные торговые стратегии с помощью визуального конструктора со встроенными возможностями бэктестинга на основе исторических рыночных данных.",
                 "updated": 1640410653874
             },
             {
                 "language": "TR",
-                "text": "Platformun kontrolü sizde olduğunda olasılıklar sonsuzdur. Superalgos, son kullanıcının geçmiş piyasa verilerine dayanan yerleşik geriye dönük test yeteneklerine sahip görsel bir tasarımcı aracılığıyla gelişmiş ticaret stratejileri oluşturmasına olanak tanır.",
+                "text": "Platformun kontrolü sizde olduğunda olasılıklar sonsuzdur. JulioBotPro, son kullanıcının geçmiş piyasa verilerine dayanan yerleşik geriye dönük test yeteneklerine sahip görsel bir tasarımcı aracılığıyla gelişmiş ticaret stratejileri oluşturmasına olanak tanır.",
                 "updated": 1669191862738
             },
             {
                 "language": "DE",
-                "text": "Die Möglichkeiten sind endlos, wenn Sie die Kontrolle über die Plattform haben. Superalgos ermöglicht es dem Endbenutzer, anspruchsvolle Handelsstrategien über einen visuellen Designer mit integrierten Backtesting-Funktionen auf der Grundlage historischer Marktdaten zu erstellen.",
+                "text": "Die Möglichkeiten sind endlos, wenn Sie die Kontrolle über die Plattform haben. JulioBotPro ermöglicht es dem Endbenutzer, anspruchsvolle Handelsstrategien über einen visuellen Designer mit integrierten Backtesting-Funktionen auf der Grundlage historischer Marktdaten zu erstellen.",
                 "updated": 1685391764547
             }
         ]
@@ -48,21 +48,21 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos, a community-developed open-source project, does not work in that way at all. With SA, I’m able to run the software from my own device without relying on anyone else for the necessary infrastructure. I don’t need to pay a monthly subscription, and I don’t need to worry about my trading account security being at risk. ",
+            "text": "JulioBotPro, a community-developed open-source project, does not work in that way at all. With SA, I’m able to run the software from my own device without relying on anyone else for the necessary infrastructure. I don’t need to pay a monthly subscription, and I don’t need to worry about my trading account security being at risk. ",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos, разработанный сообществом, проект с открытым исходным кодом, работает совсем не так. С SA я могу запускать программное обеспечение со своего собственного устройства, не полагаясь на чью-либо инфраструктуру. Мне не нужно оплачивать ежемесячную подписку и беспокоиться о безопасности моего торгового счета.",
+                    "text": "JulioBotPro, разработанный сообществом, проект с открытым исходным кодом, работает совсем не так. С SA я могу запускать программное обеспечение со своего собственного устройства, не полагаясь на чью-либо инфраструктуру. Мне не нужно оплачивать ежемесячную подписку и беспокоиться о безопасности моего торгового счета.",
                     "updated": 1640410953382
                 },
                 {
                     "language": "TR",
-                    "text": "Topluluk tarafından geliştirilen açık kaynaklı bir proje olan Superalgos, hiç de bu şekilde çalışmıyor. SA ile gerekli altyapı için kimseye güvenmeden yazılımı kendi cihazımdan çalıştırabiliyorum. Aylık abonelik ödemem gerekmiyor ve ticaret hesabı güvenliğimin risk altında olması konusunda endişelenmeme gerek yok.",
+                    "text": "Topluluk tarafından geliştirilen açık kaynaklı bir proje olan JulioBotPro, hiç de bu şekilde çalışmıyor. SA ile gerekli altyapı için kimseye güvenmeden yazılımı kendi cihazımdan çalıştırabiliyorum. Aylık abonelik ödemem gerekmiyor ve ticaret hesabı güvenliğimin risk altında olması konusunda endişelenmeme gerek yok.",
                     "updated": 1669191960853
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos, ein von der Gemeinschaft entwickeltes Open-Source-Projekt, funktioniert überhaupt nicht auf diese Weise. Mit SA bin ich in der Lage, die Software von meinem eigenen Gerät aus zu betreiben, ohne mich für die notwendige Infrastruktur auf jemand anderen verlassen zu müssen. Ich brauche kein monatliches Abonnement zu bezahlen und muss mir keine Sorgen machen, dass die Sicherheit meines Handelskontos gefährdet ist.",
+                    "text": "JulioBotPro, ein von der Gemeinschaft entwickeltes Open-Source-Projekt, funktioniert überhaupt nicht auf diese Weise. Mit SA bin ich in der Lage, die Software von meinem eigenen Gerät aus zu betreiben, ohne mich für die notwendige Infrastruktur auf jemand anderen verlassen zu müssen. Ich brauche kein monatliches Abonnement zu bezahlen und muss mir keine Sorgen machen, dass die Sicherheit meines Handelskontos gefährdet ist.",
                     "updated": 1685391798899
                 }
             ]
@@ -111,21 +111,21 @@
         },
         {
             "style": "Text",
-            "text": "I have personal experience with the speed at which features can be developed, and problems can be addressed; it’s quite astonishing! As an open-sourced project, the capabilities of Superalgos are limitless.",
+            "text": "I have personal experience with the speed at which features can be developed, and problems can be addressed; it’s quite astonishing! As an open-sourced project, the capabilities of JulioBotPro are limitless.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Я лично убедился в скорости разработки функций и решения проблем; это просто поразительно! Как проект с открытым исходным кодом, возможности Superalgos безграничны.",
+                    "text": "Я лично убедился в скорости разработки функций и решения проблем; это просто поразительно! Как проект с открытым исходным кодом, возможности JulioBotPro безграничны.",
                     "updated": 1640411281603
                 },
                 {
                     "language": "TR",
-                    "text": "Özelliklerin geliştirilme hızı ve sorunların ele alınabilmesi konusunda kişisel deneyimim var; oldukça şaşırtıcı! Açık kaynaklı bir proje olarak Superalgos'un yetenekleri sınırsızdır.",
+                    "text": "Özelliklerin geliştirilme hızı ve sorunların ele alınabilmesi konusunda kişisel deneyimim var; oldukça şaşırtıcı! Açık kaynaklı bir proje olarak JulioBotPro'un yetenekleri sınırsızdır.",
                     "updated": 1669192052529
                 },
                 {
                     "language": "DE",
-                    "text": "Ich habe persönliche Erfahrungen mit der Geschwindigkeit, mit der Funktionen entwickelt und Probleme gelöst werden können; es ist wirklich erstaunlich! Als Open-Source-Projekt sind die Möglichkeiten von Superalgos grenzenlos.",
+                    "text": "Ich habe persönliche Erfahrungen mit der Geschwindigkeit, mit der Funktionen entwickelt und Probleme gelöst werden können; es ist wirklich erstaunlich! Als Open-Source-Projekt sind die Möglichkeiten von JulioBotPro grenzenlos.",
                     "updated": 1685391838185
                 }
             ]

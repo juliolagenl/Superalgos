@@ -29,21 +29,21 @@
         },
         {
             "style": "Text",
-            "text": "Server apps are used to access the Superalgos Peer to Peer network via a server like enviroment.",
+            "text": "Server apps are used to access the JulioBotPro Peer to Peer network via a server like enviroment.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Серверные приложения используются для доступа к сети Superalgos Peer to Peer через среду, подобную серверу.",
+                    "text": "Серверные приложения используются для доступа к сети JulioBotPro Peer to Peer через среду, подобную серверу.",
                     "updated": 1645253815514
                 },
                 {
                     "language": "TR",
-                    "text": "İçerik Sunucu uygulamaları, ortam gibi bir sunucu aracılığıyla Superalgos eşler arası ağa erişmek için kullanılır.",
+                    "text": "İçerik Sunucu uygulamaları, ortam gibi bir sunucu aracılığıyla JulioBotPro eşler arası ağa erişmek için kullanılır.",
                     "updated": 1666691637266
                 },
                 {
                     "language": "DE",
-                    "text": "Server-Apps werden verwendet, um über eine serverähnliche Umgebung auf das Superalgos Peer-to-Peer-Netzwerk zuzugreifen.",
+                    "text": "Server-Apps werden verwendet, um über eine serverähnliche Umgebung auf das JulioBotPro Peer-to-Peer-Netzwerk zuzugreifen.",
                     "updated": 1704580112850
                 }
             ]

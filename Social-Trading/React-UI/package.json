@@ -1,8 +1,8 @@
 {
-  "description": "Superalgos is a free, open-source crypto trading bot",
-  "homepage": "https://www.superalgos.org/",
+  "description": "JulioBotPro is a free, open-source crypto trading bot",
+  "homepage": "https://www.juliobotpro.org/",
   "license": "Apache License 2.0",
-  "name": "superalgos",
+  "name": "juliobotpro",
   "scripts": {
     "start": "npm run startSocialTradingReactBackend && npm run startSocialTradingReactFrontend",
     "presetup": "git checkout develop && git pull upstream develop",

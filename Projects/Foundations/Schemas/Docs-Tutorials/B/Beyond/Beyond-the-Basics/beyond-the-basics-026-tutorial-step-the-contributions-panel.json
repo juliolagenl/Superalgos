@@ -3,7 +3,7 @@
     "pageNumber": 26,
     "type": "Tutorial Step - The Contributions Panel",
     "definition": {
-        "text": "The panel features a table listing the repositories that make up the Superalgos software. Each repo tracks changes independently.",
+        "text": "The panel features a table listing the repositories that make up the JulioBotPro software. Each repo tracks changes independently.",
         "updated": 1688052847343,
         "icon": {
             "name": "github",
@@ -13,7 +13,7 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "At this point, you should see the details of the new page you created under the Superalgos repository, including the file name, path, a some Git information.",
+            "text": "At this point, you should see the details of the new page you created under the JulioBotPro repository, including the file name, path, a some Git information.",
             "updated": 1688052962314
         },
         {

@@ -58,7 +58,7 @@
                                     SA.logger.info(' ')
                                     SA.logger.info('Best Crowd-Sourced Predictions:')
                                     console.table(bestPredictions)
-                                    updateSuperalgos(bestPredictions)
+                                    updateJulioBotPro(bestPredictions)
                                     callBackFunction(TS.projects.foundations.globals.standardResponses.DEFAULT_OK_RESPONSE)
                                 }
                                 async function onError(err) {
@@ -92,7 +92,7 @@
         }
     }
 
-    function updateSuperalgos(bestPredictions) {
+    function updateJulioBotPro(bestPredictions) {
 
         for (let i = 0; i < bestPredictions.length; i++) {
             let prediction = bestPredictions[i]
@@ -106,12 +106,12 @@
 
         const axios = require("axios")
         axios
-            .post('http://' + BOT_CONFIG.targetSuperalgosHost + ':' + BOT_CONFIG.targetSuperalgosHttpPort + '/Bitcoin-Factory', params)
+            .post('http://' + BOT_CONFIG.targetJulioBotProHost + ':' + BOT_CONFIG.targetJulioBotProHttpPort + '/Bitcoin-Factory', params)
             .then(res => {
-                SA.logger.info('Updating Superalgos... Response from Superalgos Bitcoin Factory Server: ' + JSON.stringify(res.data))
+                SA.logger.info('Updating JulioBotPro... Response from JulioBotPro Bitcoin Factory Server: ' + JSON.stringify(res.data))
             })
             .catch(error => {
-                SA.logger.error('Updating Superalgos... Could not update Superalgos. Had this error: ' + error)
+                SA.logger.error('Updating JulioBotPro... Could not update JulioBotPro. Had this error: ' + error)
             })
     }
 

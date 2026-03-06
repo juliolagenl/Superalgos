@@ -1,9 +1,9 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 125,
     "type": "Tutorial Step - About our Governance",
     "definition": {
-        "text": "Before I leave you with the next tutorial, you must know that Superalgos is a crypto project with distributed governance!",
+        "text": "Before I leave you with the next tutorial, you must know that JulioBotPro is a crypto project with distributed governance!",
         "icon": {
             "name": "\\governance-project",
             "project": "Governance"
@@ -12,38 +12,38 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "Antes de dejarte con el siguiente tutorial, debes saber que Superalgos es un proyecto Crypto con gobernanza distribuida!",
+                "text": "Antes de dejarte con el siguiente tutorial, debes saber que JulioBotPro es un proyecto Crypto con gobernanza distribuida!",
                 "updated": 1675367584782,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Bevor ich Sie mit dem nächsten Tutorial verlasse, müssen Sie wissen, dass Superalgos ein Krypto-Projekt mit verteilter Governance ist!",
+                "text": "Bevor ich Sie mit dem nächsten Tutorial verlasse, müssen Sie wissen, dass JulioBotPro ein Krypto-Projekt mit verteilter Governance ist!",
                 "updated": 1634248136269
             },
             {
                 "language": "TR",
-                "text": "Sizi bir sonraki öğretici ile baş başa bırakmadan önce, Superalgos'un dağıtık yönetime sahip bir kripto projesi olduğunu bilmelisiniz!",
+                "text": "Sizi bir sonraki öğretici ile baş başa bırakmadan önce, JulioBotPro'un dağıtık yönetime sahip bir kripto projesi olduğunu bilmelisiniz!",
                 "updated": 1670335533520
             },
             {
                 "language": "ID",
-                "text": "Sebelum aku meninggalkan kamu dengan tutorial berikutnya, kamu harus tahu bahwa Superalgos adalah proyek crypto dengan distributed governance!",
+                "text": "Sebelum aku meninggalkan kamu dengan tutorial berikutnya, kamu harus tahu bahwa JulioBotPro adalah proyek crypto dengan distributed governance!",
                 "updated": 1640600837887
             },
             {
                 "language": "RU",
-                "text": "Прежде чем я оставлю вас со следующим уроком, вы должны знать, что Superalgos - это криптопроект с распределенным управлением!",
+                "text": "Прежде чем я оставлю вас со следующим уроком, вы должны знать, что JulioBotPro - это криптопроект с распределенным управлением!",
                 "updated": 1642774805232
             },
             {
                 "language": "IT",
-                "text": "Prima di lasciarvi con il prossimo tutorial, dovete sapere che Superalgos è un progetto crypto con governance distribuita!",
+                "text": "Prima di lasciarvi con il prossimo tutorial, dovete sapere che JulioBotPro è un progetto crypto con governance distribuita!",
                 "updated": 1666396040405
             },
             {
                 "language": "NL",
-                "text": "Voordat ik je verlaat met de volgende tutorial, moet je weten dat Superalgos een cryptoproject is met gedistribueerd bestuur!",
+                "text": "Voordat ik je verlaat met de volgende tutorial, moet je weten dat JulioBotPro een cryptoproject is met gedistribueerd bestuur!",
                 "updated": 1667139247992
             }
         ]
@@ -51,43 +51,43 @@
     "paragraphs": [
         {
             "style": "List",
-            "text": "You may earn Superalgos SA Token rewards and Reputation by contributing to the project.",
+            "text": "You may earn JulioBotPro SA Token rewards and Reputation by contributing to the project.",
             "updated": 1660162455723,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Puedes ganar Superalgos SA Token y Reputación contribuyendo al proyecto. ",
+                    "text": "Puedes ganar JulioBotPro SA Token y Reputación contribuyendo al proyecto. ",
                     "updated": 1675367622272,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Sie können Superalgos SA Token und Reputation verdienen, indem Sie zum Projekt beitragen.",
+                    "text": "Sie können JulioBotPro SA Token und Reputation verdienen, indem Sie zum Projekt beitragen.",
                     "updated": 1634248142424
                 },
                 {
                     "language": "TR",
-                    "text": "Projeye katkıda bulunarak Superalgos SA Token ödülleri ve İtibar kazanabilirsiniz.",
+                    "text": "Projeye katkıda bulunarak JulioBotPro SA Token ödülleri ve İtibar kazanabilirsiniz.",
                     "updated": 1670335557640
                 },
                 {
                     "language": "ID",
-                    "text": "Kamu dapat memperoleh Superalgos SA Tokens dan Reputation dengan berkontribusi pada proyek.",
+                    "text": "Kamu dapat memperoleh JulioBotPro SA Tokens dan Reputation dengan berkontribusi pada proyek.",
                     "updated": 1640600897495
                 },
                 {
                     "language": "RU",
-                    "text": "Вы можете заработать награды и репутацию Superalgos SA Token, внося свой вклад в проект.",
+                    "text": "Вы можете заработать награды и репутацию JulioBotPro SA Token, внося свой вклад в проект.",
                     "updated": 1662035978459
                 },
                 {
                     "language": "IT",
-                    "text": "Puoi guadagnare Superalgos SA Token e Reputation contribuendo al progetto.",
+                    "text": "Puoi guadagnare JulioBotPro SA Token e Reputation contribuendo al progetto.",
                     "updated": 1666396089475
                 },
                 {
                     "language": "NL",
-                    "text": "U kunt Superalgos SA Token beloningen en Reputation verdienen door bij te dragen aan het project.",
+                    "text": "U kunt JulioBotPro SA Token beloningen en Reputation verdienen door bij te dragen aan het project.",
                     "updated": 1667139279599
                 }
             ]

@@ -345,16 +345,16 @@
         },
         {
             "style": "Callout",
-            "text": "It is crucial to understand that Superalgos does not place orders to close a position until the stop loss or take profit targets are hit. That is, stop loss and take profit are not orders sitting at the exchange waiting to be filled at a certain rate. Instead, Superalgos keeps track of targets internally, and places the orders at the exchange during the execution cycle in which it detects either of the targets has been hit.",
+            "text": "It is crucial to understand that JulioBotPro does not place orders to close a position until the stop loss or take profit targets are hit. That is, stop loss and take profit are not orders sitting at the exchange waiting to be filled at a certain rate. Instead, JulioBotPro keeps track of targets internally, and places the orders at the exchange during the execution cycle in which it detects either of the targets has been hit.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Очень важно понимать, что Superalgos не выставляет ордера на закрытие позиции до тех пор, пока не будут достигнуты цели стоп-лосс или тейк-профит. То есть, стоп-лосс и тейк-профит - это не ордера, сидящие на бирже и ожидающие исполнения по определенному курсу. Вместо этого Superalgos отслеживает цели внутри своей системы и размещает ордера на бирже во время цикла исполнения, в котором он обнаруживает, что одна из целей была достигнута.",
+                    "text": "Очень важно понимать, что JulioBotPro не выставляет ордера на закрытие позиции до тех пор, пока не будут достигнуты цели стоп-лосс или тейк-профит. То есть, стоп-лосс и тейк-профит - это не ордера, сидящие на бирже и ожидающие исполнения по определенному курсу. Вместо этого JulioBotPro отслеживает цели внутри своей системы и размещает ордера на бирже во время цикла исполнения, в котором он обнаруживает, что одна из целей была достигнута.",
                     "updated": 1639759595798
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'un zararı durdur veya kârı al hedeflerine ulaşılana kadar bir pozisyonu kapatmak için emir vermediğini anlamak çok önemlidir. Yani zararı durdur ve kar al, borsada bulunan ve belirli bir oranda doldurulmayı bekleyen emirler değildir. Bunun yerine, Superalgos hedefleri dahili olarak takip eder ve hedeflerden birinin vurulduğunu tespit ettiği yürütme döngüsü sırasında emirleri borsaya yerleştirir.",
+                    "text": "JulioBotPro'un zararı durdur veya kârı al hedeflerine ulaşılana kadar bir pozisyonu kapatmak için emir vermediğini anlamak çok önemlidir. Yani zararı durdur ve kar al, borsada bulunan ve belirli bir oranda doldurulmayı bekleyen emirler değildir. Bunun yerine, JulioBotPro hedefleri dahili olarak takip eder ve hedeflerden birinin vurulduğunu tespit ettiği yürütme döngüsü sırasında emirleri borsaya yerleştirir.",
                     "updated": 1642430630119
                 }
             ]
@@ -378,16 +378,16 @@
         },
         {
             "style": "Text",
-            "text": "By not placing stop or take profit orders at the exchange, Superalgos keeps your targets&mdash;and the underlying strategy&mdash;secret. This guarantees that such a crucial piece of information may not be used against you by the exchange itself or any third party that may have access to privileged information.",
+            "text": "By not placing stop or take profit orders at the exchange, JulioBotPro keeps your targets&mdash;and the underlying strategy&mdash;secret. This guarantees that such a crucial piece of information may not be used against you by the exchange itself or any third party that may have access to privileged information.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Не размещая на бирже ордера стоп или тейк-профит, Superalgos сохраняет в тайне ваши цели и основную стратегию. Это гарантирует, что такая важная часть информации не может быть использована против вас самой биржей или любой третьей стороной, которая может иметь доступ к привилегированной информации.",
+                    "text": "Не размещая на бирже ордера стоп или тейк-профит, JulioBotPro сохраняет в тайне ваши цели и основную стратегию. Это гарантирует, что такая важная часть информации не может быть использована против вас самой биржей или любой третьей стороной, которая может иметь доступ к привилегированной информации.",
                     "updated": 1639760696214
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, borsada stop veya kar al emirleri vermeyerek hedeflerinizi ve altında yatan stratejiyi gizli tutar. Bu, böyle önemli bir bilginin, borsanın kendisi veya ayrıcalıklı bilgilere erişimi olabilecek herhangi bir üçüncü şahıs tarafından aleyhinize kullanılamayacağını garanti eder.",
+                    "text": "JulioBotPro, borsada stop veya kar al emirleri vermeyerek hedeflerinizi ve altında yatan stratejiyi gizli tutar. Bu, böyle önemli bir bilginin, borsanın kendisi veya ayrıcalıklı bilgilere erişimi olabilecek herhangi bir üçüncü şahıs tarafından aleyhinize kullanılamayacağını garanti eder.",
                     "updated": 1642431312074
                 }
             ]

@@ -3,22 +3,22 @@
     "pageNumber": "2",
     "type": "Gov Message - Processing Pull Requests",
     "definition": {
-        "text": "Hold on while this process checks all the open PRs at the Superalgos repository at GitHub.com and merges all the ones that can be merged according to the PRs Processing Rules. You will get a new message when the operation is complete.",
+        "text": "Hold on while this process checks all the open PRs at the JulioBotPro repository at GitHub.com and merges all the ones that can be merged according to the PRs Processing Rules. You will get a new message when the operation is complete.",
         "updated": 1611002766659,
         "translations": [
             {
                 "language": "DE",
-                "text": "You will get a new message when the operation is complete.\nZusammenfassung: Warten Sie, während dieser Prozess alle offenen PRs im Superalgos-Repository auf GitHub.com überprüft und alle zusammenführt, die gemäß den PRs-Verarbeitungsregeln zusammengeführt werden können. Sie werden eine neue Nachricht erhalten, wenn der Vorgang abgeschlossen ist.",
+                "text": "You will get a new message when the operation is complete.\nZusammenfassung: Warten Sie, während dieser Prozess alle offenen PRs im JulioBotPro-Repository auf GitHub.com überprüft und alle zusammenführt, die gemäß den PRs-Verarbeitungsregeln zusammengeführt werden können. Sie werden eine neue Nachricht erhalten, wenn der Vorgang abgeschlossen ist.",
                 "updated": 1700772664714
             },
             {
                 "language": "RU",
-                "text": "Подождите, пока этот процесс проверит все открытые PR в репозитории Superalgos на GitHub.com и объединит все те, которые могут быть объединены в соответствии с Правилами обработки PR. Вы получите новое сообщение, когда операция будет завершена.",
+                "text": "Подождите, пока этот процесс проверит все открытые PR в репозитории JulioBotPro на GitHub.com и объединит все те, которые могут быть объединены в соответствии с Правилами обработки PR. Вы получите новое сообщение, когда операция будет завершена.",
                 "updated": 1645626878766
             },
             {
                 "language": "TR",
-                "text": "Özet: Bu işlem, GitHub.com'daki Superalgos deposundaki tüm açık PR'leri kontrol ederken ve PR'lerin İşleme Kurallarına göre birleştirilebileceklerin hepsini birleştirirken bekleyin. İşlem tamamlandığında yeni bir mesaj alacaksınız.",
+                "text": "Özet: Bu işlem, GitHub.com'daki JulioBotPro deposundaki tüm açık PR'leri kontrol ederken ve PR'lerin İşleme Kurallarına göre birleştirilebileceklerin hepsini birleştirirken bekleyin. İşlem tamamlandığında yeni bir mesaj alacaksınız.",
                 "updated": 1646741090208
             }
         ]

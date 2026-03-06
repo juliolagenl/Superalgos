@@ -1,7 +1,7 @@
 {
     "topic": "Troubleshooting",
     "pageNumber": "5",
-    "type": "Initial Setup - Superalgos Failed to Connect Via Websockets",
+    "type": "Initial Setup - JulioBotPro Failed to Connect Via Websockets",
     "definition": {
         "text": "If you are accessing the backend from another computer in the network, you need to configure the Network Node with the appropriate IP Address.",
         "updated": 1611513085643,

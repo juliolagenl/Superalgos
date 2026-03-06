@@ -166,7 +166,7 @@ function renderSearchResults(command) {
         searchContentDiv.classList.remove('hidden')
 
         addClearCloseSearchListener()
-        tippy('#close-search-results', {content: "Clear and close search results", theme: "superalgos"})
+        tippy('#close-search-results', {content: "Clear and close search results", theme: "juliobotpro"})
 
         function buildLink(routeParts) {
             const lastItem = routeParts.splice(routeParts.length-1, 1)

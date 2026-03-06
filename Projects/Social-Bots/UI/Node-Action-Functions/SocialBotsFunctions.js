@@ -26,7 +26,7 @@ function newSocialBotsFunctionLibrarySocialBotsFunctions() {
         }
 
         let params = {
-            text: "Test Message from Superalgos",
+            text: "Test Message from JulioBotPro",
             chat_id: chatId
         }
 
@@ -82,7 +82,7 @@ function newSocialBotsFunctionLibrarySocialBotsFunctions() {
         let body = JSON.stringify({
             token: token,
             channelId: channelId,
-            text: "Test message from Superalgos!"
+            text: "Test message from JulioBotPro!"
         })
 
         let response = await httpRequestAsync(body, endpoint)
@@ -103,7 +103,7 @@ function newSocialBotsFunctionLibrarySocialBotsFunctions() {
         let body = JSON.stringify({
             token: token,
             conversationId: conversationId,
-            text: "Test message from Superalgos!"
+            text: "Test message from JulioBotPro!"
         })
 
         let response = await httpRequestAsync(body, endpoint)
@@ -128,7 +128,7 @@ function newSocialBotsFunctionLibrarySocialBotsFunctions() {
             consumer_secret: consumer_secret,
             access_token_key: access_token_key,
             access_token_secret: access_token_secret,
-            text: "Test message from Superalgos!"
+            text: "Test message from JulioBotPro!"
         })
 
         let response = await httpRequestAsync(body, endpoint)

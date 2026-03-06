@@ -1,6 +1,6 @@
 spring:
   application:
-    name: SuperalgosTranslate
+    name: JulioBotProTranslate
   main:
     banner-mode: off
     web-application-type: none

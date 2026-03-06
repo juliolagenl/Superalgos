@@ -25,13 +25,13 @@ async function checkRepository(remote, git) {
     //if there is no upstream, then we are adding remote
     if (!upstream) {
         const repo = origin.refs.fetch.split('/')[4];
-        await git.addRemote('upstream', `https://github.com/Superalgos/${repo}.git`);
-        upstreamUsername = 'Superalgos';
+        await git.addRemote('upstream', `https://github.com/JulioBotPro/${repo}.git`);
+        upstreamUsername = 'JulioBotPro';
     } else {
         upstreamUsername = upstream.refs.fetch.split('/')[3];
     }
 
-    if (upstreamUsername !== 'Superalgos') {
+    if (upstreamUsername !== 'JulioBotPro') {
         console.log('[ERROR] Upstream repository username is wrong!: ' + upstreamUsername)
         return false;
     }
@@ -97,11 +97,11 @@ function updateRepo(cloneDir, repo) {
             const RetryOctokit = Octokit.plugin(retry)
             const octokit = new RetryOctokit({
                 auth: token,
-                userAgent: 'Superalgos'
+                userAgent: 'JulioBotPro'
             })
 
             octokit.git.getRef({
-                owner: 'Superalgos',
+                owner: 'JulioBotPro',
                 repo: repo,
                 ref: `heads/${branch}`
             }).catch((err) => {
@@ -147,7 +147,7 @@ const updateFromUpstreamPromise = async () => {
         }
 
         //update main repo
-        updateRepo(dir, 'Superalgos');
+        updateRepo(dir, 'JulioBotPro');
 
         console.log('')
         console.log('[INFO] All repositories are updated.')

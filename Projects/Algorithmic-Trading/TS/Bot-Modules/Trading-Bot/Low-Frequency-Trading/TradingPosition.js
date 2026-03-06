@@ -18,6 +18,7 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         updateEnds: updateEnds,
         resetTradingEngineDataStructure: resetTradingEngineDataStructure,
         updateCounters: updateCounters,
+        updateChart: updateChart,
         initialize: initialize,
         finalize: finalize
     }
@@ -25,6 +26,7 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
     let tradingEngine
     let tradingSystem
     let sessionParameters
+    let chart
 
     return thisObject
 
@@ -38,6 +40,11 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
         tradingEngine = undefined
         tradingSystem = undefined
         sessionParameters = undefined
+        chart = undefined
+    }
+
+    function updateChart(pChart) {
+        chart = pChart
     }
 
     function mantain() {
@@ -202,6 +209,21 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
 
         setTargetRate()
         return setTargetSize()
+
+        function getATR() {
+            /* Volatility-Adjusted Position Sizing (ATR-based) */
+            let atrPropertyName = 'at' + sessionParameters.timeFrame.config.label.replace('-', '')
+            let candles = chart[atrPropertyName].candles
+            if (candles.length < 14) return 0
+
+            let sum = 0
+            for (let i = candles.length - 14; i < candles.length; i++) {
+                let candle = candles[i]
+                let tr = Math.max(candle.max - candle.min, Math.abs(candle.max - candle.close), Math.abs(candle.min - candle.close))
+                sum += tr
+            }
+            return sum / 14
+        }
 
         function setTargetRate() {
             if (tradingSystemStageNode.initialTargets.targetRate === undefined) {
@@ -460,7 +482,7 @@ exports.newAlgorithmicTradingBotModulesTradingPosition = function (processIndex)
             Production Futures PNL Calculation:
             For Linear Futures (USDT): PNL = (Exit - Entry) * Size
             For Inverse Futures (BTC): PNL = (1/Entry - 1/Exit) * Size
-            In Superalgos, we calculate based on Balance delta multiplied by Leverage for backtesting simplicity,
+            In JulioBotPro, we calculate based on Balance delta multiplied by Leverage for backtesting simplicity,
             but for Production-Ready ROE:
             */
 

@@ -115,7 +115,7 @@ function newGovernanceFunctionLibraryGithubProgram() {
                 userProfile.payload.uiObject.resetErrorMessage()
             }
             /*
-            Next thing to do is to validate if the github user profile has a star at the Superalgos repository. 
+            Next thing to do is to validate if the github user profile has a star at the JulioBotPro repository.
             */
             let profileSignature = UI.projects.visualScripting.utilities.nodeConfig.loadConfigProperty(userProfile.payload, 'signature')
             if (

@@ -115,7 +115,7 @@ function newGovernanceFunctionLibraryAirdropProgram() {
                 userProfile.payload.uiObject.resetErrorMessage()
             }
             /*
-            Next thing to do is to validate if the airdrop user profile has a star at the Superalgos repository. 
+            Next thing to do is to validate if the airdrop user profile has a star at the JulioBotPro repository.
             */
             let profileSignature = UI.projects.visualScripting.utilities.nodeConfig.loadConfigProperty(userProfile.payload, 'signature')
             if (
@@ -196,7 +196,7 @@ function newGovernanceFunctionLibraryAirdropProgram() {
                 node.tokensAwarded.payload.uiObject.statusAngleOffset = 0
                 node.tokensAwarded.payload.uiObject.statusAtAngle = false
 
-                node.tokensAwarded.payload.uiObject.setStatus('For creating your Superalgos profile!', UI.projects.governance.globals.designer.SET_STATUS_COUNTER)
+                node.tokensAwarded.payload.uiObject.setStatus('For creating your JulioBotPro profile!', UI.projects.governance.globals.designer.SET_STATUS_COUNTER)
             }
         }
     }

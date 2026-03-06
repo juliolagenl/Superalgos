@@ -4,7 +4,7 @@ const { pm2m } = global.SAM
 exports.describeCommand = function describeCommand() {
     const thisObject = {
         name: 'describe',
-        description: chalk.bold('Describes a running Superalgos process'),
+        description: chalk.bold('Describes a running JulioBotPro process'),
         options: options,
         runner: runner
     }

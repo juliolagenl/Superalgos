@@ -3,22 +3,22 @@
     "pageNumber": "1",
     "type": "User Feedback",
     "definition": {
-        "text": "Superalgos is a Community project! We make the software available to everyone free-of-charge, but we do ask for something in return... your help!",
+        "text": "JulioBotPro is a Community project! We make the software available to everyone free-of-charge, but we do ask for something in return... your help!",
         "updated": 1610660537960,
         "translations": [
             {
                 "language": "RU",
-                "text": "Superalgos - это проект сообщества! Мы предоставляем программное обеспечение всем желающим бесплатно, но мы просим кое-что взамен... вашу помощь!",
+                "text": "JulioBotPro - это проект сообщества! Мы предоставляем программное обеспечение всем желающим бесплатно, но мы просим кое-что взамен... вашу помощь!",
                 "updated": 1640282142246
             },
             {
                 "language": "DE",
-                "text": "Superalgos ist ein Gemeinschaftsprojekt! Wir stellen die Software für jeden kostenlos zur Verfügung, aber wir bitten um eine Gegenleistung... Ihre Hilfe!",
+                "text": "JulioBotPro ist ein Gemeinschaftsprojekt! Wir stellen die Software für jeden kostenlos zur Verfügung, aber wir bitten um eine Gegenleistung... Ihre Hilfe!",
                 "updated": 1645478862408
             },
             {
                 "language": "TR",
-                "text": "Superalgos birTopluluk ( Community ) projesidir ! Yazılımı ücretsiz olarak herkesin kullanımına sunuyoruz, ancak karşılığında bir şey istiyoruz... yardımınız!",
+                "text": "JulioBotPro birTopluluk ( Community ) projesidir ! Yazılımı ücretsiz olarak herkesin kullanımına sunuyoruz, ancak karşılığında bir şey istiyoruz... yardımınız!",
                 "updated": 1652464007034
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Title",
-            "text": "How Can Superalgos Be Free For Everyone?",
+            "text": "How Can JulioBotPro Be Free For Everyone?",
             "updated": 1610658497040,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Как Superalgos может быть бесплатным для всех?",
+                    "text": "Как JulioBotPro может быть бесплатным для всех?",
                     "updated": 1640282159847
                 },
                 {
                     "language": "DE",
-                    "text": "Wie kann Superalgos für alle kostenlos sein?",
+                    "text": "Wie kann JulioBotPro für alle kostenlos sein?",
                     "updated": 1645478885682
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Herkes İçin Nasıl Ücretsiz Olabilir?",
+                    "text": "JulioBotPro Herkes İçin Nasıl Ücretsiz Olabilir?",
                     "updated": 1652464138412
                 }
             ]
@@ -91,22 +91,22 @@
         },
         {
             "style": "Important",
-            "text": "Superalgos is free for everyone because we want your help. We want to attract the best minds in the space, so that—together—we may build the ultimate trading automation platform.",
+            "text": "JulioBotPro is free for everyone because we want your help. We want to attract the best minds in the space, so that—together—we may build the ultimate trading automation platform.",
             "updated": 1610660913324,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos бесплатен для всех, потому что нам нужна ваша помощь. Мы хотим привлечь лучшие умы в этой области, чтобы вместе создать совершенную платформу для автоматизации торговли.",
+                    "text": "JulioBotPro бесплатен для всех, потому что нам нужна ваша помощь. Мы хотим привлечь лучшие умы в этой области, чтобы вместе создать совершенную платформу для автоматизации торговли.",
                     "updated": 1640282251556
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos ist für jeden kostenlos, weil wir Ihre Hilfe wollen. Wir wollen die besten Köpfe in diesem Bereich anziehen, damit wir gemeinsam die ultimative Handelsautomatisierungsplattform aufbauen können.",
+                    "text": "JulioBotPro ist für jeden kostenlos, weil wir Ihre Hilfe wollen. Wir wollen die besten Köpfe in diesem Bereich anziehen, damit wir gemeinsam die ultimative Handelsautomatisierungsplattform aufbauen können.",
                     "updated": 1645478971747
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos herkes için ücretsizdir çünkü yardımınızı istiyoruz. Alanın en iyi zihinlerini çekmek istiyoruz, böylece birlikte en üst düzey ticaret otomasyon platformunu oluşturabiliriz.",
+                    "text": "JulioBotPro herkes için ücretsizdir çünkü yardımınızı istiyoruz. Alanın en iyi zihinlerini çekmek istiyoruz, böylece birlikte en üst düzey ticaret otomasyon platformunu oluşturabiliriz.",
                     "updated": 1652464216950
                 }
             ]
@@ -135,44 +135,44 @@
         },
         {
             "style": "Text",
-            "text": "You just spent an hour or two discovering Superalgos. We want to have your first impression. We want to know what you think! And we want your initial feedback to be the first of many contributions to the project.",
+            "text": "You just spent an hour or two discovering JulioBotPro. We want to have your first impression. We want to know what you think! And we want your initial feedback to be the first of many contributions to the project.",
             "updated": 1610660053317,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Вы только что потратили час или два на знакомство с Superalgos. Мы хотим получить ваше первое впечатление. Мы хотим знать, что вы думаете! И мы хотим, чтобы ваш первый отзыв стал первым из многих вкладов в проект.",
+                    "text": "Вы только что потратили час или два на знакомство с JulioBotPro. Мы хотим получить ваше первое впечатление. Мы хотим знать, что вы думаете! И мы хотим, чтобы ваш первый отзыв стал первым из многих вкладов в проект.",
                     "updated": 1640282289784
                 },
                 {
                     "language": "DE",
-                    "text": "Sie haben gerade ein oder zwei Stunden damit verbracht, Superalgos zu entdecken. Wir möchten Ihren ersten Eindruck haben. Wir wollen wissen, was Sie denken! Und wir möchten, dass Ihr erstes Feedback der erste von vielen Beiträgen zu dem Projekt ist.",
+                    "text": "Sie haben gerade ein oder zwei Stunden damit verbracht, JulioBotPro zu entdecken. Wir möchten Ihren ersten Eindruck haben. Wir wollen wissen, was Sie denken! Und wir möchten, dass Ihr erstes Feedback der erste von vielen Beiträgen zu dem Projekt ist.",
                     "updated": 1645479033563
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'u keşfetmek için bir veya iki saat harcadınız. İlk izleniminizi almak istiyoruz. Ne düşündüğünüzü bilmek istiyoruz! Ve ilk geri bildiriminizin projeye yapılan birçok katkının ilki olmasını istiyoruz.",
+                    "text": "JulioBotPro'u keşfetmek için bir veya iki saat harcadınız. İlk izleniminizi almak istiyoruz. Ne düşündüğünüzü bilmek istiyoruz! Ve ilk geri bildiriminizin projeye yapılan birçok katkının ilki olmasını istiyoruz.",
                     "updated": 1652464268661
                 }
             ]
         },
         {
             "style": "Callout",
-            "text": "You don't need to be a star programmer or professional trader to contribute. Superalgos is about fostering global collaboration and every user is expected to give back. Feedback is valuable. Fixing a typo is valuable. Translating a tutorial is valuable. Producing educational, reporting and removing bugs, contributing an indicator or a trading system, integrating a crypto project... everything is of great value!",
+            "text": "You don't need to be a star programmer or professional trader to contribute. JulioBotPro is about fostering global collaboration and every user is expected to give back. Feedback is valuable. Fixing a typo is valuable. Translating a tutorial is valuable. Producing educational, reporting and removing bugs, contributing an indicator or a trading system, integrating a crypto project... everything is of great value!",
             "updated": 1610662378411,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Вам не нужно быть выдающимся программистом или профессиональным трейдером, чтобы внести свой вклад. Superalgos способствует глобальному сотрудничеству, и от каждого пользователя ожидается отдача. Обратная связь ценна. Исправление опечатки - это ценно. Перевести учебник - это ценно. Создание образовательных программ, сообщение об ошибках и их устранение, создание индикатора или торговой системы, интеграция криптовалютного проекта... все имеет огромное значение!",
+                    "text": "Вам не нужно быть выдающимся программистом или профессиональным трейдером, чтобы внести свой вклад. JulioBotPro способствует глобальному сотрудничеству, и от каждого пользователя ожидается отдача. Обратная связь ценна. Исправление опечатки - это ценно. Перевести учебник - это ценно. Создание образовательных программ, сообщение об ошибках и их устранение, создание индикатора или торговой системы, интеграция криптовалютного проекта... все имеет огромное значение!",
                     "updated": 1640282337471
                 },
                 {
                     "language": "DE",
-                    "text": "Sie müssen kein Starprogrammierer oder professioneller Trader sein, um einen Beitrag zu leisten. Bei Superalgos geht es darum, die globale Zusammenarbeit zu fördern, und von jedem Nutzer wird erwartet, dass er etwas zurückgibt. Feedback ist wertvoll. Das Korrigieren eines Tippfehlers ist wertvoll. Das Übersetzen eines Tutorials ist wertvoll. Die Erstellung von Lehrmaterial, das Melden und Entfernen von Fehlern, das Einbringen eines Indikators oder eines Handelssystems, die Integration eines Krypto-Projekts... alles ist von großem Wert!",
+                    "text": "Sie müssen kein Starprogrammierer oder professioneller Trader sein, um einen Beitrag zu leisten. Bei JulioBotPro geht es darum, die globale Zusammenarbeit zu fördern, und von jedem Nutzer wird erwartet, dass er etwas zurückgibt. Feedback ist wertvoll. Das Korrigieren eines Tippfehlers ist wertvoll. Das Übersetzen eines Tutorials ist wertvoll. Die Erstellung von Lehrmaterial, das Melden und Entfernen von Fehlern, das Einbringen eines Indikators oder eines Handelssystems, die Integration eines Krypto-Projekts... alles ist von großem Wert!",
                     "updated": 1645479075459
                 },
                 {
                     "language": "TR",
-                    "text": "Katkıda bulunmak için yıldız programcı veya profesyonel tüccar olmanıza gerek yok. Superalgos, küresel işbirliğini teşvik etmekle ilgilidir ve her kullanıcının geri vermesi beklenir. Geri bildirim değerlidir. Bir yazım hatası düzeltmek değerlidir. Bir öğreticiyi çevirmek değerlidir. Eğitim üretmek, hataları raporlamak ve kaldırmak, bir gösterge veya ticaret sistemine katkıda bulunmak, bir kripto projesini entegre etmek… her şey çok değerli!",
+                    "text": "Katkıda bulunmak için yıldız programcı veya profesyonel tüccar olmanıza gerek yok. JulioBotPro, küresel işbirliğini teşvik etmekle ilgilidir ve her kullanıcının geri vermesi beklenir. Geri bildirim değerlidir. Bir yazım hatası düzeltmek değerlidir. Bir öğreticiyi çevirmek değerlidir. Eğitim üretmek, hataları raporlamak ve kaldırmak, bir gösterge veya ticaret sistemine katkıda bulunmak, bir kripto projesini entegre etmek… her şey çok değerli!",
                     "updated": 1652464357310
                 }
             ]

@@ -45,7 +45,7 @@ function newMachineLearningFunctionLibraryLearningSessionFunctions() {
 
         if (UI.environment.DEMO_MODE === true) {
             if (window.location.hostname !== 'localhost') {
-                node.payload.uiObject.setWarningMessage('Superalgos is running is DEMO MODE. This means that you can not execute Sessions.', 5)
+                node.payload.uiObject.setWarningMessage('JulioBotPro is running is DEMO MODE. This means that you can not execute Sessions.', 5)
                 callBackFunction(GLOBAL.DEFAULT_FAIL_RESPONSE)
                 return
             }
@@ -181,7 +181,7 @@ function newMachineLearningFunctionLibraryLearningSessionFunctions() {
 
         if (UI.environment.DEMO_MODE === true) {
             if (window.location.hostname !== 'localhost') {
-                node.payload.uiObject.setWarningMessage('Superalgos is running is DEMO MODE. This means that you can not STOP Sessions.', 5)
+                node.payload.uiObject.setWarningMessage('JulioBotPro is running is DEMO MODE. This means that you can not STOP Sessions.', 5)
                 callBackFunction(GLOBAL.DEFAULT_FAIL_RESPONSE)
                 return
             }

@@ -777,6 +777,15 @@
                     "initializationIndex": 16,
                     "animationPhysicsIndex": 16,
                     "animationDrawIndex": 16
+                },
+                {
+                    "name": "JulioBotPro Space",
+                    "folderName": "JulioBotPro-Space",
+                    "propertyName": "julioBotProSpace",
+                    "functionName": "newFoundationsJulioBotProSpace",
+                    "initializationIndex": 17,
+                    "animationPhysicsIndex": 17,
+                    "animationDrawIndex": 17
                 }
             ]
         },

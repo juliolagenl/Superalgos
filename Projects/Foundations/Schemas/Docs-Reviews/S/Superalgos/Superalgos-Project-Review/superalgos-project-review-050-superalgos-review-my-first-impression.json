@@ -1,7 +1,7 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 50,
-    "type": "Superalgos Review - My First Impression",
+    "type": "JulioBotPro Review - My First Impression",
     "definition": {
         "text": "Write a summary for this review page.",
         "translations": [
@@ -41,17 +41,17 @@
         },
         {
             "style": "Text",
-            "text": "I've read some reviews about Superalgos before I opened it, and knew, that it has a step learning curve so I haven't expected that will be easy and straightforward and gues what... it is NOT at all, absolutely :D",
+            "text": "I've read some reviews about JulioBotPro before I opened it, and knew, that it has a step learning curve so I haven't expected that will be easy and straightforward and gues what... it is NOT at all, absolutely :D",
             "updated": 1674687872509,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Ich habe einige Bewertungen über Superalgos gelesen, bevor ich es öffnete, und wusste, dass es eine Stufe Lernkurve hat, so dass ich nicht erwartet habe, dass es einfach und unkompliziert sein wird, und ratet mal, was... es ist überhaupt nicht so, absolut:D",
+                    "text": "Ich habe einige Bewertungen über JulioBotPro gelesen, bevor ich es öffnete, und wusste, dass es eine Stufe Lernkurve hat, so dass ich nicht erwartet habe, dass es einfach und unkompliziert sein wird, und ratet mal, was... es ist überhaupt nicht so, absolut:D",
                     "updated": 1687642637432
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'u açmadan önce hakkında bazı yorumlar okudum ve bir adım öğrenme eğrisi olduğunu biliyordum, bu yüzden kolay ve anlaşılır olmasını beklemiyordum ve tahmin edin ne oldu... hiç de öyle değil, kesinlikle:D",
+                    "text": "JulioBotPro'u açmadan önce hakkında bazı yorumlar okudum ve bir adım öğrenme eğrisi olduğunu biliyordum, bu yüzden kolay ve anlaşılır olmasını beklemiyordum ve tahmin edin ne oldu... hiç de öyle değil, kesinlikle:D",
                     "updated": 1696017935014
                 }
             ]

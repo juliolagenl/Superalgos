@@ -24,17 +24,17 @@
         },
         {
             "style": "Text",
-            "text": "Programs that feature a Tokens Bonus have an associated Bonus Pool under the Governance Programs section of the Superalgos Pools hierarchy. These pools are used specifically to allocate tokens for these incentives.",
+            "text": "Programs that feature a Tokens Bonus have an associated Bonus Pool under the Governance Programs section of the JulioBotPro Pools hierarchy. These pools are used specifically to allocate tokens for these incentives.",
             "updated": 1630168414638,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Программы с Tokens Bonus имеют связанный бонусный пул Bonus Pool в разделе Governance Programs иерархии Superalgos Pools. Эти пулы используются специально для распределения токенов для этих стимулов.",
+                    "text": "Программы с Tokens Bonus имеют связанный бонусный пул Bonus Pool в разделе Governance Programs иерархии JulioBotPro Pools. Эти пулы используются специально для распределения токенов для этих стимулов.",
                     "updated": 1639127617144
                 },
                 {
                     "language": "TR",
-                    "text": "Jeton Bonusu içeren programların, Superalgos Havuzları (Superalgos Pools) hiyerarşisinin Yönetim Programları bölümünde tanımlanan bir Bonus Havuzu (Bonus Pool) vardır. Bu havuzlar, özellikle bu teşvikler için token tahsis etmek için kullanılır.",
+                    "text": "Jeton Bonusu içeren programların, JulioBotPro Havuzları (JulioBotPro Pools) hiyerarşisinin Yönetim Programları bölümünde tanımlanan bir Bonus Havuzu (Bonus Pool) vardır. Bu havuzlar, özellikle bu teşvikler için token tahsis etmek için kullanılır.",
                     "updated": 1645085163716
                 }
             ]

@@ -22,16 +22,16 @@
         },
         {
             "style": "Text",
-            "text": "The exchange does not explicitly indicate how much has been paid in fees for a given transaction. Instead, when Superalgos verifies if an order has been filled or not, the exchange reports the size filled and the actual rate only.",
+            "text": "The exchange does not explicitly indicate how much has been paid in fees for a given transaction. Instead, when JulioBotPro verifies if an order has been filled or not, the exchange reports the size filled and the actual rate only.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Биржа явно не указывает, сколько было уплачено в виде комиссионных за данную транзакцию. Вместо этого, когда Superalgos проверяет, был ли заказ заполнен или нет, биржа сообщает только заполненный размер и фактический курс.",
+                    "text": "Биржа явно не указывает, сколько было уплачено в виде комиссионных за данную транзакцию. Вместо этого, когда JulioBotPro проверяет, был ли заказ заполнен или нет, биржа сообщает только заполненный размер и фактический курс.",
                     "updated": 1638963729275
                 },
                 {
                     "language": "TR",
-                    "text": "Borsa, belirli bir işlem için ücret olarak ne kadar ödendiğini açıkça belirtmez. Bunun yerine, Superalgos bir emrin yerine getirilip getirilmediğini doğruladığında, borsa yalnızca yerine getirilen boyutu ve gerçek oranı bildirir.",
+                    "text": "Borsa, belirli bir işlem için ücret olarak ne kadar ödendiğini açıkça belirtmez. Bunun yerine, JulioBotPro bir emrin yerine getirilip getirilmediğini doğruladığında, borsa yalnızca yerine getirilen boyutu ve gerçek oranı bildirir.",
                     "updated": 1654419031172,
                     "style": "Text"
                 }

@@ -55,8 +55,8 @@
 
             WEB_SOCKETS_CLIENT.onerror = err => {
                 SA.logger.error('Task Server -> Event Server Client -> setuptWebSockets -> On connection error -> error = ' + err.stack)
-                SA.logger.error('This could mean that the port '+ port +' is taken by some other app running at your system. To resolve this issue, please pick another port number and change it at the .ENV file inside the Superalgos folder AND at the .Environment.js  file inside the TaskServer folder. After that run the app again. ')
-                SA.logger.error('If you are debugging, it can also mean that the Superalgos Platform Client is not running. ')
+                SA.logger.error('This could mean that the port '+ port +' is taken by some other app running at your system. To resolve this issue, please pick another port number and change it at the .ENV file inside the JulioBotPro folder AND at the .Environment.js  file inside the TaskServer folder. After that run the app again. ')
+                SA.logger.error('If you are debugging, it can also mean that the JulioBotPro Platform Client is not running. ')
             }
             WEB_SOCKETS_CLIENT.onopen = () => {
                 try {

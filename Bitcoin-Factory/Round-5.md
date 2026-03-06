@@ -50,8 +50,8 @@
 
     {
     "networkCodeName": "Testnet",
-    "targetSuperalgosHost": "192.168.1.156",
-    "targetSuperalgosHttpPort": 34248,
+    "targetJulioBotProHost": "192.168.1.156",
+    "targetJulioBotProHttpPort": 34248,
     "pythonScriptName": "Bitcoin_Factory_LSTM.py",
     "timeSeriesFile": {
         "labels": [

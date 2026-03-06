@@ -1,12 +1,12 @@
-package com.devosonder.superalgostranslate.app.service;
+package com.devosonder.juliobotprotranslate.app.service;
 
 import com.deepl.api.*;
-import com.devosonder.superalgostranslate.app.factory.ObjectMaperFactory;
-import com.devosonder.superalgostranslate.app.model.common.Paragraph;
-import com.devosonder.superalgostranslate.app.model.common.Translation;
-import com.devosonder.superalgostranslate.app.model.tutorial.Tutorial;
-import com.devosonder.superalgostranslate.app.util.BlackListUtil;
-import com.devosonder.superalgostranslate.app.util.FileUtil;
+import com.devosonder.juliobotprotranslate.app.factory.ObjectMaperFactory;
+import com.devosonder.juliobotprotranslate.app.model.common.Paragraph;
+import com.devosonder.juliobotprotranslate.app.model.common.Translation;
+import com.devosonder.juliobotprotranslate.app.model.tutorial.Tutorial;
+import com.devosonder.juliobotprotranslate.app.util.BlackListUtil;
+import com.devosonder.juliobotprotranslate.app.util.FileUtil;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.SneakyThrows;
 import org.openqa.selenium.SessionNotCreatedException;

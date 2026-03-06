@@ -1,4 +1,4 @@
-package com.devosonder.superalgostranslate.app.config;
+package com.devosonder.juliobotprotranslate.app.config;
 
 import com.fasterxml.jackson.core.JsonGenerator;
 import com.fasterxml.jackson.core.PrettyPrinter;
@@ -19,8 +19,8 @@ import java.io.IOException;
  * If you override this class, take note of {@link Instantiatable},
  * as subclasses will still create an instance of DefaultPrettyPrinter.
  */
-public class SuperalgosDefaultPrettyPrinter
-        implements PrettyPrinter, Instantiatable<SuperalgosDefaultPrettyPrinter>,
+public class JulioBotProDefaultPrettyPrinter
+        implements PrettyPrinter, Instantiatable<JulioBotProDefaultPrettyPrinter>,
         java.io.Serializable {
     private static final long serialVersionUID = 1;
 
@@ -101,7 +101,7 @@ public class SuperalgosDefaultPrettyPrinter
     /**********************************************************
     */
 
-    public SuperalgosDefaultPrettyPrinter() {
+    public JulioBotProDefaultPrettyPrinter() {
         this(DEFAULT_ROOT_VALUE_SEPARATOR);
     }
 
@@ -110,11 +110,11 @@ public class SuperalgosDefaultPrettyPrinter
      * if null, no separator is printed.
      * <p>
      * Note: simply constructs a {@link SerializedString} out of parameter,
-     * calls {@link #SuperalgosDefaultPrettyPrinter(SerializableString)}
+     * calls {@link #JulioBotProDefaultPrettyPrinter(SerializableString)}
      *
      * @param rootSeparator String to use as root value separator
      */
-    public SuperalgosDefaultPrettyPrinter(String rootSeparator) {
+    public JulioBotProDefaultPrettyPrinter(String rootSeparator) {
         this((rootSeparator == null) ? null : new SerializedString(rootSeparator));
     }
 
@@ -124,16 +124,16 @@ public class SuperalgosDefaultPrettyPrinter
      *
      * @param rootSeparator String to use as root value separator
      */
-    public SuperalgosDefaultPrettyPrinter(SerializableString rootSeparator) {
+    public JulioBotProDefaultPrettyPrinter(SerializableString rootSeparator) {
         _rootSeparator = rootSeparator;
         withSeparators(DEFAULT_SEPARATORS);
     }
 
-    public SuperalgosDefaultPrettyPrinter(SuperalgosDefaultPrettyPrinter base) {
+    public JulioBotProDefaultPrettyPrinter(JulioBotProDefaultPrettyPrinter base) {
         this(base, base._rootSeparator);
     }
 
-    public SuperalgosDefaultPrettyPrinter(SuperalgosDefaultPrettyPrinter base,
+    public JulioBotProDefaultPrettyPrinter(JulioBotProDefaultPrettyPrinter base,
                                           SerializableString rootSeparator) {
         _arrayIndenter = base._arrayIndenter;
         _objectIndenter = base._objectIndenter;
@@ -146,12 +146,12 @@ public class SuperalgosDefaultPrettyPrinter
         _rootSeparator = rootSeparator;
     }
 
-    public SuperalgosDefaultPrettyPrinter withRootSeparator(SerializableString rootSeparator) {
+    public JulioBotProDefaultPrettyPrinter withRootSeparator(SerializableString rootSeparator) {
         if (_rootSeparator == rootSeparator ||
                 (rootSeparator != null && rootSeparator.equals(_rootSeparator))) {
             return this;
         }
-        return new SuperalgosDefaultPrettyPrinter(this, rootSeparator);
+        return new JulioBotProDefaultPrettyPrinter(this, rootSeparator);
     }
 
     /**
@@ -159,7 +159,7 @@ public class SuperalgosDefaultPrettyPrinter
      * @return This pretty-printer instance (for call chaining)
      * @since 2.6
      */
-    public SuperalgosDefaultPrettyPrinter withRootSeparator(String rootSeparator) {
+    public JulioBotProDefaultPrettyPrinter withRootSeparator(String rootSeparator) {
         return withRootSeparator((rootSeparator == null) ? null : new SerializedString(rootSeparator));
     }
 
@@ -172,27 +172,27 @@ public class SuperalgosDefaultPrettyPrinter
     }
 
     // @since 2.3
-    public SuperalgosDefaultPrettyPrinter withArrayIndenter(Indenter i) {
+    public JulioBotProDefaultPrettyPrinter withArrayIndenter(Indenter i) {
         if (i == null) {
             i = NopIndenter.instance;
         }
         if (_arrayIndenter == i) {
             return this;
         }
-        SuperalgosDefaultPrettyPrinter pp = new SuperalgosDefaultPrettyPrinter(this);
+        JulioBotProDefaultPrettyPrinter pp = new JulioBotProDefaultPrettyPrinter(this);
         pp._arrayIndenter = i;
         return pp;
     }
 
     // @since 2.3
-    public SuperalgosDefaultPrettyPrinter withObjectIndenter(Indenter i) {
+    public JulioBotProDefaultPrettyPrinter withObjectIndenter(Indenter i) {
         if (i == null) {
             i = NopIndenter.instance;
         }
         if (_objectIndenter == i) {
             return this;
         }
-        SuperalgosDefaultPrettyPrinter pp = new SuperalgosDefaultPrettyPrinter(this);
+        JulioBotProDefaultPrettyPrinter pp = new JulioBotProDefaultPrettyPrinter(this);
         pp._objectIndenter = i;
         return pp;
     }
@@ -206,7 +206,7 @@ public class SuperalgosDefaultPrettyPrinter
      * @return This pretty-printer instance (for call chaining)
      * @since 2.3
      */
-    public SuperalgosDefaultPrettyPrinter withSpacesInObjectEntries() {
+    public JulioBotProDefaultPrettyPrinter withSpacesInObjectEntries() {
         return _withSpaces(true);
     }
 
@@ -219,15 +219,15 @@ public class SuperalgosDefaultPrettyPrinter
      * @return This pretty-printer instance (for call chaining)
      * @since 2.3
      */
-    public SuperalgosDefaultPrettyPrinter withoutSpacesInObjectEntries() {
+    public JulioBotProDefaultPrettyPrinter withoutSpacesInObjectEntries() {
         return _withSpaces(false);
     }
 
-    protected SuperalgosDefaultPrettyPrinter _withSpaces(boolean state) {
+    protected JulioBotProDefaultPrettyPrinter _withSpaces(boolean state) {
         if (_spacesInObjectEntries == state) {
             return this;
         }
-        SuperalgosDefaultPrettyPrinter pp = new SuperalgosDefaultPrettyPrinter(this);
+        JulioBotProDefaultPrettyPrinter pp = new JulioBotProDefaultPrettyPrinter(this);
         pp._spacesInObjectEntries = state;
         return pp;
     }
@@ -239,7 +239,7 @@ public class SuperalgosDefaultPrettyPrinter
      * @return This pretty-printer instance (for call chaining)
      * @since 2.9
      */
-    public SuperalgosDefaultPrettyPrinter withSeparators(Separators separators) {
+    public JulioBotProDefaultPrettyPrinter withSeparators(Separators separators) {
         _separators = separators;
         _objectFieldValueSeparatorWithSpaces = separators.getObjectFieldValueSeparator() + " ";
         return this;
@@ -252,12 +252,12 @@ public class SuperalgosDefaultPrettyPrinter
      */
 
     @Override
-    public SuperalgosDefaultPrettyPrinter createInstance() {
-        if (getClass() != SuperalgosDefaultPrettyPrinter.class) { // since 2.10
+    public JulioBotProDefaultPrettyPrinter createInstance() {
+        if (getClass() != JulioBotProDefaultPrettyPrinter.class) { // since 2.10
             throw new IllegalStateException("Failed `createInstance()`: " + getClass().getName()
                     + " does not override method; it has to");
         }
-        return new SuperalgosDefaultPrettyPrinter(this);
+        return new JulioBotProDefaultPrettyPrinter(this);
     }
 
     /*

@@ -1,12 +1,12 @@
 {
     "type": "Github Storage Container",
     "definition": {
-        "text": "The Github Storage Container node idetifies a particular public github repository as an Open Storage location on the Superalgos Peer to Peer Network.",
+        "text": "The Github Storage Container node idetifies a particular public github repository as an Open Storage location on the JulioBotPro Peer to Peer Network.",
         "updated": 1643398529846,
         "translations": [
             {
                 "language": "TR",
-                "text": "Github Depolama Konteyneri düğümü, belirli bir genel github deposunu Superalgos Eşler Arası Ağ üzerinde bir Açık Depolama konumu olarak tanımlar.",
+                "text": "Github Depolama Konteyneri düğümü, belirli bir genel github deposunu JulioBotPro Eşler Arası Ağ üzerinde bir Açık Depolama konumu olarak tanımlar.",
                 "updated": 1654395957375
             }
         ]
@@ -44,12 +44,12 @@
         },
         {
             "style": "List",
-            "text": "codeName This property defines the name associated with the Open Storage Container used within the Superalgos system.",
+            "text": "codeName This property defines the name associated with the Open Storage Container used within the JulioBotPro system.",
             "updated": 1643399110891,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "codeName Bu özellik, Superalgos sistemi içinde kullanılan Açık Depolama Konteyneri ile ilişkili adı tanımlar.",
+                    "text": "codeName Bu özellik, JulioBotPro sistemi içinde kullanılan Açık Depolama Konteyneri ile ilişkili adı tanımlar.",
                     "updated": 1654395976524,
                     "style": "List"
                 }

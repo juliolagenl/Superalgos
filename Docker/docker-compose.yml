@@ -1,10 +1,10 @@
 version: "3"
 services:
-  superalgos:
+  juliobotpro:
     build: 
       context: ..
       dockerfile: ./Docker/Dockerfile
-    image: ghcr.io/superalgos/superalgos:latest
+    image: ghcr.io/juliobotpro/juliobotpro:latest
     command: ["minMemo"]
     user: "$UID:$GID"
     ports:

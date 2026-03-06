@@ -24,7 +24,7 @@ function newFoundationsDocsMainSearchPage() {
 
         let HTML = ''
         HTML = HTML + '<div id="docs-search-page-div">'
-        HTML = HTML + '<center><img src="Images/superalgos-logo.png" class="docs-image-logo-search" width=400></center>'
+        HTML = HTML + '<center><img src="Images/juliobotpro-logo.png" class="docs-image-logo-search" width=400></center>'
         HTML = HTML + '<center><div class="docs-font-normal docs-search-box"><input class="docs-search-input" placeholder="search the docs or run a command" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></input></div></center>'
         HTML = HTML + '</div>'
         let docsContentDiv = document.getElementById('docs-content-div')
@@ -38,7 +38,7 @@ function newFoundationsDocsMainSearchPage() {
         let HTML = ''
         // Logo & Search Box
         HTML = HTML + '<div class="docs-search-results-header">'
-        HTML = HTML + '<div class="docs-image-logo-search-results"><img src="Images/superalgos-logo.png" width=200></div>'
+        HTML = HTML + '<div class="docs-image-logo-search-results"><img src="Images/juliobotpro-logo.png" width=200></div>'
         HTML = HTML + '<div class="docs-search-results-box">'
         HTML = HTML + '<input class="docs-search-input" placeholder="search the docs or run a command" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></input>'
         HTML = HTML + '</div>'

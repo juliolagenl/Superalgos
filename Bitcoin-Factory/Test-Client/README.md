@@ -1,8 +1,8 @@
 # Bitcoin Factory ML Test Client Application 
 
-The ML Test Client runs from within the Superalgos Platform and connects to a remote ML Test Server run by community members. The server administers test cases by distributing them among users running the ML Test Client. These cases are then solved by the Test Client app. Once solved, the Test Client reports back to the Test Server with the test results. Once these results have been reported, the test server will send back a new test case, as well as the most recent forecast data. The new test case will then be tested, while the forecast data will be converted and saved to Superalgos as an indicator. 
+The ML Test Client runs from within the JulioBotPro Platform and connects to a remote ML Test Server run by community members. The server administers test cases by distributing them among users running the ML Test Client. These cases are then solved by the Test Client app. Once solved, the Test Client reports back to the Test Server with the test results. Once these results have been reported, the test server will send back a new test case, as well as the most recent forecast data. The new test case will then be tested, while the forecast data will be converted and saved to JulioBotPro as an indicator.
 
-It is important to understand that this Test Client APP does not prepare the dataset to be tested. This is done by the Test Server App. That means that this app does not need Superalgos or any other data provider for the purpose of extracting data from it. It only depends on the Test Server which handles the management of the Test Cases and the generation of the datasets to be used at each one of the tests.
+It is important to understand that this Test Client APP does not prepare the dataset to be tested. This is done by the Test Server App. That means that this app does not need JulioBotPro or any other data provider for the purpose of extracting data from it. It only depends on the Test Server which handles the management of the Test Cases and the generation of the datasets to be used at each one of the tests.
 
 ### Example of Parameters [Fraction of the actual list]
 ```text
@@ -63,7 +63,7 @@ This app is used to autonomously test different set's of parameters to see which
 
 This is part of a system that also has a Test Server App and another app called the Forecast Client. The Test Server app manages a set of different Test Cases that needs to be crowd-tested.
 
-Each Test Client app, connects to the Test Server app via a Superalgos Network Node. Once connected, it will enter into an infinite loop requesting new Test Cases from the Test Server.
+Each Test Client app, connects to the Test Server app via a JulioBotPro Network Node. Once connected, it will enter into an infinite loop requesting new Test Cases from the Test Server.
 
 Once a Test Case is received, the Test Client app will write 2 files at the notebooks folder (which is a shared volume with the Tensor Flow container):
 
@@ -72,13 +72,13 @@ Once a Test Case is received, the Test Client app will write 2 files at the note
 
 After these files are written, the Test Client App will execute inside the TensorFlow container the Bitcoin_Factory_LSTM.py script. 
 
-This script reads both files, and creates a ML model using the provided parameters and the data at the time-series file. Its execution could take several minutes. Once finished, a set of results are sent back from the Python script to the Test Client app, which in turn sends via the Superalgos Network node the results to the Test Server app. 
+This script reads both files, and creates a ML model using the provided parameters and the data at the time-series file. Its execution could take several minutes. Once finished, a set of results are sent back from the Python script to the Test Client app, which in turn sends via the JulioBotPro Network node the results to the Test Server app.
 
 The Test Server app remembers all the test results and organizes a collection with the best crowd-sourced forecasts for each Asset / Timeframe. 
 
 This consolidated collection with the best crowd-sourced forecasts is sent back to each Test Client as a response to their own report with the results of their latest test.  
 
-The Test Client app receives this report, then sends it to Superalgos so that it can be saved as a regular indicator under the Bitcoin-Factory Data Mine. The Test Client app will then wait for 10 seconds and repeat the process again, requesting a new Test Case to test.
+The Test Client app receives this report, then sends it to JulioBotPro so that it can be saved as a regular indicator under the Bitcoin-Factory Data Mine. The Test Client app will then wait for 10 seconds and repeat the process again, requesting a new Test Case to test.
 
 
 ### Should I leave this Test Client App Running?
@@ -90,9 +90,9 @@ If you have this app running, you will be collecting all these forecasts and bui
 If you already have a strategy that uses forecasts and you want to live trade with it, then you will need at least one Test Client App running to receive updated forecasts over time. If you run more than one Test Client at the same time, chances are that you will be updated with these forecasts more often, since the crowd-sourced forecasts are received after each test you make (which might take several minutes), having more than one app doing tests increases the frequency in which you get new forecasts.
 
 
-### Superalgos Network
+### JulioBotPro Network
 
-The Test Client and Test Server interact in a p2p way via the Superalgos Network, that means that we can run a Test Server at home and get help to process Test Cases from anywhere in the world without the need to pay for cloud servers, and almost without limits regarding the amount of people that can help. Only one Superalgos Network Node needs to run at the Cloud, and it will take care of connecting the Client with the Server.
+The Test Client and Test Server interact in a p2p way via the JulioBotPro Network, that means that we can run a Test Server at home and get help to process Test Cases from anywhere in the world without the need to pay for cloud servers, and almost without limits regarding the amount of people that can help. Only one JulioBotPro Network Node needs to run at the Cloud, and it will take care of connecting the Client with the Server.
 
 ## Pre-Requisites
 
@@ -103,18 +103,18 @@ The Test Client and Test Server interact in a p2p way via the Superalgos Network
 
 ## App Setup
 
-The current version of Bitcoin Factory is already integrated into Superalgos. You need to load the Bitcoin Factory Demo Native Workspace, and from there you will run the Test Client task.
+The current version of Bitcoin Factory is already integrated into JulioBotPro. You need to load the Bitcoin Factory Demo Native Workspace, and from there you will run the Test Client task.
 
-## Setting up your Superalgos Profile and the Task to run
+## Setting up your JulioBotPro Profile and the Task to run
 
-To run this software you need a Superalgos Profile with some extra nodes and some configs to be in the right place. Continue reading for detailed instructions.
+To run this software you need a JulioBotPro Profile with some extra nodes and some configs to be in the right place. Continue reading for detailed instructions.
 
 ### Overview
 
 For your Test Client App to work and be able to connect to the Test Server you need to:
 
 1. Update your User Profile with several nodes that today you might not have.
-2. Create the Signing Account node to allow your Test Client app to run with an identity that the Superalgos Network can recognize.
+2. Create the Signing Account node to allow your Test Client app to run with an identity that the JulioBotPro Network can recognize.
 3. Reference from the Task -> Task Server App Reference one of the nodes you added to your profile.
 4. Change a config to specify the name of your Test Client, so that you can recognize it among other test clients on the execution reports.
 
@@ -122,7 +122,7 @@ Continue reading this section for detailed step by step instructions of how to d
 
 ### Update your User Profile
 
-Before you can participate within the Superalgos P2P network, You need to add a few nodes to your User Profile. Once these nodes are added and configured properly you will need to contribute your updated profile to the Governance repo and make sure that it is merged by the PR merging bot. 
+Before you can participate within the JulioBotPro P2P network, You need to add a few nodes to your User Profile. Once these nodes are added and configured properly you will need to contribute your updated profile to the Governance repo and make sure that it is merged by the PR merging bot.
 
 Here is the complete list of nodes you need to add to your profile and how to configure them. 
 
@@ -174,7 +174,7 @@ Congratulations! Now you are done with your profile.
 
 Remember to save your User Profile plugin, contribute it and check that it was merged at the Governance repository.
 
-**IMPORTANT:** It takes a few minutes for your profile to be auto-merged into the Governance repository and another 5 minutes to be picked up by the running Network Node. After changes to your profile, wait for around 10 minutes before expecting it to be able to connect to the Superalgos Network node.
+**IMPORTANT:** It takes a few minutes for your profile to be auto-merged into the Governance repository and another 5 minutes to be picked up by the running Network Node. After changes to your profile, wait for around 10 minutes before expecting it to be able to connect to the JulioBotPro Network node.
 
 ### Reference the Task Server App
 
@@ -195,16 +195,16 @@ After that, open the config of the Test-Client Sensor Bot Instance. It looks lik
 ```json
 {
     "networkCodeName": "Testnet",
-    "targetSuperalgosHost": "localhost",
-    "targetSuperalgosHttpPort": 34248,
+    "targetJulioBotProHost": "localhost",
+    "targetJulioBotProHttpPort": 34248,
     "logTrainingOutput": false,
     "clientInstanceName": "Laptop-Lenovo-01"
 }
 ```
 
 * networkCodeName: We will use Testnet for now.
-* targetSuperalgosHost: You can leave this with the default. If you wish to send the forecasted candles to a different instance of Superalgos, then change the host here.
-* targetSuperalgosHttpPort: You can leave this with the default. If you wish to send the forecasted candles to a different instance of Superalgos, then change the port here.
+* targetJulioBotProHost: You can leave this with the default. If you wish to send the forecasted candles to a different instance of JulioBotPro, then change the host here.
+* targetJulioBotProHttpPort: You can leave this with the default. If you wish to send the forecasted candles to a different instance of JulioBotPro, then change the port here.
 * logTrainingOutput: Set it to true if you want more detail of the Machine Learning process at the console.
 * clientInstanceName: **IMPORTANT:** Change this to match the name you gave to your Test Client Instance node you created at your user profile.
 
@@ -214,7 +214,7 @@ After that, open the config of the Test-Client Sensor Bot Instance. It looks lik
 
 **Note:** If you haven't already make sure that you have installed python and docker on your system. 
 
-Build the Docker Image. Open a console at the Bitcoin-Factory folder inside Superalgos and follow the instructions according to your hardware:
+Build the Docker Image. Open a console at the Bitcoin-Factory folder inside JulioBotPro and follow the instructions according to your hardware:
 
 ### On x86 Processors
 
@@ -241,7 +241,7 @@ IMPORTANT NOTES:
 
 ## Usage
 
-Now you are ready to get things rolling! You will need to open two terminals. One to run the docker container and the other to run the Test-Client Task within the Superalgos Platform.
+Now you are ready to get things rolling! You will need to open two terminals. One to run the docker container and the other to run the Test-Client Task within the JulioBotPro Platform.
 
 - First run the Docker Container (See below in the "Instructions for each OS" section).
 - Then run the Test Client Task located at the Bitcoin Factory Demo Native Workspace. 
@@ -267,8 +267,8 @@ Once the docker container is running correctly you will see at the first termina
 
 **Note:** At that terminal there is no further action required. 
 
-### Superalgos Platform Terminal Output
-At the Superalgos terminal, once  you run the Test Client Task, you will see, after 10 seconds an output similar to this one:
+### JulioBotPro Platform Terminal Output
+At the JulioBotPro terminal, once  you run the Test Client Task, you will see, after 10 seconds an output similar to this one:
 
 ```text
 -------------------------------------------------------- Test Case # 1 / 3192 --------------------------------------------------------
@@ -318,7 +318,7 @@ Once you see this at least once, that means that your Client App is running 100%
 
 If you wish, you can run multiple instances of the Test Client Task. Clone the current Task and attach it to the same Task Manager to have more Tasks to run. Do not forget to change the bot configuration at each task to assign a different name to each one of them. 
 
-You will also need multiple Test Client Instances at your Superalgos User Profile. Each instance name needs to match the config at the bot inside each task. 
+You will also need multiple Test Client Instances at your JulioBotPro User Profile. Each instance name needs to match the config at the bot inside each task.
 
 Only one Docker Container needs to be running even if you run more than one instance of the Test App.
 
@@ -330,7 +330,7 @@ When you are running more than one instance, chances are that you will get the b
 
 For specific information on how to run the Docker Container in different OS, please read the following sections:
 
-**Very important**, if you choose to run docker under a sudo user on Linux distros, make sure you run Superalgos also under sudo, otherwise it might not work.
+**Very important**, if you choose to run docker under a sudo user on Linux distros, make sure you run JulioBotPro also under sudo, otherwise it might not work.
 
 To run docker without sudo on Ubuntu, add the current user to the docker group with:
 ```shell
@@ -347,7 +347,7 @@ newgrp docker
 Run the container with this command. Change the path if you did not install this App at the commands location.
 
 ```shell
-docker run --gpus all -it --rm --shm-size=4.37gb --name Bitcoin-Factory-ML -v C:/Superalgos/Bitcoin-Factory/Test-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning
+docker run --gpus all -it --rm --shm-size=4.37gb --name Bitcoin-Factory-ML -v C:/JulioBotPro/Bitcoin-Factory/Test-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning
 ```
 
 ### on Ubuntu Server / Linux
@@ -355,7 +355,7 @@ docker run --gpus all -it --rm --shm-size=4.37gb --name Bitcoin-Factory-ML -v C:
 Run the Docker container with this command. Change the path if you did not install this App at the commands location.
 
 ```shell
-docker run --gpus all -it --rm --shm-size=4.37gb --name Bitcoin-Factory-ML -v /Users/Your-User-Name/Superalgos/Bitcoin-Factory/Test-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning
+docker run --gpus all -it --rm --shm-size=4.37gb --name Bitcoin-Factory-ML -v /Users/Your-User-Name/JulioBotPro/Bitcoin-Factory/Test-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning
 ```
 
 
@@ -378,7 +378,7 @@ Apply & Restart makes the directory available to containers using Docker’s bin
 The command to run the container on Mac should be like this (mind Your-User-Name).
 
 ```shell
-docker run --gpus all -it --rm --name Bitcoin-Factory-ML --shm-size=4.37gb -v /Users/Your-User-Name/Superalgos/Bitcoin-Factory/Test-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning
+docker run --gpus all -it --rm --name Bitcoin-Factory-ML --shm-size=4.37gb -v /Users/Your-User-Name/JulioBotPro/Bitcoin-Factory/Test-Client/notebooks:/tf/notebooks -p 8888:8888 bitcoin-factory-machine-learning
 ```
 You will need to remove ```--gpus all``` for M1 based macs unless the docker image is specifically built to use the metal API.
 

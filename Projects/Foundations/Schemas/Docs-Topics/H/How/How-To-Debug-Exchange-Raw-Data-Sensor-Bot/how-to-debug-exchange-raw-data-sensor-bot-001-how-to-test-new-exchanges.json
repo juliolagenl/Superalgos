@@ -135,27 +135,27 @@
         },
         {
             "style": "Text",
-            "text": "The Superalgos software evolves fast as the team chooses to leave the fine-tuning and setups to the Community. The team tested Binance early on because it is the most popular exchange. It didn't work on the first try with the default configuration, so a special configuration was created.",
+            "text": "The JulioBotPro software evolves fast as the team chooses to leave the fine-tuning and setups to the Community. The team tested Binance early on because it is the most popular exchange. It didn't work on the first try with the default configuration, so a special configuration was created.",
             "updated": 1616009190093,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El software de Superalgos software evoluciona rápido a medida que el equipo decide dejar la puesta a punto  y configuraciones a la Community. El equipo testeó Binance al comienzo porque es el exchange más masivo.No funcionó en el primer intento con la configuración predeterminada , entonces se creó una configuración especial.",
+                    "text": "El software de JulioBotPro software evoluciona rápido a medida que el equipo decide dejar la puesta a punto  y configuraciones a la Community. El equipo testeó Binance al comienzo porque es el exchange más masivo.No funcionó en el primer intento con la configuración predeterminada , entonces se creó una configuración especial.",
                     "updated": 1636373526946
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos yazılımı, ince ayar ve kurulumları Topluluğa bırakmayı seçtikçe hızla gelişti. Ekip, en popüler borsa olduğu için Binance'i erken test etti. Varsayılan konfigürasyonla ilk denemede çalışmadı, bu yüzden özel bir konfigürasyon oluşturuldu.",
+                    "text": "JulioBotPro yazılımı, ince ayar ve kurulumları Topluluğa bırakmayı seçtikçe hızla gelişti. Ekip, en popüler borsa olduğu için Binance'i erken test etti. Varsayılan konfigürasyonla ilk denemede çalışmadı, bu yüzden özel bir konfigürasyon oluşturuldu.",
                     "updated": 1639821983968
                 },
                 {
                     "language": "RU",
-                    "text": "Программное обеспечение Superalgos развивается быстро, так как команда решила оставить тонкую настройку и установку на усмотрение сообщества. В самом начале команда протестировала Binance, поскольку это самая популярная биржа. Она не сработала с первой попытки с конфигурацией по умолчанию, поэтому была создана специальная конфигурация.",
+                    "text": "Программное обеспечение JulioBotPro развивается быстро, так как команда решила оставить тонкую настройку и установку на усмотрение сообщества. В самом начале команда протестировала Binance, поскольку это самая популярная биржа. Она не сработала с первой попытки с конфигурацией по умолчанию, поэтому была создана специальная конфигурация.",
                     "updated": 1640360069570
                 },
                 {
                     "language": "DE",
-                    "text": "Die Superalgos-Software entwickelt sich schnell weiter, da das Team die Feinabstimmung und Einrichtung der Community überlässt. Das Team hat Binance früh getestet, weil es die beliebteste Börse ist. Mit der Standardkonfiguration funktionierte es nicht auf Anhieb, also wurde eine spezielle Konfiguration erstellt.",
+                    "text": "Die JulioBotPro-Software entwickelt sich schnell weiter, da das Team die Feinabstimmung und Einrichtung der Community überlässt. Das Team hat Binance früh getestet, weil es die beliebteste Börse ist. Mit der Standardkonfiguration funktionierte es nicht auf Anhieb, also wurde eine spezielle Konfiguration erstellt.",
                     "updated": 1687719938020
                 }
             ]
@@ -320,22 +320,22 @@
         },
         {
             "style": "List",
-            "text": "It is not listed at the CCXT library included with Superalgos (an npm update would be needed at the right folder to update the library). If the exchange appears after the update, please inform the team so as to update it for all users.",
+            "text": "It is not listed at the CCXT library included with JulioBotPro (an npm update would be needed at the right folder to update the library). If the exchange appears after the update, please inform the team so as to update it for all users.",
             "updated": 1616009133874,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Superalgos'ta bulunan CCXT kitaplığında listelenmemiştir. (kütüphaneyi güncellemek için doğru klasörde bir npm güncellemesi gerekir). Güncellemeden sonra borsa görünüyorsa, lütfen tüm kullanıcılar için  ekibe bildirin ve güncellenmesini sağlayın.",
+                    "text": "JulioBotPro'ta bulunan CCXT kitaplığında listelenmemiştir. (kütüphaneyi güncellemek için doğru klasörde bir npm güncellemesi gerekir). Güncellemeden sonra borsa görünüyorsa, lütfen tüm kullanıcılar için  ekibe bildirin ve güncellenmesini sağlayın.",
                     "updated": 1639823017534
                 },
                 {
                     "language": "RU",
-                    "text": "Он не указан в библиотеке CCXT, входящей в состав Superalgos (для обновления библиотеки потребуется обновление npm в нужной папке). Если биржа появится после обновления, пожалуйста, сообщите об этом команде, чтобы обновить его для всех пользователей.",
+                    "text": "Он не указан в библиотеке CCXT, входящей в состав JulioBotPro (для обновления библиотеки потребуется обновление npm в нужной папке). Если биржа появится после обновления, пожалуйста, сообщите об этом команде, чтобы обновить его для всех пользователей.",
                     "updated": 1640360319986
                 },
                 {
                     "language": "DE",
-                    "text": "Es ist nicht in der CCXT -Bibliothek aufgeführt, die in Superalgos enthalten ist (ein npm-Update wäre im richtigen Ordner erforderlich, um die Bibliothek zu aktualisieren). Wenn der Austausch nach dem Update erscheint, informieren Sie bitte das Team, damit es für alle Benutzer aktualisiert werden kann.",
+                    "text": "Es ist nicht in der CCXT -Bibliothek aufgeführt, die in JulioBotPro enthalten ist (ein npm-Update wäre im richtigen Ordner erforderlich, um die Bibliothek zu aktualisieren). Wenn der Austausch nach dem Update erscheint, informieren Sie bitte das Team, damit es für alle Benutzer aktualisiert werden kann.",
                     "updated": 1687720071894
                 }
             ]

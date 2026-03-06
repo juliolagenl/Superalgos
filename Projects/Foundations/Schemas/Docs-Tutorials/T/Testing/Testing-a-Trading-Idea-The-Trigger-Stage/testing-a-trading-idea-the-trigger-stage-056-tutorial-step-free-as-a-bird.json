@@ -7,26 +7,26 @@
             "project": "Foundations",
             "name": "twitter"
         },
-        "text": "Superalgos puts little or no constraints on what you may or may not do... You are free and encouraged to innovate!",
+        "text": "JulioBotPro puts little or no constraints on what you may or may not do... You are free and encouraged to innovate!",
         "translations": [
             {
                 "language": "DE",
-                "text": "Superalgos legt Ihnen wenig oder gar keine Beschränkungen auf, was Sie tun oder nicht tun dürfen... Sie sind frei und werden ermutigt, innovativ zu sein!",
+                "text": "JulioBotPro legt Ihnen wenig oder gar keine Beschränkungen auf, was Sie tun oder nicht tun dürfen... Sie sind frei und werden ermutigt, innovativ zu sein!",
                 "updated": 1639388965407
             },
             {
                 "language": "TR",
-                "text": "Superalgos, yapabilecekleriniz ya da yapamayacaklarınız konusunda çok az kısıtlama getirir ya da hiç getirmez... Özgürsünüz ve yenilik yapmaya teşvik edilirsiniz!",
+                "text": "JulioBotPro, yapabilecekleriniz ya da yapamayacaklarınız konusunda çok az kısıtlama getirir ya da hiç getirmez... Özgürsünüz ve yenilik yapmaya teşvik edilirsiniz!",
                 "updated": 1669663275824
             },
             {
                 "language": "RU",
-                "text": "Superalgos практически не накладывает ограничений на то, что вы можете или не можете делать... Вы свободны и способны к инновациям!",
+                "text": "JulioBotPro практически не накладывает ограничений на то, что вы можете или не можете делать... Вы свободны и способны к инновациям!",
                 "updated": 1642659401707
             },
             {
                 "language": "ES",
-                "text": "Superalgos pone pocas o ninguna restricción a lo que puedes o no puedes hacer... Eres libre y te animamos a innovar.",
+                "text": "JulioBotPro pone pocas o ninguna restricción a lo que puedes o no puedes hacer... Eres libre y te animamos a innovar.",
                 "updated": 1679100006525
             }
         ]
@@ -34,26 +34,26 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Superalgos is not a little toy to play and build dumb bots with. It's a powerful and flexible arsenal to conquer trading! But flexibility comes at a cost!",
+            "text": "JulioBotPro is not a little toy to play and build dumb bots with. It's a powerful and flexible arsenal to conquer trading! But flexibility comes at a cost!",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos ist kein kleines Spielzeug, mit dem Sie spielen und dumme Bots bauen können. Es ist ein mächtiges und flexibles Arsenal zur Eroberung des Handels! Aber Flexibilität hat ihren Preis!",
+                    "text": "JulioBotPro ist kein kleines Spielzeug, mit dem Sie spielen und dumme Bots bauen können. Es ist ein mächtiges und flexibles Arsenal zur Eroberung des Handels! Aber Flexibilität hat ihren Preis!",
                     "updated": 1639388987846
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, oynamak ve aptal botlar inşa etmek için küçük bir oyuncak değildir. Ticareti fethetmek için güçlü ve esnek bir cephaneliktir! Ancak esnekliğin bir bedeli var!",
+                    "text": "JulioBotPro, oynamak ve aptal botlar inşa etmek için küçük bir oyuncak değildir. Ticareti fethetmek için güçlü ve esnek bir cephaneliktir! Ancak esnekliğin bir bedeli var!",
                     "updated": 1669663289779
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos - это не маленькая игрушка для игры и создания тупых ботов. Это мощный и гибкий арсенал для завоевания торговли! Но за гибкость приходится платить!",
+                    "text": "JulioBotPro - это не маленькая игрушка для игры и создания тупых ботов. Это мощный и гибкий арсенал для завоевания торговли! Но за гибкость приходится платить!",
                     "updated": 1642659428773
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos no es un juguetito para jugar y construir bots tontos. ¡Es un arsenal potente y flexible para conquistar el trading! ¡Pero la flexibilidad tiene un coste!",
+                    "text": "JulioBotPro no es un juguetito para jugar y construir bots tontos. ¡Es un arsenal potente y flexible para conquistar el trading! ¡Pero la flexibilidad tiene un coste!",
                     "updated": 1679099996754
                 }
             ]

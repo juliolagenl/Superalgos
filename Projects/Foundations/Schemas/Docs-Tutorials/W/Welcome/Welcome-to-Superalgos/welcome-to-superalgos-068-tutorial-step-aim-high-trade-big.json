@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 68,
     "type": "Tutorial Step - Aim High, Trade Big!",
     "definition": {
@@ -106,49 +106,49 @@
         },
         {
             "style": "Success",
-            "text": "Superalgos supports distributing and coordinating tasks across networks of nodes running the Client on any number of machines!",
+            "text": "JulioBotPro supports distributing and coordinating tasks across networks of nodes running the Client on any number of machines!",
             "updated": 1687718666529,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos permette di distribuire e coordinare tasks attraverso una rete di macchine che eseguono il Client! Questo permette di eseguire operazioni avanzate e scalabili. Qualsiasi macchina che esegue la GUI può controllare il tutto!",
+                    "text": "JulioBotPro permette di distribuire e coordinare tasks attraverso una rete di macchine che eseguono il Client! Questo permette di eseguire operazioni avanzate e scalabili. Qualsiasi macchina che esegue la GUI può controllare il tutto!",
                     "updated": 1618057957707,
                     "style": "Callout"
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos permite distribuir y coordinar tareas entre redes de nodos que ejecutan el Client. Esto permite operaciones escalables: ¡cualquier máquina que ejecute la interfaz de usuario puede controlar el trabajo!",
+                    "text": "JulioBotPro permite distribuir y coordinar tareas entre redes de nodos que ejecutan el Client. Esto permite operaciones escalables: ¡cualquier máquina que ejecute la interfaz de usuario puede controlar el trabajo!",
                     "updated": 1675278885655,
                     "style": "Callout"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos unterstützt die Verteilung und Koordination von Aufgaben über Netzwerke von Knoten, auf denen der Client läuft! Das ermöglicht einen skalierbaren Betrieb: Jeder Rechner, auf dem die Benutzeroberfläche läuft, kann das gesamte Unternehmen steuern!",
+                    "text": "JulioBotPro unterstützt die Verteilung und Koordination von Aufgaben über Netzwerke von Knoten, auf denen der Client läuft! Das ermöglicht einen skalierbaren Betrieb: Jeder Rechner, auf dem die Benutzeroberfläche läuft, kann das gesamte Unternehmen steuern!",
                     "updated": 1660475511570
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, İstemciyi çalıştıran düğüm ağları arasında görevlerin dağıtılmasını ve koordine edilmesini destekler! Bu, akıllı ve ölçeklenebilir operasyonlar olmasını sağlar. GUI çalıştıran herhangi bir makine işletmeyi kontrol edebilir! Bu farklı makinelerde aynı operasyonları çalıştırabieceğiniz çiflikler kurabileceğiniz  anlamına gelir.",
+                    "text": "JulioBotPro, İstemciyi çalıştıran düğüm ağları arasında görevlerin dağıtılmasını ve koordine edilmesini destekler! Bu, akıllı ve ölçeklenebilir operasyonlar olmasını sağlar. GUI çalıştıran herhangi bir makine işletmeyi kontrol edebilir! Bu farklı makinelerde aynı operasyonları çalıştırabieceğiniz çiflikler kurabileceğiniz  anlamına gelir.",
                     "updated": 1669920577577
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos поддерживает распределение и координацию задач между сетями узлов, на которых запущен Client! Это обеспечивает масштабируемость операций: любая машина с UI может управлять деятельностью организации! ",
+                    "text": "JulioBotPro поддерживает распределение и координацию задач между сетями узлов, на которых запущен Client! Это обеспечивает масштабируемость операций: любая машина с UI может управлять деятельностью организации! ",
                     "updated": 1662033255328
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos mendukung pendistribusian dan koordinasi tugas di seluruh jaringan node yang menjalankan Client! Hal ini memungkinkan operasi yang cerdas dan terukur. Setiap mesin yang menjalankan GUI dapat mengontrol perusahaan!",
+                    "text": "JulioBotPro mendukung pendistribusian dan koordinasi tugas di seluruh jaringan node yang menjalankan Client! Hal ini memungkinkan operasi yang cerdas dan terukur. Setiap mesin yang menjalankan GUI dapat mengontrol perusahaan!",
                     "updated": 1639712035776
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos ondersteunt het verdelen en coördineren van taken over netwerken van knooppunten waarop de Client draait! Dit maakt schaalbare bewerkingen mogelijk: elke machine waarop de UI draait, kan de onderneming besturen!",
+                    "text": "JulioBotPro ondersteunt het verdelen en coördineren van taken over netwerken van knooppunten waarop de Client draait! Dit maakt schaalbare bewerkingen mogelijk: elke machine waarop de UI draait, kan de onderneming besturen!",
                     "updated": 1666786515191
                 },
                 {
                     "language": "FR",
-                    "text": "Superalgos permet de distribuer et de coordonner des tâches sur des réseaux de nœuds exécutant le Client ! Cela permet des opérations évolutives : n'importe quelle machine exécutant l'interface utilisateur peut contrôler la totalité de la production !",
+                    "text": "JulioBotPro permet de distribuer et de coordonner des tâches sur des réseaux de nœuds exécutant le Client ! Cela permet des opérations évolutives : n'importe quelle machine exécutant l'interface utilisateur peut contrôler la totalité de la production !",
                     "updated": 1676897915456
                 }
             ]

@@ -1,27 +1,27 @@
 {
     "type": "Governance Project",
     "definition": {
-        "text": "The Governance Project is the section of the Superalgos Platform that enables the distributed governance of the Superalgos Project.",
+        "text": "The Governance Project is the section of the JulioBotPro Platform that enables the distributed governance of the JulioBotPro Project.",
         "updated": 1630067351210,
         "translations": [
             {
                 "language": "ES",
-                "text": "The Governance Project es la sección de la plataforma Superalgos que posibilita la gobernanza distribuida del Superalgos Project.",
+                "text": "The Governance Project es la sección de la plataforma JulioBotPro que posibilita la gobernanza distribuida del JulioBotPro Project.",
                 "updated": 1631672276415
             },
             {
                 "language": "DE",
-                "text": "Das Governance Project ist der Teil der Superalgos Plattform, der die verteilte Verwaltung des Superalgos Projekts ermöglicht.",
+                "text": "Das Governance Project ist der Teil der JulioBotPro Plattform, der die verteilte Verwaltung des JulioBotPro Projekts ermöglicht.",
                 "updated": 1638747763320
             },
             {
                 "language": "RU",
-                "text": "Governance Project - это раздел платформы Superalgos, который обеспечивает распределенное управление проектом Superalgos.",
+                "text": "Governance Project - это раздел платформы JulioBotPro, который обеспечивает распределенное управление проектом JulioBotPro.",
                 "updated": 1638982328967
             },
             {
                 "language": "TR",
-                "text": "Yönetişim Projesi (Governance Project), Superalgos Projesinin (Superalgos Project) dağıtılmış yönetimini sağlayan bölümüdür.",
+                "text": "Yönetişim Projesi (Governance Project), JulioBotPro Projesinin (JulioBotPro Project) dağıtılmış yönetimini sağlayan bölümüdür.",
                 "updated": 1642709172830
             }
         ]

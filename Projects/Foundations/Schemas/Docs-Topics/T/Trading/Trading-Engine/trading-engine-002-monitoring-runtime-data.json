@@ -48,21 +48,21 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos combines the time navigation features of the charts with the visual environment representing data structures of the design space, to create an immersive user experience.",
+            "text": "JulioBotPro combines the time navigation features of the charts with the visual environment representing data structures of the design space, to create an immersive user experience.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos объединяет возможности временной навигации графиков с визуальной средой, представляющей структуры данных пространства проектирования, для создания впечатляющего пользовательского опыта.",
+                    "text": "JulioBotPro объединяет возможности временной навигации графиков с визуальной средой, представляющей структуры данных пространства проектирования, для создания впечатляющего пользовательского опыта.",
                     "updated": 1640339093999
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, sürükleyici bir kullanıcı deneyimi yaratmak için çizelgelerin zaman gezinme özelliklerini tasarım alanının veri yapılarını temsil eden görsel ortamla birleştirir.",
+                    "text": "JulioBotPro, sürükleyici bir kullanıcı deneyimi yaratmak için çizelgelerin zaman gezinme özelliklerini tasarım alanının veri yapılarını temsil eden görsel ortamla birleştirir.",
                     "updated": 1650574361820
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos kombiniert die Zeitnavigationsfunktionen der Diagramme mit der visuellen Umgebung, die die Datenstrukturen des Designraums repräsentiert, und schafft so eine immersive Benutzererfahrung.",
+                    "text": "JulioBotPro kombiniert die Zeitnavigationsfunktionen der Diagramme mit der visuellen Umgebung, die die Datenstrukturen des Designraums repräsentiert, und schafft so eine immersive Benutzererfahrung.",
                     "updated": 1693253874637
                 }
             ]

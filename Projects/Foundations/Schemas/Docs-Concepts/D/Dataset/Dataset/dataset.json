@@ -1,22 +1,22 @@
 {
     "type": "Dataset",
     "definition": {
-        "text": "In Superalgos, a Dataset is a collection of JSON / text files organized in a certain way. ",
+        "text": "In JulioBotPro, a Dataset is a collection of JSON / text files organized in a certain way. ",
         "updated": 1621695840891,
         "translations": [
             {
                 "language": "RU",
-                "text": "В Superalgos набор данных Dataset - это набор JSON / текстовых файлов, организованных определенным образом.",
+                "text": "В JulioBotPro набор данных Dataset - это набор JSON / текстовых файлов, организованных определенным образом.",
                 "updated": 1638281623751
             },
             {
                 "language": "TR",
-                "text": "Superalgos'ta bir Veri Kümesi, belirli bir şekilde düzenlenmiş JSON / metin dosyalarının bir koleksiyonudur.",
+                "text": "JulioBotPro'ta bir Veri Kümesi, belirli bir şekilde düzenlenmiş JSON / metin dosyalarının bir koleksiyonudur.",
                 "updated": 1654390935031
             },
             {
                 "language": "DE",
-                "text": "In Superalgos ist ein Dataset eine Sammlung von JSON-/Textdateien, die auf eine bestimmte Weise organisiert sind.",
+                "text": "In JulioBotPro ist ein Dataset eine Sammlung von JSON-/Textdateien, die auf eine bestimmte Weise organisiert sind.",
                 "updated": 1696955462845
             }
         ]

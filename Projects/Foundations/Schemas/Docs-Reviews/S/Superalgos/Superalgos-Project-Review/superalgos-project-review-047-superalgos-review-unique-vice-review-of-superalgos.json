@@ -1,7 +1,7 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 47,
-    "type": "Superalgos Review - Unique Vice Review of Superalgos",
+    "type": "JulioBotPro Review - Unique Vice Review of JulioBotPro",
     "definition": {
         "text": "Write a summary for this review page.",
         "translations": [
@@ -20,17 +20,17 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Here we go for the SuperAlgos Review!",
+            "text": "Here we go for the JulioBotPro Review!",
             "updated": 1666091298540,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Los geht's mit der SuperAlgos Review!",
+                    "text": "Los geht's mit der JulioBotPro Review!",
                     "updated": 1687641926115
                 },
                 {
                     "language": "TR",
-                    "text": "İşte SuperAlgos İncelemesine başlıyoruz!",
+                    "text": "İşte JulioBotPro İncelemesine başlıyoruz!",
                     "updated": 1696017717377
                 }
             ]

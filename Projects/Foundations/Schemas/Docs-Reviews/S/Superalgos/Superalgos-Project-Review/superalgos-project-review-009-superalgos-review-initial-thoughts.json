@@ -1,24 +1,24 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 9,
-    "type": "Superalgos Review - Initial Thoughts",
+    "type": "JulioBotPro Review - Initial Thoughts",
     "definition": {
-        "text": "My initial thoughts on Superalgos.",
+        "text": "My initial thoughts on JulioBotPro.",
         "updated": 1618134889544,
         "translations": [
             {
                 "language": "RU",
-                "text": "Мои первые мысли о Superalgos.",
+                "text": "Мои первые мысли о JulioBotPro.",
                 "updated": 1640411614422
             },
             {
                 "language": "TR",
-                "text": "Superalgos hakkındaki ilk düşüncelerim.",
+                "text": "JulioBotPro hakkındaki ilk düşüncelerim.",
                 "updated": 1669193965114
             },
             {
                 "language": "DE",
-                "text": "Meine ersten Gedanken zu Superalgos.",
+                "text": "Meine ersten Gedanken zu JulioBotPro.",
                 "updated": 1685392063929
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The first thought that came to my mind was how well documented, polished and presented Superalgos is.  Considering the shear amount of knowledge to be conveied to a new user, the tutorials move at a the right pace as to not overwhelm.",
+            "text": "The first thought that came to my mind was how well documented, polished and presented JulioBotPro is.  Considering the shear amount of knowledge to be conveied to a new user, the tutorials move at a the right pace as to not overwhelm.",
             "updated": 1618134839988,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Первая мысль, которая пришла мне в голову, это то, насколько хорошо документирован, отшлифован и представлен Superalgos. Учитывая огромный объем знаний, которые необходимо передать новому пользователю, учебники идут в правильном темпе, чтобы не перегрузить его.",
+                    "text": "Первая мысль, которая пришла мне в голову, это то, насколько хорошо документирован, отшлифован и представлен JulioBotPro. Учитывая огромный объем знаний, которые необходимо передать новому пользователю, учебники идут в правильном темпе, чтобы не перегрузить его.",
                     "updated": 1640411653324
                 },
                 {
                     "language": "TR",
-                    "text": "Aklıma gelen ilk düşünce Superalgos'un ne kadar iyi belgelenmiş, sade ve sunulmuş olduğuydu. Yeni bir kullanıcıya aktarılması gereken bilgi miktarı düşünüldüğünde, eğitimler bunaltmayacak şekilde doğru bir hızda ilerliyor.",
+                    "text": "Aklıma gelen ilk düşünce JulioBotPro'un ne kadar iyi belgelenmiş, sade ve sunulmuş olduğuydu. Yeni bir kullanıcıya aktarılması gereken bilgi miktarı düşünüldüğünde, eğitimler bunaltmayacak şekilde doğru bir hızda ilerliyor.",
                     "updated": 1669194742313
                 },
                 {
                     "language": "DE",
-                    "text": "Der erste Gedanke, der mir in den Sinn kam, war, wie gut dokumentiert, ausgefeilt und präsentiert Superalgos ist. In Anbetracht der schieren Menge an Wissen, die einem neuen Benutzer vermittelt werden muss, bewegen sich die Tutorials im richtigen Tempo, um ihn nicht zu überfordern.",
+                    "text": "Der erste Gedanke, der mir in den Sinn kam, war, wie gut dokumentiert, ausgefeilt und präsentiert JulioBotPro ist. In Anbetracht der schieren Menge an Wissen, die einem neuen Benutzer vermittelt werden muss, bewegen sich die Tutorials im richtigen Tempo, um ihn nicht zu überfordern.",
                     "updated": 1685392073463
                 }
             ]

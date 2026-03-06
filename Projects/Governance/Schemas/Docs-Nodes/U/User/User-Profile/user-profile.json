@@ -1,7 +1,7 @@
 {
     "type": "User Profile",
     "definition": {
-        "text": "The User Profile is the hierarchy that allows you to authenticate with other parties and define how you intend to use the Token Power conferred by your holdings of Superalgos SA Tokens. These definitions are spread across several governance programs, and your Token Power cascades down to these programs from the head of the hierarchy. Each program is designed to get Contributors involved in different governance needs.",
+        "text": "The User Profile is the hierarchy that allows you to authenticate with other parties and define how you intend to use the Token Power conferred by your holdings of JulioBotPro SA Tokens. These definitions are spread across several governance programs, and your Token Power cascades down to these programs from the head of the hierarchy. Each program is designed to get Contributors involved in different governance needs.",
         "updated": 1660582078376,
         "translations": [
             {
@@ -29,22 +29,22 @@
         },
         {
             "style": "Text",
-            "text": "As explained in the Building Your Profile page, your User Profile is paired with your Governance Address. The tokens you hold in this address confer you Token Power that you may use to influence how Superalgos distributes the tokens allocated to each release.",
+            "text": "As explained in the Building Your Profile page, your User Profile is paired with your Governance Address. The tokens you hold in this address confer you Token Power that you may use to influence how JulioBotPro distributes the tokens allocated to each release.",
             "updated": 1630091460767,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Como se explica en la página Building Your Profile, su perfil de usuario está emparejado con su Governance Address. Los tokens que tiene en esta dirección le confieren Token Power que puede utilizar para influir en la forma en que Superalgos distribuye los tokens asignados a cada lanzamiento.",
+                    "text": "Como se explica en la página Building Your Profile, su perfil de usuario está emparejado con su Governance Address. Los tokens que tiene en esta dirección le confieren Token Power que puede utilizar para influir en la forma en que JulioBotPro distribuye los tokens asignados a cada lanzamiento.",
                     "updated": 1637851209460
                 },
                 {
                     "language": "RU",
-                    "text": "Как объясняется на странице Building Your Profile, ваш профиль пользователя User Profile связан с вашим административным адресом Governance Address. Токены, которые вы держите в этом адресе, наделяют вас полномочиями Token Power, которую вы можете использовать, чтобы влиять на то, как Superalgos распределяет токены, выделенные для каждого выпуска.",
+                    "text": "Как объясняется на странице Building Your Profile, ваш профиль пользователя User Profile связан с вашим административным адресом Governance Address. Токены, которые вы держите в этом адресе, наделяют вас полномочиями Token Power, которую вы можете использовать, чтобы влиять на то, как JulioBotPro распределяет токены, выделенные для каждого выпуска.",
                     "updated": 1639040313012
                 },
                 {
                     "language": "TR",
-                    "text": "Profilinizi Oluşturma sayfasında (Building Your Profile) açıklandığı gibi, Kullanıcı Profiliniz Yönetişim Adresinizle (Governance Address) eşleştirilir. Bu adreste tuttuğunuz tokenlar size, Superalgos'un her bir sürümüne tahsis edilen tokenlerin nasıl dağıtılacağını etkilemek için kullanabileceğiniz Token Gücü verir.",
+                    "text": "Profilinizi Oluşturma sayfasında (Building Your Profile) açıklandığı gibi, Kullanıcı Profiliniz Yönetişim Adresinizle (Governance Address) eşleştirilir. Bu adreste tuttuğunuz tokenlar size, JulioBotPro'un her bir sürümüne tahsis edilen tokenlerin nasıl dağıtılacağını etkilemek için kullanabileceğiniz Token Gücü verir.",
                     "updated": 1642712984132
                 }
             ]

@@ -10,7 +10,7 @@ exports.newPlatformApp = function newPlatformApp() {
 
         process.on('uncaughtException', function (err) {
             if (err.message && err.message.indexOf("EADDRINUSE") > 0) {
-                SA.logger.info("The Superalgos Platform Client cannot be started. Reason: the port configured might be being used by another application, or Superalgos Platform Client might be already running.")
+                SA.logger.info("The JulioBotPro Platform Client cannot be started. Reason: the port configured might be being used by another application, or JulioBotPro Platform Client might be already running.")
                 return
             }
             SA.logger.error('Platform App -> uncaughtException -> err.message = ' + err.message)
@@ -22,7 +22,7 @@ exports.newPlatformApp = function newPlatformApp() {
         process.on('unhandledRejection', (reason, p) => {
             // Signal user that a necessary node module is missing
             if (reason.code == 'MODULE_NOT_FOUND') {
-                SA.logger.error("Dependency library not found. Please try running the 'node setup' command and then restart the Superalgos Platform Client.")
+                SA.logger.error("Dependency library not found. Please try running the 'node setup' command and then restart the JulioBotPro Platform Client.")
                 SA.logger.error('Platform App -> reason = ' + JSON.stringify(reason))
                 process.exit(1)
             }
@@ -163,21 +163,21 @@ exports.newPlatformApp = function newPlatformApp() {
 
 
             SA.logger.info('')
-            SA.logger.info("You are running Superalgos Platform " + SA.version)
+            SA.logger.info("You are running JulioBotPro Platform " + SA.version)
             SA.logger.info('')
             SA.logger.info("What's new? These are the main new features in this version:")
             SA.logger.info('')
-            SA.logger.info('Superalgos P2P Network ...................................... Allows interconnecting clients so that users may collaborate.')
+            SA.logger.info('JulioBotPro P2P Network ...................................... Allows interconnecting clients so that users may collaborate.')
             SA.logger.info('Real-time Trading Signals ................................... Enables the broadcasting and consumption of trading signals.')
             SA.logger.info('Portfolio Manager ........................................... Portfolio Manager bots supervise and manage Trading Bots for improved capital allocation and risk management.')
             SA.logger.info('')
             /*
             SA.logger.info("What's next? This is the current development pipeline:")
             SA.logger.info('')
-            SA.logger.info('Superalgos Mobile ........................................... Will allow users to consume trading signals from their mobile phones.')
+            SA.logger.info('JulioBotPro Mobile ........................................... Will allow users to consume trading signals from their mobile phones.')
             SA.logger.info('')
             */
-            SA.logger.info('Join the @superalgosdevelop Telegram Group to learn more!')
+            SA.logger.info('Join the @juliobotprodevelop Telegram Group to learn more!')
             SA.logger.info('')
             
             SA.logger.debug('This is a debug line and you should only see this as a developer, because they have x-ray vision...')

@@ -3,28 +3,28 @@
     "pageNumber": "1",
     "type": "App Contribute Command",
     "definition": {
-        "text": "This command allows you to contribute work to the project. The contribution goes to the Superalgos repository via a Pull Request from your Superalgos fork.",
+        "text": "This command allows you to contribute work to the project. The contribution goes to the JulioBotPro repository via a Pull Request from your JulioBotPro fork.",
         "updated": 1610909304702,
         "translations": [
             {
                 "language": "ES",
-                "text": "Este comando te permite contribuir con trabajo al proyecto. El aporte va al repositorio de Superalgos a través de un Pull Request de tu fork de Superalgos.",
+                "text": "Este comando te permite contribuir con trabajo al proyecto. El aporte va al repositorio de JulioBotPro a través de un Pull Request de tu fork de JulioBotPro.",
                 "updated": 1628205171216,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Mit diesem Befehl können Sie einen Beitrag zum Projekt leisten. Der Beitrag geht an das Superalgos-Repository über einen Pull Request von Ihrer Superalgos fork.",
+                "text": "Mit diesem Befehl können Sie einen Beitrag zum Projekt leisten. Der Beitrag geht an das JulioBotPro-Repository über einen Pull Request von Ihrer JulioBotPro fork.",
                 "updated": 1636810389931
             },
             {
                 "language": "RU",
-                "text": "Эта команда позволяет вам вносить свой вклад в проект. Вклад поступает в репозиторий Superalgos через Pull Request из вашего форка Superalgos.",
+                "text": "Эта команда позволяет вам вносить свой вклад в проект. Вклад поступает в репозиторий JulioBotPro через Pull Request из вашего форка JulioBotPro.",
                 "updated": 1637946978081
             },
             {
                 "language": "TR",
-                "text": "Özet: Bu komut, projede çalışmaya ve katkıda bulunmanıza izin verir. Katkı, Superalgos çatalınızdan bir Çekme Talebi aracılığıyla Superalgos deposuna gider.",
+                "text": "Özet: Bu komut, projede çalışmaya ve katkıda bulunmanıza izin verir. Katkı, JulioBotPro çatalınızdan bir Çekme Talebi aracılığıyla JulioBotPro deposuna gider.",
                 "updated": 1644219910533
             }
         ]
@@ -32,54 +32,54 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "This command will send all changes you have made in Docs pages but also on any file within the Superalgos folder (except for My-Workspaces, Data-Storage, and My-Logs folders) to your fork at Github.com. It will also send them from your fork to the main Superalgos Repository. It will do it specifically from the Current Branch to the Contributions Branch mentioned at the footer of this page.",
+            "text": "This command will send all changes you have made in Docs pages but also on any file within the JulioBotPro folder (except for My-Workspaces, Data-Storage, and My-Logs folders) to your fork at Github.com. It will also send them from your fork to the main JulioBotPro Repository. It will do it specifically from the Current Branch to the Contributions Branch mentioned at the footer of this page.",
             "updated": 1622028842412,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Este comando envia todos los cambios que hayas hecho en las paginas de documentos pero también de but also en cualquier archivo  de la carpeta de Superalgos (a excepción de  My-Workspaces, Data-Storage, (Archivo de datos de mi espacio de trabajo) y My-Logs folders (mis carpetas de registros) a tu bifurcación en Github.com. También serán enviados desde tu bifurcación al  repositorio principal de Superalgos  Lo hará específicamente  desde la rama actual a la rama de las contribuciones mencionados al final de ésta página.",
+                    "text": "Este comando envia todos los cambios que hayas hecho en las paginas de documentos pero también de but also en cualquier archivo  de la carpeta de JulioBotPro (a excepción de  My-Workspaces, Data-Storage, (Archivo de datos de mi espacio de trabajo) y My-Logs folders (mis carpetas de registros) a tu bifurcación en Github.com. También serán enviados desde tu bifurcación al  repositorio principal de JulioBotPro  Lo hará específicamente  desde la rama actual a la rama de las contribuciones mencionados al final de ésta página.",
                     "updated": 1633175695567
                 },
                 {
                     "language": "DE",
-                    "text": "Dieser Befehl sendet alle Änderungen, die Sie an den Docs-Seiten, aber auch an allen Dateien innerhalb des Superalgos-Ordners (außer den Ordnern My-Workspaces, Data-Storage und My-Logs) vorgenommen haben, an Ihren Fork auf Github.com. Es wird sie auch von Ihrem Fork an das Main Superalgos Repository senden. Und zwar vom Current Branch zum Contributions Branch, der in der Fußzeile dieser Seite erwähnt wird.",
+                    "text": "Dieser Befehl sendet alle Änderungen, die Sie an den Docs-Seiten, aber auch an allen Dateien innerhalb des JulioBotPro-Ordners (außer den Ordnern My-Workspaces, Data-Storage und My-Logs) vorgenommen haben, an Ihren Fork auf Github.com. Es wird sie auch von Ihrem Fork an das Main JulioBotPro Repository senden. Und zwar vom Current Branch zum Contributions Branch, der in der Fußzeile dieser Seite erwähnt wird.",
                     "updated": 1636810799062
                 },
                 {
                     "language": "RU",
-                    "text": "Эта команда отправит все изменения, внесенные вами, а также в любой файл в папке Superalgos (за исключением папок My-Workspaces, Data-Storage и My-Logs) в вашу ветку на Github.com. Он также отправит их с вашего форка в основной репозиторий Superalgos. Он будет делать это специально из текущей ветви в ветку вкладов, упомянутую в нижнем колонтитуле этой страницы.",
+                    "text": "Эта команда отправит все изменения, внесенные вами, а также в любой файл в папке JulioBotPro (за исключением папок My-Workspaces, Data-Storage и My-Logs) в вашу ветку на Github.com. Он также отправит их с вашего форка в основной репозиторий JulioBotPro. Он будет делать это специально из текущей ветви в ветку вкладов, упомянутую в нижнем колонтитуле этой страницы.",
                     "updated": 1637947122767
                 },
                 {
                     "language": "TR",
-                    "text": "Bu komut, Dokümanlar sayfalarında yaptığınız tüm değişiklikleri ve ayrıca Superalgos klasörü içindeki tüm dosyalara (Çalışma Alanlarım, Veri Depolama ve Günlüklerim klasörleri hariç) Github.com'daki çatalınıza gönderir. Ayrıca onları çatalınızdan Ana Superalgos Deposuna gönderecektir. Yani mevcut şubeden bu sayfanın alt bilgisinde belirtilen katkılar şubesine.",
+                    "text": "Bu komut, Dokümanlar sayfalarında yaptığınız tüm değişiklikleri ve ayrıca JulioBotPro klasörü içindeki tüm dosyalara (Çalışma Alanlarım, Veri Depolama ve Günlüklerim klasörleri hariç) Github.com'daki çatalınıza gönderir. Ayrıca onları çatalınızdan Ana JulioBotPro Deposuna gönderecektir. Yani mevcut şubeden bu sayfanın alt bilgisinde belirtilen katkılar şubesine.",
                     "updated": 1644219956697
                 }
             ]
         },
         {
             "style": "Warning",
-            "text": "Never use your Superalgos folder to store personal files, as the whole folder but the few exceptions mentioned above are subject to be sent over the Internet to a public site.",
+            "text": "Never use your JulioBotPro folder to store personal files, as the whole folder but the few exceptions mentioned above are subject to be sent over the Internet to a public site.",
             "updated": 1622029162278,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Nunca utilice su carpeta de Superalgos para almacenar archivos personales, ya que toda la carpeta, salvo las pocas excepciones mencionadas arriba, están sujetas a ser enviadas a través de internet a un sitio público.",
+                    "text": "Nunca utilice su carpeta de JulioBotPro para almacenar archivos personales, ya que toda la carpeta, salvo las pocas excepciones mencionadas arriba, están sujetas a ser enviadas a través de internet a un sitio público.",
                     "updated": 1633175880707
                 },
                 {
                     "language": "DE",
-                    "text": "Verwenden Sie niemals Ihren Superalgos-Ordner, um persönliche Dateien zu speichern, da der gesamte Ordner, mit Ausnahme der wenigen oben erwähnten Ausnahmen, über das Internet an eine öffentliche Website gesendet werden kann.",
+                    "text": "Verwenden Sie niemals Ihren JulioBotPro-Ordner, um persönliche Dateien zu speichern, da der gesamte Ordner, mit Ausnahme der wenigen oben erwähnten Ausnahmen, über das Internet an eine öffentliche Website gesendet werden kann.",
                     "updated": 1636810844509
                 },
                 {
                     "language": "RU",
-                    "text": "Никогда не используйте папку Superalgos для хранения личных файлов, так как вся папка, за исключением нескольких упомянутых выше исключений, может быть отправлена ​​через Интернет на общедоступный сайт.",
+                    "text": "Никогда не используйте папку JulioBotPro для хранения личных файлов, так как вся папка, за исключением нескольких упомянутых выше исключений, может быть отправлена ​​через Интернет на общедоступный сайт.",
                     "updated": 1637947145035
                 },
                 {
                     "language": "TR",
-                    "text": "Uyarı: Superalgos klasörünüzü asla kişisel dosyalarınızı depolamak için kullanmayın, çünkü tüm klasör ancak yukarıda belirtilen birkaç istisna hariç İnternet üzerinden genel bir siteye gönderilebilir.",
+                    "text": "Uyarı: JulioBotPro klasörünüzü asla kişisel dosyalarınızı depolamak için kullanmayın, çünkü tüm klasör ancak yukarıda belirtilen birkaç istisna hariç İnternet üzerinden genel bir siteye gönderilebilir.",
                     "updated": 1644219998415
                 }
             ]
@@ -404,21 +404,21 @@
         },
         {
             "style": "List",
-            "text": "github.createPullRequest: creates a Pull Request at the Superalgos repository, or add commits to an existing Pull Request.",
+            "text": "github.createPullRequest: creates a Pull Request at the JulioBotPro repository, or add commits to an existing Pull Request.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "github.createPullRequest: erstellt einen Pull Request im Superalgos Repository, oder fügt Commits zu einem bestehenden Pull Request hinzu.",
+                    "text": "github.createPullRequest: erstellt einen Pull Request im JulioBotPro Repository, oder fügt Commits zu einem bestehenden Pull Request hinzu.",
                     "updated": 1636812305579
                 },
                 {
                     "language": "RU",
-                    "text": "github.createPullRequest: создает Pull Request в репозитории Superalgos или добавляет коммиты в существующий Pull Request.",
+                    "text": "github.createPullRequest: создает Pull Request в репозитории JulioBotPro или добавляет коммиты в существующий Pull Request.",
                     "updated": 1637947616979
                 },
                 {
                     "language": "TR",
-                    "text": "github.createPullRequest: Superalgos deposunda bir Çekme İsteği oluşturur veya mevcut bir Çekme İsteğine taahhütler ekler.",
+                    "text": "github.createPullRequest: JulioBotPro deposunda bir Çekme İsteği oluşturur veya mevcut bir Çekme İsteğine taahhütler ekler.",
                     "updated": 1644222279591
                 }
             ]
@@ -468,22 +468,22 @@
         },
         {
             "style": "List",
-            "text": "Git Authentication: The first time you run this command, Git will open a pop up window that will ask you for your Github.com credentials. This happens only once. Git will use these credentials to push the commit to your Superalgos fork at Github.com.",
+            "text": "Git Authentication: The first time you run this command, Git will open a pop up window that will ask you for your Github.com credentials. This happens only once. Git will use these credentials to push the commit to your JulioBotPro fork at Github.com.",
             "updated": 1610909551187,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Git Authentication: Wenn Sie diesen Befehl zum ersten Mal ausführen, öffnet Git ein Popup-Fenster, in dem Sie nach Ihren Github.com-Anmeldedaten gefragt werden. Dies geschieht nur einmal. Git verwendet diese Anmeldedaten, um den commit an Ihren Superalgos-Fork auf Github.com zu übertragen.",
+                    "text": "Git Authentication: Wenn Sie diesen Befehl zum ersten Mal ausführen, öffnet Git ein Popup-Fenster, in dem Sie nach Ihren Github.com-Anmeldedaten gefragt werden. Dies geschieht nur einmal. Git verwendet diese Anmeldedaten, um den commit an Ihren JulioBotPro-Fork auf Github.com zu übertragen.",
                     "updated": 1636812477503
                 },
                 {
                     "language": "RU",
-                    "text": "Git Authentication: при первом запуске этой команды Git откроет всплывающее окно, в котором вас попросят ввести учетные данные Github.com. Это случается только один раз. Git будет использовать эти учетные данные для отправки фиксации на ваш форк Superalgos на Github.com.",
+                    "text": "Git Authentication: при первом запуске этой команды Git откроет всплывающее окно, в котором вас попросят ввести учетные данные Github.com. Это случается только один раз. Git будет использовать эти учетные данные для отправки фиксации на ваш форк JulioBotPro на Github.com.",
                     "updated": 1637947689722
                 },
                 {
                     "language": "TR",
-                    "text": "Git Kimlik Doğrulaması: Bu komutu ilk çalıştırdığınızda Git, sizden Github.com kimlik bilgilerinizi isteyecek bir açılır pencere açacaktır. Bu sadece bir kez olur. Git, bu kimlik bilgilerini Github.com'da Superalgos çatalınızın taahhüdünü zorlamak için kullanacaktır.",
+                    "text": "Git Kimlik Doğrulaması: Bu komutu ilk çalıştırdığınızda Git, sizden Github.com kimlik bilgilerinizi isteyecek bir açılır pencere açacaktır. Bu sadece bir kez olur. Git, bu kimlik bilgilerini Github.com'da JulioBotPro çatalınızın taahhüdünü zorlamak için kullanacaktır.",
                     "updated": 1644222399198
                 }
             ]
@@ -602,7 +602,7 @@
                 },
                 {
                     "language": "RU",
-                    "text": "Если вы не можете найти узел с помощью поля поиска, возможно, он не существует в активном рабочем пространстве. Иерархия API включена по умолчанию только в рабочее пространство Getting Started («Начало работы»). Вы можете создать новую иерархию API из узла Other Hierarchies в иерархии проекта Superalgos.",
+                    "text": "Если вы не можете найти узел с помощью поля поиска, возможно, он не существует в активном рабочем пространстве. Иерархия API включена по умолчанию только в рабочее пространство Getting Started («Начало работы»). Вы можете создать новую иерархию API из узла Other Hierarchies в иерархии проекта JulioBotPro.",
                     "updated": 1637947958205
                 },
                 {
@@ -788,22 +788,22 @@
         },
         {
             "style": "Important",
-            "text": "If you didn't install the latest version of Git before installing Superalgos, then that is likely the reason the authentication is not working. The latest version of Git is required.",
+            "text": "If you didn't install the latest version of Git before installing JulioBotPro, then that is likely the reason the authentication is not working. The latest version of Git is required.",
             "updated": 1610910817057,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Wenn Sie vor der Installation von Superalgos nicht die neueste Version von Git installiert haben, dann ist das wahrscheinlich der Grund, warum die Authentifizierung nicht funktioniert. Die neueste Version von Git ist erforderlich.",
+                    "text": "Wenn Sie vor der Installation von JulioBotPro nicht die neueste Version von Git installiert haben, dann ist das wahrscheinlich der Grund, warum die Authentifizierung nicht funktioniert. Die neueste Version von Git ist erforderlich.",
                     "updated": 1636813687527
                 },
                 {
                     "language": "RU",
-                    "text": "Если вы не установили последнюю версию Git перед установкой Superalgos, то, скорее всего, это причина того, что аутентификация не работает. Требуется последняя версия Git.",
+                    "text": "Если вы не установили последнюю версию Git перед установкой JulioBotPro, то, скорее всего, это причина того, что аутентификация не работает. Требуется последняя версия Git.",
                     "updated": 1637948211168
                 },
                 {
                     "language": "TR",
-                    "text": "Önemli: Superalgos'u yüklemeden önce Git'in en son sürümünü yüklemediyseniz, kimlik doğrulamanın çalışmamasının nedeni bu olabilir. Git'in en son sürümü gerekli.",
+                    "text": "Önemli: JulioBotPro'u yüklemeden önce Git'in en son sürümünü yüklemediyseniz, kimlik doğrulamanın çalışmamasının nedeni bu olabilir. Git'in en son sürümü gerekli.",
                     "updated": 1644223028575
                 }
             ]

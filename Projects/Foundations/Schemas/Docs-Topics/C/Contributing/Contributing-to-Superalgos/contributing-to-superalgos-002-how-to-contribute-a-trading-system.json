@@ -1,5 +1,5 @@
 {
-    "topic": "Contributing to Superalgos",
+    "topic": "Contributing to JulioBotPro",
     "pageNumber": 2,
     "type": "How to Contribute a Trading System",
     "definition": {
@@ -344,7 +344,7 @@
         },
         {
             "style": "Json",
-            "text": "docs.add Topic to Superalgos: Community Trading Systems->BTC-USDT - Strategy Name",
+            "text": "docs.add Topic to JulioBotPro: Community Trading Systems->BTC-USDT - Strategy Name",
             "updated": 1613588675025
         },
         {

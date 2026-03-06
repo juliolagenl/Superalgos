@@ -3,22 +3,22 @@
     "pageNumber": 7,
     "type": "Trading Signal Integration within Trading System",
     "definition": {
-        "text": "Trading Signals intergrate seamlessly into Superalgos Trading Systems ",
+        "text": "Trading Signals intergrate seamlessly into JulioBotPro Trading Systems ",
         "updated": 1642565193708,
         "translations": [
             {
                 "language": "RU",
-                "text": "Торговые сигналы легко интегрируются в торговые системы Superalgos",
+                "text": "Торговые сигналы легко интегрируются в торговые системы JulioBotPro",
                 "updated": 1645625474439
             },
             {
                 "language": "TR",
-                "text": "Özet: Ticaret ( Trading ) Sinyalleri, Superalgos Ticaret Sistemlerine sorunsuz bir şekilde entegre olur",
+                "text": "Özet: Ticaret ( Trading ) Sinyalleri, JulioBotPro Ticaret Sistemlerine sorunsuz bir şekilde entegre olur",
                 "updated": 1646297648279
             },
             {
                 "language": "DE",
-                "text": "Handelssignale (Trading Signals) fügen sich nahtlos in Superalgos Handels (Trading) -Systeme ein",
+                "text": "Handelssignale (Trading Signals) fügen sich nahtlos in JulioBotPro Handels (Trading) -Systeme ein",
                 "updated": 1674677218846
             }
         ]
@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The actual node structure of trading signals can be thought of as an extension of a Trading System. If you are unfamiliar with Trading Systems in Superalgos you can read this topic to learn more about how they work and what they can do.  ",
+            "text": "The actual node structure of trading signals can be thought of as an extension of a Trading System. If you are unfamiliar with Trading Systems in JulioBotPro you can read this topic to learn more about how they work and what they can do.  ",
             "updated": 1642565142346,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Фактическая узловая структура торговых сигналов может рассматриваться как расширение торговой системы. Если вы не знакомы с торговыми системами в Superalgos, вы можете прочитать эту тему, чтобы узнать больше о том, как они работают и что они могут делать.",
+                    "text": "Фактическая узловая структура торговых сигналов может рассматриваться как расширение торговой системы. Если вы не знакомы с торговыми системами в JulioBotPro, вы можете прочитать эту тему, чтобы узнать больше о том, как они работают и что они могут делать.",
                     "updated": 1645625503086
                 },
                 {
                     "language": "TR",
-                    "text": "Ticaret sinyallerinin gerçek düğüm yapısı, bir Ticaret Sisteminin ( Trading System ) bir uzantısı olarak düşünülebilir. Superalgos'taki Ticaret Sistemlerine aşina değilseniz, nasıl çalıştıkları ve neler yapabilecekleri hakkında daha fazla bilgi edinmek için bu konuyu okuyabilirsiniz.",
+                    "text": "Ticaret sinyallerinin gerçek düğüm yapısı, bir Ticaret Sisteminin ( Trading System ) bir uzantısı olarak düşünülebilir. JulioBotPro'taki Ticaret Sistemlerine aşina değilseniz, nasıl çalıştıkları ve neler yapabilecekleri hakkında daha fazla bilgi edinmek için bu konuyu okuyabilirsiniz.",
                     "updated": 1646297749656
                 },
                 {
                     "language": "DE",
-                    "text": "Die eigentliche Knotenstruktur von Handelssignalen kann als eine Erweiterung eines Handelssystems (Trading System) betrachtet werden. Wenn Sie mit den Handels (Trading) -Systemen in Superalgos nicht vertraut sind, können Sie dieses Thema nachlesen, um mehr darüber zu erfahren, wie sie funktionieren und was sie tun können.",
+                    "text": "Die eigentliche Knotenstruktur von Handelssignalen kann als eine Erweiterung eines Handelssystems (Trading System) betrachtet werden. Wenn Sie mit den Handels (Trading) -Systemen in JulioBotPro nicht vertraut sind, können Sie dieses Thema nachlesen, um mehr darüber zu erfahren, wie sie funktionieren und was sie tun können.",
                     "updated": 1674677234586
                 }
             ]

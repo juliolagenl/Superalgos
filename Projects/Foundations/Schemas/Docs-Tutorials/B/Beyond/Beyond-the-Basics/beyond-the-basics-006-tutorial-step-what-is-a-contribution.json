@@ -271,44 +271,44 @@
         },
         {
             "style": "List",
-            "text": "Blogging about Superalgos and spreading the word.",
+            "text": "Blogging about JulioBotPro and spreading the word.",
             "updated": 1610717040985,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Recensire Superalgos nei vari blog e social",
+                    "text": "Recensire JulioBotPro nei vari blog e social",
                     "updated": 1619632764021,
                     "style": "List"
                 },
                 {
                     "language": "ES",
-                    "text": "Bloguear sobre Superalgos y correr la voz.",
+                    "text": "Bloguear sobre JulioBotPro y correr la voz.",
                     "updated": 1628119048711,
                     "style": "List"
                 },
                 {
                     "language": "DE",
-                    "text": "Über Superalgos bloggen und das Wort verbreiten.",
+                    "text": "Über JulioBotPro bloggen und das Wort verbreiten.",
                     "updated": 1634820349026
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos hakkında blog yazmak, sosyal medyada onu daha bilinir hale getirebilmek için çalışmak.",
+                    "text": "JulioBotPro hakkında blog yazmak, sosyal medyada onu daha bilinir hale getirebilmek için çalışmak.",
                     "updated": 1639868777936
                 },
                 {
                     "language": "RU",
-                    "text": "Ведение блога о Superalgos и распространение информации.",
+                    "text": "Ведение блога о JulioBotPro и распространение информации.",
                     "updated": 1640155056460
                 },
                 {
                     "language": "ID",
-                    "text": "Membuat blog tentang Superalgos dan memberitahu orang lain.",
+                    "text": "Membuat blog tentang JulioBotPro dan memberitahu orang lain.",
                     "updated": 1668502591838
                 },
                 {
                     "language": "NL",
-                    "text": "Bloggen over Superalgos en de boodschap verspreiden.",
+                    "text": "Bloggen over JulioBotPro en de boodschap verspreiden.",
                     "updated": 1669573609815
                 }
             ]

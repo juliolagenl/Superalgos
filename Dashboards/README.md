@@ -1,5 +1,5 @@
 # Dashboards App Overview
-The Superalgos Dashboards App seeks to offer a flexible solution to the growing data visualization needs of the Superalgos ecosystem.
+The JulioBotPro Dashboards App seeks to offer a flexible solution to the growing data visualization needs of the JulioBotPro ecosystem.
 
 The basic philosophy of the app approaches this from two directions:
 
@@ -11,10 +11,10 @@ The second direction the Dashboards app approaches data visualization is by prov
 
 The current version of the Dashboards app can accept any valid JSON object via websocket. Meaning that there is complete freedom to collect, send, and display almost any desired data in the app!
 
-All of the data that is sent to the Dashboards app is then made available to the dashboards UI in a unified object. Meaning that there are no restrictions on what data can be displayed on a particular dashboard. For example, a user could build a dashboard that displays data coming from the Platform and a Network Node on the same dashboard. This opens the door to creating dashboards limited only by the imagination of the Superalgos community!
+All of the data that is sent to the Dashboards app is then made available to the dashboards UI in a unified object. Meaning that there are no restrictions on what data can be displayed on a particular dashboard. For example, a user could build a dashboard that displays data coming from the Platform and a Network Node on the same dashboard. This opens the door to creating dashboards limited only by the imagination of the JulioBotPro community!
 
 # Usage
-There are no additional steps to install the Dashboards app other than running an updated instance of Superalgos from the develop branch.
+There are no additional steps to install the Dashboards app other than running an updated instance of JulioBotPro from the develop branch.
 
 The most basic usage of the app is to run:
 ```sh
@@ -103,7 +103,7 @@ At this point in development, adding a new dashboard requires some techincal cod
 
 1. **Create a New Vue Component**
 
-The first step to adding a new dashboard is to create a vue component that will contain all the logic for your new dashboard. To do this open `Superalgos\Dashboards\UI\vueComponentsSource\views\`.  You will see all the current dashboard components within this folder. Make a new file within this folder that looks like this: 
+The first step to adding a new dashboard is to create a vue component that will contain all the logic for your new dashboard. To do this open `JulioBotPro\Dashboards\UI\vueComponentsSource\views\`.  You will see all the current dashboard components within this folder. Make a new file within this folder that looks like this:
 ```sh
 MyNewDashboardView.vue
 ```
@@ -117,7 +117,7 @@ Next copy this basic template into your new vue component. This code will serve 
     <img class="image" :src="dashboardIcon">
     <h2><strong>This is my new Dashboard!</strong></h2>
     <br/>
-    <span>The purpose of this app is to help make visualizing and accessing data from Superalgos a breeze.</span>
+    <span>The purpose of this app is to help make visualizing and accessing data from JulioBotPro a breeze.</span>
   </div>
 </template>
 
@@ -157,7 +157,7 @@ Next copy this basic template into your new vue component. This code will serve 
 
 3. **Add New Dashboard to Index**
 
-The final step is to add your new dashboard to the index.  Open the index file found at `Superalgos\Dashboards\UI\vueComponentsSource\router\index.js`. First add an import statment to pull your new dashboard into the index file like this"
+The final step is to add your new dashboard to the index.  Open the index file found at `JulioBotPro\Dashboards\UI\vueComponentsSource\router\index.js`. First add an import statment to pull your new dashboard into the index file like this"
 ```js
 import MyNewDashboardView from '../views/MyNewDashboardView.vue'
 ```
@@ -234,7 +234,7 @@ This function can then be fed to children components of the dashboard to display
 
 ## How to Add a New UI Component
 
-New components can be added within the `Superalgos\Dashboards\UI\vueComponentsSource\components` folder. This is where building blocks for dashboards will live as the library of components grows. To start a new component simply create a new vue file named after your new component. For example: `myNewComponent.vue`.
+New components can be added within the `JulioBotPro\Dashboards\UI\vueComponentsSource\components` folder. This is where building blocks for dashboards will live as the library of components grows. To start a new component simply create a new vue file named after your new component. For example: `myNewComponent.vue`.
 
 You can then learn the basics of building Single File Components using online tutorials or [this offical documentation](https://vuejs.org/guide/scaling-up/sfc.html). The beauty of single file components is that you can then create your new piece of UI that will be totally standalone able to be added into any number of dashboards!
 

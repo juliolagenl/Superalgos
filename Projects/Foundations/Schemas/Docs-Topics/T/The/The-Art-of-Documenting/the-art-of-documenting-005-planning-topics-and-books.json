@@ -118,48 +118,48 @@
         },
         {
             "style": "Text",
-            "text": "The main book in the Docs is the User Manual. This book covers all the aspects of the Superalgos Platform that involve the individual use of the system for individual traders.",
+            "text": "The main book in the Docs is the User Manual. This book covers all the aspects of the JulioBotPro Platform that involve the individual use of the system for individual traders.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Главная книга в документации - это Руководство пользователя. Эта книга охватывает все аспекты платформы Superalgos, связанные с индивидуальным использованием системы для отдельных трейдеров.",
+                    "text": "Главная книга в документации - это Руководство пользователя. Эта книга охватывает все аспекты платформы JulioBotPro, связанные с индивидуальным использованием системы для отдельных трейдеров.",
                     "updated": 1670680460398
                 },
                 {
                     "language": "DE",
-                    "text": "Das wichtigste Buch in den Docs ist das Benutzerhandbuch (User Manual). Dieses Buch deckt alle Aspekte der Superalgos Plattform ab, die die individuelle Nutzung des Systems für einzelne Trader betreffen.",
+                    "text": "Das wichtigste Buch in den Docs ist das Benutzerhandbuch (User Manual). Dieses Buch deckt alle Aspekte der JulioBotPro Plattform ab, die die individuelle Nutzung des Systems für einzelne Trader betreffen.",
                     "updated": 1681840113160
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "If the feature or project you're documenting involves functionality directly related to trading automation using the Superalgos Platform, chances are that the content should end up enriching the User Manual book.",
+            "text": "If the feature or project you're documenting involves functionality directly related to trading automation using the JulioBotPro Platform, chances are that the content should end up enriching the User Manual book.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Если функция или проект, который вы документируете, включает функциональность, непосредственно связанную с автоматизацией торговли с использованием платформы Superalgos, есть вероятность, что содержание должно в конечном итоге обогатить книгу \"Руководство пользователя\".",
+                    "text": "Если функция или проект, который вы документируете, включает функциональность, непосредственно связанную с автоматизацией торговли с использованием платформы JulioBotPro, есть вероятность, что содержание должно в конечном итоге обогатить книгу \"Руководство пользователя\".",
                     "updated": 1670680477209
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn die Funktion oder das Projekt, das Sie dokumentieren, eine Funktionalität beinhaltet, die direkt mit der Handelsautomatisierung auf der Superalgos-Plattform zusammenhängt, ist es wahrscheinlich, dass der Inhalt das Benutzerhandbuch (User Manual) bereichern wird.",
+                    "text": "Wenn die Funktion oder das Projekt, das Sie dokumentieren, eine Funktionalität beinhaltet, die direkt mit der Handelsautomatisierung auf der JulioBotPro-Plattform zusammenhängt, ist es wahrscheinlich, dass der Inhalt das Benutzerhandbuch (User Manual) bereichern wird.",
                     "updated": 1681840144800
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "If, on the other hand, the functionality involves other uses of the Superalgos Platform, like Governance, for instance, or is about collaborative uses of the platform, then chances are the content belongs to other existing books or a new book altogether.",
+            "text": "If, on the other hand, the functionality involves other uses of the JulioBotPro Platform, like Governance, for instance, or is about collaborative uses of the platform, then chances are the content belongs to other existing books or a new book altogether.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Если, с другой стороны, функциональность включает в себя другие виды использования платформы Superalgos, например, управление, или касается совместного использования платформы, то есть шанс, что содержание относится к другим существующим книгам или вообще к новой книге.",
+                    "text": "Если, с другой стороны, функциональность включает в себя другие виды использования платформы JulioBotPro, например, управление, или касается совместного использования платформы, то есть шанс, что содержание относится к другим существующим книгам или вообще к новой книге.",
                     "updated": 1670680493365
                 },
                 {
                     "language": "DE",
-                    "text": "Handelt es sich hingegen um andere Funktionen der Superalgos-Plattform, wie z. B. Governance, oder geht es um die kollaborative Nutzung der Plattform, dann ist es wahrscheinlich, dass der Inhalt zu anderen bestehenden Büchern oder zu einem neuen Buch insgesamt gehört.",
+                    "text": "Handelt es sich hingegen um andere Funktionen der JulioBotPro-Plattform, wie z. B. Governance, oder geht es um die kollaborative Nutzung der Plattform, dann ist es wahrscheinlich, dass der Inhalt zu anderen bestehenden Büchern oder zu einem neuen Buch insgesamt gehört.",
                     "updated": 1681840154878
                 }
             ]
@@ -265,16 +265,16 @@
         },
         {
             "style": "List",
-            "text": "The first page describes the few theoretical concepts and the main elements that make up the experience of engaging with the Superalgos Platform.",
+            "text": "The first page describes the few theoretical concepts and the main elements that make up the experience of engaging with the JulioBotPro Platform.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "На первой странице описаны несколько теоретических концепций и основные элементы, из которых складывается опыт взаимодействия с платформой Superalgos.",
+                    "text": "На первой странице описаны несколько теоретических концепций и основные элементы, из которых складывается опыт взаимодействия с платформой JulioBotPro.",
                     "updated": 1670680701963
                 },
                 {
                     "language": "DE",
-                    "text": "Auf der ersten Seite werden die wenigen theoretischen Konzepte und die wichtigsten Elemente beschrieben, die den Umgang mit der Superalgos-Plattform ausmachen.",
+                    "text": "Auf der ersten Seite werden die wenigen theoretischen Konzepte und die wichtigsten Elemente beschrieben, die den Umgang mit der JulioBotPro-Plattform ausmachen.",
                     "updated": 1681840358566
                 }
             ]
@@ -345,16 +345,16 @@
         },
         {
             "style": "Note",
-            "text": "These pages complete the overview of other high-level concepts that are particular to the workings of the Superalgos Platform.",
+            "text": "These pages complete the overview of other high-level concepts that are particular to the workings of the JulioBotPro Platform.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Эти страницы завершают обзор других высокоуровневых концепций, которые являются специфическими для работы платформы Superalgos.",
+                    "text": "Эти страницы завершают обзор других высокоуровневых концепций, которые являются специфическими для работы платформы JulioBotPro.",
                     "updated": 1670680769475
                 },
                 {
                     "language": "DE",
-                    "text": "Diese Seiten ergänzen den Überblick über andere grundlegende Konzepte, die für die Funktionsweise der Superalgos-Plattform besonders wichtig sind.",
+                    "text": "Diese Seiten ergänzen den Überblick über andere grundlegende Konzepte, die für die Funktionsweise der JulioBotPro-Plattform besonders wichtig sind.",
                     "updated": 1681842125219
                 }
             ]

@@ -38,16 +38,16 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos allows you to receive webhook notifications from TradingView or any other system supporting webhooks. You may use this feature to turn notifications into signals upon which you may act from within your strategies.",
+            "text": "JulioBotPro allows you to receive webhook notifications from TradingView or any other system supporting webhooks. You may use this feature to turn notifications into signals upon which you may act from within your strategies.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos позволяет вам получать уведомления по webhook от TradingView или любой другой системы, поддерживающей webhooks. Вы можете использовать эту функцию для превращения уведомлений в сигналы, по которым вы можете действовать в своих стратегиях.",
+                    "text": "JulioBotPro позволяет вам получать уведомления по webhook от TradingView или любой другой системы, поддерживающей webhooks. Вы можете использовать эту функцию для превращения уведомлений в сигналы, по которым вы можете действовать в своих стратегиях.",
                     "updated": 1640422172686
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos ermöglicht es Ihnen, Webhook-Benachrichtigungen von TradingView oder jedem anderen System, das Webhooks unterstützt, zu empfangen. Sie können diese Funktion nutzen, um Benachrichtigungen in Signale zu verwandeln, auf die Sie innerhalb Ihrer Strategien reagieren können.",
+                    "text": "JulioBotPro ermöglicht es Ihnen, Webhook-Benachrichtigungen von TradingView oder jedem anderen System, das Webhooks unterstützt, zu empfangen. Sie können diese Funktion nutzen, um Benachrichtigungen in Signale zu verwandeln, auf die Sie innerhalb Ihrer Strategien reagieren können.",
                     "updated": 1648667449713
                 }
             ]
@@ -139,16 +139,16 @@
         },
         {
             "style": "Text",
-            "text": "The rest of this page describes the set up process and how to use webhook notifications from within Superalgos.",
+            "text": "The rest of this page describes the set up process and how to use webhook notifications from within JulioBotPro.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Остальная часть этой страницы описывает процесс настройки и как использовать уведомления webhook из Superalgos.",
+                    "text": "Остальная часть этой страницы описывает процесс настройки и как использовать уведомления webhook из JulioBotPro.",
                     "updated": 1640422410179
                 },
                 {
                     "language": "DE",
-                    "text": "Der Rest dieser Seite beschreibt den Einrichtungsprozess und die Verwendung von Webhook-Benachrichtigungen innerhalb von Superalgos.",
+                    "text": "Der Rest dieser Seite beschreibt den Einrichtungsprozess und die Verwendung von Webhook-Benachrichtigungen innerhalb von JulioBotPro.",
                     "updated": 1648667722012
                 }
             ]
@@ -198,16 +198,16 @@
         },
         {
             "style": "Text",
-            "text": "Before setting up the actual signal at the corresponding provider, you may run a quick local test that will help you familiarize with how Superalgos handles webhooks.",
+            "text": "Before setting up the actual signal at the corresponding provider, you may run a quick local test that will help you familiarize with how JulioBotPro handles webhooks.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Перед настройкой реального сигнала у соответствующего провайдера вы можете провести быстрый локальный тест, который поможет вам ознакомиться с тем, как Superalgos работает с webhook.",
+                    "text": "Перед настройкой реального сигнала у соответствующего провайдера вы можете провести быстрый локальный тест, который поможет вам ознакомиться с тем, как JulioBotPro работает с webhook.",
                     "updated": 1640431812464
                 },
                 {
                     "language": "DE",
-                    "text": "Bevor Sie das eigentliche Signal beim entsprechenden Anbieter einrichten, können Sie einen schnellen lokalen Test durchführen, der Ihnen hilft, sich mit dem Umgang von Superalgos mit Webhooks vertraut zu machen.",
+                    "text": "Bevor Sie das eigentliche Signal beim entsprechenden Anbieter einrichten, können Sie einen schnellen lokalen Test durchführen, der Ihnen hilft, sich mit dem Umgang von JulioBotPro mit Webhooks vertraut zu machen.",
                     "updated": 1648667857413
                 }
             ]
@@ -333,16 +333,16 @@
         },
         {
             "style": "Success",
-            "text": "By doing this, you are simulating being Trading View's server and sending the message in the exact same way they would do it, to the Superalgos Client you are running. ",
+            "text": "By doing this, you are simulating being Trading View's server and sending the message in the exact same way they would do it, to the JulioBotPro Client you are running. ",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Делая это, вы имитируете, что являетесь сервером Trading View и отправляете сообщение точно так же, как это бы сделал он, на запущенный вами Superalgos Client.",
+                    "text": "Делая это, вы имитируете, что являетесь сервером Trading View и отправляете сообщение точно так же, как это бы сделал он, на запущенный вами JulioBotPro Client.",
                     "updated": 1640432055266
                 },
                 {
                     "language": "DE",
-                    "text": "Auf diese Weise simulieren Sie, dass Sie der Server von Trading View sind und die Nachricht genau so an den Superalgos-Client senden, wie dieser es tun würde.",
+                    "text": "Auf diese Weise simulieren Sie, dass Sie der Server von Trading View sind und die Nachricht genau so an den JulioBotPro-Client senden, wie dieser es tun würde.",
                     "updated": 1648668083601
                 }
             ]
@@ -683,7 +683,7 @@
         },
         {
             "style": "Json",
-            "text": " Data-Storage\\Project\\Superalgos\\Data-Mine\\Masters\\Webhooks\\Exchange-Id\\Market\\Output\\External-Signals\\Single-File\n",
+            "text": " Data-Storage\\Project\\JulioBotPro\\Data-Mine\\Masters\\Webhooks\\Exchange-Id\\Market\\Output\\External-Signals\\Single-File\n",
             "updated": 1615371100856
         },
         {
@@ -705,7 +705,7 @@
         },
         {
             "style": "Json",
-            "text": "Data-Storage\\Project\\Superalgos\\Data-Mine\\Masters\\Webhooks\\binance\\BTC-USDT\\Output\\External-Signals\\Single-File",
+            "text": "Data-Storage\\Project\\JulioBotPro\\Data-Mine\\Masters\\Webhooks\\binance\\BTC-USDT\\Output\\External-Signals\\Single-File",
             "updated": 1615371017985
         },
         {
@@ -1326,7 +1326,7 @@
         },
         {
             "style": "Javascript",
-            "text": "Data-Storage\\Project\\Superalgos\\Data-Mine\\Masters\\Webhooks",
+            "text": "Data-Storage\\Project\\JulioBotPro\\Data-Mine\\Masters\\Webhooks",
             "updated": 1615381701627
         },
         {
@@ -1558,16 +1558,16 @@
         },
         {
             "style": "Text",
-            "text": "What we can tell you regarding this, is that the Superalgos Client is running a very simple http server at the port configured at the Environment.js file.",
+            "text": "What we can tell you regarding this, is that the JulioBotPro Client is running a very simple http server at the port configured at the Environment.js file.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Что мы можем сказать вам по этому поводу, так это то, что Superalgos Client запускает очень простой http-сервер на порту, настроенном в файле Environment.js.",
+                    "text": "Что мы можем сказать вам по этому поводу, так это то, что JulioBotPro Client запускает очень простой http-сервер на порту, настроенном в файле Environment.js.",
                     "updated": 1640434693370
                 },
                 {
                     "language": "DE",
-                    "text": "Was wir Ihnen diesbezüglich sagen können, ist, dass der Superalgos Client einen sehr einfachen http-Server an dem in der Environment.js-Datei konfigurierten Port betreibt.",
+                    "text": "Was wir Ihnen diesbezüglich sagen können, ist, dass der JulioBotPro Client einen sehr einfachen http-Server an dem in der Environment.js-Datei konfigurierten Port betreibt.",
                     "updated": 1648669831083
                 }
             ]

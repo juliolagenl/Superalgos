@@ -18,8 +18,8 @@
 
 <script>
     import Drawer from './components/Drawer.vue'
-    import logo from "./assets/superalgos-logo-white.png"
-    import background from "./assets/superalgos-header-background.png"
+    import logo from "./assets/juliobotpro-logo-white.png"
+    import background from "./assets/juliobotpro-header-background.png"
 
     export default {
         components: { Drawer },
@@ -113,7 +113,7 @@
         width:100vw;      
         z-index:200;  
         height:50spx;  
-        background-image: url('~./assets/superalgos-header-background.png');
+        background-image: url('~./assets/juliobotpro-header-background.png');
         display: flex; 
     }
 

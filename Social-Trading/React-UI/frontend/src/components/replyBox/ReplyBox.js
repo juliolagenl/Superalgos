@@ -1,7 +1,7 @@
 import React, {useState} from "react";
 import {useSelector} from 'react-redux';
 import {Avatar, Button, Stack, TextField} from "@mui/material";
-import pic from "../../images/superalgos.png";
+import pic from "../../images/juliobotpro.png";
 import {createReply} from "../../api/post.httpService";
 import {STATUS_OK} from "../../api/httpConfig";
 import "./ReplyBox.css"

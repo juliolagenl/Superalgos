@@ -3,22 +3,22 @@
     "pageNumber": "1",
     "type": "Gov Error - Pull Requests Not Processed",
     "definition": {
-        "text": "There was a problem trying to process the pull requests at the Superalgos repository",
+        "text": "There was a problem trying to process the pull requests at the JulioBotPro repository",
         "updated": 1611129378492,
         "translations": [
             {
                 "language": "DE",
-                "text": "Es gab ein Problem bei der Bearbeitung der Pull Requests im Superalgos Repository",
+                "text": "Es gab ein Problem bei der Bearbeitung der Pull Requests im JulioBotPro Repository",
                 "updated": 1638746677069
             },
             {
                 "language": "RU",
-                "text": "Возникла проблема при попытке обработать запросы на извлечение (\"pull request\") в репозитории Superalgos",
+                "text": "Возникла проблема при попытке обработать запросы на извлечение (\"pull request\") в репозитории JulioBotPro",
                 "updated": 1645627422470
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos deposundaki çekme isteklerini işlemeye çalışırken bir sorun oluştu",
+                "text": "Özet: JulioBotPro deposundaki çekme isteklerini işlemeye çalışırken bir sorun oluştu",
                 "updated": 1646742445215
             }
         ]

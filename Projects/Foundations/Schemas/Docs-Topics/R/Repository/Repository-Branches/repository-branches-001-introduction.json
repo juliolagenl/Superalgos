@@ -3,22 +3,22 @@
     "pageNumber": "1",
     "type": "Introduction",
     "definition": {
-        "text": "The Superalgos Repository has 4 main branches, each one with it's own purpose: Master, Develop, Plugins-Docs and Next-Version.",
+        "text": "The JulioBotPro Repository has 4 main branches, each one with it's own purpose: Master, Develop, Plugins-Docs and Next-Version.",
         "updated": 1622467436519,
         "translations": [
             {
                 "language": "RU",
-                "text": "Репозиторий Superalgos имеет 4 основные ветки, каждая из которых имеет свое назначение: Master, Develop, Plugins-Docs и Next-Version.",
+                "text": "Репозиторий JulioBotPro имеет 4 основные ветки, каждая из которых имеет свое назначение: Master, Develop, Plugins-Docs и Next-Version.",
                 "updated": 1640352962983
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos Deposu, her birinin kendi amacı olan 4 ana dalı vardır: Master, Develop, Plugins-Docs ve Next-Version.",
+                "text": "Özet: JulioBotPro Deposu, her birinin kendi amacı olan 4 ana dalı vardır: Master, Develop, Plugins-Docs ve Next-Version.",
                 "updated": 1650621802726
             },
             {
                 "language": "DE",
-                "text": "Das Superalgos Repository hat 4 Hauptzweige, jeder mit seinem eigenen Zweck: Master, Develop, Plugins-Docs und Next-Version. ",
+                "text": "Das JulioBotPro Repository hat 4 Hauptzweige, jeder mit seinem eigenen Zweck: Master, Develop, Plugins-Docs und Next-Version. ",
                 "updated": 1689530632920
             }
         ]

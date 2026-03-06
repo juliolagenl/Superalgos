@@ -25,8 +25,8 @@ function newFoundationsTopSpace() {
         backgroundImage = new Image()
         logoImage = new Image()
 
-        loadImage('superalgos-header-background', backgroundImage)
-        loadImage('superalgos-header-logo', logoImage)
+        loadImage('juliobotpro-header-background', backgroundImage)
+        loadImage('juliobotpro-header-logo', logoImage)
 
         function loadImage(name, image) {
             const PATH = 'Images/'

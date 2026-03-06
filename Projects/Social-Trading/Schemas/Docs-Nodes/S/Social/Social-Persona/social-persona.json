@@ -1,12 +1,12 @@
 {
     "type": "Social Persona",
     "definition": {
-        "text": "The Social Persona node holds the definition for a profile to be used on the Superalgos Desktop app.",
+        "text": "The Social Persona node holds the definition for a profile to be used on the JulioBotPro Desktop app.",
         "updated": 1643982084387,
         "translations": [
             {
                 "language": "TR",
-                "text": "Sosyal Persona düğümü, Superalgos Masaüstü uygulamasında kullanılacak bir profilin tanımını tutar.",
+                "text": "Sosyal Persona düğümü, JulioBotPro Masaüstü uygulamasında kullanılacak bir profilin tanımını tutar.",
                 "updated": 1654396553521
             }
         ]

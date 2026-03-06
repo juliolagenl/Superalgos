@@ -139,7 +139,7 @@ exports.newBitcoinFactoryUtilitiesMiscellaneous = function newBitcoinFactoryUtil
 
             const axios = require("axios")
             axios
-                .post('http://' + BOT_CONFIG.targetSuperalgosHost + ':' + BOT_CONFIG.targetSuperalgosHttpPort + '/Bitcoin-Factory', params)
+                .post('http://' + BOT_CONFIG.targetJulioBotProHost + ':' + BOT_CONFIG.targetJulioBotProHttpPort + '/Bitcoin-Factory', params)
                 .then(res => {
                     if (res.data.result === 'Ok') {
                         resolve(res.data.userProfileFIleList)
@@ -148,9 +148,9 @@ exports.newBitcoinFactoryUtilitiesMiscellaneous = function newBitcoinFactoryUtil
                     }
                 })
                 .catch(error => {
-                    const errorMessage = 'Could not reach the Superalgos Platform with the configured host and port in order to get the User Profile File List. Please check that Superalgos is running at the specified location.'
-                    SA.logger.error('Checking with Superalgos...', 'http://' + BOT_CONFIG.targetSuperalgosHost + ':' + BOT_CONFIG.targetSuperalgosHttpPort )
-                    SA.logger.error('Could not check with Superalgos. Had this error: ' + error)
+                    const errorMessage = 'Could not reach the JulioBotPro Platform with the configured host and port in order to get the User Profile File List. Please check that JulioBotPro is running at the specified location.'
+                    SA.logger.error('Checking with JulioBotPro...', 'http://' + BOT_CONFIG.targetJulioBotProHost + ':' + BOT_CONFIG.targetJulioBotProHttpPort )
+                    SA.logger.error('Could not check with JulioBotPro. Had this error: ' + error)
                     SA.logger.error(errorMessage)
                     reject(errorMessage)
                 })
@@ -169,7 +169,7 @@ exports.newBitcoinFactoryUtilitiesMiscellaneous = function newBitcoinFactoryUtil
 
             const axios = require("axios")
             axios
-                .post('http://' + BOT_CONFIG.targetSuperalgosHost + ':' + BOT_CONFIG.targetSuperalgosHttpPort + '/Bitcoin-Factory', params)
+                .post('http://' + BOT_CONFIG.targetJulioBotProHost + ':' + BOT_CONFIG.targetJulioBotProHttpPort + '/Bitcoin-Factory', params)
                 .then(res => {
                     if (res.data.result === 'Ok') {
                         resolve(res.data.userProfilePluginFile)
@@ -178,7 +178,7 @@ exports.newBitcoinFactoryUtilitiesMiscellaneous = function newBitcoinFactoryUtil
                     }
                 })
                 .catch(error => {
-                    SA.logger.error('Checking with Superalgos...', 'Could not check with Superalgos. Had this error: ' + error)
+                    SA.logger.error('Checking with JulioBotPro...', 'Could not check with JulioBotPro. Had this error: ' + error)
                     reject()
                 })
         }
@@ -210,10 +210,10 @@ exports.newBitcoinFactoryUtilitiesMiscellaneous = function newBitcoinFactoryUtil
                 timeFrameLabel: timeFrameLabel
             }
             //console.time('getIndicatorFile')
-            SA.logger.info('Requesting file to Superalgos...', dataMine, indicator, product, timeFrameLabel)
+            SA.logger.info('Requesting file to JulioBotPro...', dataMine, indicator, product, timeFrameLabel)
             const axios = require("axios")
             axios
-                .post('http://' + BOT_CONFIG.targetSuperalgosHost + ':' + BOT_CONFIG.targetSuperalgosHttpPort + '/Bitcoin-Factory', params)
+                .post('http://' + BOT_CONFIG.targetJulioBotProHost + ':' + BOT_CONFIG.targetJulioBotProHttpPort + '/Bitcoin-Factory', params)
                 .then(res => {
                     if (res.data.result === 'Ok') {
                         //console.timeEnd('getIndicatorFile')
@@ -224,7 +224,7 @@ exports.newBitcoinFactoryUtilitiesMiscellaneous = function newBitcoinFactoryUtil
                     }
                 })
                 .catch(error => {
-                    SA.logger.error('Error trying to get an indicator file from Superalgos...', ' error: ' + error)
+                    SA.logger.error('Error trying to get an indicator file from JulioBotPro...', ' error: ' + error)
                     reject()
                 })
         }

@@ -34,26 +34,26 @@
     "paragraphs": [
         {
             "style": "Callout",
-            "text": "The point to take home is that Superalgos proposes granular definitions of orders set up within execution algorithms, which in turn are built into strategies, as the way to program both simple and complex execution logic.",
+            "text": "The point to take home is that JulioBotPro proposes granular definitions of orders set up within execution algorithms, which in turn are built into strategies, as the way to program both simple and complex execution logic.",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Der springende Punkt ist, dass Superalgos granulare Definitionen von Aufträgen innerhalb von Ausführungsalgorithmen vorschlägt, die wiederum in Strategien eingebaut sind, um sowohl einfache als auch komplexe Ausführungslogik zu programmieren.",
+                    "text": "Der springende Punkt ist, dass JulioBotPro granulare Definitionen von Aufträgen innerhalb von Ausführungsalgorithmen vorschlägt, die wiederum in Strategien eingebaut sind, um sowohl einfache als auch komplexe Ausführungslogik zu programmieren.",
                     "updated": 1639398494473
                 },
                 {
                     "language": "TR",
-                    "text": "Ana nokta, Superalgos'un hem basit hem de karmaşık yürütme mantığını programlamanın bir yolu olarak, sırayla stratejilere yerleştirilen yürütme algoritmaları içinde oluşturulan siparişlerin ayrıntılı tanımlarını önermesidir.",
+                    "text": "Ana nokta, JulioBotPro'un hem basit hem de karmaşık yürütme mantığını programlamanın bir yolu olarak, sırayla stratejilere yerleştirilen yürütme algoritmaları içinde oluşturulan siparişlerin ayrıntılı tanımlarını önermesidir.",
                     "updated": 1641746531047
                 },
                 {
                     "language": "RU",
-                    "text": "Суть в том, что Superalgos предлагает гранулированные определения ордеров, установленных в алгоритмах исполнения, которые, в свою очередь, встроены в стратегии, как способ программирования как простой, так и сложной логики исполнения.",
+                    "text": "Суть в том, что JulioBotPro предлагает гранулированные определения ордеров, установленных в алгоритмах исполнения, которые, в свою очередь, встроены в стратегии, как способ программирования как простой, так и сложной логики исполнения.",
                     "updated": 1642779658421
                 },
                 {
                     "language": "ES",
-                    "text": "El punto a tener en cuenta es que Superalgos propone definiciones granulares de órdenes establecidas dentro de algoritmos de ejecución, que a su vez se incorporan a las estrategias, como la forma de programar una lógica de ejecución tanto simple como compleja.",
+                    "text": "El punto a tener en cuenta es que JulioBotPro propone definiciones granulares de órdenes establecidas dentro de algoritmos de ejecución, que a su vez se incorporan a las estrategias, como la forma de programar una lógica de ejecución tanto simple como compleja.",
                     "updated": 1680804770224
                 }
             ]

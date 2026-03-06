@@ -1,27 +1,27 @@
 {
     "type": "API Map",
     "definition": {
-        "text": "An API Map represents the mapping of an API so that is can be consumed by bots within Superalgos. API Maps are created by users and shared as Plugins so that any other community member can use them with their bots. ",
+        "text": "An API Map represents the mapping of an API so that is can be consumed by bots within JulioBotPro. API Maps are created by users and shared as Plugins so that any other community member can use them with their bots. ",
         "updated": 1621016177698,
         "translations": [
             {
                 "language": "ES",
-                "text": "Un API Map representa el mapeo de una API para que pueda ser consumida por bots dentro de Superalgos. API Maps Son creados por los usuarios y compartidos como Plugins para que cualquier otro miembro de la comunidad pueda usarlos con sus bots.",
+                "text": "Un API Map representa el mapeo de una API para que pueda ser consumida por bots dentro de JulioBotPro. API Maps Son creados por los usuarios y compartidos como Plugins para que cualquier otro miembro de la comunidad pueda usarlos con sus bots.",
                 "updated": 1628046227514
             },
             {
                 "language": "DE",
-                "text": "Eine API-Map stellt das Mapping einer API dar, so dass sie von Bots innerhalb von Superalgos genutzt werden kann. API Maps werden von Nutzern erstellt und als Plugins geteilt, so dass jedes andere Community-Mitglied sie mit seinen Bots nutzen kann.",
+                "text": "Eine API-Map stellt das Mapping einer API dar, so dass sie von Bots innerhalb von JulioBotPro genutzt werden kann. API Maps werden von Nutzern erstellt und als Plugins geteilt, so dass jedes andere Community-Mitglied sie mit seinen Bots nutzen kann.",
                 "updated": 1637407347172
             },
             {
                 "language": "RU",
-                "text": "API Map представляет собой сопоставление API, которое может использоваться ботами в Superalgos. Карты API создаются пользователями и передаются как плагины, так что любой другой член сообщества может использовать их со своими ботами.",
+                "text": "API Map представляет собой сопоставление API, которое может использоваться ботами в JulioBotPro. Карты API создаются пользователями и передаются как плагины, так что любой другой член сообщества может использовать их со своими ботами.",
                 "updated": 1638625736372
             },
             {
                 "language": "TR",
-                "text": "Bir API Haritası, Superalgos içindeki botlar tarafından tüketilebilmesi için bir API'nin eşlenmesini temsil eder. API Haritaları, kullanıcılar tarafından oluşturulur ve Eklentiler olarak paylaşılır, böylece diğer herhangi bir topluluk üyesi onları botlarıyla kullanabilir.",
+                "text": "Bir API Haritası, JulioBotPro içindeki botlar tarafından tüketilebilmesi için bir API'nin eşlenmesini temsil eder. API Haritaları, kullanıcılar tarafından oluşturulur ve Eklentiler olarak paylaşılır, böylece diğer herhangi bir topluluk üyesi onları botlarıyla kullanabilir.",
                 "updated": 1652019189720
             }
         ]

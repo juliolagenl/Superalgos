@@ -48,22 +48,22 @@
         },
         {
             "style": "Text",
-            "text": "Most Bots in Superalgos are run by the Task Server and implement a Main Loop. At each loop execution, bots do their job and at the end they go to sleep. ",
+            "text": "Most Bots in JulioBotPro are run by the Task Server and implement a Main Loop. At each loop execution, bots do their job and at the end they go to sleep. ",
             "updated": 1622218637972,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Die meisten Bots in Superalgos werden vom Task Server ausgeführt und implementieren eine Hauptschleife. Bei jeder Schleifenausführung erledigen die Bots ihre Aufgabe und gehen am Ende in eine art \"Schlaf\" (wie ein Ruhezustand Modus) bis die Schleife wieder ausgeführt wird.",
+                    "text": "Die meisten Bots in JulioBotPro werden vom Task Server ausgeführt und implementieren eine Hauptschleife. Bei jeder Schleifenausführung erledigen die Bots ihre Aufgabe und gehen am Ende in eine art \"Schlaf\" (wie ein Ruhezustand Modus) bis die Schleife wieder ausgeführt wird.",
                     "updated": 1634847458538
                 },
                 {
                     "language": "RU",
-                    "text": "Большинство ботов в Superalgos запускаются сервером задач Task Server и реализуют основной цикл Main Loop. При выполнении каждого цикла боты выполняют свою работу и в конце засыпают.",
+                    "text": "Большинство ботов в JulioBotPro запускаются сервером задач Task Server и реализуют основной цикл Main Loop. При выполнении каждого цикла боты выполняют свою работу и в конце засыпают.",
                     "updated": 1639412976422
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'taki çoğu Bot, Görev Sunucusu ( Task Server ) tarafından çalıştırılır ve bir Ana Döngü ( Main Loop ) uygular. Her döngü yürütmede, botlar işlerini yapar ve sonunda uyurlar.",
+                    "text": "JulioBotPro'taki çoğu Bot, Görev Sunucusu ( Task Server ) tarafından çalıştırılır ve bir Ana Döngü ( Main Loop ) uygular. Her döngü yürütmede, botlar işlerini yapar ve sonunda uyurlar.",
                     "updated": 1645903454385
                 }
             ]

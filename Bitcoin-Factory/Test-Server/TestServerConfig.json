@@ -1,7 +1,7 @@
 {
   "networkCodeName": "Testnet",
-  "targetSuperalgosHost": "localhost",
-  "targetSuperalgosHttpPort": 34248,
+  "targetJulioBotProHost": "localhost",
+  "targetJulioBotProHttpPort": 34248,
   "serverInstanceName": "Server Name Here",
   "timeSeriesFile": {
     "labels": [

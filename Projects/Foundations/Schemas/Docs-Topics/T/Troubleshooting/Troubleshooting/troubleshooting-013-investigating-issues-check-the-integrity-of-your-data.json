@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Your PC may have been forcefully shut down or you may have closed the console running the Superalgos backend while running a data-mining operation. Such situations may cause some data to become corrupt.",
+            "text": "Your PC may have been forcefully shut down or you may have closed the console running the JulioBotPro backend while running a data-mining operation. Such situations may cause some data to become corrupt.",
             "updated": 1611515685392,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Возможно, ваш компьютер был принудительно выключен или вы закрыли консоль, на которой запущен бэкэнд Superalgos, во время выполнения операции по добыче данных. Такие ситуации могут привести к повреждению некоторых данных.",
+                    "text": "Возможно, ваш компьютер был принудительно выключен или вы закрыли консоль, на которой запущен бэкэнд JulioBotPro, во время выполнения операции по добыче данных. Такие ситуации могут привести к повреждению некоторых данных.",
                     "updated": 1640539062497
                 },
                 {
                     "language": "TR",
-                    "text": "Bilgisayarınız zorla kapatılmış olabilir veya bir veri madenciliği işlemi yürütürken Superalgos arka ucunu çalıştıran konsolu kapatmış olabilirsiniz. Bu tür durumlar bazı verilerin bozulmasına neden olabilir.",
+                    "text": "Bilgisayarınız zorla kapatılmış olabilir veya bir veri madenciliği işlemi yürütürken JulioBotPro arka ucunu çalıştıran konsolu kapatmış olabilirsiniz. Bu tür durumlar bazı verilerin bozulmasına neden olabilir.",
                     "updated": 1647870481215
                 },
                 {
                     "language": "DE",
-                    "text": "Möglicherweise wurde Ihr PC gewaltsam heruntergefahren oder Sie haben die Konsole, auf der das Superalgos-Backend läuft, geschlossen, während eine Data-Mining-Operation lief. Solche Situationen können dazu führen, dass einige Daten beschädigt werden.",
+                    "text": "Möglicherweise wurde Ihr PC gewaltsam heruntergefahren oder Sie haben die Konsole, auf der das JulioBotPro-Backend läuft, geschlossen, während eine Data-Mining-Operation lief. Solche Situationen können dazu führen, dass einige Daten beschädigt werden.",
                     "updated": 1678648692485
                 }
             ]

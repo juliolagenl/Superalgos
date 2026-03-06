@@ -3,30 +3,30 @@
     "pageNumber": "6",
     "type": "Gov Message - Automated User Profile Contribute Done",
     "definition": {
-        "text": "Your user profile was uploaded to your Superalgos Fork and a Pull Request was submitted to the main Superalgos repository.",
+        "text": "Your user profile was uploaded to your JulioBotPro Fork and a Pull Request was submitted to the main JulioBotPro repository.",
         "updated": 1611002547907,
         "translations": [
             {
                 "language": "ID",
-                "text": "Kontribusi anda telah terupload ke Superalgos Fork dan Pull Request telah dikirim ke penyimpanan utama Superalgos.",
+                "text": "Kontribusi anda telah terupload ke JulioBotPro Fork dan Pull Request telah dikirim ke penyimpanan utama JulioBotPro.",
                 "updated": 1613861035790,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "Tus contribuciones se cargaron en tu Superalgos Fork y tu Pull Request fue enviado al repositorio principal de Superalgos.",
+                "text": "Tus contribuciones se cargaron en tu JulioBotPro Fork y tu Pull Request fue enviado al repositorio principal de JulioBotPro.",
                 "updated": 1628207320785,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Ihre Beiträge wurden in Ihren Superalgos Fork hochgeladen und ein Pull Request wurde an das Haupt-Repository von Superalgos gesendet.",
+                "text": "Ihre Beiträge wurden in Ihren JulioBotPro Fork hochgeladen und ein Pull Request wurde an das Haupt-Repository von JulioBotPro gesendet.",
                 "updated": 1634163888387,
                 "style": "Definition"
             },
             {
                 "language": "TR",
-                "text": "Katkılarınız Superalgos Çatalınıza yüklendi ve ana Superalgos deposuna bir Çekme Talebi gönderildi.",
+                "text": "Katkılarınız JulioBotPro Çatalınıza yüklendi ve ana JulioBotPro deposuna bir Çekme Talebi gönderildi.",
                 "updated": 1635576753406
             }
         ]

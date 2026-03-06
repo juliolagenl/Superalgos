@@ -1,21 +1,21 @@
 {
     "type": "Twitter Bot",
     "definition": {
-        "text": "The Twitter Bot allows Superalgos to send messages to Twitter.",
+        "text": "The Twitter Bot allows JulioBotPro to send messages to Twitter.",
         "translations": [
             {
                 "language": "RU",
-                "text": "Twitter Bot позволяет Superalgos отправлять сообщения в Twitter.",
+                "text": "Twitter Bot позволяет JulioBotPro отправлять сообщения в Twitter.",
                 "updated": 1645194638938
             },
             {
                 "language": "TR",
-                "text": "Twitter Botu, Superalgos'un Twitter'a mesaj göndermesini sağlar.",
+                "text": "Twitter Botu, JulioBotPro'un Twitter'a mesaj göndermesini sağlar.",
                 "updated": 1654396460658
             },
             {
                 "language": "DE",
-                "text": "Der Twitter-Bot ermöglicht es Superalgos, Nachrichten an Twitter zu senden.",
+                "text": "Der Twitter-Bot ermöglicht es JulioBotPro, Nachrichten an Twitter zu senden.",
                 "updated": 1705957511509
             }
         ]

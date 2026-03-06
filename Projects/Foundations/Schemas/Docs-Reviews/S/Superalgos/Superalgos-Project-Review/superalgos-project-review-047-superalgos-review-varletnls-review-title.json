@@ -1,7 +1,7 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 47,
-    "type": "Superalgos Review - VarletNLs Review Title",
+    "type": "JulioBotPro Review - VarletNLs Review Title",
     "definition": {
         "text": "Write a summary for this review page.",
         "translations": [
@@ -20,17 +20,17 @@
     "paragraphs": [
         {
             "style": "List",
-            "text": "Superalgos has great potention, it processes crypto decisions so much faster than you even can do manually.",
+            "text": "JulioBotPro has great potention, it processes crypto decisions so much faster than you even can do manually.",
             "updated": 1665846455208,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos hat großes Potenzial, es verarbeitet Krypto-Entscheidungen so viel schneller, als man es manuell tun kann.",
+                    "text": "JulioBotPro hat großes Potenzial, es verarbeitet Krypto-Entscheidungen so viel schneller, als man es manuell tun kann.",
                     "updated": 1687642063258
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'un büyük bir potansiyeli var, kripto kararlarını manuel olarak bile yapabileceğinizden çok daha hızlı işliyor.",
+                    "text": "JulioBotPro'un büyük bir potansiyeli var, kripto kararlarını manuel olarak bile yapabileceğinizden çok daha hızlı işliyor.",
                     "updated": 1696017739880
                 }
             ]

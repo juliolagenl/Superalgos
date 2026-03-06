@@ -1,22 +1,22 @@
 {
     "type": "Feature Formula",
     "definition": {
-        "text": "A formula that allows users to specify an input value of a Data Feature, using any of the Data Structures provided by Superalgos to access indicators.",
+        "text": "A formula that allows users to specify an input value of a Data Feature, using any of the Data Structures provided by JulioBotPro to access indicators.",
         "updated": 1615896367911,
         "translations": [
             {
                 "language": "RU",
-                "text": "Формула, которая позволяет пользователям указать входное значение характеристики данных, используя любую из структур данных, предоставляемых Superalgos для доступа к показателям.",
+                "text": "Формула, которая позволяет пользователям указать входное значение характеристики данных, используя любую из структур данных, предоставляемых JulioBotPro для доступа к показателям.",
                 "updated": 1645247949249
             },
             {
                 "language": "TR",
-                "text": "Kullanıcıların, göstergelere erişmek için Superalgos tarafından sağlanan Veri Yapılarından herhangi birini kullanarak bir Veri Özelliğinin giriş değerini belirtmelerine olanak tanıyan bir formül.",
+                "text": "Kullanıcıların, göstergelere erişmek için JulioBotPro tarafından sağlanan Veri Yapılarından herhangi birini kullanarak bir Veri Özelliğinin giriş değerini belirtmelerine olanak tanıyan bir formül.",
                 "updated": 1654397114503
             },
             {
                 "language": "DE",
-                "text": "Eine Formel, die es dem Benutzer ermöglicht, einen Eingabewert für ein Datenmerkmal (Data Feature) anzugeben und dabei eine der von Superalgos bereitgestellten Datenstrukturen für den Zugriff auf Indikatoren zu verwenden.",
+                "text": "Eine Formel, die es dem Benutzer ermöglicht, einen Eingabewert für ein Datenmerkmal (Data Feature) anzugeben und dabei eine der von JulioBotPro bereitgestellten Datenstrukturen für den Zugriff auf Indikatoren zu verwenden.",
                 "updated": 1707239610955
             }
         ]

@@ -3,7 +3,7 @@
     "pageNumber": 4,
     "type": "Tutorial Step - Free For Everyone?",
     "definition": {
-        "text": "Superalgos is a Community project! We make the software available to everyone free-of-charge, but we do ask for something in return... your help!",
+        "text": "JulioBotPro is a Community project! We make the software available to everyone free-of-charge, but we do ask for something in return... your help!",
         "updated": 1610713937383,
         "icon": {
             "name": "help",
@@ -12,39 +12,39 @@
         "translations": [
             {
                 "language": "IT",
-                "text": "Superalgos è un progetto basato sulla Community! Rendiamo il software disponibile a tutti gratuitamente, ma chiediamo qualcosa in cambio...il tuo aiuto!",
+                "text": "JulioBotPro è un progetto basato sulla Community! Rendiamo il software disponibile a tutti gratuitamente, ma chiediamo qualcosa in cambio...il tuo aiuto!",
                 "updated": 1619631895640,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "¡Superalgos es un proyecto comunitario! Ponemos el software a disposición de todos de forma gratuita, pero pedimos algo a cambio ... ¡Tu ayuda!",
+                "text": "¡JulioBotPro es un proyecto comunitario! Ponemos el software a disposición de todos de forma gratuita, pero pedimos algo a cambio ... ¡Tu ayuda!",
                 "updated": 1628114247399,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Superalgos ist ein Community-Projekt! Wir stellen die Software für jeden kostenlos zur Verfügung, aber wir bitten um eine Gegenleistung... Ihre Hilfe!",
+                "text": "JulioBotPro ist ein Community-Projekt! Wir stellen die Software für jeden kostenlos zur Verfügung, aber wir bitten um eine Gegenleistung... Ihre Hilfe!",
                 "updated": 1634819982808
             },
             {
                 "language": "TR",
-                "text": "Superalgos bir Topluluk projesidir! Yazılımı ücretsiz olarak herkesin kullanımına sunuyoruz, ancak karşılığında bir şey istiyoruz... Yardımınız!",
+                "text": "JulioBotPro bir Topluluk projesidir! Yazılımı ücretsiz olarak herkesin kullanımına sunuyoruz, ancak karşılığında bir şey istiyoruz... Yardımınız!",
                 "updated": 1669616835486
             },
             {
                 "language": "RU",
-                "text": "Superalgos - это проект сообщества! Мы предоставляем программное обеспечение всем желающим бесплатно, но мы просим кое-что взамен... вашу помощь!",
+                "text": "JulioBotPro - это проект сообщества! Мы предоставляем программное обеспечение всем желающим бесплатно, но мы просим кое-что взамен... вашу помощь!",
                 "updated": 1640154468349
             },
             {
                 "language": "ID",
-                "text": "Superalgos adalah Proyek Community! Kami membuat software secara gratis untuk semua orang, Tetapi kami meminta imbal balik yaitu... bantuanmu!",
+                "text": "JulioBotPro adalah Proyek Community! Kami membuat software secara gratis untuk semua orang, Tetapi kami meminta imbal balik yaitu... bantuanmu!",
                 "updated": 1667872273134
             },
             {
                 "language": "NL",
-                "text": "Superalgos is een Community project! We stellen de software gratis ter beschikking aan iedereen, maar we vragen er wel iets voor terug... jouw hulp!",
+                "text": "JulioBotPro is een Community project! We stellen de software gratis ter beschikking aan iedereen, maar we vragen er wel iets voor terug... jouw hulp!",
                 "updated": 1669573323197
             }
         ]
@@ -52,88 +52,88 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "How can Superalgos be free? What's the catch? We get those questions often! This is the short story...",
+            "text": "How can JulioBotPro be free? What's the catch? We get those questions often! This is the short story...",
             "updated": 1610967035192,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Come fa Superalgos ad essere gratis? Dove sta il trucco? Ecco la storia...",
+                    "text": "Come fa JulioBotPro ad essere gratis? Dove sta il trucco? Ecco la storia...",
                     "updated": 1619631920615,
                     "style": "Text"
                 },
                 {
                     "language": "ES",
-                    "text": "¿Cómo puede ser gratuito Superalgos? ¿Cuál es el truco? ¡Recibimos esas preguntas a menudo! ",
+                    "text": "¿Cómo puede ser gratuito JulioBotPro? ¿Cuál es el truco? ¡Recibimos esas preguntas a menudo! ",
                     "updated": 1628114531768,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Wie kann Superalgos kostenlos sein? Wo ist der Haken? Diese Fragen bekommen wir oft gestellt! Dies ist die kurze Geschichte...",
+                    "text": "Wie kann JulioBotPro kostenlos sein? Wo ist der Haken? Diese Fragen bekommen wir oft gestellt! Dies ist die kurze Geschichte...",
                     "updated": 1634819991250
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos nasıl özgür olabilir? Amaç ne? Bu soruları sık sık alıyoruz! Kısa bir hikaye bu...",
+                    "text": "JulioBotPro nasıl özgür olabilir? Amaç ne? Bu soruları sık sık alıyoruz! Kısa bir hikaye bu...",
                     "updated": 1639861692766
                 },
                 {
                     "language": "RU",
-                    "text": "Как Superalgos может быть бесплатным? В чем подвох? Мы часто получаем эти вопросы! Вот краткая история...",
+                    "text": "Как JulioBotPro может быть бесплатным? В чем подвох? Мы часто получаем эти вопросы! Вот краткая история...",
                     "updated": 1640154503032
                 },
                 {
                     "language": "ID",
-                    "text": "Bagaimana bisa Superalgos ini gratis? Apa yang dicari? Kami sering mendengar pertanyaan itu! Ini cerita singkatnya...",
+                    "text": "Bagaimana bisa JulioBotPro ini gratis? Apa yang dicari? Kami sering mendengar pertanyaan itu! Ini cerita singkatnya...",
                     "updated": 1667872284867
                 },
                 {
                     "language": "NL",
-                    "text": "Hoe kan Superalgos vrij zijn? Wat is het addertje onder het gras? Die vragen krijgen we vaak! Dit is het korte verhaal...",
+                    "text": "Hoe kan JulioBotPro vrij zijn? Wat is het addertje onder het gras? Die vragen krijgen we vaak! Dit is het korte verhaal...",
                     "updated": 1669573340787
                 }
             ]
         },
         {
             "style": "Callout",
-            "text": "Superalgos started with a group of friends joining forces to automate their Bitcoin trading!",
+            "text": "JulioBotPro started with a group of friends joining forces to automate their Bitcoin trading!",
             "updated": 1691083098295,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos è iniziato con un gruppo di amici che hanno unito le forze per automatizzare il loro trading di crypto!",
+                    "text": "JulioBotPro è iniziato con un gruppo di amici che hanno unito le forze per automatizzare il loro trading di crypto!",
                     "updated": 1619631952862,
                     "style": "Callout"
                 },
                 {
                     "language": "ES",
-                    "text": "¡Superalgos comenzó con un grupo de amigos que unieron fuerzas para automatizar crypto trading!",
+                    "text": "¡JulioBotPro comenzó con un grupo de amigos que unieron fuerzas para automatizar crypto trading!",
                     "updated": 1628114508545,
                     "style": "Callout"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos begann mit einer Gruppe von Freunden, die sich zusammentaten, um ihren Kryptohandel zu automatisieren!",
+                    "text": "JulioBotPro begann mit einer Gruppe von Freunden, die sich zusammentaten, um ihren Kryptohandel zu automatisieren!",
                     "updated": 1634820005138
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos, kripto ticaretini otomatikleştirmek için bir grup arkadaşın güçlerini birleştirmesiyle başladı!",
+                    "text": "JulioBotPro, kripto ticaretini otomatikleştirmek için bir grup arkadaşın güçlerini birleştirmesiyle başladı!",
                     "updated": 1639861707759
                 },
                 {
                     "language": "RU",
-                    "text": "Компания Superalgos началась с того, что группа друзей объединила усилия для автоматизации торговли криптовалютами!",
+                    "text": "Компания JulioBotPro началась с того, что группа друзей объединила усилия для автоматизации торговли криптовалютами!",
                     "updated": 1640154520613
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos bermulai dari pertemanan grup yang ingin mengotomatisasi trading crypto mereka!",
+                    "text": "JulioBotPro bermulai dari pertemanan grup yang ingin mengotomatisasi trading crypto mereka!",
                     "updated": 1667872297699
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos begon met een groep vrienden die hun krachten bundelden om hun cryptohandel te automatiseren!",
+                    "text": "JulioBotPro begon met een groep vrienden die hun krachten bundelden om hun cryptohandel te automatiseren!",
                     "updated": 1669573353723
                 }
             ]

@@ -6,7 +6,7 @@ const fatalErrorHelp = () => {
   console.log('* If your device does not have MORE than 8GB of RAM then please use the minMemo option.')
   console.log('* If your OS does not have a user interface, please use the noBrowser option.')
   console.log('')
-  console.log('If you continue having trouble starting the Superalgos Platform Client try:')
+  console.log('If you continue having trouble starting the JulioBotPro Platform Client try:')
   console.log('')
   console.log('node platform minMemo noBrowser')
   return 'fatal error help message displayed'
@@ -23,29 +23,29 @@ const runPlatform = () => {
     process.argv.includes("/h") ||
     process.argv.includes("/help")) {
 
-    console.log('Superalgos')
+    console.log('JulioBotPro')
     console.log('')
     console.log('VERSION:               ' + require('../package.json').version)
     console.log('')
-    console.log('WEB:                   https://www.superalgos.org')
+    console.log('WEB:                   https://www.juliobotpro.org')
     console.log('')
-    console.log('GITHUB:                https://www.github.com/Superalgos')
+    console.log('GITHUB:                https://www.github.com/JulioBotPro')
     console.log('')
-    console.log('TELEGRAM COMMUNITY:    https://t.me/superalgoscommunity')
+    console.log('TELEGRAM COMMUNITY:    https://t.me/juliobotprocommunity')
     console.log('')
     console.log('USAGE:                 node platform [options] [project] [workspace]')
     console.log('')
     console.log('OPTIONS:')
     console.log('')
     console.log('                       help:        Optional. Use it to see this helpful information.')
-    console.log('                       noBrowser:   Optional. Use it to launch Superalgos Platform Client only. The Superalgos Platform UI will not be loaded.')
+    console.log('                       noBrowser:   Optional. Use it to launch JulioBotPro Platform Client only. The JulioBotPro Platform UI will not be loaded.')
     console.log('                       minMemo:     Optional. Use it when your hardware has less than 8 Gb or memory.')
-    console.log('                       demoMode:    Optional. Use it to launch Superalgos in Demo Mode. Users will be able to use the UI but not run Tasks.')
+    console.log('                       demoMode:    Optional. Use it to launch JulioBotPro in Demo Mode. Users will be able to use the UI but not run Tasks.')
     console.log('PROJECT:               The name of the project to load on startup. (use with workspace)')
     console.log('')
     console.log('WORKSPACE:             The name of the workspace to load on startup.')
     console.log('')
-    console.log('If you are getting errors while trying to run the Superalgos Platform Client, consider this:')
+    console.log('If you are getting errors while trying to run the JulioBotPro Platform Client, consider this:')
 
     return 'help message has been displayed'
   }
@@ -62,13 +62,13 @@ const runPlatform = () => {
     options = {
         stdio: 'inherit'
     }
-    console.log("Total RAM available for Superalgos is ....................... 512 MB")
+    console.log("Total RAM available for JulioBotPro is ....................... 512 MB")
   } else {
     options = {
         execArgv: [maxOldSpaceSize],
         stdio: 'inherit'
     }
-    console.log("Total RAM available for Superalgos is ....................... " + (optimalRAM / 1024).toFixed(2) + " GB")
+    console.log("Total RAM available for JulioBotPro is ....................... " + (optimalRAM / 1024).toFixed(2) + " GB")
     console.log('')
     console.log('If you would like to enable less RAM than that, use the minMemo flag. Note: RAM will be allocated only if needed.')
   }
@@ -104,7 +104,7 @@ const runPlatform = () => {
         return 'client running'
     } catch (err) {
         console.log('')
-        console.log('Failed to create Superalgos Platform Client Process.')
+        console.log('Failed to create JulioBotPro Platform Client Process.')
         console.log('')
 
         fatalErrorHelp()

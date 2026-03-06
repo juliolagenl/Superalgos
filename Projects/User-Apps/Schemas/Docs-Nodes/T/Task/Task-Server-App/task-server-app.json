@@ -29,28 +29,28 @@
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bir görev sunucusu için kimlik tanımlamak, mevcut Kullanıcı Profilinin (USer Profile) Superalgos Platformunun bir örneğini Superalgos Eşler Arası Ağına bağlamasını sağlar.",
+                    "text": "Bir görev sunucusu için kimlik tanımlamak, mevcut Kullanıcı Profilinin (USer Profile) JulioBotPro Platformunun bir örneğini JulioBotPro Eşler Arası Ağına bağlamasını sağlar.",
                     "updated": 1666688314644
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "Defining an identity for a task server allows the current User Profile to connect an instance of the Superalgos Platform to the Superalgos Peer to Peer Network.",
+            "text": "Defining an identity for a task server allows the current User Profile to connect an instance of the JulioBotPro Platform to the JulioBotPro Peer to Peer Network.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Определение идентификатора для сервера задач позволяет текущему профилю пользователя подключить экземпляр платформы Superalgos к одноранговой сети Superalgos.",
+                    "text": "Определение идентификатора для сервера задач позволяет текущему профилю пользователя подключить экземпляр платформы JulioBotPro к одноранговой сети JulioBotPro.",
                     "updated": 1645253883937
                 },
                 {
                     "language": "TR",
-                    "text": "Bir görev sunucusu için kimlik tanımlamak, mevcut Kullanıcı Profiline (User Profile) ait Superalgos Platformunun bir örneğini, Superalgos Eşler Arası Ağa bağlar.",
+                    "text": "Bir görev sunucusu için kimlik tanımlamak, mevcut Kullanıcı Profiline (User Profile) ait JulioBotPro Platformunun bir örneğini, JulioBotPro Eşler Arası Ağa bağlar.",
                     "updated": 1666688649228
                 },
                 {
                     "language": "DE",
-                    "text": "Die Definition einer Identität für einen Aufgabenserver ermöglicht es dem aktuellen Benutzerprofil (User Profile), eine Instanz der Superalgos Plattform mit dem Superalgos Peer-to-Peer Netzwerk zu verbinden.",
+                    "text": "Die Definition einer Identität für einen Aufgabenserver ermöglicht es dem aktuellen Benutzerprofil (User Profile), eine Instanz der JulioBotPro Plattform mit dem JulioBotPro Peer-to-Peer Netzwerk zu verbinden.",
                     "updated": 1704577879621
                 }
             ]

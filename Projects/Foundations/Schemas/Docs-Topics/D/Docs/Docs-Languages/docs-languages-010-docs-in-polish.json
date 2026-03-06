@@ -3,12 +3,12 @@
     "pageNumber": "10",
     "type": "Docs In Polish",
     "definition": {
-        "text": "The Docs pages of Superalgos and other projects integrated are originally written in English. The system allows users to search and browse pages in other languages as well, as long as users have previously contributed the corresponding translations.",
+        "text": "The Docs pages of JulioBotPro and other projects integrated are originally written in English. The system allows users to search and browse pages in other languages as well, as long as users have previously contributed the corresponding translations.",
         "updated": 1613820592771,
         "translations": [
             {
                 "language": "PL",
-                "text": "Oryginalna dokumentacja Superalgos i innych zintegrowanych projektów jest napisana w języku angielskim. System pozwala na wyszukiwanie i przeglądanie stron także w innych językach, jeżeli inni użytkownicy przygotowali odpowiednie tłumaczenie.",
+                "text": "Oryginalna dokumentacja JulioBotPro i innych zintegrowanych projektów jest napisana w języku angielskim. System pozwala na wyszukiwanie i przeglądanie stron także w innych językach, jeżeli inni użytkownicy przygotowali odpowiednie tłumaczenie.",
                 "updated": 1634069661035
             }
         ]
@@ -28,11 +28,11 @@
         },
         {
             "style": "Text",
-            "text": "Node types, variable names, the title of pages in the Docs, and a few more elements of Superalgos may not be translated, as they are unique identifiers of the said elements. You will always get those in English.",
+            "text": "Node types, variable names, the title of pages in the Docs, and a few more elements of JulioBotPro may not be translated, as they are unique identifiers of the said elements. You will always get those in English.",
             "translations": [
                 {
                     "language": "PL",
-                    "text": "Niektóre elementy Superalgos nie podlegają tłumaczeniu, ponieważ są unikalnymi identyfikatorami tych elementów. Są to: typy elementów, nazwy zmiennych, tytuły stron w dokumentacji i kilka innych. Występują one zawsze w języku angielskim.",
+                    "text": "Niektóre elementy JulioBotPro nie podlegają tłumaczeniu, ponieważ są unikalnymi identyfikatorami tych elementów. Są to: typy elementów, nazwy zmiennych, tytuły stron w dokumentacji i kilka innych. Występują one zawsze w języku angielskim.",
                     "updated": 1634069562887
                 }
             ]

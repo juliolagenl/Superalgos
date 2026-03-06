@@ -208,7 +208,7 @@ function newEventsServerClient(lanNetworkNode) {
                 if (lanNetworkNode !== undefined) {
                     if (lanNetworkNode.payload !== undefined) {
                         if (lanNetworkNode.payload.uiObject !== undefined) {
-                            lanNetworkNode.payload.uiObject.setErrorMessage('Failed to Connect to Superalgos Platform Client via WebSockets. Retrying in 15 seconds. Check at this node config if the host property has the IP address of the computer running Superalgos Platform Client.')
+                            lanNetworkNode.payload.uiObject.setErrorMessage('Failed to Connect to JulioBotPro Platform Client via WebSockets. Retrying in 15 seconds. Check at this node config if the host property has the IP address of the computer running JulioBotPro Platform Client.')
                         }
                     }
                 }
@@ -217,7 +217,7 @@ function newEventsServerClient(lanNetworkNode) {
             if (lanNetworkNode !== undefined) {
                 if (lanNetworkNode.payload !== undefined) {
                     if (lanNetworkNode.payload.uiObject !== undefined) {
-                        lanNetworkNode.payload.uiObject.setStatus('Connected to Superalgos Platform Client via WebSockets.')
+                        lanNetworkNode.payload.uiObject.setStatus('Connected to JulioBotPro Platform Client via WebSockets.')
                         /**/
                         
                         retryCommandsPhysics()

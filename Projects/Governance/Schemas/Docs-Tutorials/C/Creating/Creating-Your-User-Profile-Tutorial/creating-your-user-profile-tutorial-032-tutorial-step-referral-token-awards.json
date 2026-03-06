@@ -3,7 +3,7 @@
     "pageNumber": 32,
     "type": "Tutorial Step - Referral Token Awards",
     "definition": {
-        "text": "Superalgos is a community-run project, not a VC-funded startup! We count on you helping with word-of-mouth marketing!",
+        "text": "JulioBotPro is a community-run project, not a VC-funded startup! We count on you helping with word-of-mouth marketing!",
         "icon": {
             "name": "tokens-awarded",
             "project": "Governance"
@@ -12,7 +12,7 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "¡Superalgos es un proyecto administrado por la comunidad, no una startup financiada por VC! ¡Contamos con tu ayuda con el marketing de boca en boca!",
+                "text": "¡JulioBotPro es un proyecto administrado por la comunidad, no una startup financiada por VC! ¡Contamos con tu ayuda con el marketing de boca en boca!",
                 "updated": 1630896521389,
                 "style": "Definition"
             },
@@ -23,17 +23,17 @@
             },
             {
                 "language": "DE",
-                "text": "Superalgos ist ein von der Gemeinschaft betriebenes Projekt, kein VC-finanziertes Startup! Wir zählen auf Ihre Hilfe bei der Mund-zu-Mund-Propaganda!",
+                "text": "JulioBotPro ist ein von der Gemeinschaft betriebenes Projekt, kein VC-finanziertes Startup! Wir zählen auf Ihre Hilfe bei der Mund-zu-Mund-Propaganda!",
                 "updated": 1640080438599
             },
             {
                 "language": "TR",
-                "text": "Superalgos, herhangi biri ya da bir şirket tarafından finanse edilen bir proje değil, topluluk tarafından yürütülen bir projedir! Ağızdan ağza pazarlama konusunda bize yardımcı olacağınıza güveniyoruz!",
+                "text": "JulioBotPro, herhangi biri ya da bir şirket tarafından finanse edilen bir proje değil, topluluk tarafından yürütülen bir projedir! Ağızdan ağza pazarlama konusunda bize yardımcı olacağınıza güveniyoruz!",
                 "updated": 1645100205504
             },
             {
                 "language": "ID",
-                "text": "Superalgos merupakan proyek yang dijalankan komunitas, bukan startup yang didanai VC! Kami mengandalkan kamu untuk membantu pemasaran dari mulut ke mulut!",
+                "text": "JulioBotPro merupakan proyek yang dijalankan komunitas, bukan startup yang didanai VC! Kami mengandalkan kamu untuk membantu pemasaran dari mulut ke mulut!",
                 "updated": 1671529004011
             }
         ]
@@ -135,33 +135,33 @@
         },
         {
             "style": "List",
-            "text": "If the people you bring to Superalgos bring people too, you earn for those as well, and for those the latter bring, you earn too!",
+            "text": "If the people you bring to JulioBotPro bring people too, you earn for those as well, and for those the latter bring, you earn too!",
             "updated": 1630681200103,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Si la gente que traes a Superalgos también trae gente, tú también ganas por ellos, y por los que traen estos últimos, ¡tú también ganas!",
+                    "text": "Si la gente que traes a JulioBotPro también trae gente, tú también ganas por ellos, y por los que traen estos últimos, ¡tú también ganas!",
                     "updated": 1630896914087,
                     "style": "List"
                 },
                 {
                     "language": "RU",
-                    "text": "Если люди, которых вы приводите в Superalgos, тоже приводят людей, вы за них тоже зарабатываете, а за тех, кого они приводят, вы тоже зарабатываете!",
+                    "text": "Если люди, которых вы приводите в JulioBotPro, тоже приводят людей, вы за них тоже зарабатываете, а за тех, кого они приводят, вы тоже зарабатываете!",
                     "updated": 1639050994343
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn die Leute, die Sie zu Superalgos bringen, auch Leute mitbringen, verdienen Sie auch für diese, und für die, die diese mitbringen, verdienen Sie auch!",
+                    "text": "Wenn die Leute, die Sie zu JulioBotPro bringen, auch Leute mitbringen, verdienen Sie auch für diese, und für die, die diese mitbringen, verdienen Sie auch!",
                     "updated": 1640080485683
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'a getirdiğiniz insanlar da başkalarını getiriyorsa, onlar için de kazanırsınız, bu böyle sürer gider.",
+                    "text": "JulioBotPro'a getirdiğiniz insanlar da başkalarını getiriyorsa, onlar için de kazanırsınız, bu böyle sürer gider.",
                     "updated": 1645100341305
                 },
                 {
                     "language": "ID",
-                    "text": "Jika orang yang kamu ajak ke Superalgos juga mengajak orang, kamu juga mendapat penghasilan dari mereka, dan dari orang yang dibawa terakhir, kamu juga mendapatkannya!",
+                    "text": "Jika orang yang kamu ajak ke JulioBotPro juga mengajak orang, kamu juga mendapat penghasilan dari mereka, dan dari orang yang dibawa terakhir, kamu juga mendapatkannya!",
                     "updated": 1671529034275
                 }
             ]

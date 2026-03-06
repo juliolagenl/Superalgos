@@ -27,11 +27,11 @@
         },
         {
             "style": "Text",
-            "text": "Doing so requires a lot of computing power - much more than a single person could afford. This is where the strength of the Superalgos Community comes into play: By crowd-sourcing computing power, we are able to continuously test, optimize and extend our prediction models.",
+            "text": "Doing so requires a lot of computing power - much more than a single person could afford. This is where the strength of the JulioBotPro Community comes into play: By crowd-sourcing computing power, we are able to continuously test, optimize and extend our prediction models.",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bunu yapmak çok fazla bilgi işlem gücü gerektirir - tek bir kişinin karşılayabileceğinden çok daha fazlası. İşte bu noktada Superalgos Topluluğu'nun gücü devreye giriyor: Kitle kaynaklı bilgi işlem gücü sayesinde tahmin modellerimizi sürekli olarak test edebiliyor, optimize edebiliyor ve genişletebiliyoruz.",
+                    "text": "Bunu yapmak çok fazla bilgi işlem gücü gerektirir - tek bir kişinin karşılayabileceğinden çok daha fazlası. İşte bu noktada JulioBotPro Topluluğu'nun gücü devreye giriyor: Kitle kaynaklı bilgi işlem gücü sayesinde tahmin modellerimizi sürekli olarak test edebiliyor, optimize edebiliyor ve genişletebiliyoruz.",
                     "updated": 1654394516131,
                     "style": "Text"
                 }
@@ -39,12 +39,12 @@
         },
         {
             "style": "Text",
-            "text": "Bitcoin Factory Programs will reward users who have contributed to these efforts with an allocation of Superalgos Tokens.",
+            "text": "Bitcoin Factory Programs will reward users who have contributed to these efforts with an allocation of JulioBotPro Tokens.",
             "updated": 1653674072019,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bitcoin Factory Programları, bu çabalara katkıda bulunan kullanıcıları Superalgos Token tahsisi ile ödüllendirecektir.",
+                    "text": "Bitcoin Factory Programları, bu çabalara katkıda bulunan kullanıcıları JulioBotPro Token tahsisi ile ödüllendirecektir.",
                     "updated": 1654394522265,
                     "style": "Text"
                 }
@@ -77,11 +77,11 @@
         },
         {
             "style": "Note",
-            "text": "Do you want to learn more about how to get started with the Bitcoin Factory? Check the Readme in the /Bitcoin-Factory subfolder of your Superalgos installation!",
+            "text": "Do you want to learn more about how to get started with the Bitcoin Factory? Check the Readme in the /Bitcoin-Factory subfolder of your JulioBotPro installation!",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bitcoin Factory'ye nasıl başlayacağınız hakkında daha fazla bilgi edinmek ister misiniz? Superalgos kurulumunuzun /Bitcoin-Factory alt klasöründeki Benioku'yu kontrol edin!",
+                    "text": "Bitcoin Factory'ye nasıl başlayacağınız hakkında daha fazla bilgi edinmek ister misiniz? JulioBotPro kurulumunuzun /Bitcoin-Factory alt klasöründeki Benioku'yu kontrol edin!",
                     "updated": 1654394540462,
                     "style": "Note"
                 }

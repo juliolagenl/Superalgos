@@ -1,7 +1,7 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 3,
-    "type": "Tutorial - Welcome to Superalgos!",
+    "type": "Tutorial - Welcome to JulioBotPro!",
     "definition": {
         "icon": {
             "name": "tutorial",
@@ -23,7 +23,7 @@
             },
             {
                 "language": "IT",
-                "text": "Sono un tutorial interattivo, il primo di una serie progettata per rendere più facile la tua introduzione a Superalgos e per insegnarti tutti i concetti base!",
+                "text": "Sono un tutorial interattivo, il primo di una serie progettata per rendere più facile la tua introduzione a JulioBotPro e per insegnarti tutti i concetti base!",
                 "updated": 1614711302828,
                 "style": "Definition"
             },
@@ -52,7 +52,7 @@
             },
             {
                 "language": "TR",
-                "text": "Ben interaktif bir öğreticiyim, Superalgos'u öğrenmenize yardımcı olmak,işinizi  kolaylaştırmak ve size tüm temel bilgileri öğretmek için tasarlanmış bir serinin ilk öğreticisiyim.",
+                "text": "Ben interaktif bir öğreticiyim, JulioBotPro'u öğrenmenize yardımcı olmak,işinizi  kolaylaştırmak ve size tüm temel bilgileri öğretmek için tasarlanmış bir serinin ilk öğreticisiyim.",
                 "updated": 1635575887053
             },
             {
@@ -71,62 +71,62 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "I will get you started, show you the tools that will help you move around comfortably, and help you discover all the cool things that Superalgos may do for you.",
+            "text": "I will get you started, show you the tools that will help you move around comfortably, and help you discover all the cool things that JulioBotPro may do for you.",
             "translations": [
                 {
                     "language": "ID",
-                    "text": "Aku akan membantu kamu memulai, menunjukkan kepada kamu alat yang akan membantu kamu bergerak dengan nyaman, dan membantu kamu menemukan semua hal keren yang dapat dilakukan Superalgos untuk kamu.",
+                    "text": "Aku akan membantu kamu memulai, menunjukkan kepada kamu alat yang akan membantu kamu bergerak dengan nyaman, dan membantu kamu menemukan semua hal keren yang dapat dilakukan JulioBotPro untuk kamu.",
                     "updated": 1640567790510,
                     "style": "Text"
                 },
                 {
                     "language": "ES",
-                    "text": "Te enseñaré los primeros pasos, las herramientas que te ayudarán a moverte cómodamente y te ayudaré a descubrir todas las cosas interesantes que Superalgos puede hacer por ti. ",
+                    "text": "Te enseñaré los primeros pasos, las herramientas que te ayudarán a moverte cómodamente y te ayudaré a descubrir todas las cosas interesantes que JulioBotPro puede hacer por ti. ",
                     "updated": 1667507266748,
                     "style": "Text"
                 },
                 {
                     "language": "IT",
-                    "text": "Ti farò un'introduzione, mostrandoti gli strumenti che ti aiuteranno a prendere confidenza, e ti aiuterò a scoprire tutte le cose grandiose che Superalgos può fare per te.",
+                    "text": "Ti farò un'introduzione, mostrandoti gli strumenti che ti aiuteranno a prendere confidenza, e ti aiuterò a scoprire tutte le cose grandiose che JulioBotPro può fare per te.",
                     "updated": 1614711533001,
                     "style": "Text"
                 },
                 {
                     "language": "FR",
-                    "text": "Je vais vous aider à démarrer, vous montrer les outils qui vous aideront à vous déplacer facilement et vous aider à découvrir toutes les choses intéressantes que Superalgos peut faire pour vous.",
+                    "text": "Je vais vous aider à démarrer, vous montrer les outils qui vous aideront à vous déplacer facilement et vous aider à découvrir toutes les choses intéressantes que JulioBotPro peut faire pour vous.",
                     "updated": 1666252095685,
                     "style": "Text"
                 },
                 {
                     "language": "NL",
-                    "text": "Ik help je op weg, laat je de hulpmiddelen zien om je op weg te helpen en help je alle coole dingen te ontdekken die Superalgos voor je kan doen.",
+                    "text": "Ik help je op weg, laat je de hulpmiddelen zien om je op weg te helpen en help je alle coole dingen te ontdekken die JulioBotPro voor je kan doen.",
                     "updated": 1633850415380,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Ich werde Ihnen die Werkzeuge zeigen, mit denen Sie sich bequem zurechtfinden, und Ihnen helfen, all die coolen Dinge zu entdecken, die Superalgos für Sie tun kann.",
+                    "text": "Ich werde Ihnen die Werkzeuge zeigen, mit denen Sie sich bequem zurechtfinden, und Ihnen helfen, all die coolen Dinge zu entdecken, die JulioBotPro für Sie tun kann.",
                     "updated": 1634159537847,
                     "style": "Text"
                 },
                 {
                     "language": "RU",
-                    "text": "Я помогу вам начать, покажу панель инструментов, с помощью которых Вы сможете комфортно передвигаться и раскрыть все интересные вещи, которые Superalgos может сделать для Вас.",
+                    "text": "Я помогу вам начать, покажу панель инструментов, с помощью которых Вы сможете комфортно передвигаться и раскрыть все интересные вещи, которые JulioBotPro может сделать для Вас.",
                     "updated": 1635449021102
                 },
                 {
                     "language": "TR",
-                    "text": "Başlamanıza yardımcı olacağım, rahatça hareket etmenize yardımcı olacak araçları göstereceğim ve Superalgos'un sizin için yapabileceği tüm harika şeyleri keşfetmenize yardımcı olacağım.",
+                    "text": "Başlamanıza yardımcı olacağım, rahatça hareket etmenize yardımcı olacak araçları göstereceğim ve JulioBotPro'un sizin için yapabileceği tüm harika şeyleri keşfetmenize yardımcı olacağım.",
                     "updated": 1635575910092
                 },
                 {
                     "language": "PL",
-                    "text": "Pomogę Ci zacząć, pokażę Ci narzędzia, które pomogą Ci swobodnie się poruszać i razem odkryjemy wszystkie fajne rzeczy, które Superalgos może dla Ciebie zrobić.",
+                    "text": "Pomogę Ci zacząć, pokażę Ci narzędzia, które pomogą Ci swobodnie się poruszać i razem odkryjemy wszystkie fajne rzeczy, które JulioBotPro może dla Ciebie zrobić.",
                     "updated": 1674749228693
                 },
                 {
                     "language": "PT",
-                    "text": "Vou guiá-lo pela plataforma, mostrar-lhe as ferramentas que o ajudarão a movimentar-se confortavelmente e ajudá-lo a descobrir todas as coisas incríveis que o Superalgos pode fazer por si. ",
+                    "text": "Vou guiá-lo pela plataforma, mostrar-lhe as ferramentas que o ajudarão a movimentar-se confortavelmente e ajudá-lo a descobrir todas as coisas incríveis que o JulioBotPro pode fazer por si. ",
                     "updated": 1713260709853
                 }
             ],
@@ -134,62 +134,62 @@
         },
         {
             "style": "Callout",
-            "text": "Tutorials are the ultimate Superalgos onboarding tool! Starting with Superalgos in any other way is a mistake, as no other resource will get you up to speed faster. You should do all tutorials before trying to implement your own ideas!",
+            "text": "Tutorials are the ultimate JulioBotPro onboarding tool! Starting with JulioBotPro in any other way is a mistake, as no other resource will get you up to speed faster. You should do all tutorials before trying to implement your own ideas!",
             "translations": [
                 {
                     "language": "ID",
-                    "text": "Tutorial adalah alat pengenal Superalgos yang terbaik! Memulai Superalgos dengan cara yang lain adalah kesalahan, karena tidak ada sumber daya lain yang membuat kamu lebih cepat paham. kamu harus melakukan semua tutorial sebelum mencoba menerapkan ide-ide kamu sendiri!",
+                    "text": "Tutorial adalah alat pengenal JulioBotPro yang terbaik! Memulai JulioBotPro dengan cara yang lain adalah kesalahan, karena tidak ada sumber daya lain yang membuat kamu lebih cepat paham. kamu harus melakukan semua tutorial sebelum mencoba menerapkan ide-ide kamu sendiri!",
                     "updated": 1640567959210,
                     "style": "Callout"
                 },
                 {
                     "language": "ES",
-                    "text": "Los tutoriales son la herramienta definitiva para iniciarse en Superalgos. Empezar con Superalgos de cualquier otra manera es un error, ya que ningún otro recurso te pondr�� al día más rápido. ¡Deberías hacer todos los tutoriales antes de intentar implementar tus propias ideas! ",
+                    "text": "Los tutoriales son la herramienta definitiva para iniciarse en JulioBotPro. Empezar con JulioBotPro de cualquier otra manera es un error, ya que ningún otro recurso te pondr�� al día más rápido. ¡Deberías hacer todos los tutoriales antes de intentar implementar tus propias ideas! ",
                     "updated": 1667507315761,
                     "style": "Callout"
                 },
                 {
                     "language": "IT",
-                    "text": "Sono lo strumento definitivo per scoprire Superalgos! Avventurarti alla sua scoperta in qualsiasi altro modo é un errore: nessun altro strumento ti aiuterà a farlo più in fretta. Ti assicuro che risponderò alla maggior parte delle tue domande!",
+                    "text": "Sono lo strumento definitivo per scoprire JulioBotPro! Avventurarti alla sua scoperta in qualsiasi altro modo é un errore: nessun altro strumento ti aiuterà a farlo più in fretta. Ti assicuro che risponderò alla maggior parte delle tue domande!",
                     "updated": 1614711851139,
                     "style": "Callout"
                 },
                 {
                     "language": "FR",
-                    "text": "Les tutoriels sont l'outil ultime d'initiation à Superalgos ! Commencer à utiliser Superalgos d'une autre manière est une erreur, car aucune autre ressource ne vous permettra d'être opérationnel plus rapidement. Vous devriez suivre tous les tutoriels avant d'essayer de mettre en œuvre vos propres idées !",
+                    "text": "Les tutoriels sont l'outil ultime d'initiation à JulioBotPro ! Commencer à utiliser JulioBotPro d'une autre manière est une erreur, car aucune autre ressource ne vous permettra d'être opérationnel plus rapidement. Vous devriez suivre tous les tutoriels avant d'essayer de mettre en œuvre vos propres idées !",
                     "updated": 1666252220226,
                     "style": "Callout"
                 },
                 {
                     "language": "NL",
-                    "text": "Tutorials zijn de ultieme Superalgos kennismakingstool! Op een andere manier Superalgos ontdekken is een vergissing, omdat geen enkel ander hulpmiddel je sneller op weg helpt. Je hoort alle tutorials te doen voordat je jouw eigen ideeën probeert te implementeren!",
+                    "text": "Tutorials zijn de ultieme JulioBotPro kennismakingstool! Op een andere manier JulioBotPro ontdekken is een vergissing, omdat geen enkel ander hulpmiddel je sneller op weg helpt. Je hoort alle tutorials te doen voordat je jouw eigen ideeën probeert te implementeren!",
                     "updated": 1633850814638,
                     "style": "Callout"
                 },
                 {
                     "language": "DE",
-                    "text": "Tutorials sind der beste Start in Superalgos!  Keine andere Ressource wird Sie schneller einarbeiten. Sie sollten alle Tutorials durcharbeiten, bevor Sie versuchen, Ihre eigenen Ideen zu implementieren!",
+                    "text": "Tutorials sind der beste Start in JulioBotPro!  Keine andere Ressource wird Sie schneller einarbeiten. Sie sollten alle Tutorials durcharbeiten, bevor Sie versuchen, Ihre eigenen Ideen zu implementieren!",
                     "updated": 1634159523866,
                     "style": "Callout"
                 },
                 {
                     "language": "RU",
-                    "text": "Это учебное пособие является окончательным инструментом для адаптации в системе Superalgos. Начинать ознакомление с этой системой каким-либо другим образом, является ошибкой, так как никакой другой ресурс не поможет вам ускорить процесс. Вам следовало бы ознакомиться с полным учебным пособием, прежде чем пытаться реализовать свои собственные идеи!",
+                    "text": "Это учебное пособие является окончательным инструментом для адаптации в системе JulioBotPro. Начинать ознакомление с этой системой каким-либо другим образом, является ошибкой, так как никакой другой ресурс не поможет вам ускорить процесс. Вам следовало бы ознакомиться с полным учебным пособием, прежде чем пытаться реализовать свои собственные идеи!",
                     "updated": 1635449358224
                 },
                 {
                     "language": "TR",
-                    "text": "Öğreticiler, Superalgos'un en iyi başlangıç aracıdır! Superalgos'a başka bir şekilde başlamak bir hatadır, çünkü başka hiçbir kaynak sizi daha fazla hızlandıramaz. Kendi fikirlerinizi uygulamaya çalışmadan önce tüm dersleri yapmalısınız!",
+                    "text": "Öğreticiler, JulioBotPro'un en iyi başlangıç aracıdır! JulioBotPro'a başka bir şekilde başlamak bir hatadır, çünkü başka hiçbir kaynak sizi daha fazla hızlandıramaz. Kendi fikirlerinizi uygulamaya çalışmadan önce tüm dersleri yapmalısınız!",
                     "updated": 1669756938735
                 },
                 {
                     "language": "PL",
-                    "text": "Samouczki to najlepsze narzędzia do wejścia w świat Superalgos! Próba poznania Superalgos w inny sposób to błąd - żadne inne narzędzie nie pozwoli Ci zrobić tego szybciej. Powinieneś wykonać wszystkie samouczki zanim zaczniesz próbować implementować swoje pomysły!",
+                    "text": "Samouczki to najlepsze narzędzia do wejścia w świat JulioBotPro! Próba poznania JulioBotPro w inny sposób to błąd - żadne inne narzędzie nie pozwoli Ci zrobić tego szybciej. Powinieneś wykonać wszystkie samouczki zanim zaczniesz próbować implementować swoje pomysły!",
                     "updated": 1674749386824
                 },
                 {
                     "language": "PT",
-                    "text": "Os tutoriais são a melhor forma para a sua introdução ao Superalgos! Começar com o Superalgos de outra forma é um erro, pois nenhum outro recurso o deixará tão bem preparado eficientemente. Deve fazer todos os tutoriais antes de tentar implementar suas próprias ideias!",
+                    "text": "Os tutoriais são a melhor forma para a sua introdução ao JulioBotPro! Começar com o JulioBotPro de outra forma é um erro, pois nenhum outro recurso o deixará tão bem preparado eficientemente. Deve fazer todos os tutoriais antes de tentar implementar suas próprias ideias!",
                     "updated": 1711380618852
                 }
             ],

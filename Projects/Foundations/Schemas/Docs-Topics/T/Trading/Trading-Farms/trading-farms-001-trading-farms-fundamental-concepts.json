@@ -3,17 +3,17 @@
     "pageNumber": "1",
     "type": "Trading Farms - Fundamental Concepts",
     "definition": {
-        "text": "How to set up a flexible and scalable crypto-trading farm running Superalgos distributed on multiple machines. ",
+        "text": "How to set up a flexible and scalable crypto-trading farm running JulioBotPro distributed on multiple machines. ",
         "updated": 1614352880564,
         "translations": [
             {
                 "language": "RU",
-                "text": "Как создать гибкую и масштабируемую ферму криптотрейдинга под управлением Superalgos, распределенную на нескольких машинах.",
+                "text": "Как создать гибкую и масштабируемую ферму криптотрейдинга под управлением JulioBotPro, распределенную на нескольких машинах.",
                 "updated": 1640351665465
             },
             {
                 "language": "DE",
-                "text": "Wie man eine flexible und skalierbare Krypto-Handelsfarm einrichtet, auf der Superalgos verteilt auf mehreren Rechnern läuft.",
+                "text": "Wie man eine flexible und skalierbare Krypto-Handelsfarm einrichtet, auf der JulioBotPro verteilt auf mehreren Rechnern läuft.",
                 "updated": 1678054485679
             }
         ]
@@ -38,16 +38,16 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos is designed for coordinated, flexible, and scalable trading operations.",
+            "text": "JulioBotPro is designed for coordinated, flexible, and scalable trading operations.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos предназначен для скоординированных, гибких и масштабируемых торговых операций.",
+                    "text": "JulioBotPro предназначен для скоординированных, гибких и масштабируемых торговых операций.",
                     "updated": 1640351691594
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos ist für koordinierte, flexible und skalierbare Handelsoperationen konzipiert.",
+                    "text": "JulioBotPro ist für koordinierte, flexible und skalierbare Handelsoperationen konzipiert.",
                     "updated": 1678054509513
                 }
             ]
@@ -133,16 +133,16 @@
         },
         {
             "style": "Success",
-            "text": "A Superalgos Client can become a node in a Network definition if you configure a Network Node with the IP and ports of a certain Superalgos Client.",
+            "text": "A JulioBotPro Client can become a node in a Network definition if you configure a Network Node with the IP and ports of a certain JulioBotPro Client.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Клиент Superalgos может стать узлом в определении сети, если вы настроите узел сети с IP и портами определенного клиента Superalgos.",
+                    "text": "Клиент JulioBotPro может стать узлом в определении сети, если вы настроите узел сети с IP и портами определенного клиента JulioBotPro.",
                     "updated": 1640363480436
                 },
                 {
                     "language": "DE",
-                    "text": "Ein Superalgos- Client kann ein Knoten in einer Netzwerkdefinition werden, wenn Sie einen Netzwerkknoten (Network Node) mit der IP und den Ports eines bestimmten Superalgos- Client´s konfigurieren.",
+                    "text": "Ein JulioBotPro- Client kann ein Knoten in einer Netzwerkdefinition werden, wenn Sie einen Netzwerkknoten (Network Node) mit der IP und den Ports eines bestimmten JulioBotPro- Client´s konfigurieren.",
                     "updated": 1678054629847
                 }
             ]
@@ -315,17 +315,17 @@
         },
         {
             "style": "Text",
-            "text": "What is unique about Superalgos is that the system keeps track of the network arrangements you create and makes sure that all processes in the system can seamlessly track dependencies across the network. This means, for example, that trading sessions running on Node X may access data in Node Y and Node Z without requiring any sort of configuration.",
+            "text": "What is unique about JulioBotPro is that the system keeps track of the network arrangements you create and makes sure that all processes in the system can seamlessly track dependencies across the network. This means, for example, that trading sessions running on Node X may access data in Node Y and Node Z without requiring any sort of configuration.",
             "updated": 1614354242360,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Уникальность Superalgos заключается в том, что система отслеживает созданные вами сетевые схемы и гарантирует, что все процессы в системе могут легко отслеживать зависимости в сети. Это означает, например, что торговые сессии, запущенные на узле X, могут получить доступ к данным на узлах Y и Z без необходимости какой-либо настройки.",
+                    "text": "Уникальность JulioBotPro заключается в том, что система отслеживает созданные вами сетевые схемы и гарантирует, что все процессы в системе могут легко отслеживать зависимости в сети. Это означает, например, что торговые сессии, запущенные на узле X, могут получить доступ к данным на узлах Y и Z без необходимости какой-либо настройки.",
                     "updated": 1640363879025
                 },
                 {
                     "language": "DE",
-                    "text": "Das Besondere an Superalgos ist, dass das System die von Ihnen erstellten Netzwerkarrangements verfolgt und dafür sorgt, dass alle Prozesse im System nahtlos Abhängigkeiten über das Netzwerk hinweg verfolgen können. Das bedeutet zum Beispiel, dass Handelssitzungen, die auf Knoten X laufen, auf Daten in Knoten Y und Knoten Z zugreifen können, ohne dass irgendeine Art von Konfiguration erforderlich ist.",
+                    "text": "Das Besondere an JulioBotPro ist, dass das System die von Ihnen erstellten Netzwerkarrangements verfolgt und dafür sorgt, dass alle Prozesse im System nahtlos Abhängigkeiten über das Netzwerk hinweg verfolgen können. Das bedeutet zum Beispiel, dass Handelssitzungen, die auf Knoten X laufen, auf Daten in Knoten Y und Knoten Z zugreifen können, ohne dass irgendeine Art von Konfiguration erforderlich ist.",
                     "updated": 1678054795372
                 }
             ]
@@ -378,33 +378,33 @@
         },
         {
             "style": "Callout",
-            "text": "The operation may be managed entirely from any node on the network. In fact, it may be managed from a computer in the network not running Superalgos, by pointing the browser to any of the nodes in the network to run the UI.",
+            "text": "The operation may be managed entirely from any node on the network. In fact, it may be managed from a computer in the network not running JulioBotPro, by pointing the browser to any of the nodes in the network to run the UI.",
             "updated": 1614354336816,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Управление операцией может осуществляться полностью с любого узла сети. Фактически, управление может осуществляться с компьютера в сети, на котором не запущен Superalgos, путем указания браузера на любой из узлов в сети для запуска пользовательского интерфейса UI.",
+                    "text": "Управление операцией может осуществляться полностью с любого узла сети. Фактически, управление может осуществляться с компьютера в сети, на котором не запущен JulioBotPro, путем указания браузера на любой из узлов в сети для запуска пользовательского интерфейса UI.",
                     "updated": 1640364540658
                 },
                 {
                     "language": "DE",
-                    "text": "Der Vorgang kann vollständig von einem beliebigen Knoten im Netz verwaltet werden. Er kann sogar von einem Computer im Netz verwaltet werden, auf dem Superalgos nicht läuft, indem der Browser auf einen der Knoten im Netz gerichtet wird, um die Benutzeroberfläche (UI) auszuführen.",
+                    "text": "Der Vorgang kann vollständig von einem beliebigen Knoten im Netz verwaltet werden. Er kann sogar von einem Computer im Netz verwaltet werden, auf dem JulioBotPro nicht läuft, indem der Browser auf einen der Knoten im Netz gerichtet wird, um die Benutzeroberfläche (UI) auszuführen.",
                     "updated": 1678054840041
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "The following explanations assume that you are familiar with the basic workings of Superalgos, and in particular, of the Network hierarchy. If that is not the case, then please read the Network pages before diving into building a trading farm.",
+            "text": "The following explanations assume that you are familiar with the basic workings of JulioBotPro, and in particular, of the Network hierarchy. If that is not the case, then please read the Network pages before diving into building a trading farm.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Следующие объяснения предполагают, что вы знакомы с основными принципами работы Superalgos, и в частности с иерархией Network. Если это не так, то, пожалуйста, прочитайте страницы, посвященные Network, прежде чем приступать к созданию торговой фермы.",
+                    "text": "Следующие объяснения предполагают, что вы знакомы с основными принципами работы JulioBotPro, и в частности с иерархией Network. Если это не так, то, пожалуйста, прочитайте страницы, посвященные Network, прежде чем приступать к созданию торговой фермы.",
                     "updated": 1640364591170
                 },
                 {
                     "language": "DE",
-                    "text": "Die folgenden Erläuterungen setzen voraus, dass Sie mit der grundlegenden Funktionsweise von Superalgos und insbesondere der Netzwerkhierarchie vertraut sind. Sollte dies nicht der Fall sein, lesen Sie bitte die Netzwerkseiten, bevor Sie sich am Aufbau einer Handelsfarm versuchen.",
+                    "text": "Die folgenden Erläuterungen setzen voraus, dass Sie mit der grundlegenden Funktionsweise von JulioBotPro und insbesondere der Netzwerkhierarchie vertraut sind. Sollte dies nicht der Fall sein, lesen Sie bitte die Netzwerkseiten, bevor Sie sich am Aufbau einer Handelsfarm versuchen.",
                     "updated": 1678054852931
                 }
             ]
@@ -427,17 +427,17 @@
         },
         {
             "style": "Warning",
-            "text": "At this stage, Superalgos does not implement any form of security measures, therefore, the system is to be used in the context of a restricted Local Area Network only.",
+            "text": "At this stage, JulioBotPro does not implement any form of security measures, therefore, the system is to be used in the context of a restricted Local Area Network only.",
             "updated": 1611343257268,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "На данном этапе Superalgos не реализует никаких мер безопасности, поэтому система должна использоваться только в условиях ограниченной локальной сети.",
+                    "text": "На данном этапе JulioBotPro не реализует никаких мер безопасности, поэтому система должна использоваться только в условиях ограниченной локальной сети.",
                     "updated": 1640364622974
                 },
                 {
                     "language": "DE",
-                    "text": "Da Superalgos in diesem Stadium keinerlei Sicherheitsmaßnahmen vorsieht, darf das System nur im Rahmen eines begrenzten lokalen Netzwerks verwendet werden.",
+                    "text": "Da JulioBotPro in diesem Stadium keinerlei Sicherheitsmaßnahmen vorsieht, darf das System nur im Rahmen eines begrenzten lokalen Netzwerks verwendet werden.",
                     "updated": 1678054870286
                 }
             ]

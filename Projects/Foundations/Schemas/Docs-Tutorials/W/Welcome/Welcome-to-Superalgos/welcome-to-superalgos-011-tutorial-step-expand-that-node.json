@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 11,
     "type": "Tutorial Step - Expand That Node!",
     "definition": {
@@ -197,63 +197,63 @@
         },
         {
             "style": "Note",
-            "text": "Structured visual representations of information are at the core of how Superalgos administers the complexity behind flexible and scalable trading operations. Each node represents a concept or piece of info. There are hundreds!",
+            "text": "Structured visual representations of information are at the core of how JulioBotPro administers the complexity behind flexible and scalable trading operations. Each node represents a concept or piece of info. There are hundreds!",
             "translations": [
                 {
                     "language": "ID",
-                    "text": "Representasi visual terstruktur dari informasi merupakan inti dari cara Superalgos mengelola kompleksitas di balik aplikasi trading yang fleksibel dan dapat dikembangkan.",
+                    "text": "Representasi visual terstruktur dari informasi merupakan inti dari cara JulioBotPro mengelola kompleksitas di balik aplikasi trading yang fleksibel dan dapat dikembangkan.",
                     "updated": 1614425276894,
                     "style": "Note"
                 },
                 {
                     "language": "ES",
-                    "text": "Las representaciones visuales estructuradas de la información son el núcleo de la forma en que Superalgos administra la complejidad de las operaciones de trading flexibles y escalables.",
+                    "text": "Las representaciones visuales estructuradas de la información son el núcleo de la forma en que JulioBotPro administra la complejidad de las operaciones de trading flexibles y escalables.",
                     "updated": 1613595317733,
                     "style": "Note"
                 },
                 {
                     "language": "IT",
-                    "text": "Le rappresentazioni visive strutturate di informazioni sono la chiave di come Superalgos gestisce operazioni di trading complesse, flessibili e scalabili.",
+                    "text": "Le rappresentazioni visive strutturate di informazioni sono la chiave di come JulioBotPro gestisce operazioni di trading complesse, flessibili e scalabili.",
                     "updated": 1614717222097,
                     "style": "Note"
                 },
                 {
                     "language": "FR",
-                    "text": "Les représentations visuelles structurées de l'information sont au cœur de la manière dont Superalgos gère la complexité qui sous-tend les opérations de trading flexibles et évolutives.",
+                    "text": "Les représentations visuelles structurées de l'information sont au cœur de la manière dont JulioBotPro gère la complexité qui sous-tend les opérations de trading flexibles et évolutives.",
                     "updated": 1623951745486,
                     "style": "Note"
                 },
                 {
                     "language": "TR",
-                    "text": "Bilginin yapılandırılmış görsel temsilleri, Superalgos'un esnek ve ölçeklenebilir ticaret operasyonlarının arkasındaki karmaşıklığı nasıl yönettiğinin merkezinde yer alır.",
+                    "text": "Bilginin yapılandırılmış görsel temsilleri, JulioBotPro'un esnek ve ölçeklenebilir ticaret operasyonlarının arkasındaki karmaşıklığı nasıl yönettiğinin merkezinde yer alır.",
                     "updated": 1633267689476,
                     "style": "Note"
                 },
                 {
                     "language": "NL",
-                    "text": "Gestructureerde visuele weergave van informatie vormt de kern van hoe Superalgos de complexiteit achter flexibele en schaalbare handelingen beheert.",
+                    "text": "Gestructureerde visuele weergave van informatie vormt de kern van hoe JulioBotPro de complexiteit achter flexibele en schaalbare handelingen beheert.",
                     "updated": 1633890454389,
                     "style": "Note"
                 },
                 {
                     "language": "DE",
-                    "text": "Strukturierte visuelle Darstellungen von Informationen sind das Herzstück von Superalgos, um die Komplexität hinter flexiblen und skalierbaren Handelsoperationen zu verwalten.",
+                    "text": "Strukturierte visuelle Darstellungen von Informationen sind das Herzstück von JulioBotPro, um die Komplexität hinter flexiblen und skalierbaren Handelsoperationen zu verwalten.",
                     "updated": 1634160347110,
                     "style": "Note"
                 },
                 {
                     "language": "RU",
-                    "text": "Структурированные визуальные представления информации лежат в основе того, как Superalgos в целом выполняет торговые операции гибко и в полном масштабе.",
+                    "text": "Структурированные визуальные представления информации лежат в основе того, как JulioBotPro в целом выполняет торговые операции гибко и в полном масштабе.",
                     "updated": 1635510247771
                 },
                 {
                     "language": "PL",
-                    "text": "Ustrukturyzowana reprezentacja informacji to sposób, w jaki Superalgos zarządza złożonością stojącą za elastycznymi i skalowalnymi operacjami handlowymi.",
+                    "text": "Ustrukturyzowana reprezentacja informacji to sposób, w jaki JulioBotPro zarządza złożonością stojącą za elastycznymi i skalowalnymi operacjami handlowymi.",
                     "updated": 1674834624383
                 },
                 {
                     "language": "PT",
-                    "text": "As representações visuais estruturadas da informação estão no cerne de como o Superalgos administra a complexidade que está por trás de operações das negociações flexíveis e escaláveis. Cada Nó (Node) representa um conceito ou peça de informação. Há centenas!",
+                    "text": "As representações visuais estruturadas da informação estão no cerne de como o JulioBotPro administra a complexidade que está por trás de operações das negociações flexíveis e escaláveis. Cada Nó (Node) representa um conceito ou peça de informação. Há centenas!",
                     "updated": 1712260476325
                 }
             ],

@@ -160,27 +160,27 @@
         },
         {
             "style": "List",
-            "text": "Trading Tests Pending: Exchanges that have passed the OHLCV tests (are able to serve data in the manner Superalgos expects it) and are awaiting live trading tests.",
+            "text": "Trading Tests Pending: Exchanges that have passed the OHLCV tests (are able to serve data in the manner JulioBotPro expects it) and are awaiting live trading tests.",
             "updated": 1616156044085,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Trading Tests Pending (Tests de trading Pendientes): Exchanges que han pasado los test OHLCV (porporcionan datos en la manera en que Superalgos espera) y están a la espera de los test de trading en vivo.",
+                    "text": "Trading Tests Pending (Tests de trading Pendientes): Exchanges que han pasado los test OHLCV (porporcionan datos en la manera en que JulioBotPro espera) y están a la espera de los test de trading en vivo.",
                     "updated": 1636367468491
                 },
                 {
                     "language": "RU",
-                    "text": "Trading Tests Pending: Биржи, прошедшие тесты OHLCV (могут предоставлять данные так, как этого ожидает Superalgos) и ожидают реальных торговых тестов.",
+                    "text": "Trading Tests Pending: Биржи, прошедшие тесты OHLCV (могут предоставлять данные так, как этого ожидает JulioBotPro) и ожидают реальных торговых тестов.",
                     "updated": 1639056105477
                 },
                 {
                     "language": "TR",
-                    "text": "İşlem Testleri Beklemede: OHLCV testlerini geçen (Superalgos'un beklediği şekilde veri sunabilen) ve canlı işlem testlerini bekleyen borsalar.",
+                    "text": "İşlem Testleri Beklemede: OHLCV testlerini geçen (JulioBotPro'un beklediği şekilde veri sunabilen) ve canlı işlem testlerini bekleyen borsalar.",
                     "updated": 1644675826681
                 },
                 {
                     "language": "DE",
-                    "text": "Ausstehende Handelstests (Trading Tests Pending): Börsen, die die OHLCV-Tests bestanden haben (d. h. in der Lage sind, Daten in der von Superalgos erwarteten Weise zu liefern) und auf Live-Handelstests warten.",
+                    "text": "Ausstehende Handelstests (Trading Tests Pending): Börsen, die die OHLCV-Tests bestanden haben (d. h. in der Lage sind, Daten in der von JulioBotPro erwarteten Weise zu liefern) und auf Live-Handelstests warten.",
                     "updated": 1688853009612
                 }
             ]

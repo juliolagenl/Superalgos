@@ -3,27 +3,27 @@
     "pageNumber": 12,
     "type": "Docs Review Page",
     "definition": {
-        "text": "Reviews are user-generated content describing their experience with certain components of Superalgos or other projects.",
+        "text": "Reviews are user-generated content describing their experience with certain components of JulioBotPro or other projects.",
         "updated": 1613756750385,
         "translations": [
             {
                 "language": "DE",
-                "text": "Reviews sind von Benutzern erstellte Inhalte, die ihre Erfahrungen mit bestimmten Komponenten von Superalgos oder anderen Projekten beschreiben.",
+                "text": "Reviews sind von Benutzern erstellte Inhalte, die ihre Erfahrungen mit bestimmten Komponenten von JulioBotPro oder anderen Projekten beschreiben.",
                 "updated": 1633862878136
             },
             {
                 "language": "RU",
-                "text": "Обзоры - это создаваемый пользователями контент, в котором описывается их опыт работы с определенными компонентами Superalgos или других проектов.",
+                "text": "Обзоры - это создаваемый пользователями контент, в котором описывается их опыт работы с определенными компонентами JulioBotPro или других проектов.",
                 "updated": 1638464808245
             },
             {
                 "language": "TR",
-                "text": "incelemeler ( Reviews ) Superalgos'un belirli bileşenleri veya diğer projelerle ilgili deneyimlerini açıklayan, kullanıcı tarafından oluşturulan içeriktir.",
+                "text": "incelemeler ( Reviews ) JulioBotPro'un belirli bileşenleri veya diğer projelerle ilgili deneyimlerini açıklayan, kullanıcı tarafından oluşturulan içeriktir.",
                 "updated": 1652646331000
             },
             {
                 "language": "PT",
-                "text": "As avaliações (Reviews) são conteúdos gerados pelos utilizadores que compartilham suas experiências com determinados componentes do Superalgos e ou outros projetos.",
+                "text": "As avaliações (Reviews) são conteúdos gerados pelos utilizadores que compartilham suas experiências com determinados componentes do JulioBotPro e ou outros projetos.",
                 "updated": 1712248371005
             }
         ]

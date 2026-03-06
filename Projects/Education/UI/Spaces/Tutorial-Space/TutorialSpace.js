@@ -1532,7 +1532,7 @@ function newEducationTutorialSpace() {
             _self.Prism.highlightAllUnder(tutorialDiv, true)
             // Create tooltip objects for all the elements
             tippy('#tooltip-container', {
-                theme: "superalgos"
+                theme: "juliobotpro"
             });
         }
     }

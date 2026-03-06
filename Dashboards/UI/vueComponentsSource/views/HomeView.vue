@@ -1,9 +1,9 @@
 <template>
   <div class="dashboard-window">
     <img class="image" :src="dashboardIcon">
-    <h2><strong>Welcome to the Superalgos Dashboard App!</strong></h2>
+    <h2><strong>Welcome to the JulioBotPro Dashboard App!</strong></h2>
     <br/>
-    <span>The purpose of this app is to help make visualizing and accessing data from Superalgos a breeze.</span>
+    <span>The purpose of this app is to help make visualizing and accessing data from JulioBotPro a breeze.</span>
   </div>
   
 </template>

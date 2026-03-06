@@ -1,27 +1,27 @@
 {
     "type": "List of Native Workspaces and Tutorials",
     "definition": {
-        "text": "Tutorials exist within specific workspaces. This is a list of the workspaces shipping with Superalgos and the tutorials each of them feature.",
+        "text": "Tutorials exist within specific workspaces. This is a list of the workspaces shipping with JulioBotPro and the tutorials each of them feature.",
         "updated": 1640708135058,
         "translations": [
             {
                 "language": "ES",
-                "text": "Los tutoriales existen dentro de workspaces específicos. Esta es una lista de los espacios de workspaces que se envían con Superalgosy los tutoriales que cada uno de ellos configura.",
+                "text": "Los tutoriales existen dentro de workspaces específicos. Esta es una lista de los espacios de workspaces que se envían con JulioBotProy los tutoriales que cada uno de ellos configura.",
                 "updated": 1636718450838
             },
             {
                 "language": "RU",
-                "text": "Учебники существуют в определенных рабочих пространствах. Здесь приведен список рабочих пространств, поставляемых с Superalgos, и учебников, которые есть в каждом из них.",
+                "text": "Учебники существуют в определенных рабочих пространствах. Здесь приведен список рабочих пространств, поставляемых с JulioBotPro, и учебников, которые есть в каждом из них.",
                 "updated": 1641834556463
             },
             {
                 "language": "TR",
-                "text": "Öğreticiler belirli çalışma alanlarında bulunur. Bu, Superalgos ile birlikte gönderilen çalışma alanlarının ve her birinin içerdiği öğreticilerin bir listesidir.\n\n",
+                "text": "Öğreticiler belirli çalışma alanlarında bulunur. Bu, JulioBotPro ile birlikte gönderilen çalışma alanlarının ve her birinin içerdiği öğreticilerin bir listesidir.\n\n",
                 "updated": 1666685692419
             },
             {
                 "language": "DE",
-                "text": "Tutorials existieren innerhalb bestimmter Arbeitsbereiche. Dies ist eine Liste der Arbeitsbereiche, die mit Superalgos ausgeliefert werden, und der Tutorials, die jeder von ihnen enthält.",
+                "text": "Tutorials existieren innerhalb bestimmter Arbeitsbereiche. Dies ist eine Liste der Arbeitsbereiche, die mit JulioBotPro ausgeliefert werden, und der Tutorials, die jeder von ihnen enthält.",
                 "updated": 1696955471214
             }
         ]
@@ -52,17 +52,17 @@
         },
         {
             "style": "List",
-            "text": "Welcome to Superalgos Tutorial",
+            "text": "Welcome to JulioBotPro Tutorial",
             "updated": 1616703643988,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Welcome to Superalgos Tutorial  (Tutorial de Bienvenida a Superalgos)",
+                    "text": "Welcome to JulioBotPro Tutorial  (Tutorial de Bienvenida a JulioBotPro)",
                     "updated": 1636718556593
                 },
                 {
                     "language": "DE",
-                    "text": "Welcome to Superalgos Tutorial (Willkommen bei Superalgos Tutorial)",
+                    "text": "Welcome to JulioBotPro Tutorial (Willkommen bei JulioBotPro Tutorial)",
                     "updated": 1696955471507,
                     "style": "List"
                 }
@@ -335,12 +335,12 @@
         },
         {
             "style": "Subtitle",
-            "text": "Token Distribution Superalgos",
+            "text": "Token Distribution JulioBotPro",
             "updated": 1640708153705,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Token Distribution Superalgos (Token Verteilung Superalgos)",
+                    "text": "Token Distribution JulioBotPro (Token Verteilung JulioBotPro)",
                     "updated": 1696955473491,
                     "style": "Subtitle"
                 }

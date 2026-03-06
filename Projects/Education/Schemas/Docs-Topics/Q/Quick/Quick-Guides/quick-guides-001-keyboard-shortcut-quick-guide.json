@@ -3,22 +3,22 @@
     "pageNumber": "1",
     "type": "Keyboard Shortcut Quick Guide",
     "definition": {
-        "text": "Superalgos offers a number of keyboard shortcuts to make working with the platform more efficient and user friendly. Keyboard Shortcuts improve your Workflow and contain functions like recording GIF`s.\n\n",
+        "text": "JulioBotPro offers a number of keyboard shortcuts to make working with the platform more efficient and user friendly. Keyboard Shortcuts improve your Workflow and contain functions like recording GIF`s.\n\n",
         "updated": 1640560120092,
         "translations": [
             {
                 "language": "RU",
-                "text": "Superalgos предлагает ряд сочетаний клавиш, чтобы сделать работу с платформой более эффективной и удобной. Комбинации клавиш улучшают ваш рабочий процесс и содержат такие функции, как запись GIF`ов.",
+                "text": "JulioBotPro предлагает ряд сочетаний клавиш, чтобы сделать работу с платформой более эффективной и удобной. Комбинации клавиш улучшают ваш рабочий процесс и содержат такие функции, как запись GIF`ов.",
                 "updated": 1641834627921
             },
             {
                 "language": "DE",
-                "text": "Superalgos bietet eine Reihe von Tastenkombinationen, um die Arbeit mit der Plattform effizienter und benutzerfreundlicher zu gestalten. Shortcuts (Tastaturkürzel) verbessern Ihren Workflow und enthalten Funktionen wie die Aufnahme von GIFs.",
+                "text": "JulioBotPro bietet eine Reihe von Tastenkombinationen, um die Arbeit mit der Plattform effizienter und benutzerfreundlicher zu gestalten. Shortcuts (Tastaturkürzel) verbessern Ihren Workflow und enthalten Funktionen wie die Aufnahme von GIFs.",
                 "updated": 1640560205845
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos, platformla çalışmayı daha verimli ve kullanıcı dostu hale getirmek için bir dizi klavye kısayolu sunar. Klavye Kısayolları, İş Akışınızı iyileştirir ve GIF'leri kaydetme gibi işlevleri içerir.",
+                "text": "Özet: JulioBotPro, platformla çalışmayı daha verimli ve kullanıcı dostu hale getirmek için bir dizi klavye kısayolu sunar. Klavye Kısayolları, İş Akışınızı iyileştirir ve GIF'leri kaydetme gibi işlevleri içerir.",
                 "updated": 1647428524891
             }
         ]
@@ -647,22 +647,22 @@
         },
         {
             "style": "Important",
-            "text": "If any of these keyboard shortcuts do not function as expected, please disable any installed browser extentions while using Superalgos as they can override expected functionality.",
+            "text": "If any of these keyboard shortcuts do not function as expected, please disable any installed browser extentions while using JulioBotPro as they can override expected functionality.",
             "updated": 1634999290105,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Если какие-либо из этих сочетаний клавиш не работают должным образом, отключите все установленные расширения браузера при использовании Superalgos, поскольку они могут переопределить ожидаемую функциональность.",
+                    "text": "Если какие-либо из этих сочетаний клавиш не работают должным образом, отключите все установленные расширения браузера при использовании JulioBotPro, поскольку они могут переопределить ожидаемую функциональность.",
                     "updated": 1639555832962
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn eine dieser Tastenkombinationen nicht wie erwartet funktioniert, deaktivieren Sie bitte alle installierten Browser-Erweiterungen, während Sie Superalgos verwenden, da diese die erwartete Funktionalität außer Kraft setzen können.",
+                    "text": "Wenn eine dieser Tastenkombinationen nicht wie erwartet funktioniert, deaktivieren Sie bitte alle installierten Browser-Erweiterungen, während Sie JulioBotPro verwenden, da diese die erwartete Funktionalität außer Kraft setzen können.",
                     "updated": 1640558885787
                 },
                 {
                     "language": "TR",
-                    "text": "Önemli: Bu klavye kısayollarından herhangi biri beklendiği gibi çalışmıyorsa, beklenen işlevselliği geçersiz kılabileceklerinden Superalgos'u kullanırken lütfen yüklü tarayıcı uzantılarını devre dışı bırakın.",
+                    "text": "Önemli: Bu klavye kısayollarından herhangi biri beklendiği gibi çalışmıyorsa, beklenen işlevselliği geçersiz kılabileceklerinden JulioBotPro'u kullanırken lütfen yüklü tarayıcı uzantılarını devre dışı bırakın.",
                     "updated": 1647430197208
                 }
             ]

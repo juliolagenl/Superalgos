@@ -1,4 +1,4 @@
-# Superalgos Plugins Overview
+# JulioBotPro Plugins Overview
 
 Plugins are different from other areas of this repository, since they may include user data, or other non-source-code data. As such, they've been separated out into sub-modules, with separate permissions and governance flows.
 
@@ -12,7 +12,7 @@ To add a new Plugin directory, follow these steps:
 
 1. Create a new git repository to contain the Plugin files.
 2. Add the Project name and corresponding Plugin and repository name to the `project-plugin-map.json` file. (i.e. "Project": {"dir": "Plugin", "repo": "Plugin-Plugins"})
-3. Create a submodule to track the plugin from the main respository (`git submodule add https://github.com/Superalgos/<plugin-name>-Plugins.git Plugins/<plugin-name>`)
+3. Create a submodule to track the plugin from the main respository (`git submodule add https://github.com/JulioBotPro/<plugin-name>-Plugins.git Plugins/<plugin-name>`)
 
 ### How To Update a Plugin  
   
@@ -29,12 +29,12 @@ git commit -m "change user profile isysd-mirror"
 # push your commits to your fork
 git push origin develop
 # at this point, you can create a PR from your Governance-Plugins fork  
-# go back to the main Superalgos repo  
+# go back to the main JulioBotPro repo
 cd ../../  
 # update reference for the Governance plugin to the commit you made above  
 git add Plugins/Governance  
-# commit and push your changes to Superalgos  
+# commit and push your changes to JulioBotPro
 git commit -m "update Governance plugin reference"  
 git push origin develop  
-# at this point, you can create a PR from your Superalgos fork
+# at this point, you can create a PR from your JulioBotPro fork
 ```

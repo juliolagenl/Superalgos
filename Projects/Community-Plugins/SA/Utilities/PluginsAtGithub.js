@@ -17,7 +17,7 @@ exports.newPluginsUtilitiesPluginsAtGithub = function () {
     ) {
         /*
         Create a Pull Request with the changed or new plugin, so that it can eventually be merged into
-        the Superalgos Plugin repo.
+        the JulioBotPro Plugin repo.
         */
         return new Promise(promiseWork)
 
@@ -28,7 +28,7 @@ exports.newPluginsUtilitiesPluginsAtGithub = function () {
             const RetryOctokit = Octokit.plugin(retry)
             const octokit = new RetryOctokit({
                 auth: token,
-                userAgent: 'Superalgos ' + SA.version
+                userAgent: 'JulioBotPro ' + SA.version
             })
             const completePath = filePath + '/' + fileName + '.json'
             const buff = new Buffer.from(fileContent, 'utf-8');
@@ -80,7 +80,7 @@ exports.newPluginsUtilitiesPluginsAtGithub = function () {
 
             async function githubSaysOK() {
                 await octokit.rest.pulls.create({
-                    owner: 'Superalgos',
+                    owner: 'JulioBotPro',
                     repo: repo,
                     title: "Profile Update from Social Trading App",
                     head: owner + ":" + branch,

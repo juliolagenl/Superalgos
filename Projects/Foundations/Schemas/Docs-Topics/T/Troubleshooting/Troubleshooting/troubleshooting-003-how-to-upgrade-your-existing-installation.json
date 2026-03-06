@@ -26,44 +26,44 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "You should expect new releases of Superalgos to become available every few months. Release announcements are made through the official Superalgos Announcements Channel.",
+            "text": "You should expect new releases of JulioBotPro to become available every few months. Release announcements are made through the official JulioBotPro Announcements Channel.",
             "updated": 1617647047464,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Новые версии Superalgos будут появляться каждые несколько месяцев. Анонсы релизов делаются через официальный канал объявлений Superalgos.",
+                    "text": "Новые версии JulioBotPro будут появляться каждые несколько месяцев. Анонсы релизов делаются через официальный канал объявлений JulioBotPro.",
                     "updated": 1640455104122
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos'un yeni sürümlerinin birkaç ayda bir kullanıma sunulmasını beklemelisiniz. Sürüm duyuruları resmi Superalgos Duyuru Kanalı ( Announcements Channel ) aracılığıyla yapılır.",
+                    "text": "JulioBotPro'un yeni sürümlerinin birkaç ayda bir kullanıma sunulmasını beklemelisiniz. Sürüm duyuruları resmi JulioBotPro Duyuru Kanalı ( Announcements Channel ) aracılığıyla yapılır.",
                     "updated": 1647859801645
                 },
                 {
                     "language": "DE",
-                    "text": "Sie sollten damit rechnen, dass alle paar Monate neue Versionen von Superalgos zur Verfügung stehen werden. Release-Ankündigungen werden über den offiziellen Superalgos-Ankündigungskanal (Announcements Channel) veröffentlicht.",
+                    "text": "Sie sollten damit rechnen, dass alle paar Monate neue Versionen von JulioBotPro zur Verfügung stehen werden. Release-Ankündigungen werden über den offiziellen JulioBotPro-Ankündigungskanal (Announcements Channel) veröffentlicht.",
                     "updated": 1678644238811
                 }
             ]
         },
         {
             "style": "Note",
-            "text": "During the beta stage, patches and new features may become available in the develop branch as frequently as several times per week. Due to the high frequency of their occurrence, minor updates go unannounced. If you ever experience a malfunction, make sure you upgrade your installation to the latest version available in the develop branch of the Superalgos repository before reporting a bug.",
+            "text": "During the beta stage, patches and new features may become available in the develop branch as frequently as several times per week. Due to the high frequency of their occurrence, minor updates go unannounced. If you ever experience a malfunction, make sure you upgrade your installation to the latest version available in the develop branch of the JulioBotPro repository before reporting a bug.",
             "updated": 1617647903163,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "На этапе бета-версии исправления и новые возможности могут появляться в ветке разработки с частотой несколько раз в неделю. Из-за высокой частоты их появления незначительные обновления не анонсируются. Если вы столкнулись с неполадками, убедитесь, что вы обновили свою программу до последней версии, доступной в ветке develop репозитория Superalgos, прежде чем сообщать об ошибке.",
+                    "text": "На этапе бета-версии исправления и новые возможности могут появляться в ветке разработки с частотой несколько раз в неделю. Из-за высокой частоты их появления незначительные обновления не анонсируются. Если вы столкнулись с неполадками, убедитесь, что вы обновили свою программу до последней версии, доступной в ветке develop репозитория JulioBotPro, прежде чем сообщать об ошибке.",
                     "updated": 1640455145253
                 },
                 {
                     "language": "TR",
-                    "text": "Not: Beta aşamasında, yamalar ve yeni özellikler geliştirme dalında haftada birkaç kez olmak üzere sık sık kullanılabilir hale gelebilir. Oluşumlarının yüksek sıklığı nedeniyle, küçük güncellemeler haber verilmeden yapılır. Bir arıza yaşarsanız, bir hatayı bildirmeden önce kurulumunuzu Superalgos deposunun geliştirme dalında bulunan en son sürüme yükselttiğinizden emin olun.",
+                    "text": "Not: Beta aşamasında, yamalar ve yeni özellikler geliştirme dalında haftada birkaç kez olmak üzere sık sık kullanılabilir hale gelebilir. Oluşumlarının yüksek sıklığı nedeniyle, küçük güncellemeler haber verilmeden yapılır. Bir arıza yaşarsanız, bir hatayı bildirmeden önce kurulumunuzu JulioBotPro deposunun geliştirme dalında bulunan en son sürüme yükselttiğinizden emin olun.",
                     "updated": 1647859960249
                 },
                 {
                     "language": "DE",
-                    "text": "Während der Betaphase können Patches und neue Funktionen mehrmals pro Woche im Entwicklungszweig verfügbar werden. Aufgrund der Häufigkeit des Auftretens werden kleinere Aktualisierungen nicht angekündigt. Sollten Sie jemals eine Fehlfunktion feststellen, stellen Sie sicher, dass Sie Ihre Installation auf die neueste Version aktualisieren, die im Entwicklungszweig des Superalgos-Repository verfügbar ist, bevor Sie einen Fehler melden.",
+                    "text": "Während der Betaphase können Patches und neue Funktionen mehrmals pro Woche im Entwicklungszweig verfügbar werden. Aufgrund der Häufigkeit des Auftretens werden kleinere Aktualisierungen nicht angekündigt. Sollten Sie jemals eine Fehlfunktion feststellen, stellen Sie sicher, dass Sie Ihre Installation auf die neueste Version aktualisieren, die im Entwicklungszweig des JulioBotPro-Repository verfügbar ist, bevor Sie einen Fehler melden.",
                     "updated": 1678644252630
                 }
             ]
@@ -310,22 +310,22 @@
         },
         {
             "style": "Important",
-            "text": "Always beware of what random people may post in open Telegram groups or forums. Patches and releases will always be made available at the master branch of the Superalgos repository.",
+            "text": "Always beware of what random people may post in open Telegram groups or forums. Patches and releases will always be made available at the master branch of the JulioBotPro repository.",
             "updated": 1611511536779,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Всегда остерегайтесь того, что случайные люди могут написать в открытых группах Telegram или на форумах. Патчи и релизы всегда будут доступны в ветке master репозитория Superalgos.",
+                    "text": "Всегда остерегайтесь того, что случайные люди могут написать в открытых группах Telegram или на форумах. Патчи и релизы всегда будут доступны в ветке master репозитория JulioBotPro.",
                     "updated": 1640455527860
                 },
                 {
                     "language": "TR",
-                    "text": "Önemli: Açık Telegram gruplarında veya forumlarında rastgele kişilerin neler yayınlayabileceğine her zaman dikkat edin. Yamalar ve sürümler her zaman Superalgos deposunun ana dalında sunulacaktır.",
+                    "text": "Önemli: Açık Telegram gruplarında veya forumlarında rastgele kişilerin neler yayınlayabileceğine her zaman dikkat edin. Yamalar ve sürümler her zaman JulioBotPro deposunun ana dalında sunulacaktır.",
                     "updated": 1647860282394
                 },
                 {
                     "language": "DE",
-                    "text": "Wichtig: Seien Sie immer vorsichtig mit dem, was Teilnehmer in offenen Telegram-Gruppen oder Foren posten. Patches und Releases werden immer im Master-Zweig des Superalgos-Repositorys zur Verfügung gestellt.",
+                    "text": "Wichtig: Seien Sie immer vorsichtig mit dem, was Teilnehmer in offenen Telegram-Gruppen oder Foren posten. Patches und Releases werden immer im Master-Zweig des JulioBotPro-Repositorys zur Verfügung gestellt.",
                     "updated": 1678644417996
                 }
             ]

@@ -3,27 +3,27 @@
     "pageNumber": "2",
     "type": "Probit Global Listing Requirements",
     "definition": {
-        "text": "The exchange is ready to list Superalgos. Listing fee is $25k, plus 1 BTC in project tokens.",
+        "text": "The exchange is ready to list JulioBotPro. Listing fee is $25k, plus 1 BTC in project tokens.",
         "updated": 1628512539086,
         "translations": [
             {
                 "language": "ES",
-                "text": "El exchange está listo para listar Superalgos. El precio de listarlo es $25k, ás 1 BTC en tokens del proyecto.",
+                "text": "El exchange está listo para listar JulioBotPro. El precio de listarlo es $25k, ás 1 BTC en tokens del proyecto.",
                 "updated": 1637587687073
             },
             {
                 "language": "RU",
-                "text": "Биржа готова к листингу Superalgos. Плата за листинг составляет $25 тыс. плюс 1 BTC в токенах проекта.",
+                "text": "Биржа готова к листингу JulioBotPro. Плата за листинг составляет $25 тыс. плюс 1 BTC в токенах проекта.",
                 "updated": 1640785594250
             },
             {
                 "language": "TR",
-                "text": "Özet: Borsa, Superalgos'u listelemeye hazır. Listeleme ücreti 25 bin dolar artı proje jetonlarında 1 BTC'dir.",
+                "text": "Özet: Borsa, JulioBotPro'u listelemeye hazır. Listeleme ücreti 25 bin dolar artı proje jetonlarında 1 BTC'dir.",
                 "updated": 1647007014335
             },
             {
                 "language": "DE",
-                "text": "Die Börse ist bereit, Superalgos zu listen. Die Listing-Gebühr beträgt $25k, plus 1 BTC in Projekt-Token.",
+                "text": "Die Börse ist bereit, JulioBotPro zu listen. Die Listing-Gebühr beträgt $25k, plus 1 BTC in Projekt-Token.",
                 "updated": 1682441707988
             }
         ]
@@ -534,27 +534,27 @@
         },
         {
             "style": "List",
-            "text": "they accept Superalgos for listing;",
+            "text": "they accept JulioBotPro for listing;",
             "updated": 1628511554947,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "aceptan listar Superalgosr;",
+                    "text": "aceptan listar JulioBotPror;",
                     "updated": 1637227650048
                 },
                 {
                     "language": "RU",
-                    "text": "они принимают Superalgos для внесения в список;",
+                    "text": "они принимают JulioBotPro для внесения в список;",
                     "updated": 1640785851434
                 },
                 {
                     "language": "TR",
-                    "text": "listeleme için Superalgos'u kabul ederler;",
+                    "text": "listeleme için JulioBotPro'u kabul ederler;",
                     "updated": 1647007374379
                 },
                 {
                     "language": "DE",
-                    "text": "sie akzeptieren Superalgos zur Aufnahme in die Liste;",
+                    "text": "sie akzeptieren JulioBotPro zur Aufnahme in die Liste;",
                     "updated": 1682442727180
                 }
             ]

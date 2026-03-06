@@ -5,8 +5,8 @@ const fs = require("fs");
 
 /* Here we define constants to help with generating the json file */
 const networkCodeName = "Testnet";
-const targetSuperalgosHost = "localhost";
-const targetSuperalgosHttpPort = 34248;
+const targetJulioBotProHost = "localhost";
+const targetJulioBotProHttpPort = 34248;
 const labels = [
         {
             "dataMine": "Candles",
@@ -248,8 +248,8 @@ function generateServerConfig(features) {
 
     let configFile = {
         "networkCodeName": networkCodeName,
-        "targetSuperalgosHost": targetSuperalgosHost,
-        "targetSuperalgosHttpPort": targetSuperalgosHttpPort,
+        "targetJulioBotProHost": targetJulioBotProHost,
+        "targetJulioBotProHttpPort": targetJulioBotProHttpPort,
         "serverInstanceName": "Server Name Here",
         "timeSeriesFile": {
             "labels": labels,
@@ -266,7 +266,7 @@ function generateServerConfig(features) {
         if (err) {
             console.error(err);
         } else {
-            console.log("Test Server config file saved under /Superalgos/Bitcoin-Factory/Test-Server/TestServerConfig.json");
+            console.log("Test Server config file saved under /JulioBotPro/Bitcoin-Factory/Test-Server/TestServerConfig.json");
         };
     });
 }

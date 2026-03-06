@@ -8,33 +8,33 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos aims to provide a flexible and robust trading bots deployment toolbox.",
+            "text": "JulioBotPro aims to provide a flexible and robust trading bots deployment toolbox.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos стремится предоставить гибкий и надежный набор инструментов для развертывания торговых ботов.",
+                    "text": "JulioBotPro стремится предоставить гибкий и надежный набор инструментов для развертывания торговых ботов.",
                     "updated": 1638355987722
                 },
                 {
                     "language": "ES",
-                    "text": "El objetivo de Superalgos es proporcionar una caja de herramientas flexible y robusta para el despliegue de Bots de Trading.",
+                    "text": "El objetivo de JulioBotPro es proporcionar una caja de herramientas flexible y robusta para el despliegue de Bots de Trading.",
                     "updated": 1641093024420
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "With Superalgos, you may deploy as many trading bots as you wish and have them running on a single computer or in as many machines as you wish, in a Trading Farm type of setup. To help with the management of large numbers of live trading sessions, the system helps you with sorting tasks by exchange, market, and trading mine.",
+            "text": "With JulioBotPro, you may deploy as many trading bots as you wish and have them running on a single computer or in as many machines as you wish, in a Trading Farm type of setup. To help with the management of large numbers of live trading sessions, the system helps you with sorting tasks by exchange, market, and trading mine.",
             "updated": 1609666769136,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "С помощью Superalgos вы можете развернуть столько торговых ботов, сколько пожелаете, и запустить их на одном компьютере или на стольких машинах, сколько пожелаете, в настройках типа торговой фермы Trading Farm. Чтобы помочь в управлении большим количеством торговых сессий в реальном времени, система помогает вам сортировать задачи по бирже, рынку и Trading Mine.",
+                    "text": "С помощью JulioBotPro вы можете развернуть столько торговых ботов, сколько пожелаете, и запустить их на одном компьютере или на стольких машинах, сколько пожелаете, в настройках типа торговой фермы Trading Farm. Чтобы помочь в управлении большим количеством торговых сессий в реальном времени, система помогает вам сортировать задачи по бирже, рынку и Trading Mine.",
                     "updated": 1638356177516
                 },
                 {
                     "language": "ES",
-                    "text": "Con Superalgos, puede desplegar tantos Bots de Trading como desee y tenerlos funcionando en un solo ordenador o en tantas máquinas como desee, en configuración tipo Trading Farm. Para facilitar la gestión de un gran número de sesiones de Live Trading, el sistema le ayuda clasificando los Tasks por Exchange, Market y Trading Mine.",
+                    "text": "Con JulioBotPro, puede desplegar tantos Bots de Trading como desee y tenerlos funcionando en un solo ordenador o en tantas máquinas como desee, en configuración tipo Trading Farm. Para facilitar la gestión de un gran número de sesiones de Live Trading, el sistema le ayuda clasificando los Tasks por Exchange, Market y Trading Mine.",
                     "updated": 1641093049054
                 }
             ]

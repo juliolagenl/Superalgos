@@ -1,6 +1,6 @@
 /*
  *  File: TensorFlowModelsManager.js
- *  TensorFlow Library Model types currently supported by SuperAlgos:
+ *  TensorFlow Library Model types currently supported by JulioBotPro:
  *      1.) Sequential Model
  * 
  *  History:

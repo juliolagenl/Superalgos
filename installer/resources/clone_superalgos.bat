@@ -2,7 +2,7 @@
 cd /d %1
 set PATH=%PATH%;%2\bin;%4
 git init
-git remote add origin https://github.com/%3/Superalgos.git
+git remote add origin https://github.com/%3/JulioBotPro.git
 git fetch
 git checkout origin/master -ft
 node setup

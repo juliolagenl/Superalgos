@@ -52,7 +52,7 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "You need to authenticate at GitHub.com so that the Client may create the Pull Request in the upstream Superalgos repositories on your behalf. To do that, you will use the Github Personal Access Token you created while installing the platform or create a new one if you lost it!",
+            "text": "You need to authenticate at GitHub.com so that the Client may create the Pull Request in the upstream JulioBotPro repositories on your behalf. To do that, you will use the Github Personal Access Token you created while installing the platform or create a new one if you lost it!",
             "updated": 1688041087920,
             "translations": [
                 {
@@ -173,44 +173,44 @@
         },
         {
             "style": "Text",
-            "text": "I suggest you name the token after Superalgos so that you may recognize it later on!",
+            "text": "I suggest you name the token after JulioBotPro so that you may recognize it later on!",
             "updated": 1649178264501,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Ti consiglio di chiamare il tuo token come Superalgos per poterlo riconoscere in seguito. Assicurati di mettere il flag sulla repo checkbox per definire lo scope del token.",
+                    "text": "Ti consiglio di chiamare il tuo token come JulioBotPro per poterlo riconoscere in seguito. Assicurati di mettere il flag sulla repo checkbox per definire lo scope del token.",
                     "updated": 1619641853159,
                     "style": "Text"
                 },
                 {
                     "language": "ES",
-                    "text": "Te sugiero que le pongas el nombre de Superalgos para que lo reconozcas más adelante. ",
+                    "text": "Te sugiero que le pongas el nombre de JulioBotPro para que lo reconozcas más adelante. ",
                     "updated": 1675454293847,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Ich schlage vor, dass Sie das Token nach Superalgos benennen, damit Sie es später wiedererkennen können, und stellen Sie sicher, dass Sie die Repo-Checkbox aktivieren, um den Geltungsbereich des Tokens zu definieren.",
+                    "text": "Ich schlage vor, dass Sie das Token nach JulioBotPro benennen, damit Sie es später wiedererkennen können, und stellen Sie sicher, dass Sie die Repo-Checkbox aktivieren, um den Geltungsbereich des Tokens zu definieren.",
                     "updated": 1635150726375
                 },
                 {
                     "language": "RU",
-                    "text": "Я предлагаю вам назвать токен именем Superalgos, чтобы вы могли узнать его позже!",
+                    "text": "Я предлагаю вам назвать токен именем JulioBotPro, чтобы вы могли узнать его позже!",
                     "updated": 1661380050573
                 },
                 {
                     "language": "TR",
-                    "text": "Anahtarı daha sonra tanıyabilmeniz için Superalgos'diye adlandırmanızı ve belirtecin kapsamını tanımlamak için repo onay kutusunu işaretlediğinizden emin olmanızı öneririm.",
+                    "text": "Anahtarı daha sonra tanıyabilmeniz için JulioBotPro'diye adlandırmanızı ve belirtecin kapsamını tanımlamak için repo onay kutusunu işaretlediğinizden emin olmanızı öneririm.",
                     "updated": 1640629528203
                 },
                 {
                     "language": "ID",
-                    "text": "Aku saranku kamu memberikan nama token Superalgos yang bisa kamu kenali selanjutnya!",
+                    "text": "Aku saranku kamu memberikan nama token JulioBotPro yang bisa kamu kenali selanjutnya!",
                     "updated": 1668949545386
                 },
                 {
                     "language": "NL",
-                    "text": "Ik stel voor dat u het token naar Superalgos vernoemt, zodat u het later kunt herkennen!",
+                    "text": "Ik stel voor dat u het token naar JulioBotPro vernoemt, zodat u het later kunt herkennen!",
                     "updated": 1669749469363
                 }
             ]

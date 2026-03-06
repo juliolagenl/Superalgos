@@ -32,21 +32,21 @@
         },
         {
             "style": "Text",
-            "text": "Any given strategy may have simple or very complex execution requirements. To deal with complexity, Superalgos allows users to set up as many execution algorithms as required.",
+            "text": "Any given strategy may have simple or very complex execution requirements. To deal with complexity, JulioBotPro allows users to set up as many execution algorithms as required.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Любая заданная стратегия может иметь простые или очень сложные требования к исполнению. Чтобы справиться со сложностью, Superalgos позволяет пользователям настраивать столько алгоритмов выполнения, сколько требуется.",
+                    "text": "Любая заданная стратегия может иметь простые или очень сложные требования к исполнению. Чтобы справиться со сложностью, JulioBotPro позволяет пользователям настраивать столько алгоритмов выполнения, сколько требуется.",
                     "updated": 1638785805848
                 },
                 {
                     "language": "DE",
-                    "text": "Jede Strategie kann einfache oder sehr komplexe Ausführungsanforderungen haben. Um mit der Komplexität umzugehen, erlaubt Superalgos den Benutzern, so viele Ausführungsalgorithmen wie nötig einzurichten.",
+                    "text": "Jede Strategie kann einfache oder sehr komplexe Ausführungsanforderungen haben. Um mit der Komplexität umzugehen, erlaubt JulioBotPro den Benutzern, so viele Ausführungsalgorithmen wie nötig einzurichten.",
                     "updated": 1641668853883
                 },
                 {
                     "language": "TR",
-                    "text": "Herhangi bir stratejinin basit veya çok karmaşık uygulama gereksinimleri olabilir. Karmaşıklıkla başa çıkmak için Superalgos, kullanıcıların gerektiği kadar çok yürütme algoritması kurmasına olanak tanır.",
+                    "text": "Herhangi bir stratejinin basit veya çok karmaşık uygulama gereksinimleri olabilir. Karmaşıklıkla başa çıkmak için JulioBotPro, kullanıcıların gerektiği kadar çok yürütme algoritması kurmasına olanak tanır.",
                     "updated": 1654392426778,
                     "style": "Text"
                 }

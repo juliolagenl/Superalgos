@@ -3,17 +3,17 @@
     "pageNumber": "1",
     "type": "Launch Scripts and Shortcuts",
     "definition": {
-        "text": "There are a number of scripts to help make launching Superalgos easier and feel more native. The eventual goal is to make Superalgos feel like any other program installed on an operating system.",
+        "text": "There are a number of scripts to help make launching JulioBotPro easier and feel more native. The eventual goal is to make JulioBotPro feel like any other program installed on an operating system.",
         "updated": 1621801562983,
         "translations": [
             {
                 "language": "RU",
-                "text": "Существует ряд скриптов, помогающих облегчить запуск Superalgos и сделать его более \"родным\". Конечная цель состоит в том, чтобы Superalgos чувствовал себя как любая другая программа, установленная в операционной системе.",
+                "text": "Существует ряд скриптов, помогающих облегчить запуск JulioBotPro и сделать его более \"родным\". Конечная цель состоит в том, чтобы JulioBotPro чувствовал себя как любая другая программа, установленная в операционной системе.",
                 "updated": 1640354837284
             },
             {
                 "language": "TR",
-                "text": "Superalgos'u başlatmayı kolaylaştırmaya ve daha yerel hissettirmeye yardımcı olacak bir dizi komut dosyası vardır. Nihai hedef, Superalgos'u bir işletim sistemine kurulu diğer herhangi bir program gibi hissettirmektir.",
+                "text": "JulioBotPro'u başlatmayı kolaylaştırmaya ve daha yerel hissettirmeye yardımcı olacak bir dizi komut dosyası vardır. Nihai hedef, JulioBotPro'u bir işletim sistemine kurulu diğer herhangi bir program gibi hissettirmektir.",
                 "updated": 1654893663820
             }
         ]
@@ -38,17 +38,17 @@
         },
         {
             "style": "List",
-            "text": "One set to execute node run and actually start Superalgos.",
+            "text": "One set to execute node run and actually start JulioBotPro.",
             "updated": 1620051973593,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Первый набор для выполнения запуска узла и фактического запуска Superalgos.",
+                    "text": "Первый набор для выполнения запуска узла и фактического запуска JulioBotPro.",
                     "updated": 1640354899948
                 },
                 {
                     "language": "TR",
-                    "text": "Düğüm çalıştırmasını yürütmek ve aslında Superalgos'u başlatmak için bir set.",
+                    "text": "Düğüm çalıştırmasını yürütmek ve aslında JulioBotPro'u başlatmak için bir set.",
                     "updated": 1654893691670
                 }
             ]
@@ -89,17 +89,17 @@
         },
         {
             "style": "Note",
-            "text": "All launch related scripts are held in the Launch-Scripts folder in the main Superalgos directory.",
+            "text": "All launch related scripts are held in the Launch-Scripts folder in the main JulioBotPro directory.",
             "updated": 1620504577923,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Все скрипты, связанные с запуском, хранятся в папке Launch-Scripts в главном каталоге Superalgos.",
+                    "text": "Все скрипты, связанные с запуском, хранятся в папке Launch-Scripts в главном каталоге JulioBotPro.",
                     "updated": 1640354977215
                 },
                 {
                     "language": "TR",
-                    "text": "Başlatmayla ilgili tüm komut dosyaları, ana Superalgos dizinindeki Başlatma Komut Dosyaları klasöründe tutulur.",
+                    "text": "Başlatmayla ilgili tüm komut dosyaları, ana JulioBotPro dizinindeki Başlatma Komut Dosyaları klasöründe tutulur.",
                     "updated": 1654893734043
                 }
             ]
@@ -126,17 +126,17 @@
         },
         {
             "style": "Text",
-            "text": "These scripts execute the node run command to start Superalgos. They can be run from command line calls or a file browser.",
+            "text": "These scripts execute the node run command to start JulioBotPro. They can be run from command line calls or a file browser.",
             "updated": 1620052707525,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Эти скрипты выполняют команду node run для запуска Superalgos. Их можно запускать из командной строки или через файловый менеджер.",
+                    "text": "Эти скрипты выполняют команду node run для запуска JulioBotPro. Их можно запускать из командной строки или через файловый менеджер.",
                     "updated": 1640355110390
                 },
                 {
                     "language": "TR",
-                    "text": "Bu komut dosyaları, Superalgos'u başlatmak için düğüm çalıştırma komutunu yürütür. Komut satırı çağrılarından veya bir dosya tarayıcısından çalıştırılabilirler.",
+                    "text": "Bu komut dosyaları, JulioBotPro'u başlatmak için düğüm çalıştırma komutunu yürütür. Komut satırı çağrılarından veya bir dosya tarayıcısından çalıştırılabilirler.",
                     "updated": 1654893805111
                 }
             ]
@@ -556,17 +556,17 @@
         },
         {
             "style": "List",
-            "text": "Right click Superalgos.desktop and select Allow Launching.",
+            "text": "Right click JulioBotPro.desktop and select Allow Launching.",
             "updated": 1620505813768,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Щелкните правой кнопкой мыши Superalgos.desktop и выберите Allow Launching (Разрешить запуск).",
+                    "text": "Щелкните правой кнопкой мыши JulioBotPro.desktop и выберите Allow Launching (Разрешить запуск).",
                     "updated": 1640355712503
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos.desktop'a sağ tıklayın ve Başlatmaya İzin Ver'i seçin.",
+                    "text": "JulioBotPro.desktop'a sağ tıklayın ve Başlatmaya İzin Ver'i seçin.",
                     "updated": 1654894376202
                 }
             ]
@@ -595,17 +595,17 @@
         },
         {
             "style": "Text",
-            "text": "There is one unified script to automatically uninstall shortcuts. To ese it open a command prompt or terminal.  Then navigate to your Superalgos directory and type the following command:",
+            "text": "There is one unified script to automatically uninstall shortcuts. To ese it open a command prompt or terminal.  Then navigate to your JulioBotPro directory and type the following command:",
             "updated": 1621804036052,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Существует один универсальный скрипт для автоматического удаления ярлыков. Для его выполнения откройте командную строку или терминал. Затем перейдите в каталог Superalgos и введите следующую команду:",
+                    "text": "Существует один универсальный скрипт для автоматического удаления ярлыков. Для его выполнения откройте командную строку или терминал. Затем перейдите в каталог JulioBotPro и введите следующую команду:",
                     "updated": 1640355752799
                 },
                 {
                     "language": "TR",
-                    "text": "Kısayolları otomatik olarak kaldırmak için birleştirilmiş bir komut dosyası vardır. Bunu yapmak için bir komut istemi veya terminal açın. Ardından Superalgos dizininize gidin ve aşağıdaki komutu yazın:",
+                    "text": "Kısayolları otomatik olarak kaldırmak için birleştirilmiş bir komut dosyası vardır. Bunu yapmak için bir komut istemi veya terminal açın. Ardından JulioBotPro dizininize gidin ve aşağıdaki komutu yazın:",
                     "updated": 1654894399943
                 }
             ]

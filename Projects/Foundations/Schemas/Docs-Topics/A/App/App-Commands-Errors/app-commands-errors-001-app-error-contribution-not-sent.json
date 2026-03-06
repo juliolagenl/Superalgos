@@ -3,22 +3,22 @@
     "pageNumber": "1",
     "type": "App Error - Contribution Not Sent",
     "definition": {
-        "text": "There was a problem trying to send your contribution to your fork of the Superalgos repository, or from your fork to the Superalgos/Superalgos main repository.",
+        "text": "There was a problem trying to send your contribution to your fork of the JulioBotPro repository, or from your fork to the JulioBotPro/JulioBotPro main repository.",
         "updated": 1611129378492,
         "translations": [
             {
                 "language": "DE",
-                "text": "Es gab ein Problem beim Versuch, Ihren Beitrag an Ihren Fork des Superalgos-Repositorys oder von Ihrem Fork an das Superalgos/Superalgos-Hauptrepository zu senden.",
+                "text": "Es gab ein Problem beim Versuch, Ihren Beitrag an Ihren Fork des JulioBotPro-Repositorys oder von Ihrem Fork an das JulioBotPro/JulioBotPro-Hauptrepository zu senden.",
                 "updated": 1702242586150
             },
             {
                 "language": "RU",
-                "text": "Возникла проблема при попытке отправить ваш вклад в ваш форк репозитория Superalgos или с вашего форка в главный репозиторий Superalgos / Superalgos.",
+                "text": "Возникла проблема при попытке отправить ваш вклад в ваш форк репозитория JulioBotPro или с вашего форка в главный репозиторий JulioBotPro / JulioBotPro.",
                 "updated": 1638163298057
             },
             {
                 "language": "TR",
-                "text": "Katkınızı Superalgos deposunun çatalına veya çatalınızdan Superalgos/Superalgos ana deposuna göndermeye çalışırken bir sorun oluştu.",
+                "text": "Katkınızı JulioBotPro deposunun çatalına veya çatalınızdan JulioBotPro/JulioBotPro ana deposuna göndermeye çalışırken bir sorun oluştu.",
                 "updated": 1654392723354
             }
         ]

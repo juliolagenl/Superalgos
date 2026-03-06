@@ -1,26 +1,26 @@
 {
     "type": "LAN Network Node",
     "definition": {
-        "text": "A network node represents a machine running Superalgos, on which processes run and data is stored.",
+        "text": "A network node represents a machine running JulioBotPro, on which processes run and data is stored.",
         "translations": [
             {
                 "language": "ES",
-                "text": "Un network node representa una maquina corriendo Superalgos, en la cual procesos corren y data es guardada.",
+                "text": "Un network node representa una maquina corriendo JulioBotPro, en la cual procesos corren y data es guardada.",
                 "updated": 1624229963419
             },
             {
                 "language": "RU",
-                "text": "Узел LAN Network представляет собой машину, на которой работает Superalgos, на которой выполняются процессы и хранятся данные.",
+                "text": "Узел LAN Network представляет собой машину, на которой работает JulioBotPro, на которой выполняются процессы и хранятся данные.",
                 "updated": 1638353600754
             },
             {
                 "language": "DE",
-                "text": "Ein Network Node (Netzwerkknoten) stellt eine Maschine dar, auf der Superalgos läuft, auf der Prozesse ablaufen und Daten gespeichert werden.",
+                "text": "Ein Network Node (Netzwerkknoten) stellt eine Maschine dar, auf der JulioBotPro läuft, auf der Prozesse ablaufen und Daten gespeichert werden.",
                 "updated": 1651909956300
             },
             {
                 "language": "TR",
-                "text": "Bir ağ düğümü, Superalgos çalıştıran, üzerinde işlemlerin yürütüldüğü ve verilerin depolandığı bir makineyi temsil eder.",
+                "text": "Bir ağ düğümü, JulioBotPro çalıştıran, üzerinde işlemlerin yürütüldüğü ve verilerin depolandığı bir makineyi temsil eder.",
                 "updated": 1701083980177
             }
         ]
@@ -53,22 +53,22 @@
         },
         {
             "style": "Text",
-            "text": "You may create unlimited network nodes and map them with different machines on a network. Each computer in the network runs an instance of the Superalgos backend, and you may control the whole network operation from a single machine, or—in general—from any machine in the network running the Superalgos frontend. To learn more about distributed setups, check the trading farms pages.",
+            "text": "You may create unlimited network nodes and map them with different machines on a network. Each computer in the network runs an instance of the JulioBotPro backend, and you may control the whole network operation from a single machine, or—in general—from any machine in the network running the JulioBotPro frontend. To learn more about distributed setups, check the trading farms pages.",
             "updated": 1609249489127,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Вы можете создать неограниченное количество сетевых узлов и сопоставить их с разными машинами в сети. На каждом компьютере в сети работает экземпляр бэкэнда Superalgos, и вы можете управлять всей работой сети с одной машины или - в общем - с любой машины в сети, на которой запущен интерфейс Superalgos. Чтобы узнать больше о распределенных настройках, посетите страницы торговых ферм.",
+                    "text": "Вы можете создать неограниченное количество сетевых узлов и сопоставить их с разными машинами в сети. На каждом компьютере в сети работает экземпляр бэкэнда JulioBotPro, и вы можете управлять всей работой сети с одной машины или - в общем - с любой машины в сети, на которой запущен интерфейс JulioBotPro. Чтобы узнать больше о распределенных настройках, посетите страницы торговых ферм.",
                     "updated": 1638354477297
                 },
                 {
                     "language": "DE",
-                    "text": "Sie können eine unbegrenzte Anzahl von Netzwerkknoten erstellen und diese verschiedenen Rechnern in einem Netzwerk zuordnen. Jeder Computer im Netzwerk führt eine Instanz des Superalgos-Backends aus, und Sie können den gesamten Netzwerkbetrieb von einer einzigen Maschine aus steuern, oder - im Allgemeinen - von jeder Maschine im Netzwerk, auf der das Superalgos-Frontend läuft. Um mehr über verteilte Setups zu erfahren, besuchen Sie die Seiten über Trading Farms.",
+                    "text": "Sie können eine unbegrenzte Anzahl von Netzwerkknoten erstellen und diese verschiedenen Rechnern in einem Netzwerk zuordnen. Jeder Computer im Netzwerk führt eine Instanz des JulioBotPro-Backends aus, und Sie können den gesamten Netzwerkbetrieb von einer einzigen Maschine aus steuern, oder - im Allgemeinen - von jeder Maschine im Netzwerk, auf der das JulioBotPro-Frontend läuft. Um mehr über verteilte Setups zu erfahren, besuchen Sie die Seiten über Trading Farms.",
                     "updated": 1651909916506
                 },
                 {
                     "language": "TR",
-                    "text": "Sınırsız sayıda ağ düğümü oluşturabilir ve bunları bir ağ üzerindeki farklı makinelerle eşleştirebilirsiniz. Ağdaki her bilgisayar Superalgos arka ucunun bir örneğini çalıştırır ve tüm ağ işlemini tek bir makineden veya genel olarak Superalgos ön ucunu çalıştıran ağdaki herhangi bir makineden kontrol edebilirsiniz. Dağıtılmış kurulumlar hakkında daha fazla bilgi edinmek için ticaret çiftlikleri sayfalarını kontrol edin.",
+                    "text": "Sınırsız sayıda ağ düğümü oluşturabilir ve bunları bir ağ üzerindeki farklı makinelerle eşleştirebilirsiniz. Ağdaki her bilgisayar JulioBotPro arka ucunun bir örneğini çalıştırır ve tüm ağ işlemini tek bir makineden veya genel olarak JulioBotPro ön ucunu çalıştıran ağdaki herhangi bir makineden kontrol edebilirsiniz. Dağıtılmış kurulumlar hakkında daha fazla bilgi edinmek için ticaret çiftlikleri sayfalarını kontrol edin.",
                     "updated": 1701083989072
                 }
             ]

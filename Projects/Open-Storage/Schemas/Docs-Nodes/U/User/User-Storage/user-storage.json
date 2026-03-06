@@ -19,12 +19,12 @@
         },
         {
             "style": "Text",
-            "text": "Open Storage locations defined under this hierarchy are used to store data in order to be accessible by users of the Superalgos Peer to Peer network.",
+            "text": "Open Storage locations defined under this hierarchy are used to store data in order to be accessible by users of the JulioBotPro Peer to Peer network.",
             "updated": 1643398089359,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Bu hiyerarşi altında tanımlanan Açık Depolama konumları, Superalgos Eşler Arası ağ kullanıcıları tarafından erişilebilmesi amacıyla veri depolamak için kullanılır.",
+                    "text": "Bu hiyerarşi altında tanımlanan Açık Depolama konumları, JulioBotPro Eşler Arası ağ kullanıcıları tarafından erişilebilmesi amacıyla veri depolamak için kullanılır.",
                     "updated": 1654396064278,
                     "style": "Text"
                 }

@@ -185,7 +185,7 @@ function newFoundationsFunctionLibraryChartingSpaceFunctions() {
             if (mineProduct.payload.parentNode.payload.referenceParent.id !== session.id) { continue }
 
             /*
-            At the current version of Superalgos, beta 6, there is only one Trading Mine,
+            At the current version of JulioBotPro, beta 6, there is only one Trading Mine,
             with only one bot, and it has so many data products that we want to put them
             in 3 different timeline charts. So we will create 3 charts, connect them, 
             and delete from each one 1/3 of the layers. We do all that next:
@@ -303,7 +303,7 @@ function newFoundationsFunctionLibraryChartingSpaceFunctions() {
             if (mineProduct.payload.parentNode.payload.referenceParent.id !== session.id) { continue }
             
             /*
-            At the current version of Superalgos, beta 6, there is only one Learning Mine,
+            At the current version of JulioBotPro, beta 6, there is only one Learning Mine,
             with only one bot, and it has so many data products that we want to put them
             in 3 different timeline charts. So we will create 3 charts, connect them, 
             and delete from each one 1/3 of the layers. We do all that next:

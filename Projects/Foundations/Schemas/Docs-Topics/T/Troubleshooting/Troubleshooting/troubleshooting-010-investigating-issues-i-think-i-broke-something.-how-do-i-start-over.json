@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Superalgos is a large system and the learning curve may be a little steep. In the beginning, you may feel a bit lost, and in an attempt to make something work, you may accidentally detach nodes from their hierarchies, remove references, delete nodes, or even entire data structures.",
+            "text": "JulioBotPro is a large system and the learning curve may be a little steep. In the beginning, you may feel a bit lost, and in an attempt to make something work, you may accidentally detach nodes from their hierarchies, remove references, delete nodes, or even entire data structures.",
             "updated": 1611515027037,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos - это большая система, и кривая обучения может быть достаточно крутой. Вначале вы можете почувствовать себя немного потерянным, и в попытке заставить что-то работать вы можете случайно отсоединить узлы от их иерархии, удалить ссылки, удалить узлы или даже целые структуры данных.",
+                    "text": "JulioBotPro - это большая система, и кривая обучения может быть достаточно крутой. Вначале вы можете почувствовать себя немного потерянным, и в попытке заставить что-то работать вы можете случайно отсоединить узлы от их иерархии, удалить ссылки, удалить узлы или даже целые структуры данных.",
                     "updated": 1640538115904
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos büyük bir sistemdir ve öğrenme eğrisi biraz dik olabilir. Başlangıçta kendinizi biraz kaybolmuş hissedebilirsiniz ve bir şeyin işe yaraması için yanlışlıkla düğümleri hiyerarşilerinden ayırabilir, referansları kaldırabilir, düğümleri silebilir ve hatta tüm veri yapılarını silebilirsiniz.",
+                    "text": "JulioBotPro büyük bir sistemdir ve öğrenme eğrisi biraz dik olabilir. Başlangıçta kendinizi biraz kaybolmuş hissedebilirsiniz ve bir şeyin işe yaraması için yanlışlıkla düğümleri hiyerarşilerinden ayırabilir, referansları kaldırabilir, düğümleri silebilir ve hatta tüm veri yapılarını silebilirsiniz.",
                     "updated": 1647866476972
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos ist ein umfangreiches System, und die Lernkurve kann ein wenig steil sein. Am Anfang fühlen Sie sich vielleicht etwas verloren, und bei dem Versuch, etwas zum Laufen zu bringen, lösen Sie vielleicht versehentlich Knoten aus ihren Hierarchien, entfernen Referenzen, löschen Knoten oder sogar ganze Datenstrukturen.",
+                    "text": "JulioBotPro ist ein umfangreiches System, und die Lernkurve kann ein wenig steil sein. Am Anfang fühlen Sie sich vielleicht etwas verloren, und bei dem Versuch, etwas zum Laufen zu bringen, lösen Sie vielleicht versehentlich Knoten aus ihren Hierarchien, entfernen Referenzen, löschen Knoten oder sogar ganze Datenstrukturen.",
                     "updated": 1678647467183
                 }
             ]

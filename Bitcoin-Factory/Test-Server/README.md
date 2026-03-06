@@ -38,14 +38,14 @@ For best results and to help keep things organised it is recommended to create a
 ```
 {
     "networkCodeName": "Testnet",
-    "targetSuperalgosHost": "localhost",
-    "targetSuperalgosHttpPort": 34248,
+    "targetJulioBotProHost": "localhost",
+    "targetJulioBotProHttpPort": 34248,
     "serverInstanceName": "YOUR-SERVER-NAME",
     "timeSeriesFile": {
         "labels": [
 ```
 
-2. If you are running multiple instances of Superalgos and require data transfer from instance then input the IP address of the Superalgos instance in the "targetSuperalgosHost": "IP-ADDRESS-HERE",
+2. If you are running multiple instances of JulioBotPro and require data transfer from instance then input the IP address of the JulioBotPro instance in the "targetJulioBotProHost": "IP-ADDRESS-HERE",
 3. Edit each indicator you wish to activate like below.
 Indicator with range "ON" must be mining and up-to-date (from mining workspace preferably)
 ```
@@ -67,7 +67,7 @@ Indicator with range "ON" must be mining and up-to-date (from mining workspace p
 8. At the Task Server Task, add P2P network client, then reference the P2P Network Reference to either Testnet, Mainnet or your network node, P2P Network Node Reference to your network node, under Network Service node add Machine Learning and finally in Network Interfaces add Websockets Interface + HTTP Network Interface.
 9. Start the Test-Server Task and check the console you should see something like this:
 ```
-Superalgos TaskServer is Running!
+JulioBotPro TaskServer is Running!
 
 Websockets Client will try to Connect to Network Node via Web Sockets ........ Trying to Connect to devosonder -> P2P Network Node #1 -> 99.81.83.180:18042
 Websockets Client Connected to Network Node via Web Sockets .................. Connected to devosonder -> P2P Network Node #1 -> 99.81.83.180:18042
@@ -98,16 +98,16 @@ Congratulations the test server is now running !
 
 ##Test Server Config Generation Script
 
-A script can be found at ```/Superalgos/Bitcoin-Factory/Test-Server/GenerateServerConfig.js```.
+A script can be found at ```/JulioBotPro/Bitcoin-Factory/Test-Server/GenerateServerConfig.js```.
 This script will loop through all data mine plugins and generate a new up-to-date test server config file.
 
 #### Running Script
 
 To run the script navigate to the files location in the terminal and run ``` node GenerateServerConfig.js```
 
-After completion the newly generated test server config can be found at ```/Superalgos/Bitcoin-Factory/Test-Server/TestServerConfig.json```. 
+After completion the newly generated test server config can be found at ```/JulioBotPro/Bitcoin-Factory/Test-Server/TestServerConfig.json```.
 
-The contents of this file can be copy/pasted into the test servers configuration inside of Superalgos. (don't forget to turn on the desired "ON" indicators!)
+The contents of this file can be copy/pasted into the test servers configuration inside of JulioBotPro. (don't forget to turn on the desired "ON" indicators!)
 
 
 

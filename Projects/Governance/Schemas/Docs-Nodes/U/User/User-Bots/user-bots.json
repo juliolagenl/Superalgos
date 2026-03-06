@@ -1,17 +1,17 @@
 {
     "type": "User Bots",
     "definition": {
-        "text": "The User Bots hierarchy stores definitions for all Bots associated with the current User Profile available on the Superalgos Peer to Peer Network.",
+        "text": "The User Bots hierarchy stores definitions for all Bots associated with the current User Profile available on the JulioBotPro Peer to Peer Network.",
         "updated": 1643079103859,
         "translations": [
             {
                 "language": "RU",
-                "text": "Иерархия User Bots хранит определения всех ботов, связанных с текущим профилем пользователя, доступным в одноранговой сети Superalgos.",
+                "text": "Иерархия User Bots хранит определения всех ботов, связанных с текущим профилем пользователя, доступным в одноранговой сети JulioBotPro.",
                 "updated": 1645184004558
             },
             {
                 "language": "TR",
-                "text": "Kullanıcı Botları hiyerarşisi, Superalgos Eşler Arası Ağda mevcut Kullanıcı Profili ( User Profile ) ile ilişkili tüm Botlar için tanımları saklar.",
+                "text": "Kullanıcı Botları hiyerarşisi, JulioBotPro Eşler Arası Ağda mevcut Kullanıcı Profili ( User Profile ) ile ilişkili tüm Botlar için tanımları saklar.",
                 "updated": 1671809045455
             }
         ]
@@ -19,17 +19,17 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Unlike bots found within the Superalgos Platfrom (as described in this article Bots In Superalgos), bots held in this hierarchy run within the context of the Superalgos Peer to Peer Network.",
+            "text": "Unlike bots found within the JulioBotPro Platfrom (as described in this article Bots In JulioBotPro), bots held in this hierarchy run within the context of the JulioBotPro Peer to Peer Network.",
             "updated": 1643079895812,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "В отличие от ботов, находящихся внутри Superalgos Platfrom (как описано в статье Bots In Superalgos), боты, находящиеся в этой иерархии, работают в контексте одноранговой сети Superalgos.",
+                    "text": "В отличие от ботов, находящихся внутри JulioBotPro Platfrom (как описано в статье Bots In JulioBotPro), боты, находящиеся в этой иерархии, работают в контексте одноранговой сети JulioBotPro.",
                     "updated": 1645184024486
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Platfromunda bulunan botların aksine (Superalgos'taki Botlar ( Bots In Superalgos ) makalesinde açıklandığı gibi), bu hiyerarşide tutulan botlar Superalgos Eşler Arası Ağ bağlamında çalışır.",
+                    "text": "JulioBotPro Platfromunda bulunan botların aksine (JulioBotPro'taki Botlar ( Bots In JulioBotPro ) makalesinde açıklandığı gibi), bu hiyerarşide tutulan botlar JulioBotPro Eşler Arası Ağ bağlamında çalışır.",
                     "updated": 1671809163220
                 }
             ]
@@ -53,17 +53,17 @@
         },
         {
             "style": "Text",
-            "text": "What this means is that bots under this hierarchy are meant to be discoverable on the Superalgos Peer to Peer Network. This allows these bots to do things such as send trading signals across the network or interact with other bots on the network in social trading activities.",
+            "text": "What this means is that bots under this hierarchy are meant to be discoverable on the JulioBotPro Peer to Peer Network. This allows these bots to do things such as send trading signals across the network or interact with other bots on the network in social trading activities.",
             "updated": 1643080277585,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Это означает, что боты этой иерархии должны быть обнаруживаемы в одноранговой сети Superalgos. Это позволяет этим ботам делать такие вещи, как отправлять торговые сигналы по сети или взаимодействовать с другими ботами в сети в социальных торговых операциях.",
+                    "text": "Это означает, что боты этой иерархии должны быть обнаруживаемы в одноранговой сети JulioBotPro. Это позволяет этим ботам делать такие вещи, как отправлять торговые сигналы по сети или взаимодействовать с другими ботами в сети в социальных торговых операциях.",
                     "updated": 1645184063901
                 },
                 {
                     "language": "TR",
-                    "text": "Bunun anlamı, bu hiyerarşi altındaki botların Superalgos Eşler Arası Ağda keşfedilebilir olması gerektiğidir. Bu, bu botların ağ üzerinden ticaret sinyalleri göndermek veya sosyal ticaret faaliyetlerinde ağdaki diğer botlarla etkileşim kurmak gibi şeyler yapmasına olanak tanır.",
+                    "text": "Bunun anlamı, bu hiyerarşi altındaki botların JulioBotPro Eşler Arası Ağda keşfedilebilir olması gerektiğidir. Bu, bu botların ağ üzerinden ticaret sinyalleri göndermek veya sosyal ticaret faaliyetlerinde ağdaki diğer botlarla etkileşim kurmak gibi şeyler yapmasına olanak tanır.",
                     "updated": 1671809459085
                 }
             ]

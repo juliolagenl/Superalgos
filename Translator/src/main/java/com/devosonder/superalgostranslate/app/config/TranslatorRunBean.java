@@ -1,9 +1,9 @@
-package com.devosonder.superalgostranslate.app.config;
+package com.devosonder.juliobotprotranslate.app.config;
 
 import com.deepl.api.*;
-import com.devosonder.superalgostranslate.app.factory.TranslatorFactory;
-import com.devosonder.superalgostranslate.app.service.*;
-import com.devosonder.superalgostranslate.app.util.FileUtil;
+import com.devosonder.juliobotprotranslate.app.factory.TranslatorFactory;
+import com.devosonder.juliobotprotranslate.app.service.*;
+import com.devosonder.juliobotprotranslate.app.util.FileUtil;
 import lombok.SneakyThrows;
 import org.springframework.stereotype.Component;
 

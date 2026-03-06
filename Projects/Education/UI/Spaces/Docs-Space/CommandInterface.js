@@ -39,7 +39,7 @@ function newFoundationsDocsCommmandInterface() {
             /* Set up the commit message */
             let message = UI.projects.education.spaces.docsSpace.commandInterface.command.trim().substring(UI.projects.education.spaces.docsSpace.commandInterface.command.indexOf(' ') + 1, UI.projects.education.spaces.docsSpace.commandInterface.command.length)
             if (message.toLowerCase() === 'app.contribute') {
-                message = 'This is my contribution to Superalgos'
+                message = 'This is my contribution to JulioBotPro'
             }
 
             /* Find the Username and Password */

@@ -1,27 +1,27 @@
 {
     "type": "Staking Program",
     "definition": {
-        "text": "The staking program allows the Superalgos Community to compensate token holders for the sake of holding tokens. Holding tokens may be a valuable contribution that the Community may decide to incentivize at any point.",
+        "text": "The staking program allows the JulioBotPro Community to compensate token holders for the sake of holding tokens. Holding tokens may be a valuable contribution that the Community may decide to incentivize at any point.",
         "updated": 1630399040101,
         "translations": [
             {
                 "language": "ES",
-                "text": "El programa de staking program le permite a la comunidad de Superalgos compensar a los token holders por mantener sus tokens. Mantener los tokens puede ser una contribución muy valiosa que  la comunidad  puede decidir incentivar en  cualquier momento.",
+                "text": "El programa de staking program le permite a la comunidad de JulioBotPro compensar a los token holders por mantener sus tokens. Mantener los tokens puede ser una contribución muy valiosa que  la comunidad  puede decidir incentivar en  cualquier momento.",
                 "updated": 1637849563660
             },
             {
                 "language": "RU",
-                "text": "Staking Program позволяет сообществу Superalgos компенсировать держателям токенов за хранение токенов. Хранение токенов может быть ценным вкладом, который сообщество может решить стимулировать в любой момент.",
+                "text": "Staking Program позволяет сообществу JulioBotPro компенсировать держателям токенов за хранение токенов. Хранение токенов может быть ценным вкладом, который сообщество может решить стимулировать в любой момент.",
                 "updated": 1638991915737
             },
             {
                 "language": "TR",
-                "text": "Stake programı, (Staking Program) Superalgos Topluluğunun jeton sahiplerine jeton tuttukları için ödül verilmesine izin verir. Token tutmak, Topluluğun herhangi bir noktada teşvik etmeye karar verebileceği değerli bir katkı olabilir.",
+                "text": "Stake programı, (Staking Program) JulioBotPro Topluluğunun jeton sahiplerine jeton tuttukları için ödül verilmesine izin verir. Token tutmak, Topluluğun herhangi bir noktada teşvik etmeye karar verebileceği değerli bir katkı olabilir.",
                 "updated": 1645183947945
             },
             {
                 "language": "DE",
-                "text": "Das Staking-Programm ermöglicht es der Superalgos Community, Token-Inhaber für das Halten von Token zu entschädigen. Das Halten von Token kann ein wertvoller Beitrag sein, für den die Gemeinschaft (Community) jederzeit einen Anreiz schaffen kann. ",
+                "text": "Das Staking-Programm ermöglicht es der JulioBotPro Community, Token-Inhaber für das Halten von Token zu entschädigen. Das Halten von Token kann ein wertvoller Beitrag sein, für den die Gemeinschaft (Community) jederzeit einen Anreiz schaffen kann. ",
                 "updated": 1713211498516
             }
         ]
@@ -87,26 +87,26 @@
         },
         {
             "style": "Text",
-            "text": "You will get tokens from the Staking Rewards Pool defined in the Superalgos Pools hierarchy under the Governance Programs node, proportional to the Staking Power you direct to the program.",
+            "text": "You will get tokens from the Staking Rewards Pool defined in the JulioBotPro Pools hierarchy under the Governance Programs node, proportional to the Staking Power you direct to the program.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Recibirá tokens desde Staking Rewards Pool definido en la jerarquía  de Superalgos Pools debajo del nodo de Governance Programs, proporcional al Staking Power que haya dirigido al programa.",
+                    "text": "Recibirá tokens desde Staking Rewards Pool definido en la jerarquía  de JulioBotPro Pools debajo del nodo de Governance Programs, proporcional al Staking Power que haya dirigido al programa.",
                     "updated": 1637849858949
                 },
                 {
                     "language": "RU",
-                    "text": "Вы получите токены из пула вознаграждений за размещение ставок Staking Rewards Pool, определенного в иерархии пулов Superalgos в узле Governance Programs, пропорционально Staking Power, которые вы направляете программе.",
+                    "text": "Вы получите токены из пула вознаграждений за размещение ставок Staking Rewards Pool, определенного в иерархии пулов JulioBotPro в узле Governance Programs, пропорционально Staking Power, которые вы направляете программе.",
                     "updated": 1638992308533
                 },
                 {
                     "language": "TR",
-                    "text": "Yönetişim Programları (Governance Programs) düğümü altındaki Superalgos Havuzları (Superalgos Pools) hiyerarşisinde tanımlanan Stake Ödül Havuzundan (Staking Rewards Pool), programa yönlendirdiğiniz Stake Gücü (Staking Power)ile orantılı olarak jetonlar alacaksınız.",
+                    "text": "Yönetişim Programları (Governance Programs) düğümü altındaki JulioBotPro Havuzları (JulioBotPro Pools) hiyerarşisinde tanımlanan Stake Ödül Havuzundan (Staking Rewards Pool), programa yönlendirdiğiniz Stake Gücü (Staking Power)ile orantılı olarak jetonlar alacaksınız.",
                     "updated": 1645184331346
                 },
                 {
                     "language": "DE",
-                    "text": "Sie erhalten Token aus dem Einsatz-Belohnungs-Pool (Staking Rewards Pool), der in der Superalgos Pool -Hierarchie unter dem Knoten \"Governance Programs\" definiert ist, proportional zu der Einsatzstärke (Staking Power), die Sie dem Programm zuweisen.",
+                    "text": "Sie erhalten Token aus dem Einsatz-Belohnungs-Pool (Staking Rewards Pool), der in der JulioBotPro Pool -Hierarchie unter dem Knoten \"Governance Programs\" definiert ist, proportional zu der Einsatzstärke (Staking Power), die Sie dem Programm zuweisen.",
                     "updated": 1712604844818
                 }
             ]

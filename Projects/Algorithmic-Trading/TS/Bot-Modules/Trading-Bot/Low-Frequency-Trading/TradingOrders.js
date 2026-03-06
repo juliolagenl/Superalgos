@@ -1156,7 +1156,7 @@ exports.newAlgorithmicTradingBotModulesTradingOrders = function (processIndex) {
                 */
                 const message = 'Order Not Found at the Exchange'
                 let docs = {
-                    project: 'Superalgos',
+                    project: 'JulioBotPro',
                     category: 'Topic',
                     type: 'TS LF Trading Bot Warning - ' + message,
                     placeholder: {}

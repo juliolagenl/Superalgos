@@ -72,33 +72,33 @@
         },
         {
             "style": "Important",
-            "text": "Make sure that the combination of Market Base Asset and Market Quoted Asset that you wish to define as a Market in Superalgos exists as a market listed at the exchange.",
+            "text": "Make sure that the combination of Market Base Asset and Market Quoted Asset that you wish to define as a Market in JulioBotPro exists as a market listed at the exchange.",
             "updated": 1617211041220,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Asegúrese de que la combinación de Market Base Asset y Market Quoted Asset que desea definir como Market en Superalgos existe como un mercado que cotiza en el exchange.",
+                    "text": "Asegúrese de que la combinación de Market Base Asset y Market Quoted Asset que desea definir como Market en JulioBotPro existe como un mercado que cotiza en el exchange.",
                     "updated": 1629164457557,
                     "style": "Important"
                 },
                 {
                     "language": "DE",
-                    "text": "Stellen Sie sicher, dass die Kombination aus Market Base Asset und Market Quoted Asset, die Sie als Market in Superalgos definieren möchten, als börsennotierter Markt existiert.",
+                    "text": "Stellen Sie sicher, dass die Kombination aus Market Base Asset und Market Quoted Asset, die Sie als Market in JulioBotPro definieren möchten, als börsennotierter Markt existiert.",
                     "updated": 1635829254330
                 },
                 {
                     "language": "TR",
-                    "text": "Önemli: Superalgos'ta Piyasa olarak tanımlamak istediğiniz Piyasa Bazlı Varlık ( Market Base Asset ) ve Piyasaya Kote Varlık ( Market Quoted Asset ) kombinasyonunun kote bir borsa olarak var olduğundan emin olun.",
+                    "text": "Önemli: JulioBotPro'ta Piyasa olarak tanımlamak istediğiniz Piyasa Bazlı Varlık ( Market Base Asset ) ve Piyasaya Kote Varlık ( Market Quoted Asset ) kombinasyonunun kote bir borsa olarak var olduğundan emin olun.",
                     "updated": 1642145513258
                 },
                 {
                     "language": "RU",
-                    "text": "Убедитесь, что комбинация Market Base Asset и Market Quoted Asset, которую вы хотите определить как рынок в Superalgos, существует как рынок, котируемый на бирже.",
+                    "text": "Убедитесь, что комбинация Market Base Asset и Market Quoted Asset, которую вы хотите определить как рынок в JulioBotPro, существует как рынок, котируемый на бирже.",
                     "updated": 1643090473194
                 },
                 {
                     "language": "NL",
-                    "text": "Zorg ervoor dat de combinatie van Market Base Asset en Market Quoted Asset activa die u als een Market in Superalgos wilt definiëren, bestaat als een handelspaar die bij het handelsplatform is genoteerd.",
+                    "text": "Zorg ervoor dat de combinatie van Market Base Asset en Market Quoted Asset activa die u als een Market in JulioBotPro wilt definiëren, bestaat als een handelspaar die bij het handelsplatform is genoteerd.",
                     "updated": 1676121368414
                 }
             ]

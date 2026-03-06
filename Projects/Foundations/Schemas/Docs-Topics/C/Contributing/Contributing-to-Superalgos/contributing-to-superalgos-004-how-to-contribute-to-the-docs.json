@@ -1,5 +1,5 @@
 {
-    "topic": "Contributing to Superalgos",
+    "topic": "Contributing to JulioBotPro",
     "pageNumber": 4,
     "type": "How to Contribute to the Docs",
     "definition": {
@@ -70,7 +70,7 @@
         },
         {
             "style": "Link",
-            "text": "Docs Group->t.me/superalgosdocs",
+            "text": "Docs Group->t.me/juliobotprodocs",
             "updated": 1615385427537
         },
         {
@@ -123,22 +123,22 @@
         },
         {
             "style": "Text",
-            "text": "There may be several people contributing to the Docs at any point in time. To minimize the occurrence of conflicts at the time of merging your contributions into the Superalgos repository, the following practices are highly recommended.",
+            "text": "There may be several people contributing to the Docs at any point in time. To minimize the occurrence of conflicts at the time of merging your contributions into the JulioBotPro repository, the following practices are highly recommended.",
             "updated": 1613819314231,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "В любой момент времени над документами могут работать несколько человек. Чтобы свести к минимуму возникновение конфликтов во время слияния ваших вкладов в репозиторий Superalgos, настоятельно рекомендуются следующие методы.",
+                    "text": "В любой момент времени над документами могут работать несколько человек. Чтобы свести к минимуму возникновение конфликтов во время слияния ваших вкладов в репозиторий JulioBotPro, настоятельно рекомендуются следующие методы.",
                     "updated": 1637942969293
                 },
                 {
                     "language": "DE",
-                    "text": "Es kann sein, dass mehrere Personen zu einem beliebigen Zeitpunkt an den Docs mitarbeiten. Um das Auftreten von Konflikten zum Zeitpunkt des Zusammenführens Ihrer Beiträge in das Superalgos-Repository zu minimieren, werden die folgenden Praktiken dringend empfohlen.",
+                    "text": "Es kann sein, dass mehrere Personen zu einem beliebigen Zeitpunkt an den Docs mitarbeiten. Um das Auftreten von Konflikten zum Zeitpunkt des Zusammenführens Ihrer Beiträge in das JulioBotPro-Repository zu minimieren, werden die folgenden Praktiken dringend empfohlen.",
                     "updated": 1702163780697
                 },
                 {
                     "language": "TR",
-                    "text": "Dokümanlar'a herhangi bir zamanda katkıda bulunan birkaç kişi olabilir. Katkılarınızı Superalgos deposuna birleştirirken çakışmaların oluşmasını en aza indirmek için aşağıdaki uygulamalar şiddetle tavsiye edilir.",
+                    "text": "Dokümanlar'a herhangi bir zamanda katkıda bulunan birkaç kişi olabilir. Katkılarınızı JulioBotPro deposuna birleştirirken çakışmaların oluşmasını en aza indirmek için aşağıdaki uygulamalar şiddetle tavsiye edilir.",
                     "updated": 1645294558503
                 }
             ]
@@ -189,22 +189,22 @@
         },
         {
             "style": "Text",
-            "text": "When you run the App Contribute Command, a Pull Request is created at your fork. The Superalgos repo maintainers will look into your submission and determine if it may be merged as is, or if the work requires any adjustments.",
+            "text": "When you run the App Contribute Command, a Pull Request is created at your fork. The JulioBotPro repo maintainers will look into your submission and determine if it may be merged as is, or if the work requires any adjustments.",
             "updated": 1613818674004,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Когда вы запускаете команду App Contribute Command, на вашей вилке создается запрос на извлечение. Сопровождающие репозитория Superalgos изучат вашу заявку и определят, можно ли ее объединить как есть, или требует ли работа каких-либо корректировок.",
+                    "text": "Когда вы запускаете команду App Contribute Command, на вашей вилке создается запрос на извлечение. Сопровождающие репозитория JulioBotPro изучат вашу заявку и определят, можно ли ее объединить как есть, или требует ли работа каких-либо корректировок.",
                     "updated": 1637943204172
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie den App Contribute-Befehl (Contribute Command) ausführen, wird ein Pull Request bei Ihrer Abspaltung erstellt. Die Betreuer des Superalgos-Projektarchivs werden Ihren Beitrag prüfen und entscheiden, ob er so wie er ist zusammengeführt werden kann, oder ob die Arbeit Anpassungen erfordert.",
+                    "text": "Wenn Sie den App Contribute-Befehl (Contribute Command) ausführen, wird ein Pull Request bei Ihrer Abspaltung erstellt. Die Betreuer des JulioBotPro-Projektarchivs werden Ihren Beitrag prüfen und entscheiden, ob er so wie er ist zusammengeführt werden kann, oder ob die Arbeit Anpassungen erfordert.",
                     "updated": 1702163847657
                 },
                 {
                     "language": "TR",
-                    "text": "App Contribute Command Komutunu çalıştırdığınızda, çatalınızda bir Çekme İsteği oluşturulur. Superalgos depo sahipleri, gönderiminizi inceleyecek ve olduğu gibi birleştirilip birleştirilemeyeceğine veya işin herhangi bir ayarlama gerektirip gerektirmediğine karar verecektir.",
+                    "text": "App Contribute Command Komutunu çalıştırdığınızda, çatalınızda bir Çekme İsteği oluşturulur. JulioBotPro depo sahipleri, gönderiminizi inceleyecek ve olduğu gibi birleştirilip birleştirilemeyeceğine veya işin herhangi bir ayarlama gerektirip gerektirmediğine karar verecektir.",
                     "updated": 1645294645976
                 }
             ]

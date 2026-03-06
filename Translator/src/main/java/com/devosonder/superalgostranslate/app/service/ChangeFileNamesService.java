@@ -1,7 +1,7 @@
-package com.devosonder.superalgostranslate.app.service;
+package com.devosonder.juliobotprotranslate.app.service;
 
-import com.devosonder.superalgostranslate.app.exception.FileAccessException;
-import com.devosonder.superalgostranslate.app.util.FileUtil;
+import com.devosonder.juliobotprotranslate.app.exception.FileAccessException;
+import com.devosonder.juliobotprotranslate.app.util.FileUtil;
 
 import java.io.IOException;
 import java.nio.file.Files;

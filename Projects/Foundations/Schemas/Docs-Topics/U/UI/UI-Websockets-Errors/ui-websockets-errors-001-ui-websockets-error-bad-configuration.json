@@ -3,22 +3,22 @@
     "pageNumber": "1",
     "type": "UI Websockets Error - Bad Configuration",
     "definition": {
-        "text": "To enable websockets communications from the UI to Superalgos Clients, we need to read the config of the Network Node. If anything is wrong with that configuration, the UI will not be able to communicate with the Client via websockets and many things, like running a Task will not be possible.",
+        "text": "To enable websockets communications from the UI to JulioBotPro Clients, we need to read the config of the Network Node. If anything is wrong with that configuration, the UI will not be able to communicate with the Client via websockets and many things, like running a Task will not be possible.",
         "updated": 1610887696051,
         "translations": [
             {
                 "language": "RU",
-                "text": "Чтобы включить связь по websockets между UI и клиентами (Client) Superalgos, нам нужно прочитать конфигурацию сетевого узла Network. Если в этой конфигурации что-то не так, пользовательский интерфейс не сможет общаться с клиентом через websockets, и многие вещи, например, запуск задачи (Task), будут невозможны.",
+                "text": "Чтобы включить связь по websockets между UI и клиентами (Client) JulioBotPro, нам нужно прочитать конфигурацию сетевого узла Network. Если в этой конфигурации что-то не так, пользовательский интерфейс не сможет общаться с клиентом через websockets, и многие вещи, например, запуск задачи (Task), будут невозможны.",
                 "updated": 1640357732680
             },
             {
                 "language": "TR",
-                "text": "Özet: Kullanıcı arabiriminden ( UI ) Superalgos İstemcilerine ( Client ) websockets iletişimini etkinleştirmek için Ağ Düğümü yapılandırmasını okumamız gerekir. Bu yapılandırmayla ilgili herhangi bir sorun varsa, Kullanıcı Arabirimi Web yuvaları aracılığıyla İstemci ile iletişim kuramaz ve Görev ( Task ) çalıştırmak gibi pek çok şey mümkün olmaz.",
+                "text": "Özet: Kullanıcı arabiriminden ( UI ) JulioBotPro İstemcilerine ( Client ) websockets iletişimini etkinleştirmek için Ağ Düğümü yapılandırmasını okumamız gerekir. Bu yapılandırmayla ilgili herhangi bir sorun varsa, Kullanıcı Arabirimi Web yuvaları aracılığıyla İstemci ile iletişim kuramaz ve Görev ( Task ) çalıştırmak gibi pek çok şey mümkün olmaz.",
                 "updated": 1647093544443
             },
             {
                 "language": "DE",
-                "text": "Um die Websockets-Kommunikation zwischen der Benutzeroberfläche (UI) und den Superalgos-Clients zu ermöglichen, müssen wir die Konfiguration des Netzwerkknotens (Network Node) lesen. Wenn irgendetwas mit dieser Konfiguration nicht stimmt, kann die Benutzeroberfläche nicht mit dem Client über Websockets kommunizieren und viele Dinge, wie das Ausführen eines Task s, sind nicht möglich.",
+                "text": "Um die Websockets-Kommunikation zwischen der Benutzeroberfläche (UI) und den JulioBotPro-Clients zu ermöglichen, müssen wir die Konfiguration des Netzwerkknotens (Network Node) lesen. Wenn irgendetwas mit dieser Konfiguration nicht stimmt, kann die Benutzeroberfläche nicht mit dem Client über Websockets kommunizieren und viele Dinge, wie das Ausführen eines Task s, sind nicht möglich.",
                 "updated": 1704581385882
             }
         ]
@@ -74,21 +74,21 @@
         },
         {
             "style": "Text",
-            "text": "To enable websockets communications from the UI to Superalgos Clients, we need to read the config of the Network Node. In this case this configuration is unreadable because is not correctly formatted in JSON.",
+            "text": "To enable websockets communications from the UI to JulioBotPro Clients, we need to read the config of the Network Node. In this case this configuration is unreadable because is not correctly formatted in JSON.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Чтобы включить связь по websockets от пользовательского интерфейса к клиентам Superalgos, нам нужно прочитать конфигурацию сетевого узла. В данном случае эта конфигурация не читается, поскольку неправильно отформатирована в JSON.",
+                    "text": "Чтобы включить связь по websockets от пользовательского интерфейса к клиентам JulioBotPro, нам нужно прочитать конфигурацию сетевого узла. В данном случае эта конфигурация не читается, поскольку неправильно отформатирована в JSON.",
                     "updated": 1640357798607
                 },
                 {
                     "language": "TR",
-                    "text": "Kullanıcı Arabiriminden ( UI ) Superalgos İstemcilerine websockets iletişimini etkinleştirmek için Ağ Düğümü yapılandırmasını okumamız gerekir. Bu durumda, JSON'da doğru biçimlendirilmediği için bu yapılandırma okunamaz.",
+                    "text": "Kullanıcı Arabiriminden ( UI ) JulioBotPro İstemcilerine websockets iletişimini etkinleştirmek için Ağ Düğümü yapılandırmasını okumamız gerekir. Bu durumda, JSON'da doğru biçimlendirilmediği için bu yapılandırma okunamaz.",
                     "updated": 1647093699461
                 },
                 {
                     "language": "DE",
-                    "text": "Um die Websockets-Kommunikation von der UI zu den Superalgos-Clients zu ermöglichen, müssen wir die Konfiguration des Netzwerkknotens (Node) lesen. In diesem Fall ist diese Konfiguration nicht lesbar, da sie nicht korrekt in JSON formatiert ist.",
+                    "text": "Um die Websockets-Kommunikation von der UI zu den JulioBotPro-Clients zu ermöglichen, müssen wir die Konfiguration des Netzwerkknotens (Node) lesen. In diesem Fall ist diese Konfiguration nicht lesbar, da sie nicht korrekt in JSON formatiert ist.",
                     "updated": 1702934702331
                 }
             ]
@@ -223,22 +223,22 @@
         },
         {
             "style": "Success",
-            "text": "Double check that you did not misspell this property. It's value should be the hostName or IP number of the computer / server hosting the Superalgos Client.",
+            "text": "Double check that you did not misspell this property. It's value should be the hostName or IP number of the computer / server hosting the JulioBotPro Client.",
             "updated": 1610889251223,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Дважды проверьте, не ошиблись ли вы в определении этого свойства. Его значением должно быть имя хоста или IP-номер компьютера/сервера, на котором установлен клиент Superalgos.",
+                    "text": "Дважды проверьте, не ошиблись ли вы в определении этого свойства. Его значением должно быть имя хоста или IP-номер компьютера/сервера, на котором установлен клиент JulioBotPro.",
                     "updated": 1640358055256
                 },
                 {
                     "language": "TR",
-                    "text": "İpucu: Bu özelliği yanlış yazmadığınızı iki kez kontrol edin. Değeri, Superalgos İstemcisini barındıran bilgisayarın / sunucunun hostName veya IP numarası olmalıdır.",
+                    "text": "İpucu: Bu özelliği yanlış yazmadığınızı iki kez kontrol edin. Değeri, JulioBotPro İstemcisini barındıran bilgisayarın / sunucunun hostName veya IP numarası olmalıdır.",
                     "updated": 1647093917308
                 },
                 {
                     "language": "DE",
-                    "text": "Vergewissern Sie sich, dass Sie diese Eigenschaft nicht falsch geschrieben haben. Der Wert sollte der Hostname oder die IP-Nummer des Computers/Servers sein, auf dem der Superalgos Client läuft.",
+                    "text": "Vergewissern Sie sich, dass Sie diese Eigenschaft nicht falsch geschrieben haben. Der Wert sollte der Hostname oder die IP-Nummer des Computers/Servers sein, auf dem der JulioBotPro Client läuft.",
                     "updated": 1702934871130
                 }
             ]

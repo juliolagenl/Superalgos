@@ -80,13 +80,13 @@ exports.newGithubServer = function newGithubServer() {
 
                 const octokit = new Octokit({
                     auth: token,
-                    userAgent: 'Superalgos ' + SA.version
+                    userAgent: 'JulioBotPro ' + SA.version
                 })
                 await getList()
 
                 async function getList() {
                     const repo = repository
-                    const owner = 'Superalgos'
+                    const owner = 'JulioBotPro'
                     const per_page = 100 // Max
                     let page = 0
                     let lastPage = false
@@ -165,7 +165,7 @@ exports.newGithubServer = function newGithubServer() {
         }
     }
 
-    async function createGithubFork(username, token, repo = 'Superalgos') {
+    async function createGithubFork(username, token, repo = 'JulioBotPro') {
         try {
             token = unescape(token)
             username = unescape(username)
@@ -174,14 +174,14 @@ exports.newGithubServer = function newGithubServer() {
                 return doGithub(v.repo)
             }))
 
-            async function doGithub(repo = 'Superalgos') {
+            async function doGithub(repo = 'JulioBotPro') {
                 try {
                     let Octokit
                     if (SA && SA.nodeModules && SA.nodeModules.octokit) Octokit = SA.nodeModules.octokit.Octokit
                     else Octokit = require('@octokit/rest').Octokit
                     const octokit = new Octokit({
                             auth: token,
-                            userAgent: 'Superalgos ' + SA.version
+                            userAgent: 'JulioBotPro ' + SA.version
                         })
                         // check if repo already exists
 
@@ -193,7 +193,7 @@ exports.newGithubServer = function newGithubServer() {
                         SA.logger.warn('Github Server -> createGithubFork -> doGithub -> forking new submodule: ' + repo)
                             // fork it since it doesn't seem to exist, but the user has presumably already forked main repo
                         await octokit.repos.createFork({
-                            owner: 'Superalgos',
+                            owner: 'JulioBotPro',
                             repo: repo
                         })
 
@@ -259,11 +259,11 @@ exports.newGithubServer = function newGithubServer() {
 
             async function doGithub(repo = 'Governance-Plugins') {
                 try {
-                    const owner = 'Superalgos'
+                    const owner = 'JulioBotPro'
                     const { Octokit } = SA.nodeModules.octokit
                     const octokit = new Octokit({
                         auth: token,
-                        userAgent: 'Superalgos ' + SA.version
+                        userAgent: 'JulioBotPro ' + SA.version
                     })
                     await getPrList()
                     await mergePrs()
@@ -394,7 +394,7 @@ exports.newGithubServer = function newGithubServer() {
                                     owner: owner,
                                     repo: repo,
                                     issue_number: pullRequest.number,
-                                    body: 'This Pull Request was automatically merged by the Superalgos Governance System because it was detected that the Github User " ' + githubUsername + '" who submitted it, modified its own User Profile Plugin File and nothing else but that file. All validations were successful.'
+                                    body: 'This Pull Request was automatically merged by the JulioBotPro Governance System because it was detected that the Github User " ' + githubUsername + '" who submitted it, modified its own User Profile Plugin File and nothing else but that file. All validations were successful.'
                                 });
                             }
 
@@ -418,7 +418,7 @@ exports.newGithubServer = function newGithubServer() {
                                                 owner: owner,
                                                 repo: repo,
                                                 issue_number: pullRequest.number,
-                                                body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because it was detected that a User Profile file... \n\n' + fileContentUrl + '\n\n...was submitted together with  ' + (filesChanged.length - 1) + ' other file/s. User Profiles files as per the Governance System rules, must be the only file present at a Pull Request in order to pass all the validations and be automatically merged. \n\n If you intentionally submitted the extra files, the way to get your work merged is by first removing your User Profile file from the Plugins folder at your local installation and executing an app.contribute again. Then wait until the PR is merged (manually reviewed) and after that you put your User Profile file again and create a new PR only with that file with an app.contribute. That last PR should be merged automatically.'
+                                                body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because it was detected that a User Profile file... \n\n' + fileContentUrl + '\n\n...was submitted together with  ' + (filesChanged.length - 1) + ' other file/s. User Profiles files as per the Governance System rules, must be the only file present at a Pull Request in order to pass all the validations and be automatically merged. \n\n If you intentionally submitted the extra files, the way to get your work merged is by first removing your User Profile file from the Plugins folder at your local installation and executing an app.contribute again. Then wait until the PR is merged (manually reviewed) and after that you put your User Profile file again and create a new PR only with that file with an app.contribute. That last PR should be merged automatically.'
                                             });
 
                                             await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -464,7 +464,7 @@ exports.newGithubServer = function newGithubServer() {
                                         owner: owner,
                                         repo: repo,
                                         issue_number: pullRequest.number,
-                                        body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because it was detected that the Github User "' + githubUsername + '" who submitted it, is not equal to the name of the User Profile Plugin File.\n\n File Name = "' + fileName + '"'
+                                        body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because it was detected that the Github User "' + githubUsername + '" who submitted it, is not equal to the name of the User Profile Plugin File.\n\n File Name = "' + fileName + '"'
                                     });
 
                                     await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -494,7 +494,7 @@ exports.newGithubServer = function newGithubServer() {
                                         owner: owner,
                                         repo: repo,
                                         issue_number: pullRequest.number,
-                                        body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because the User Profile is not in a valid JSON format.\n\n err = "' + err.message + '"'
+                                        body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because the User Profile is not in a valid JSON format.\n\n err = "' + err.message + '"'
                                     });
 
                                     await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -549,7 +549,7 @@ exports.newGithubServer = function newGithubServer() {
                                         owner: owner,
                                         repo: repo,
                                         issue_number: pullRequest.number,
-                                        body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because it was detected that the Github User "' + githubUsername + '" who submitted it, is not equal to the Message Signed at the User Profile.\n\n Message Signed = "' + messageSigned + '"'
+                                        body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because it was detected that the Github User "' + githubUsername + '" who submitted it, is not equal to the Message Signed at the User Profile.\n\n Message Signed = "' + messageSigned + '"'
                                     });
 
                                     await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -583,7 +583,7 @@ exports.newGithubServer = function newGithubServer() {
                                         owner: owner,
                                         repo: repo,
                                         issue_number: pullRequest.number,
-                                        body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because the Message Signed Hash is not equal to the the Signature Hash.\n\n messageSignedHash = "' + messageSignedHash + '"\n\n signatureHash = "' + signatureHash + '"'
+                                        body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because the Message Signed Hash is not equal to the the Signature Hash.\n\n messageSignedHash = "' + messageSignedHash + '"\n\n signatureHash = "' + signatureHash + '"'
                                     });
 
                                     await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -609,7 +609,7 @@ exports.newGithubServer = function newGithubServer() {
                                         owner: owner,
                                         repo: repo,
                                         issue_number: pullRequest.number,
-                                        body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because it was detected that the Github User "' + githubUsername + '" who submitted it, is not equal to the User Profile node\'s name.\n\n User Profile Name = "' + userProfile.name + '"'
+                                        body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because it was detected that the Github User "' + githubUsername + '" who submitted it, is not equal to the User Profile node\'s name.\n\n User Profile Name = "' + userProfile.name + '"'
                                     });
 
                                     await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -657,7 +657,7 @@ exports.newGithubServer = function newGithubServer() {
                                         owner: owner,
                                         repo: repo,
                                         issue_number: pullRequest.number,
-                                        body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because the User Profile Id already exists and belongs to another User Profile on record. \n\nUser Profile Id = "' + userProfile.id + '" \n\n User Profile with the same Id = "' + testUserProfile + '"'
+                                        body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because the User Profile Id already exists and belongs to another User Profile on record. \n\nUser Profile Id = "' + userProfile.id + '" \n\n User Profile with the same Id = "' + testUserProfile + '"'
                                     });
 
                                     await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -718,7 +718,7 @@ exports.newGithubServer = function newGithubServer() {
                                             owner: owner,
                                             repo: repo,
                                             issue_number: pullRequest.number,
-                                            body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because the User Profile Blockchain Account already exists and belongs to another User Profile on record. \n\nUser Profile Blockchain Account = "' + serverResponse.address + '" \n\n User Profile with the same Blockchain Account = "' + testUserProfile + '"'
+                                            body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because the User Profile Blockchain Account already exists and belongs to another User Profile on record. \n\nUser Profile Blockchain Account = "' + serverResponse.address + '" \n\n User Profile with the same Blockchain Account = "' + testUserProfile + '"'
                                         });
 
                                         await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -757,7 +757,7 @@ exports.newGithubServer = function newGithubServer() {
                                                 owner: owner,
                                                 repo: repo,
                                                 issue_number: pullRequest.number,
-                                                body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because the Signing Account "' + signingAccount.name + '" has not signed the current Github User Account, but something else. \n\n messageSigned = "' + messageSigned + '" \n\n githubUsername = "' + githubUsername + '"'
+                                                body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because the Signing Account "' + signingAccount.name + '" has not signed the current Github User Account, but something else. \n\n messageSigned = "' + messageSigned + '" \n\n githubUsername = "' + githubUsername + '"'
                                             });
 
                                             await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -786,7 +786,7 @@ exports.newGithubServer = function newGithubServer() {
                                                 owner: owner,
                                                 repo: repo,
                                                 issue_number: pullRequest.number,
-                                                body: 'This Pull Request could not be automatically merged and was closed by the Superalgos Governance System because the Message Signed Hash is not equal to the the Signature Hash.\n\n messageSignedHash = "' + messageSignedHash + '"\n\n signatureHash = "' + signatureHash + '"'
+                                                body: 'This Pull Request could not be automatically merged and was closed by the JulioBotPro Governance System because the Message Signed Hash is not equal to the the Signature Hash.\n\n messageSignedHash = "' + messageSignedHash + '"\n\n signatureHash = "' + signatureHash + '"'
                                             });
 
                                             await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)
@@ -815,7 +815,7 @@ exports.newGithubServer = function newGithubServer() {
                                     owner: owner,
                                     repo: repo,
                                     pull_number: pullRequest.number,
-                                    commit_title: 'Changes in User Profile done by Profile Owner ' + githubUsername + ' automatically merged by Superalgos.'
+                                    commit_title: 'Changes in User Profile done by Profile Owner ' + githubUsername + ' automatically merged by JulioBotPro.'
                                 });
                                 return mergeResponse.data.merged
                             }
@@ -864,7 +864,7 @@ exports.newGithubServer = function newGithubServer() {
                                     owner: owner,
                                     repo: repo,
                                     issue_number: pullRequest.number,
-                                    body: 'Hi, this is the Superalgos Governance System taking notice that you have submitted a pull request directly to the master branch.\n\nThanks for submitting a PR to the Superalgos Project. We value every contribution and everyone is welcome to send PRs. Unfortunately we are not merging pull requests directly into the master branch. Consider resubmitting to the develop branch instead. For your convenience, you can switch branches from within the app, at the footer of the Docs tab. \n\n I will close this pull request now and look forward for your next contribution either to the develop branch or any other branch available for this purpose.'
+                                    body: 'Hi, this is the JulioBotPro Governance System taking notice that you have submitted a pull request directly to the master branch.\n\nThanks for submitting a PR to the JulioBotPro Project. We value every contribution and everyone is welcome to send PRs. Unfortunately we are not merging pull requests directly into the master branch. Consider resubmitting to the develop branch instead. For your convenience, you can switch branches from within the app, at the footer of the Docs tab. \n\n I will close this pull request now and look forward for your next contribution either to the develop branch or any other branch available for this purpose.'
                                 });
 
                                 await SA.projects.foundations.utilities.asyncFunctions.sleep(GITHUB_API_WAITING_TIME)

@@ -22,11 +22,11 @@
         },
         {
             "style": "Text",
-            "text": "At this point, Superalgos ships with a single trading mine, featuring a single low frequency trading bot. However, developers may create their own trading bots or fork the existing one.",
+            "text": "At this point, JulioBotPro ships with a single trading mine, featuring a single low frequency trading bot. However, developers may create their own trading bots or fork the existing one.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "На данный момент Superalgos поставляется с одной торговой шахтой, в которой есть один низкочастотный торговый бот. Однако разработчики могут создавать собственных торговых ботов или форк уже существующего.",
+                    "text": "На данный момент JulioBotPro поставляется с одной торговой шахтой, в которой есть один низкочастотный торговый бот. Однако разработчики могут создавать собственных торговых ботов или форк уже существующего.",
                     "updated": 1639151615773
                 }
             ]

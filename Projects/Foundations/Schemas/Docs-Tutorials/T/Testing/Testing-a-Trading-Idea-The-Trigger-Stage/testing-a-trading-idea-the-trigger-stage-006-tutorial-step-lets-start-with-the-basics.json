@@ -7,26 +7,26 @@
             "name": "Trading\\trading-strategy",
             "project": "Foundations"
         },
-        "text": "You define trading strategies following the Superalgos Protocol!",
+        "text": "You define trading strategies following the JulioBotPro Protocol!",
         "translations": [
             {
                 "language": "DE",
-                "text": " Sie definieren Handelsstrategien nach dem Superalgos Protokoll!",
+                "text": " Sie definieren Handelsstrategien nach dem JulioBotPro Protokoll!",
                 "updated": 1639254839327
             },
             {
                 "language": "RU",
-                "text": "Вы определяете торговые стратегии, следуя протоколу Superalgos!",
+                "text": "Вы определяете торговые стратегии, следуя протоколу JulioBotPro!",
                 "updated": 1640933682341
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos Protokolünü izleyerek ticaret stratejilerini belirlersiniz!",
+                "text": "Özet: JulioBotPro Protokolünü izleyerek ticaret stratejilerini belirlersiniz!",
                 "updated": 1641063263189
             },
             {
                 "language": "ES",
-                "text": "¡Define estrategias de trading siguiendo el Protocolo Superalgos!",
+                "text": "¡Define estrategias de trading siguiendo el Protocolo JulioBotPro!",
                 "updated": 1675621486164
             }
         ]

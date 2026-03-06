@@ -147,23 +147,23 @@
         },
         {
             "style": "Text",
-            "text": "As you look down the hierarchy you will see that data is organized according Mine Type, Project, Exchange, and Market. This helps to keep the vast array of data used within Superalgos accessibly and understandable.  The nodes under this hierarchy that hold specific sets of data are:",
+            "text": "As you look down the hierarchy you will see that data is organized according Mine Type, Project, Exchange, and Market. This helps to keep the vast array of data used within JulioBotPro accessibly and understandable.  The nodes under this hierarchy that hold specific sets of data are:",
             "updated": 1640023886022,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Просматривая иерархию, вы увидите, что данные организованы в соответствии с типом источника, проекта, биржи и рынка. Это помогает сохранить огромный массив данных, используемых в Superalgos, доступным и понятным. Узлы в этой иерархии, содержащие определенные наборы данных, следующие:",
+                    "text": "Просматривая иерархию, вы увидите, что данные организованы в соответствии с типом источника, проекта, биржи и рынка. Это помогает сохранить огромный массив данных, используемых в JulioBotPro, доступным и понятным. Узлы в этой иерархии, содержащие определенные наборы данных, следующие:",
                     "updated": 1645166254193
                 },
                 {
                     "language": "TR",
-                    "text": "Hiyerarşiye baktığınızda verilerin Maden Türü, Proje, Borsa ve Pazara göre düzenlendiğini göreceksiniz. Bu, Superalgos içinde kullanılan çok çeşitli verilerin erişilebilir ve anlaşılabilir olmasına yardımcı olur.  Bu hiyerarşi altında belirli veri kümelerini tutan düğümler şunlardır:",
+                    "text": "Hiyerarşiye baktığınızda verilerin Maden Türü, Proje, Borsa ve Pazara göre düzenlendiğini göreceksiniz. Bu, JulioBotPro içinde kullanılan çok çeşitli verilerin erişilebilir ve anlaşılabilir olmasına yardımcı olur.  Bu hiyerarşi altında belirli veri kümelerini tutan düğümler şunlardır:",
                     "updated": 1654391793247,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn Sie sich die Hierarchie ansehen, werden Sie feststellen, dass die Daten nach Mine Type, Project, Exchange und Market geordnet sind. Dies trägt dazu bei, dass die riesige Menge an Daten, die in Superalgos verwendet werden, leicht zugänglich und verständlich bleibt.  Die Knoten unter dieser Hierarchie, die bestimmte Datensätze enthalten, sind:",
+                    "text": "Wenn Sie sich die Hierarchie ansehen, werden Sie feststellen, dass die Daten nach Mine Type, Project, Exchange und Market geordnet sind. Dies trägt dazu bei, dass die riesige Menge an Daten, die in JulioBotPro verwendet werden, leicht zugänglich und verständlich bleibt.  Die Knoten unter dieser Hierarchie, die bestimmte Datensätze enthalten, sind:",
                     "updated": 1708265575823,
                     "style": "Text"
                 }

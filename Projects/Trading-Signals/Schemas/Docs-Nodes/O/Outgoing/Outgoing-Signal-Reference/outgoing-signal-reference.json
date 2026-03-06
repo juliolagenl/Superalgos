@@ -1,22 +1,22 @@
 {
     "type": "Outgoing Signal Reference",
     "definition": {
-        "text": "The Outgoing Signal Reference node stores a reference to a signal definition held under the User's Profile in order to be sent across the Superalgos peer to peer network.",
+        "text": "The Outgoing Signal Reference node stores a reference to a signal definition held under the User's Profile in order to be sent across the JulioBotPro peer to peer network.",
         "updated": 1643399854093,
         "translations": [
             {
                 "language": "RU",
-                "text": "Узел Outgoing Signal Reference хранит ссылку на определение сигнала, хранящееся в профиле пользователя, для отправки по одноранговой сети Superalgos.",
+                "text": "Узел Outgoing Signal Reference хранит ссылку на определение сигнала, хранящееся в профиле пользователя, для отправки по одноранговой сети JulioBotPro.",
                 "updated": 1645253113579
             },
             {
                 "language": "TR",
-                "text": "Giden Sinyal Referansı düğümü, Superalgos eşler arası ağ üzerinden gönderilmek üzere Kullanıcı Profili altında tutulan bir sinyal tanımına bir referans depolar.",
+                "text": "Giden Sinyal Referansı düğümü, JulioBotPro eşler arası ağ üzerinden gönderilmek üzere Kullanıcı Profili altında tutulan bir sinyal tanımına bir referans depolar.",
                 "updated": 1654397853031
             },
             {
                 "language": "DE",
-                "text": "Der Knoten \"Ausgehende Signalreferenz\" speichert einen Verweis auf eine im Benutzerprofil gespeicherte Signaldefinition, die über das Superalgos-Peer-to-Peer-Netzwerk gesendet werden soll. ",
+                "text": "Der Knoten \"Ausgehende Signalreferenz\" speichert einen Verweis auf eine im Benutzerprofil gespeicherte Signaldefinition, die über das JulioBotPro-Peer-to-Peer-Netzwerk gesendet werden soll. ",
                 "updated": 1705011815935
             }
         ]

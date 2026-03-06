@@ -1,22 +1,22 @@
 {
     "type": "Signing Account",
     "definition": {
-        "text": "Signing Accounts store unique hash IDs that allow users to idenify themselves on the Superalgos peer to peer Network.",
+        "text": "Signing Accounts store unique hash IDs that allow users to idenify themselves on the JulioBotPro peer to peer Network.",
         "updated": 1643078472785,
         "translations": [
             {
                 "language": "RU",
-                "text": "Узлы Signing Account хранят уникальные хэш-идентификаторы, которые позволяют пользователям идентифицировать себя в одноранговой сети Superalgos.",
+                "text": "Узлы Signing Account хранят уникальные хэш-идентификаторы, которые позволяют пользователям идентифицировать себя в одноранговой сети JulioBotPro.",
                 "updated": 1645182141983
             },
             {
                 "language": "TR",
-                "text": "Signing Accounts , kullanıcıların Superalgos eşler arası Ağında kendilerini tanımlamalarına olanak tanıyan benzersiz karma kimlikleri depolar.",
+                "text": "Signing Accounts , kullanıcıların JulioBotPro eşler arası Ağında kendilerini tanımlamalarına olanak tanıyan benzersiz karma kimlikleri depolar.",
                 "updated": 1672058803427
             },
             {
                 "language": "DE",
-                "text": "Signing Accounts speichern eindeutige Hash-IDs, mit denen sich die Benutzer im Superalgos Peer-to-Peer-Netzwerk identifizieren können. ",
+                "text": "Signing Accounts speichern eindeutige Hash-IDs, mit denen sich die Benutzer im JulioBotPro Peer-to-Peer-Netzwerk identifizieren können. ",
                 "updated": 1713211464537
             }
         ]
@@ -29,21 +29,21 @@
         },
         {
             "style": "Text",
-            "text": "It is important that signals, and any other communication, are transmitted securely across the Superalgos Peer to Peer Network. Signing Accounts are the center of security within the Superalgos network.",
+            "text": "It is important that signals, and any other communication, are transmitted securely across the JulioBotPro Peer to Peer Network. Signing Accounts are the center of security within the JulioBotPro network.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Важно, чтобы сигналы и любые другие сообщения передавались безопасно в сети Superalgos Peer to Peer. Учетные записи подписи являются центром безопасности в сети Superalgos.",
+                    "text": "Важно, чтобы сигналы и любые другие сообщения передавались безопасно в сети JulioBotPro Peer to Peer. Учетные записи подписи являются центром безопасности в сети JulioBotPro.",
                     "updated": 1645182155794
                 },
                 {
                     "language": "TR",
-                    "text": "Sinyallerin ve diğer tüm iletişimin Superalgos Eşler Arası Ağ üzerinden güvenli bir şekilde iletilmesi önemlidir. Signing Accounts, Superalgos ağı içindeki güvenliğin merkezidir.",
+                    "text": "Sinyallerin ve diğer tüm iletişimin JulioBotPro Eşler Arası Ağ üzerinden güvenli bir şekilde iletilmesi önemlidir. Signing Accounts, JulioBotPro ağı içindeki güvenliğin merkezidir.",
                     "updated": 1672058838534
                 },
                 {
                     "language": "DE",
-                    "text": "Es ist wichtig, dass Signale und jede andere Kommunikation sicher über das Superalgos Peer-to-Peer Netzwerk übertragen werden. Signing Accounts sind das Zentrum der Sicherheit innerhalb des Superalgos Netzwerks.",
+                    "text": "Es ist wichtig, dass Signale und jede andere Kommunikation sicher über das JulioBotPro Peer-to-Peer Netzwerk übertragen werden. Signing Accounts sind das Zentrum der Sicherheit innerhalb des JulioBotPro Netzwerks.",
                     "updated": 1712604573884
                 }
             ]
@@ -155,21 +155,21 @@
         },
         {
             "style": "Text",
-            "text": "The way this information is available to all recipients is that all these Signing Account nodes (along with the other definition nodes for each app or bot) are stored within the governance profile. Since governance profiles are public parts of the Superalgos ecosystem these definitions are accessible for all users of the Platform.",
+            "text": "The way this information is available to all recipients is that all these Signing Account nodes (along with the other definition nodes for each app or bot) are stored within the governance profile. Since governance profiles are public parts of the JulioBotPro ecosystem these definitions are accessible for all users of the Platform.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Доступность этой информации для всех получателей заключается в том, что все эти узлы учетной записи подписи (наряду с другими узлами определений для каждого приложения или бота) хранятся в профиле управления. Поскольку профили управления являются публичными частями экосистемы Superalgos, эти определения доступны всем пользователям платформы.",
+                    "text": "Доступность этой информации для всех получателей заключается в том, что все эти узлы учетной записи подписи (наряду с другими узлами определений для каждого приложения или бота) хранятся в профиле управления. Поскольку профили управления являются публичными частями экосистемы JulioBotPro, эти определения доступны всем пользователям платформы.",
                     "updated": 1645182279495
                 },
                 {
                     "language": "TR",
-                    "text": "Bu bilgilerin tüm alıcılar tarafından kullanılabilir olmasının yolu, tüm bu Signing Account düğümlerinin (her uygulama veya bot için diğer tanım düğümleriyle birlikte) yönetim profilinde saklanmasıdır. Yönetim profilleri Superalgos ekosisteminin herkese açık parçaları olduğu için bu tanımlara Platformun tüm kullanıcıları erişebilir.",
+                    "text": "Bu bilgilerin tüm alıcılar tarafından kullanılabilir olmasının yolu, tüm bu Signing Account düğümlerinin (her uygulama veya bot için diğer tanım düğümleriyle birlikte) yönetim profilinde saklanmasıdır. Yönetim profilleri JulioBotPro ekosisteminin herkese açık parçaları olduğu için bu tanımlara Platformun tüm kullanıcıları erişebilir.",
                     "updated": 1672059908496
                 },
                 {
                     "language": "DE",
-                    "text": "Die Art und Weise, wie diese Informationen allen Empfängern zur Verfügung stehen, besteht darin, dass alle diese Signing Account-Knoten (zusammen mit den anderen Definitionsknoten für jede App oder jeden Bot) innerhalb des Governance-Profils gespeichert werden. Da Governance-Profile öffentliche Teile des Superalgos-Ökosystems sind, sind diese Definitionen für alle Nutzer der Plattform zugänglich.",
+                    "text": "Die Art und Weise, wie diese Informationen allen Empfängern zur Verfügung stehen, besteht darin, dass alle diese Signing Account-Knoten (zusammen mit den anderen Definitionsknoten für jede App oder jeden Bot) innerhalb des Governance-Profils gespeichert werden. Da Governance-Profile öffentliche Teile des JulioBotPro-Ökosystems sind, sind diese Definitionen für alle Nutzer der Plattform zugänglich.",
                     "updated": 1712604658124
                 }
             ]
@@ -197,21 +197,21 @@
         },
         {
             "style": "Text",
-            "text": "For example, say you are running a trading bot using a raspberry pi. That pi will need to have a task server signing account set up so that the pi can identify itself on the Superalgos network. Using this identity the pi can then send and receive signals over the network. Only the private key for the task server needs to be stored on that machine. Meaning that there is absolutely no possibility of your main governance private key or other private keys being compromised. Each machine only has access to what it needs and nothing more. This is especially important in protecting the main private key of a governance profile since that is the key which holds access to that profile's token holdings.",
+            "text": "For example, say you are running a trading bot using a raspberry pi. That pi will need to have a task server signing account set up so that the pi can identify itself on the JulioBotPro network. Using this identity the pi can then send and receive signals over the network. Only the private key for the task server needs to be stored on that machine. Meaning that there is absolutely no possibility of your main governance private key or other private keys being compromised. Each machine only has access to what it needs and nothing more. This is especially important in protecting the main private key of a governance profile since that is the key which holds access to that profile's token holdings.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Например, допустим, вы запускаете торгового бота с помощью Raspberry Pi. На этом Pi должна быть установлена учетная запись сервера задач, чтобы он мог идентифицировать себя в сети Superalgos. Используя эту идентификацию, Pi может отправлять и получать сигналы по сети. Только закрытый ключ для сервера задач должен храниться на этой машине. Это означает, что нет абсолютно никакой возможности компрометации закрытого ключа главного управления или других закрытых ключей. Каждая машина имеет доступ только к тому, что ей необходимо, и не более того. Это особенно важно для защиты главного закрытого ключа профиля управления, поскольку именно этот ключ обеспечивает доступ к токенам этого профиля.",
+                    "text": "Например, допустим, вы запускаете торгового бота с помощью Raspberry Pi. На этом Pi должна быть установлена учетная запись сервера задач, чтобы он мог идентифицировать себя в сети JulioBotPro. Используя эту идентификацию, Pi может отправлять и получать сигналы по сети. Только закрытый ключ для сервера задач должен храниться на этой машине. Это означает, что нет абсолютно никакой возможности компрометации закрытого ключа главного управления или других закрытых ключей. Каждая машина имеет доступ только к тому, что ей необходимо, и не более того. Это особенно важно для защиты главного закрытого ключа профиля управления, поскольку именно этот ключ обеспечивает доступ к токенам этого профиля.",
                     "updated": 1645182387828
                 },
                 {
                     "language": "TR",
-                    "text": "Örneğin, bir raspberry pi kullanarak bir ticaret botu çalıştırdığınızı varsayalım. Bu pi'nin Superalgos ağında kendini tanımlayabilmesi için bir görev sunucusu signing account'u kurması gerekecektir. Bu kimliği kullanarak pi ağ üzerinden sinyal gönderebilir ve alabilir. Yalnızca görev sunucusunun özel anahtarının bu makinede saklanması gerekir. Yani ana yönetim özel anahtarınızın ya da diğer özel anahtarlarınızın tehlikeye girme olasılığı kesinlikle yoktur. Her makinenin yalnızca ihtiyacı olana erişimi vardır, daha fazlasına değil. Bu, özellikle bir yönetim profilinin ana özel anahtarının korunmasında önemlidir çünkü bu anahtar, söz konusu profilin token varlıklarına erişimi sağlayan anahtardır.",
+                    "text": "Örneğin, bir raspberry pi kullanarak bir ticaret botu çalıştırdığınızı varsayalım. Bu pi'nin JulioBotPro ağında kendini tanımlayabilmesi için bir görev sunucusu signing account'u kurması gerekecektir. Bu kimliği kullanarak pi ağ üzerinden sinyal gönderebilir ve alabilir. Yalnızca görev sunucusunun özel anahtarının bu makinede saklanması gerekir. Yani ana yönetim özel anahtarınızın ya da diğer özel anahtarlarınızın tehlikeye girme olasılığı kesinlikle yoktur. Her makinenin yalnızca ihtiyacı olana erişimi vardır, daha fazlasına değil. Bu, özellikle bir yönetim profilinin ana özel anahtarının korunmasında önemlidir çünkü bu anahtar, söz konusu profilin token varlıklarına erişimi sağlayan anahtardır.",
                     "updated": 1672061202626
                 },
                 {
                     "language": "DE",
-                    "text": "Nehmen wir zum Beispiel an, Sie betreiben einen Trading-Bot mit einem Raspberry Pi. Für diesen Pi muss ein Task-Server-Signaturkonto eingerichtet werden, damit sich der Pi im Superalgos-Netzwerk identifizieren kann. Mit dieser Identität kann der Pi dann Signale über das Netzwerk senden und empfangen. Nur der private Schlüssel für den Taskserver muss auf diesem Rechner gespeichert werden. Das bedeutet, dass es absolut keine Möglichkeit gibt, dass der private Schlüssel der Hauptverwaltung oder andere private Schlüssel kompromittiert werden. Jeder Rechner hat nur Zugriff auf das, was er braucht, und nicht mehr. Dies ist besonders wichtig für den Schutz des privaten Hauptschlüssels eines Governance-Profils, da dieser Schlüssel den Zugriff auf den Token-Bestand des Profils ermöglicht.",
+                    "text": "Nehmen wir zum Beispiel an, Sie betreiben einen Trading-Bot mit einem Raspberry Pi. Für diesen Pi muss ein Task-Server-Signaturkonto eingerichtet werden, damit sich der Pi im JulioBotPro-Netzwerk identifizieren kann. Mit dieser Identität kann der Pi dann Signale über das Netzwerk senden und empfangen. Nur der private Schlüssel für den Taskserver muss auf diesem Rechner gespeichert werden. Das bedeutet, dass es absolut keine Möglichkeit gibt, dass der private Schlüssel der Hauptverwaltung oder andere private Schlüssel kompromittiert werden. Jeder Rechner hat nur Zugriff auf das, was er braucht, und nicht mehr. Dies ist besonders wichtig für den Schutz des privaten Hauptschlüssels eines Governance-Profils, da dieser Schlüssel den Zugriff auf den Token-Bestand des Profils ermöglicht.",
                     "updated": 1712604691380
                 }
             ]

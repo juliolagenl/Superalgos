@@ -48,21 +48,21 @@
         },
         {
             "style": "Text",
-            "text": "Because Superalgos supports deploying data mining and trading operations on multiple exchanges, multiple markets, and using bots originating in multiple data and trading mines, the organization of the different data structures under the network node follows the same pattern in each of them:",
+            "text": "Because JulioBotPro supports deploying data mining and trading operations on multiple exchanges, multiple markets, and using bots originating in multiple data and trading mines, the organization of the different data structures under the network node follows the same pattern in each of them:",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Поскольку Superalgos поддерживает развертывание интеллектуального анализа данных и торговых операций на нескольких биржах, на нескольких рынках и с использованием ботов, происходящих из нескольких источников данных и торговых рудников, организация различных структур данных в узле сети следует одному и тому же шаблону в каждом из них:",
+                    "text": "Поскольку JulioBotPro поддерживает развертывание интеллектуального анализа данных и торговых операций на нескольких биржах, на нескольких рынках и с использованием ботов, происходящих из нескольких источников данных и торговых рудников, организация различных структур данных в узле сети следует одному и тому же шаблону в каждом из них:",
                     "updated": 1638358006810
                 },
                 {
                     "language": "DE",
-                    "text": "Da Superalgos den Einsatz von Data-Mining- und Trading-Operationen an mehreren Börsen und Märkten sowie die Verwendung von Bots aus mehreren Data- und Trading-Mines unterstützt, folgt die Organisation der verschiedenen Datenstrukturen unter jedem Netzwerkknoten demselben Muster:",
+                    "text": "Da JulioBotPro den Einsatz von Data-Mining- und Trading-Operationen an mehreren Börsen und Märkten sowie die Verwendung von Bots aus mehreren Data- und Trading-Mines unterstützt, folgt die Organisation der verschiedenen Datenstrukturen unter jedem Netzwerkknoten demselben Muster:",
                     "updated": 1651910800905
                 },
                 {
                     "language": "PT",
-                    "text": "Como o Superalgos suporta a implantação de operações de mineração de dados e de negociação em múltiplas corretoras, múltiplos mercados e usando bots originários de várias minas de dados e de negociação, a organização das diferentes estruturas de dados sob o nó de rede segue o mesmo padrão em cada uma delas:",
+                    "text": "Como o JulioBotPro suporta a implantação de operações de mineração de dados e de negociação em múltiplas corretoras, múltiplos mercados e usando bots originários de várias minas de dados e de negociação, a organização das diferentes estruturas de dados sob o nó de rede segue o mesmo padrão em cada uma delas:",
                     "updated": 1711557663905
                 }
             ]

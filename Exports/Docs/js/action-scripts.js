@@ -68,5 +68,5 @@ function updateCurrentLanguageIcon() {
 setCurrentLanguage('EN')
 
 tippy('.docs-tooltip', {
-    theme: "superalgos"
+    theme: "juliobotpro"
 })

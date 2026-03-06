@@ -1,22 +1,22 @@
 {
     "type": "Liquidity Program",
     "definition": {
-        "text": "The Liquidity Program Node claims Governance Rewards for liquidity provided to the Superalgos Token. Spawn one Liquidity Program Node for each asset you have paired with the Superalgos Token at a supported exchange.",
+        "text": "The Liquidity Program Node claims Governance Rewards for liquidity provided to the JulioBotPro Token. Spawn one Liquidity Program Node for each asset you have paired with the JulioBotPro Token at a supported exchange.",
         "updated": 1644173825884,
         "translations": [
             {
                 "language": "DE",
-                "text": "Die Liquidity Program Node beansprucht Governance Rewards für die Bereitstellung von Liquidität für das Superalgos Token. Erzeugen Sie eine Liquidity Program Node für jedes Asset, das Sie auf einer unterstützten Börse in einem Liquidity Pool mit dem Superalgos Token halten.",
+                "text": "Die Liquidity Program Node beansprucht Governance Rewards für die Bereitstellung von Liquidität für das JulioBotPro Token. Erzeugen Sie eine Liquidity Program Node für jedes Asset, das Sie auf einer unterstützten Börse in einem Liquidity Pool mit dem JulioBotPro Token halten.",
                 "updated": 1644743181334
             },
             {
                 "language": "RU",
-                "text": "Узел Liquidity Program претендует на вознаграждение за управление ликвидностью, предоставленной токену Superalgos. Создайте один узел Liquidity Program Node для каждого актива, сопряженного с токеном Superalgos на поддерживаемой бирже.\n",
+                "text": "Узел Liquidity Program претендует на вознаграждение за управление ликвидностью, предоставленной токену JulioBotPro. Создайте один узел Liquidity Program Node для каждого актива, сопряженного с токеном JulioBotPro на поддерживаемой бирже.\n",
                 "updated": 1645181273865
             },
             {
                 "language": "TR",
-                "text": "Likidite Programı Düğümü ( Liquidity Program Node ), Superalgos Token'a sağlanan likidite için Yönetim Ödülleri talep eder. Desteklenen bir borsada Superalgos Token ile eşleştirdiğiniz her varlık için bir Likidite Programı Düğümü (  Liquidity Program Node ) oluşturun.",
+                "text": "Likidite Programı Düğümü ( Liquidity Program Node ), JulioBotPro Token'a sağlanan likidite için Yönetim Ödülleri talep eder. Desteklenen bir borsada JulioBotPro Token ile eşleştirdiğiniz her varlık için bir Likidite Programı Düğümü (  Liquidity Program Node ) oluşturun.",
                 "updated": 1672153511495
             }
         ]
@@ -24,22 +24,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The Liquidity Program offers Governance Rewards for liquidity pools on supported decentralized exchanges where the Superalgos Token is paired with one of these assets:",
+            "text": "The Liquidity Program offers Governance Rewards for liquidity pools on supported decentralized exchanges where the JulioBotPro Token is paired with one of these assets:",
             "updated": 1644172888405,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Im Liquidity Program werden Governance Rewards gewährt, wenn sich das Superalgos Token auf einer unterstützten Börse in einem Liquidity Pool mit einem der folgenden Assets befindet:",
+                    "text": "Im Liquidity Program werden Governance Rewards gewährt, wenn sich das JulioBotPro Token auf einer unterstützten Börse in einem Liquidity Pool mit einem der folgenden Assets befindet:",
                     "updated": 1644743312408
                 },
                 {
                     "language": "RU",
-                    "text": "Программа ликвидности предлагает вознаграждения за управление пулами ликвидности на поддерживаемых децентрализованных биржах, где токен Superalgos работает в паре с одним из этих активов:",
+                    "text": "Программа ликвидности предлагает вознаграждения за управление пулами ликвидности на поддерживаемых децентрализованных биржах, где токен JulioBotPro работает в паре с одним из этих активов:",
                     "updated": 1645181287253
                 },
                 {
                     "language": "TR",
-                    "text": "Likidite Programı, Superalgos Token'ın bu varlıklardan biriyle eşleştirildiği desteklenen merkezi olmayan borsalardaki likidite havuzları için Yönetim Ödülleri sunar:",
+                    "text": "Likidite Programı, JulioBotPro Token'ın bu varlıklardan biriyle eşleştirildiği desteklenen merkezi olmayan borsalardaki likidite havuzları için Yönetim Ödülleri sunar:",
                     "updated": 1672153811260
                 }
             ]
@@ -62,22 +62,22 @@
         },
         {
             "style": "Callout",
-            "text": "Spawn one Liquidity Program Node for each asset you have pooled with the Superalgos Token. Click \"Configure\" and enter the codes of the paired asset and of the exchange to the node configuration.",
+            "text": "Spawn one Liquidity Program Node for each asset you have pooled with the JulioBotPro Token. Click \"Configure\" and enter the codes of the paired asset and of the exchange to the node configuration.",
             "updated": 1648995998419,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Fügen Sie eine separate Liquidity Program Node für jedes Asset hinzu, das Sie in einem Liquidity Pool mit dem Superalgos Token halten. Klicken Sie dann auf \"Configure\" und geben Sie das Kürzel des Assets und der Börse ein.",
+                    "text": "Fügen Sie eine separate Liquidity Program Node für jedes Asset hinzu, das Sie in einem Liquidity Pool mit dem JulioBotPro Token halten. Klicken Sie dann auf \"Configure\" und geben Sie das Kürzel des Assets und der Börse ein.",
                     "updated": 1648996824032
                 },
                 {
                     "language": "RU",
-                    "text": "Создайте по одному узлу Liquidity Program Node для каждого актива, объединенного с токеном Superalgos. Нажмите \"Configure\" и введите код парного актива в конфигурацию узла.",
+                    "text": "Создайте по одному узлу Liquidity Program Node для каждого актива, объединенного с токеном JulioBotPro. Нажмите \"Configure\" и введите код парного актива в конфигурацию узла.",
                     "updated": 1645181304223
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Token ile havuza aldığınız her varlık için bir Likidite Programı Düğümü (  Liquidity Program Node ) oluşturun. \"Yapılandır \" (\"Configure\")  seçeneğine tıklayın ve eşleştirilmiş varlığın ve borsanın kodlarını düğüm yapılandırmasına girin.",
+                    "text": "JulioBotPro Token ile havuza aldığınız her varlık için bir Likidite Programı Düğümü (  Liquidity Program Node ) oluşturun. \"Yapılandır \" (\"Configure\")  seçeneğine tıklayın ve eşleştirilmiş varlığın ve borsanın kodlarını düğüm yapılandırmasına girin.",
                     "updated": 1672153948257
                 }
             ]

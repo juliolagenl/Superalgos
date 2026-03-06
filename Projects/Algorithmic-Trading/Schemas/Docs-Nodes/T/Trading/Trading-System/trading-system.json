@@ -68,31 +68,31 @@
         },
         {
             "style": "Text",
-            "text": "You use a trading system to define strategies following the Superalgos Protocol, splitting strategies into four stages: trigger, open, manage, and close.",
+            "text": "You use a trading system to define strategies following the JulioBotPro Protocol, splitting strategies into four stages: trigger, open, manage, and close.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Se utiliza un Trading System para definir estrategias acorde al protocolo de Superalgos, dividiendo a éstas en cuatro etapas: activación, apertura, gestión y cierre.",
+                    "text": "Se utiliza un Trading System para definir estrategias acorde al protocolo de JulioBotPro, dividiendo a éstas en cuatro etapas: activación, apertura, gestión y cierre.",
                     "updated": 1637880976135
                 },
                 {
                     "language": "RU",
-                    "text": "Вы используете торговую систему для определения стратегий, следуя протоколу Superalgos, разбивая стратегии на четыре стадии (этапа, ступени, фазы): срабатывание, открытие, управление и закрытие.",
+                    "text": "Вы используете торговую систему для определения стратегий, следуя протоколу JulioBotPro, разбивая стратегии на четыре стадии (этапа, ступени, фазы): срабатывание, открытие, управление и закрытие.",
                     "updated": 1640191081570
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Protokolünü takip eden stratejileri tanımlamak, stratejileri dört aşamaya ayırmak için bir ticaret sistemi kullanırsınız. Bu aşamalar  Trigger, Open, Manage, and Close aşamalarıdır..",
+                    "text": "JulioBotPro Protokolünü takip eden stratejileri tanımlamak, stratejileri dört aşamaya ayırmak için bir ticaret sistemi kullanırsınız. Bu aşamalar  Trigger, Open, Manage, and Close aşamalarıdır..",
                     "updated": 1642513118816
                 },
                 {
                     "language": "EL",
-                    "text": "Χρησιμοποιείτε ένα σύστημα συναλλαγών για να ορίσετε στρατηγικές ακολουθώντας το Πρωτόκολλο Superalgos, χωρίζοντας τις στρατηγικές σε τέσσερα στάδια: ενεργοποίηση, άνοιγμα, διαχείριση και κλείσιμο.",
+                    "text": "Χρησιμοποιείτε ένα σύστημα συναλλαγών για να ορίσετε στρατηγικές ακολουθώντας το Πρωτόκολλο JulioBotPro, χωρίζοντας τις στρατηγικές σε τέσσερα στάδια: ενεργοποίηση, άνοιγμα, διαχείριση και κλείσιμο.",
                     "updated": 1641827976391
                 },
                 {
                     "language": "DE",
-                    "text": "Sie verwenden ein Handelssystem, um Strategien nach dem Superalgos-Protokoll zu definieren, das die Strategien in vier Phasen unterteilt: Auslösen (trigger), Öffnen (open), Verwalten (manage) und Schließen (close).",
+                    "text": "Sie verwenden ein Handelssystem, um Strategien nach dem JulioBotPro-Protokoll zu definieren, das die Strategien in vier Phasen unterteilt: Auslösen (trigger), Öffnen (open), Verwalten (manage) und Schließen (close).",
                     "updated": 1641657258431
                 }
             ]

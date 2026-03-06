@@ -1,18 +1,18 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 5,
-    "type": "Tutorial Step - Learning Superalgos",
+    "type": "Tutorial Step - Learning JulioBotPro",
     "definition": {
-        "text": "Superalgos is a robust, vast, and flexible platform with a steep learning curve. Let's fine-tune expectations from the get go!",
+        "text": "JulioBotPro is a robust, vast, and flexible platform with a steep learning curve. Let's fine-tune expectations from the get go!",
         "updated": 1687629160289,
         "icon": {
-            "name": "superalgos",
+            "name": "juliobotpro",
             "project": "Foundations"
         },
         "translations": [
             {
                 "language": "PT",
-                "text": "O Superalgos é uma plataforma robusta, vasta e flexível, contudo, com uma curva de aprendizagem íngreme. É importante, desde o início, ajustar as suas expectavivas! ",
+                "text": "O JulioBotPro é uma plataforma robusta, vasta e flexível, contudo, com uma curva de aprendizagem íngreme. É importante, desde o início, ajustar as suas expectavivas! ",
                 "updated": 1711655885289
             }
         ]

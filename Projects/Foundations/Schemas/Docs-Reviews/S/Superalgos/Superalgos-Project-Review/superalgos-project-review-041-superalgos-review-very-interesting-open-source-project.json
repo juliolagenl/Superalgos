@@ -1,7 +1,7 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 41,
-    "type": "Superalgos Review - Very Interesting Open Source Project",
+    "type": "JulioBotPro Review - Very Interesting Open Source Project",
     "definition": {
         "text": "An interesting and promising project with novel ways to collaborate and motivate.",
         "updated": 1642174038123,
@@ -72,16 +72,16 @@
         },
         {
             "style": "Text",
-            "text": "Although the UI is sometimes clunky and laggy, and bugs definitely exist, I think that Superalgos has a promising future!",
+            "text": "Although the UI is sometimes clunky and laggy, and bugs definitely exist, I think that JulioBotPro has a promising future!",
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Auch wenn die Benutzeroberfläche (UI) manchmal klobig und verzögert ist und es definitiv Bugs gibt, denke ich, dass Superalgos eine vielversprechende Zukunft hat!",
+                    "text": "Auch wenn die Benutzeroberfläche (UI) manchmal klobig und verzögert ist und es definitiv Bugs gibt, denke ich, dass JulioBotPro eine vielversprechende Zukunft hat!",
                     "updated": 1687641389189
                 },
                 {
                     "language": "TR",
-                    "text": "Kullanıcı arayüzü ( UI ) bazen hantal ve gecikmeli olsa da ve hatalar kesinlikle mevcut olsa da, Superalgos'un umut verici bir geleceği olduğunu düşünüyorum!",
+                    "text": "Kullanıcı arayüzü ( UI ) bazen hantal ve gecikmeli olsa da ve hatalar kesinlikle mevcut olsa da, JulioBotPro'un umut verici bir geleceği olduğunu düşünüyorum!",
                     "updated": 1695987080394
                 }
             ]

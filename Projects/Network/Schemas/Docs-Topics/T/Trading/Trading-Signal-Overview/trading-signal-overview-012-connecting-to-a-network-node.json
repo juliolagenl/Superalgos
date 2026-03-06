@@ -3,22 +3,22 @@
     "pageNumber": 12,
     "type": "Connecting to a Network Node",
     "definition": {
-        "text": "All of the trading signal mechanics discussed in previous pages run on top of the Superalgos peer to peer network. ",
+        "text": "All of the trading signal mechanics discussed in previous pages run on top of the JulioBotPro peer to peer network. ",
         "updated": 1642820141066,
         "translations": [
             {
                 "language": "RU",
-                "text": "Все механизмы торговых сигналов, рассмотренные на предыдущих страницах, работают на базе одноранговой сети Superalgos.",
+                "text": "Все механизмы торговых сигналов, рассмотренные на предыдущих страницах, работают на базе одноранговой сети JulioBotPro.",
                 "updated": 1645626310374
             },
             {
                 "language": "TR",
-                "text": "Özet: Önceki sayfalarda tartışılan tüm ticaret sinyal mekaniği, Superalgos eşler arası ağ üzerinde çalışır.",
+                "text": "Özet: Önceki sayfalarda tartışılan tüm ticaret sinyal mekaniği, JulioBotPro eşler arası ağ üzerinde çalışır.",
                 "updated": 1646300647855
             },
             {
                 "language": "DE",
-                "text": "Alle Handelssignal-Mechanismen, die auf den vorherigen Seiten besprochen wurden, laufen über das Superalgos Peer-to-Peer-Netzwerk.",
+                "text": "Alle Handelssignal-Mechanismen, die auf den vorherigen Seiten besprochen wurden, laufen über das JulioBotPro Peer-to-Peer-Netzwerk.",
                 "updated": 1674678997130
             }
         ]

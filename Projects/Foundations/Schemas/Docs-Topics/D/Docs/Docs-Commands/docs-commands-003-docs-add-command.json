@@ -58,54 +58,54 @@
         },
         {
             "style": "List",
-            "text": "Page Type: Superalgos' documentation is broken up into a variety of different page catagories.  You can read more about the different options at this page: Docs Page Category",
+            "text": "Page Type: JulioBotPro' documentation is broken up into a variety of different page catagories.  You can read more about the different options at this page: Docs Page Category",
             "updated": 1637179879424,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Page Type: Документация Superalgos разбита на множество категорий страниц. Вы можете узнать больше о различных вариантах на странице Docs Page Category.",
+                    "text": "Page Type: Документация JulioBotPro разбита на множество категорий страниц. Вы можете узнать больше о различных вариантах на странице Docs Page Category.",
                     "updated": 1638527822929
                 },
                 {
                     "language": "TR",
-                    "text": "Sayfa Türü: Superalgos'un belgeleri, çeşitli farklı sayfa kategorilerine ( Docs Page Category ) ayrılmıştır. Bu sayfada farklı seçenekler hakkında daha fazla bilgi edinebilirsiniz:",
+                    "text": "Sayfa Türü: JulioBotPro'un belgeleri, çeşitli farklı sayfa kategorilerine ( Docs Page Category ) ayrılmıştır. Bu sayfada farklı seçenekler hakkında daha fazla bilgi edinebilirsiniz:",
                     "updated": 1652128605299
                 },
                 {
                     "language": "DE",
-                    "text": "Seitentyp: Die Dokumentation von Superalgos ist in verschiedene Seitenkategorien unterteilt. Sie können mehr über die verschiedenen Optionen auf dieser Seite lesen: Docs Seiten-Kategorie (Docs Page Category)",
+                    "text": "Seitentyp: Die Dokumentation von JulioBotPro ist in verschiedene Seitenkategorien unterteilt. Sie können mehr über die verschiedenen Optionen auf dieser Seite lesen: Docs Seiten-Kategorie (Docs Page Category)",
                     "updated": 1681404814334
                 },
                 {
                     "language": "PT",
-                    "text": "Tipo da Página: A documentação do Superalgos é dividida numa variedade de categorias de página diferentes. Você poderá saber mais sobre estas diferentes opções nesta página: Docs Page Category (Categoria de Página de Documentação).",
+                    "text": "Tipo da Página: A documentação do JulioBotPro é dividida numa variedade de categorias de página diferentes. Você poderá saber mais sobre estas diferentes opções nesta página: Docs Page Category (Categoria de Página de Documentação).",
                     "updated": 1711314082112
                 }
             ]
         },
         {
             "style": "List",
-            "text": "The Project within which the page will live: Each project within Superalgos contains it's own documentation. This option allows you to choose the project your page will be added to.",
+            "text": "The Project within which the page will live: Each project within JulioBotPro contains it's own documentation. This option allows you to choose the project your page will be added to.",
             "updated": 1637182337124,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "The Project within which the page will live: Каждый проект в Superalgos содержит собственную документацию. Эта опция позволяет вам выбрать проект, в который будет добавлена ​​ваша страница.",
+                    "text": "The Project within which the page will live: Каждый проект в JulioBotPro содержит собственную документацию. Эта опция позволяет вам выбрать проект, в который будет добавлена ​​ваша страница.",
                     "updated": 1638527862420
                 },
                 {
                     "language": "TR",
-                    "text": "Sayfanın yer alacağı proje ( Project ): Superalgos içindeki her proje kendi belgelerini içerir. Bu seçenek, sayfanızın ekleneceği projeyi seçmenizi sağlar.",
+                    "text": "Sayfanın yer alacağı proje ( Project ): JulioBotPro içindeki her proje kendi belgelerini içerir. Bu seçenek, sayfanızın ekleneceği projeyi seçmenizi sağlar.",
                     "updated": 1652128734057
                 },
                 {
                     "language": "DE",
-                    "text": "Das Projekt (Project), in dem sich die Seite befinden wird: Jedes Projekt in Superalgos enthält seine eigene Dokumentation. Mit dieser Option können Sie das Projekt auswählen, zu dem Ihre Seite hinzugefügt werden soll.",
+                    "text": "Das Projekt (Project), in dem sich die Seite befinden wird: Jedes Projekt in JulioBotPro enthält seine eigene Dokumentation. Mit dieser Option können Sie das Projekt auswählen, zu dem Ihre Seite hinzugefügt werden soll.",
                     "updated": 1681404947025
                 },
                 {
                     "language": "PT",
-                    "text": "O Projeto (Project) dentro do qual a página será incluída: Cada projeto dentro do Superalgos contém sua própria documentação. Esta opção permite que escolha o projeto ao qual sua página será adicionada.",
+                    "text": "O Projeto (Project) dentro do qual a página será incluída: Cada projeto dentro do JulioBotPro contém sua própria documentação. Esta opção permite que escolha o projeto ao qual sua página será adicionada.",
                     "updated": 1711314230450
                 }
             ]
@@ -313,17 +313,17 @@
         },
         {
             "style": "Json",
-            "text": "docs.add Node to Superalgos: Task",
+            "text": "docs.add Node to JulioBotPro: Task",
             "updated": 1614076278432
         },
         {
             "style": "Json",
-            "text": "docs.add Concept to Superalgos: References",
+            "text": "docs.add Concept to JulioBotPro: References",
             "updated": 1614076283283
         },
         {
             "style": "Json",
-            "text": "docs.add Book to Superalgos: User Manual",
+            "text": "docs.add Book to JulioBotPro: User Manual",
             "updated": 1614076289103
         },
         {
@@ -413,17 +413,17 @@
         },
         {
             "style": "Json",
-            "text": "docs.add Topic to Superalgos: Docs Styles->Docs Text Style->1",
+            "text": "docs.add Topic to JulioBotPro: Docs Styles->Docs Text Style->1",
             "updated": 1614076312667
         },
         {
             "style": "Json",
-            "text": "docs.add Tutorial to Superalgos: How to Build Indicators->Intro->1",
+            "text": "docs.add Tutorial to JulioBotPro: How to Build Indicators->Intro->1",
             "updated": 1663909404098
         },
         {
             "style": "Json",
-            "text": "docs.add Review to Project: Superalgos Project Review->Awesome!->2",
+            "text": "docs.add Review to Project: JulioBotPro Project Review->Awesome!->2",
             "updated": 1637181747607
         }
     ]

@@ -424,22 +424,22 @@
         },
         {
             "style": "Title",
-            "text": "Setting Up the Telegram Bot in Superalgos",
+            "text": "Setting Up the Telegram Bot in JulioBotPro",
             "translations": [
                 {
                     "language": "ID",
-                    "text": "Menyiapkan Bot Telegram di Superalgos",
+                    "text": "Menyiapkan Bot Telegram di JulioBotPro",
                     "updated": 1616928254405,
                     "style": "Title"
                 },
                 {
                     "language": "DE",
-                    "text": "Einrichten des Telegram-Bots in Superalgos:",
+                    "text": "Einrichten des Telegram-Bots in JulioBotPro:",
                     "updated": 1634137346218
                 },
                 {
                     "language": "RU",
-                    "text": "Настройка Telegram-бота в Superalgos",
+                    "text": "Настройка Telegram-бота в JulioBotPro",
                     "updated": 1640419944040
                 }
             ]
@@ -661,23 +661,23 @@
         },
         {
             "style": "Success",
-            "text": "The Weak-hands buster strategy shipping with Superalgos features a complete set of announcements. Check them out and reuse them in your setup!",
+            "text": "The Weak-hands buster strategy shipping with JulioBotPro features a complete set of announcements. Check them out and reuse them in your setup!",
             "updated": 1611485640517,
             "translations": [
                 {
                     "language": "ID",
-                    "text": "Strategi Weak-hands buster berkaitan dengan fitur Superalgos sebagai serangkaian lengkap dari pengumuman. Lihat mereka dan siapkan kembali di setup!",
+                    "text": "Strategi Weak-hands buster berkaitan dengan fitur JulioBotPro sebagai serangkaian lengkap dari pengumuman. Lihat mereka dan siapkan kembali di setup!",
                     "updated": 1616928883164,
                     "style": "Success"
                 },
                 {
                     "language": "DE",
-                    "text": "Die mit Superalgos ausgelieferte Weak-hands-Buster-Strategie enthält ein komplettes Set von announcements. Sieh sie dir an und nutze sie in deinem Setup.",
+                    "text": "Die mit JulioBotPro ausgelieferte Weak-hands-Buster-Strategie enthält ein komplettes Set von announcements. Sieh sie dir an und nutze sie in deinem Setup.",
                     "updated": 1634138392687
                 },
                 {
                     "language": "RU",
-                    "text": "Стратегия Weak-hands buster, поставляемая вместе с Superalgos, содержит полный набор уведомлений. Проверьте их и используйте в своих настройках!",
+                    "text": "Стратегия Weak-hands buster, поставляемая вместе с JulioBotPro, содержит полный набор уведомлений. Проверьте их и используйте в своих настройках!",
                     "updated": 1640420499913
                 }
             ]

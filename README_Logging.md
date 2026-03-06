@@ -1,8 +1,8 @@
 # Logging documentation
 
-Superalgos is made of a few apps and logging has been unified to aid debugging.
+JulioBotPro is made of a few apps and logging has been unified to aid debugging.
 
-The Superalgos apps are:
+The JulioBotPro apps are:
 
 - Platform
 - Tasks
@@ -46,36 +46,36 @@ To log within the app, please take note of the files folder structure as this wi
 From the Platform app code
 
 ```js
-SA.logger.info('Superalgos Platform App is Running!')
+SA.logger.info('JulioBotPro Platform App is Running!')
 ```
 
 CLI output
 
 ```log
-2023-01-31T16:44:06.513Z | info | SA | Superalgos Platform App is Running!
+2023-01-31T16:44:06.513Z | info | SA | JulioBotPro Platform App is Running!
 ```
 
 
 File output
 
 ```log
-2023-01-31T16:44:06.513Z | info | Superalgos Platform App is Running!
+2023-01-31T16:44:06.513Z | info | JulioBotPro Platform App is Running!
 ```
 
 From a Task server code
 
 ```js
-SA.logger.info('Superalgos Task Server is Running!')
+SA.logger.info('JulioBotPro Task Server is Running!')
 ```
 
 CLI output
 
 ```log
-2023-01-31T16:45:33.371Z | info | TS | Superalgos Task Server is Running!
+2023-01-31T16:45:33.371Z | info | TS | JulioBotPro Task Server is Running!
 ```
 
 ```log
-2023-01-31T16:45:33.371Z | info | Superalgos Task Server is Running!
+2023-01-31T16:45:33.371Z | info | JulioBotPro Task Server is Running!
 ```
 
 ## Log levels

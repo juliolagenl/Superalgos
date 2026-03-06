@@ -83,16 +83,16 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos users must define the rate at wish they wish the order to be filled. The exchange is responsible for not filling the order unless it can match it with bids/asks at the rate set by the user, or at a better rate.",
+            "text": "JulioBotPro users must define the rate at wish they wish the order to be filled. The exchange is responsible for not filling the order unless it can match it with bids/asks at the rate set by the user, or at a better rate.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Пользователи Superalgos должны определить курс, по которому они хотят, чтобы ордер был исполнен. Биржа отвечает за то, чтобы не исполнять ордер, если она не может подобрать к нему предложение/спрос по курсу, установленному пользователем, или по лучшему курсу.",
+                    "text": "Пользователи JulioBotPro должны определить курс, по которому они хотят, чтобы ордер был исполнен. Биржа отвечает за то, чтобы не исполнять ордер, если она не может подобрать к нему предложение/спрос по курсу, установленному пользователем, или по лучшему курсу.",
                     "updated": 1639842588551
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos kullanıcıları, siparişin doldurulmasını istedikleri oranı tanımlamalıdır. Borsa, kullanıcı tarafından belirlenen oranda veya daha iyi bir oranda tekliflerle/taleplerle eşleştiremediği sürece emri doldurmamakta serbestir.",
+                    "text": "JulioBotPro kullanıcıları, siparişin doldurulmasını istedikleri oranı tanımlamalıdır. Borsa, kullanıcı tarafından belirlenen oranda veya daha iyi bir oranda tekliflerle/taleplerle eşleştiremediği sürece emri doldurmamakta serbestir.",
                     "updated": 1656056474742
                 }
             ]

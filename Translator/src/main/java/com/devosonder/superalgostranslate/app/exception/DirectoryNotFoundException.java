@@ -1,4 +1,4 @@
-package com.devosonder.superalgostranslate.app.exception;
+package com.devosonder.juliobotprotranslate.app.exception;
 
 public class DirectoryNotFoundException extends RuntimeException {
     public DirectoryNotFoundException(String message) {

@@ -3,7 +3,7 @@
     "pageNumber": 43,
     "type": "Tutorial Step - Deep Governance",
     "definition": {
-        "text": "Are you ready to go deeper into the Governance rabbit hole?<br/> If you're just starting with Superalgos, you don't <i>need</i> to go any further at this point!",
+        "text": "Are you ready to go deeper into the Governance rabbit hole?<br/> If you're just starting with JulioBotPro, you don't <i>need</i> to go any further at this point!",
         "icon": {
             "name": "governance",
             "project": "Governance"
@@ -12,28 +12,28 @@
         "translations": [
             {
                 "language": "ES",
-                "text": "¿Estás listo para adentrarte más en la madriguera de la gobernanza? Si recién está comenzando con Superalgos, ¡no necesita ir más lejos ahora!",
+                "text": "¿Estás listo para adentrarte más en la madriguera de la gobernanza? Si recién está comenzando con JulioBotPro, ¡no necesita ir más lejos ahora!",
                 "updated": 1630899585481,
                 "style": "Definition"
             },
             {
                 "language": "RU",
-                "text": "Готовы ли вы углубиться в кроличью нору управления? Если вы только начинаете с Superalgos, вам не нужно углубляться в этот момент!",
+                "text": "Готовы ли вы углубиться в кроличью нору управления? Если вы только начинаете с JulioBotPro, вам не нужно углубляться в этот момент!",
                 "updated": 1639054031794
             },
             {
                 "language": "DE",
-                "text": "Sind Sie bereit, tiefer in den Governance-Kaninchenbau einzutauchen?\nWenn Sie gerade erst mit Superalgos anfangen, brauchen Sie an dieser Stelle <i>nicht</i> weiter zu gehen!",
+                "text": "Sind Sie bereit, tiefer in den Governance-Kaninchenbau einzutauchen?\nWenn Sie gerade erst mit JulioBotPro anfangen, brauchen Sie an dieser Stelle <i>nicht</i> weiter zu gehen!",
                 "updated": 1640083299839
             },
             {
                 "language": "TR",
-                "text": "Yönetim tavşan deliğinde daha derine inmeye hazır mısınız?\nSuperalgos ile yeni başlıyorsanız, bu noktada daha ileri gitmenize gerek yok!",
+                "text": "Yönetim tavşan deliğinde daha derine inmeye hazır mısınız?\nJulioBotPro ile yeni başlıyorsanız, bu noktada daha ileri gitmenize gerek yok!",
                 "updated": 1645168825176
             },
             {
                 "language": "ID",
-                "text": "Apakah kamu siap untuk menjelajah lebih dalam tentang Governance ke yang lebih kompleks? Jika kamu baru menjalankan Superalgos, kamu tidak perlu pergi lebih jauh saat ini!",
+                "text": "Apakah kamu siap untuk menjelajah lebih dalam tentang Governance ke yang lebih kompleks? Jika kamu baru menjalankan JulioBotPro, kamu tidak perlu pergi lebih jauh saat ini!",
                 "updated": 1671546403682
             }
         ]

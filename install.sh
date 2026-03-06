@@ -27,13 +27,13 @@ fi
 
 installed() {
     echo ""
-    echo "superalgos | info | installed $1"
+    echo "juliobotpro | info | installed $1"
     echo ""
 }
 
 installGit() {
     echo ""
-    echo "superalgos | info | installing git"
+    echo "juliobotpro | info | installing git"
     echo ""
     if [ "$operator" = "apt" ]
     then
@@ -46,7 +46,7 @@ installGit() {
         yum install git -y
         installed "git"
     else
-        echo "superalgos | error | unable to install git on this linux distribution please contact support to see if it can be added to the install script"
+        echo "juliobotpro | error | unable to install git on this linux distribution please contact support to see if it can be added to the install script"
         echo "===================="
         exit 1
     fi
@@ -54,7 +54,7 @@ installGit() {
 
 installNode() {
     echo ""
-    echo "superalgos | info | installing nodejs"
+    echo "juliobotpro | info | installing nodejs"
     echo ""
     if [ "$operator" = "apt" ]
     then
@@ -67,7 +67,7 @@ installNode() {
         sudo yum install nodejs
         installed "nodejs"
     else
-        echo "superalgos | error | unable to install nodejs on this linux distribution please contact support to see if it can be added to the install script"
+        echo "juliobotpro | error | unable to install nodejs on this linux distribution please contact support to see if it can be added to the install script"
         echo "===================="
         exit 1
     fi
@@ -77,7 +77,7 @@ checkGit() {
     if which git > /dev/null
     then
         echo ""
-        echo "superalgos | info | git already installed"
+        echo "juliobotpro | info | git already installed"
         echo ""
     else
         installGit
@@ -88,40 +88,40 @@ checkNode() {
     if which node > /dev/null
     then
         echo ""
-        echo "superalgos | info | nodejs already installed"
+        echo "juliobotpro | info | nodejs already installed"
         echo ""
     else
         installNode
     fi
 }
 
-cloneSuperalgos() {
+cloneJulioBotPro() {
     echo ""
-    echo "superalgos | info | downloading application code"
+    echo "juliobotpro | info | downloading application code"
     echo ""
-    git clone "https://github.com/$username/Superalgos.git"
+    git clone "https://github.com/$username/JulioBotPro.git"
 }
 
 install() {
     # install pm2 globally
     echo ""
-    echo "superalgos | info | installing pm2 globally for process management"
+    echo "juliobotpro | info | installing pm2 globally for process management"
     echo ""
     npm install -g pm2
 
     echo ""
-    echo "superalgos | info | running node setup script to run prepare the app"
+    echo "juliobotpro | info | running node setup script to run prepare the app"
     echo ""
     node setup.js
 
     echo ""
-    echo "superalgos | info | running node setup script to run prepare the app"
+    echo "juliobotpro | info | running node setup script to run prepare the app"
     echo ""
     node setupPlugins.js $username $token
 
-    # install the superalgos command line app
+    # install the juliobotpro command line app
     echo ""
-    echo "superalgos | info | installing 'superalgos' cli"
+    echo "juliobotpro | info | installing 'juliobotpro' cli"
     echo ""
     npm install -g . --omit=optional
 }
@@ -129,8 +129,8 @@ install() {
 main() {
     checkGit
     checkNode
-    cloneSuperalgos
-    cd Superalgos
+    cloneJulioBotPro
+    cd JulioBotPro
     install
 }
 

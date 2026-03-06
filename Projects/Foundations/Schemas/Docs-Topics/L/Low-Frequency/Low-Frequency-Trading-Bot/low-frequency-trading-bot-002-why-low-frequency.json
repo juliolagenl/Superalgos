@@ -28,23 +28,23 @@
         },
         {
             "style": "Important",
-            "text": "No matter what property of what indicator you may use, always remember that the trading bot works with the last closed candle by default. What Superalgos refers to as the current candle is effectively the latest closed candle. The trading bot never works with the candle that hasn’t yet closed, as its parameters are not defined. For example, candle.max refers to the maximum price of the last closed candle, and bollingerBand.movingAverage refers to the moving average of the last closed candle.",
+            "text": "No matter what property of what indicator you may use, always remember that the trading bot works with the last closed candle by default. What JulioBotPro refers to as the current candle is effectively the latest closed candle. The trading bot never works with the candle that hasn’t yet closed, as its parameters are not defined. For example, candle.max refers to the maximum price of the last closed candle, and bollingerBand.movingAverage refers to the moving average of the last closed candle.",
             "updated": 1610218610371,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Независимо от того, какое свойство какого индикатора вы можете использовать, всегда помните, что торговый бот по умолчанию работает с последней закрытой свечой. То, что Superalgos называет текущей свечой, на самом деле является последней закрытой свечой. Торговый бот никогда не работает со свечой, которая еще не закрылась, так как ее параметры не определены. Например, candle.max обозначает максимальную цену последней закрытой свечи, а bollingerBand.movingAverage обозначает скользящую среднюю последней закрытой свечи.",
+                    "text": "Независимо от того, какое свойство какого индикатора вы можете использовать, всегда помните, что торговый бот по умолчанию работает с последней закрытой свечой. То, что JulioBotPro называет текущей свечой, на самом деле является последней закрытой свечой. Торговый бот никогда не работает со свечой, которая еще не закрылась, так как ее параметры не определены. Например, candle.max обозначает максимальную цену последней закрытой свечи, а bollingerBand.movingAverage обозначает скользящую среднюю последней закрытой свечи.",
                     "updated": 1640096907894
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "Superalgos manages time frames as low as one minute. That is, one minute, is the highest frequency handled by the trading bot.",
+            "text": "JulioBotPro manages time frames as low as one minute. That is, one minute, is the highest frequency handled by the trading bot.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Superalgos управляет таймфреймами вплоть до одной минуты. То есть, одна минута - это самая высокая частота, с которой работает торговый бот.",
+                    "text": "JulioBotPro управляет таймфреймами вплоть до одной минуты. То есть, одна минута - это самая высокая частота, с которой работает торговый бот.",
                     "updated": 1640096932419
                 }
             ]

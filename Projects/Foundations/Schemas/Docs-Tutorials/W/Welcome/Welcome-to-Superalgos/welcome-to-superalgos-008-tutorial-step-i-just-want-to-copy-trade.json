@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 8,
     "type": "Tutorial Step - I Just Want to Copy Trade!",
     "definition": {
@@ -32,12 +32,12 @@
         },
         {
             "style": "Important",
-            "text": "For the time being, you need to learn to move around the Superalgos Platform and grasp a few concepts, so that you can properly operate a copy trading setup.",
+            "text": "For the time being, you need to learn to move around the JulioBotPro Platform and grasp a few concepts, so that you can properly operate a copy trading setup.",
             "updated": 1687696469337,
             "translations": [
                 {
                     "language": "PT",
-                    "text": "Entretanto, necessita aprender a movimentar-se pela plataforma Superalgos e a compreender alguns conceitos, para que possa operar adequadamente uma configuração de cópia de negociação (copy trading setup). ",
+                    "text": "Entretanto, necessita aprender a movimentar-se pela plataforma JulioBotPro e a compreender alguns conceitos, para que possa operar adequadamente uma configuração de cópia de negociação (copy trading setup). ",
                     "updated": 1713260787628
                 }
             ]

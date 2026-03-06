@@ -3,32 +3,32 @@
     "pageNumber": 1,
     "type": "Creating Your User Profile Tutorial",
     "definition": {
-        "text": "This Tutorial walks you through the steps to create a User Profile and begin the journey to participating in Superalgos Governance.",
+        "text": "This Tutorial walks you through the steps to create a User Profile and begin the journey to participating in JulioBotPro Governance.",
         "updated": 1629146822189,
         "translations": [
             {
                 "language": "RU",
-                "text": "В этом учебном пособии вы пройдете этапы создания профиля пользователя User Profile и начнете путь к участию в управлении Superalgos.",
+                "text": "В этом учебном пособии вы пройдете этапы создания профиля пользователя User Profile и начнете путь к участию в управлении JulioBotPro.",
                 "updated": 1639043159492
             },
             {
                 "language": "DE",
-                "text": "Dieses Tutorial führt Sie durch die Schritte, um ein Benutzerprofil (User Profile) zu erstellen und die Reise zur Teilnahme an Superalgos Governance zu beginnen.",
+                "text": "Dieses Tutorial führt Sie durch die Schritte, um ein Benutzerprofil (User Profile) zu erstellen und die Reise zur Teilnahme an JulioBotPro Governance zu beginnen.",
                 "updated": 1640071769843
             },
             {
                 "language": "TR",
-                "text": "Bu Eğitim (Tutorial), bir Kullanıcı Profili oluşturma ve Superalgos Yönetişimi'ne katılma yolculuğuna başlamanızda size yol gösterir.",
+                "text": "Bu Eğitim (Tutorial), bir Kullanıcı Profili oluşturma ve JulioBotPro Yönetişimi'ne katılma yolculuğuna başlamanızda size yol gösterir.",
                 "updated": 1642708895825
             },
             {
                 "language": "ID",
-                "text": "Tutorial ini memandu kamu memahami tentang bagaimana membuat User Profile dan melanjutkan perjalanan untuk berpartisipasi dalam Governance Superalgos.",
+                "text": "Tutorial ini memandu kamu memahami tentang bagaimana membuat User Profile dan melanjutkan perjalanan untuk berpartisipasi dalam Governance JulioBotPro.",
                 "updated": 1670670930934
             },
             {
                 "language": "ES",
-                "text": "Este tutorial te guía a través de los pasos necesarios para crear un perfil de usuario y comenzar a participar en la gobernanza de Superalgos.",
+                "text": "Este tutorial te guía a través de los pasos necesarios para crear un perfil de usuario y comenzar a participar en la gobernanza de JulioBotPro.",
                 "updated": 1682519183570
             }
         ]
@@ -57,12 +57,12 @@
         },
         {
             "style": "List",
-            "text": "Workspace: Token Distribution Superalgos.",
+            "text": "Workspace: Token Distribution JulioBotPro.",
             "updated": 1629146723735,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Çalışma alanı (Workspace): Token Distribution Superalgos.",
+                    "text": "Çalışma alanı (Workspace): Token Distribution JulioBotPro.",
                     "updated": 1642708992975
                 }
             ]

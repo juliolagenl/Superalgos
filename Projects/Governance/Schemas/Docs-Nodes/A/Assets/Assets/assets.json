@@ -206,22 +206,22 @@
         },
         {
             "style": "Text",
-            "text": "Using the above configuration, the Install Missing Assets command creates a Superalgos Asset Class node (the root of the Superalgos folder), and the UI Asset Class node as an offspring node. Then, the contents of the UI folder are mapped as offspring of the UI Asset Class node.",
+            "text": "Using the above configuration, the Install Missing Assets command creates a JulioBotPro Asset Class node (the root of the JulioBotPro folder), and the UI Asset Class node as an offspring node. Then, the contents of the UI folder are mapped as offspring of the UI Asset Class node.",
             "updated": 1630434897746,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Используя приведенную выше конфигурацию, команда Install Missing Assets создает узел Superalgos Asset Class (корневой каталог папки Superalgos) и и узел класса ресурсов пользовательского интерфейса UI Asset Class в качестве дочернего узла. Затем содержимое папки пользовательского интерфейса UI отображается как потомок узла UI Asset Class.",
+                    "text": "Используя приведенную выше конфигурацию, команда Install Missing Assets создает узел JulioBotPro Asset Class (корневой каталог папки JulioBotPro) и и узел класса ресурсов пользовательского интерфейса UI Asset Class в качестве дочернего узла. Затем содержимое папки пользовательского интерфейса UI отображается как потомок узла UI Asset Class.",
                     "updated": 1638620164191
                 },
                 {
                     "language": "TR",
-                    "text": "Yukarıdaki yapılandırmayı kullanarak, Eksik Varlıkları Yükle (Install Missing Assets) komutu bir Superalgos Varlık Sınıfı (Asset Class) düğümü (Superalgos klasörünün kökü) ve bir alt düğüm olarak UI Varlık Sınıfı (UI Asset Class) düğümü oluşturur. Ardından, UI klasörünün içeriği, UI Varlık Sınıfı düğümünün ürünü olarak eşitlenir.",
+                    "text": "Yukarıdaki yapılandırmayı kullanarak, Eksik Varlıkları Yükle (Install Missing Assets) komutu bir JulioBotPro Varlık Sınıfı (Asset Class) düğümü (JulioBotPro klasörünün kökü) ve bir alt düğüm olarak UI Varlık Sınıfı (UI Asset Class) düğümü oluşturur. Ardından, UI klasörünün içeriği, UI Varlık Sınıfı düğümünün ürünü olarak eşitlenir.",
                     "updated": 1644570003781
                 },
                 {
                     "language": "DE",
-                    "text": "Mit der obigen Konfiguration erstellt der Befehl Fehlende Assets installieren einen Superalgos- Asset Class -Knoten (die Wurzel des Superalgos-Ordners) und den UI Asset Class -Knoten als Unterknoten. Anschließend wird der Inhalt des UI -Ordners als Unterknoten des UI Asset Class -Knotens abgebildet.",
+                    "text": "Mit der obigen Konfiguration erstellt der Befehl Fehlende Assets installieren einen JulioBotPro- Asset Class -Knoten (die Wurzel des JulioBotPro-Ordners) und den UI Asset Class -Knoten als Unterknoten. Anschließend wird der Inhalt des UI -Ordners als Unterknoten des UI Asset Class -Knotens abgebildet.",
                     "updated": 1708291754797
                 }
             ]

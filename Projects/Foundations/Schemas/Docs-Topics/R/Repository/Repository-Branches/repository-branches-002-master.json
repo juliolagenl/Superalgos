@@ -26,29 +26,29 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "Users of Superalgos running the stable version at Master discuss several topics here:",
+            "text": "Users of JulioBotPro running the stable version at Master discuss several topics here:",
             "updated": 1622468372179,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Пользователи Superalgos, работающие со стабильной версией на Master, обсуждают здесь несколько тем:",
+                    "text": "Пользователи JulioBotPro, работающие со стабильной версией на Master, обсуждают здесь несколько тем:",
                     "updated": 1640353065387
                 },
                 {
                     "language": "TR",
-                    "text": "Master'da kararlı sürümü çalıştıran Superalgos kullanıcıları burada çeşitli konuları tartışıyor:",
+                    "text": "Master'da kararlı sürümü çalıştıran JulioBotPro kullanıcıları burada çeşitli konuları tartışıyor:",
                     "updated": 1650621942651
                 },
                 {
                     "language": "DE",
-                    "text": "Benutzer von Superalgos, die die stabile Version bei Master einsetzen, diskutieren hier verschiedene Themen: ",
+                    "text": "Benutzer von JulioBotPro, die die stabile Version bei Master einsetzen, diskutieren hier verschiedene Themen: ",
                     "updated": 1689530332508
                 }
             ]
         },
         {
             "style": "Link",
-            "text": "Telegram Community Group->t.me/superalgoscommunity",
+            "text": "Telegram Community Group->t.me/juliobotprocommunity",
             "updated": 1622468544375
         },
         {
@@ -74,7 +74,7 @@
         },
         {
             "style": "Link",
-            "text": "Telegram Technical Support Group->t.me/superalgossupport",
+            "text": "Telegram Technical Support Group->t.me/juliobotprosupport",
             "updated": 1622468555501
         },
         {

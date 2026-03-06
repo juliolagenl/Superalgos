@@ -3,22 +3,22 @@
     "pageNumber": 1,
     "type": "Debugging - Download and Install Visual Studio Code",
     "definition": {
-        "text": "This process details how to use an Integrated Development Environment (IDE) to identify and fix bugs in the Superalgos code and help contribute! ",
+        "text": "This process details how to use an Integrated Development Environment (IDE) to identify and fix bugs in the JulioBotPro code and help contribute! ",
         "updated": 1623400412309,
         "translations": [
             {
                 "language": "RU",
-                "text": "Этот процесс подробно описывает, как использовать интегрированную среду разработки (IDE) для выявления и исправления ошибок в коде Superalgos и помочь внести свой вклад!",
+                "text": "Этот процесс подробно описывает, как использовать интегрированную среду разработки (IDE) для выявления и исправления ошибок в коде JulioBotPro и помочь внести свой вклад!",
                 "updated": 1640280338543
             },
             {
                 "language": "TR",
-                "text": "Özet: Bu süreç, Superalgos kodundaki hataları belirlemek,düzeltmek ve katkıda bulunmaya yardımcı olmak için Entegre Geliştirme Ortamının (IDE) nasıl kullanılacağını ayrıntılarıyla anlatır!",
+                "text": "Özet: Bu süreç, JulioBotPro kodundaki hataları belirlemek,düzeltmek ve katkıda bulunmaya yardımcı olmak için Entegre Geliştirme Ortamının (IDE) nasıl kullanılacağını ayrıntılarıyla anlatır!",
                 "updated": 1645357277102
             },
             {
                 "language": "DE",
-                "text": "Dieser Prozess beschreibt detailliert, wie man eine integrierte Entwicklungsumgebung (IDE) verwendet, um Fehler im Superalgos-Code zu identifizieren und zu beheben und dazu beizutragen!",
+                "text": "Dieser Prozess beschreibt detailliert, wie man eine integrierte Entwicklungsumgebung (IDE) verwendet, um Fehler im JulioBotPro-Code zu identifizieren und zu beheben und dazu beizutragen!",
                 "updated": 1647167479269
             }
         ]
@@ -127,22 +127,22 @@
         },
         {
             "style": "Text",
-            "text": "After you've installed Visual Studio Code, click Next to go through the process of configuring it so that you can access the Superalgos directory.",
+            "text": "After you've installed Visual Studio Code, click Next to go through the process of configuring it so that you can access the JulioBotPro directory.",
             "updated": 1623407789702,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "После установки Visual Studio Code нажмите Next (\"Далее\"), чтобы пройти процесс настройки, чтобы получить доступ к каталогу Superalgos.",
+                    "text": "После установки Visual Studio Code нажмите Next (\"Далее\"), чтобы пройти процесс настройки, чтобы получить доступ к каталогу JulioBotPro.",
                     "updated": 1640280492128
                 },
                 {
                     "language": "TR",
-                    "text": "Visual Studio Code'u yükledikten sonra, Superalgos dizinine erişebilmeniz için onu yapılandırma sürecinden geçmek için İleri'ye tıklayın.",
+                    "text": "Visual Studio Code'u yükledikten sonra, JulioBotPro dizinine erişebilmeniz için onu yapılandırma sürecinden geçmek için İleri'ye tıklayın.",
                     "updated": 1645357534427
                 },
                 {
                     "language": "DE",
-                    "text": "Nachdem Sie Visual Studio Code installiert haben, klicken Sie auf Weiter, um das Programm so zu konfigurieren, dass Sie auf das Superalgos-Verzeichnis zugreifen können.",
+                    "text": "Nachdem Sie Visual Studio Code installiert haben, klicken Sie auf Weiter, um das Programm so zu konfigurieren, dass Sie auf das JulioBotPro-Verzeichnis zugreifen können.",
                     "updated": 1647167605801
                 }
             ]

@@ -1,6 +1,6 @@
-package com.devosonder.superalgostranslate.app.util;
+package com.devosonder.juliobotprotranslate.app.util;
 
-import com.devosonder.superalgostranslate.app.exception.DirectoryNotFoundException;
+import com.devosonder.juliobotprotranslate.app.exception.DirectoryNotFoundException;
 
 import java.io.File;
 import java.io.IOException;

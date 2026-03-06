@@ -26,22 +26,22 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "While there is no recommended browser to use with Superalgos, there is the need to use a common base for developers and users to develop SA and troubleshoot possible errors. As of today Chrome is one of the most used browser worldwide and that's why it's suggested to use it. Some users reported that Edge and Brave browser both based on chromium project are working with no (or minor) issues.",
+            "text": "While there is no recommended browser to use with JulioBotPro, there is the need to use a common base for developers and users to develop SA and troubleshoot possible errors. As of today Chrome is one of the most used browser worldwide and that's why it's suggested to use it. Some users reported that Edge and Brave browser both based on chromium project are working with no (or minor) issues.",
             "updated": 1618299516232,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Хотя не существует рекомендованного браузера для использования с Superalgos, существует необходимость использования общей базы для разработчиков и пользователей для разработки SA и устранения возможных ошибок. На сегодняшний день Chrome является одним из самых используемых браузеров во всем мире, поэтому рекомендуется использовать именно его. Некоторые пользователи сообщили, что браузеры Edge и Brave, оба основанные на проекте chromium, работают без проблем (или с незначительными проблемами).",
+                    "text": "Хотя не существует рекомендованного браузера для использования с JulioBotPro, существует необходимость использования общей базы для разработчиков и пользователей для разработки SA и устранения возможных ошибок. На сегодняшний день Chrome является одним из самых используемых браузеров во всем мире, поэтому рекомендуется использовать именно его. Некоторые пользователи сообщили, что браузеры Edge и Brave, оба основанные на проекте chromium, работают без проблем (или с незначительными проблемами).",
                     "updated": 1640540501562
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos ile kullanılması önerilen bir tarayıcı bulunmamakla birlikte, geliştiriciler ve kullanıcılar için SA geliştirmek ve olası hataları gidermek için ortak bir temel kullanma ihtiyacı vardır. Bugün itibariyle Chrome, dünya çapında en çok kullanılan tarayıcılardan biridir ve bu yüzden kullanılması önerilir. Bazı kullanıcılar, krom projesine dayalı Edge ve Brave tarayıcısının hiç (veya küçük) sorunla çalıştığını bildirdi.",
+                    "text": "JulioBotPro ile kullanılması önerilen bir tarayıcı bulunmamakla birlikte, geliştiriciler ve kullanıcılar için SA geliştirmek ve olası hataları gidermek için ortak bir temel kullanma ihtiyacı vardır. Bugün itibariyle Chrome, dünya çapında en çok kullanılan tarayıcılardan biridir ve bu yüzden kullanılması önerilir. Bazı kullanıcılar, krom projesine dayalı Edge ve Brave tarayıcısının hiç (veya küçük) sorunla çalıştığını bildirdi.",
                     "updated": 1647871822305
                 },
                 {
                     "language": "DE",
-                    "text": "Es gibt zwar keinen empfohlenen Browser für Superalgos, aber es ist notwendig, eine gemeinsame Basis für Entwickler und Benutzer zu verwenden, um SA zu entwickeln und mögliche Fehler zu beheben. Heutzutage ist Chrome einer der meistgenutzten Browser weltweit und deshalb wird seine Verwendung empfohlen. Einige Benutzer berichteten, dass Edge und Brave, die beide auf dem Chromium-Projekt basieren, ohne (oder mit nur geringen) Problemen funktionieren.",
+                    "text": "Es gibt zwar keinen empfohlenen Browser für JulioBotPro, aber es ist notwendig, eine gemeinsame Basis für Entwickler und Benutzer zu verwenden, um SA zu entwickeln und mögliche Fehler zu beheben. Heutzutage ist Chrome einer der meistgenutzten Browser weltweit und deshalb wird seine Verwendung empfohlen. Einige Benutzer berichteten, dass Edge und Brave, die beide auf dem Chromium-Projekt basieren, ohne (oder mit nur geringen) Problemen funktionieren.",
                     "updated": 1678649621815
                 }
             ]

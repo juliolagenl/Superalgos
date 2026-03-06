@@ -1,6 +1,6 @@
 {
-    "appId": "org.superalgos.platform",
-    "productName": "Superalgos",
+    "appId": "org.juliobotpro.platform",
+    "productName": "JulioBotPro",
     "asar": true,
     "asarUnpack": "**/Projects/Governance/Plugins/User-Profiles/*",
     "generateUpdatesFilesForAllChannels": true,
@@ -30,7 +30,7 @@
           }
       ],
       "artifactName": "${productName}-${os}-${version}.${ext}",
-      "icon": "./build/superalgos.ico"
+      "icon": "./build/juliobotpro.ico"
     },
     "publish": {
       "provider": "github",

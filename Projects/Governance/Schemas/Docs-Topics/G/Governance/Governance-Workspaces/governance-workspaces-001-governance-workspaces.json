@@ -8,17 +8,17 @@
         "translations": [
             {
                 "language": "ES",
-                "text": " Superalgos Pools es la jerarquía de nivel superior que pone en marcha la definición del todo el proyecto superalgos ( Superalgos Project.) Cuenta con la definición de varios nodos Pool describiendo las principales áreas de desarrollo del proyecto que la Community desea incentivar.",
+                "text": " JulioBotPro Pools es la jerarquía de nivel superior que pone en marcha la definición del todo el proyecto juliobotpro ( JulioBotPro Project.) Cuenta con la definición de varios nodos Pool describiendo las principales áreas de desarrollo del proyecto que la Community desea incentivar.",
                 "updated": 1640614348830
             },
             {
                 "language": "RU",
-                "text": "Superalgos Pools - это иерархия верхнего уровня, с которой начинается определение всего проекта Superalgos. Она включает в себя определение нескольких узлов Pool, описывающих основные бласти развития проекта, которые Community желает стимулировать.",
+                "text": "JulioBotPro Pools - это иерархия верхнего уровня, с которой начинается определение всего проекта JulioBotPro. Она включает в себя определение нескольких узлов Pool, описывающих основные бласти развития проекта, которые Community желает стимулировать.",
                 "updated": 1640234966829
             },
             {
                 "language": "TR",
-                "text": "Superalgos Havuzları (Superalgos Pools), tüm Superalgos Projesinin en üst düzey hiyerarşisidir. Topluluğun teşvik etmek istediği proje ve geliştirmenin ana alanlarını tanımlayan birkaç Havuz düğümünün tanımını içerir.",
+                "text": "JulioBotPro Havuzları (JulioBotPro Pools), tüm JulioBotPro Projesinin en üst düzey hiyerarşisidir. Topluluğun teşvik etmek istediği proje ve geliştirmenin ana alanlarını tanımlayan birkaç Havuz düğümünün tanımını içerir.",
                 "updated": 1645099302051
             }
         ]
@@ -43,22 +43,22 @@
         },
         {
             "style": "Text",
-            "text": "The Token Distribution Superalgos Governance Workspace is the main workspace. Load this workspace to start your interaction with governance. This is where you would usually build and set up your User Profile.",
+            "text": "The Token Distribution JulioBotPro Governance Workspace is the main workspace. Load this workspace to start your interaction with governance. This is where you would usually build and set up your User Profile.",
             "updated": 1630568963531,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El Token Distribution Superalgos Governance Workspace (Espacio de trabajo de gobernanza de Superalgos de distribución de tokens) es el workspace principal. Cargue este workspace para comenzar su interacción con la gobernanza. Aquí es donde normalmente construiría y configuraría su User Profile (Pérfil de usuario).",
+                    "text": "El Token Distribution JulioBotPro Governance Workspace (Espacio de trabajo de gobernanza de JulioBotPro de distribución de tokens) es el workspace principal. Cargue este workspace para comenzar su interacción con la gobernanza. Aquí es donde normalmente construiría y configuraría su User Profile (Pérfil de usuario).",
                     "updated": 1637404937644
                 },
                 {
                     "language": "RU",
-                    "text": "Рабочее пространство Token Distribution Superalgos Governance Workspace является основной рабочим пространством. Загрузите это рабочее пространство, чтобы начать взаимодействие с управлением. Здесь вы обычно создаете и настраиваете свой профиль пользователя User Profile.",
+                    "text": "Рабочее пространство Token Distribution JulioBotPro Governance Workspace является основной рабочим пространством. Загрузите это рабочее пространство, чтобы начать взаимодействие с управлением. Здесь вы обычно создаете и настраиваете свой профиль пользователя User Profile.",
                     "updated": 1639025404132
                 },
                 {
                     "language": "TR",
-                    "text": "Token Distribution Superalgos Native Workspace, ana çalışma alanıdır. Yönetişim ile etkileşiminizi başlatmak için bu çalışma alanını yükleyin. Burası genellikle Kullanıcı Profilinizi oluşturacağınız ve kuracağınız yerdir.",
+                    "text": "Token Distribution JulioBotPro Native Workspace, ana çalışma alanıdır. Yönetişim ile etkileşiminizi başlatmak için bu çalışma alanını yükleyin. Burası genellikle Kullanıcı Profilinizi oluşturacağınız ve kuracağınız yerdir.",
                     "updated": 1645098919092
                 }
             ]
@@ -181,29 +181,29 @@
         },
         {
             "style": "Title",
-            "text": "Superalgos Pools Hierarchy",
+            "text": "JulioBotPro Pools Hierarchy",
             "updated": 1630568627153,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Иерархия Superalgos Pools",
+                    "text": "Иерархия JulioBotPro Pools",
                     "updated": 1639025988114
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Havuz Hiyerarşisi",
+                    "text": "JulioBotPro Havuz Hiyerarşisi",
                     "updated": 1645099102194
                 }
             ]
         },
         {
             "style": "Include",
-            "text": "Governance->Concept->Superalgos Pools->Definition",
+            "text": "Governance->Concept->JulioBotPro Pools->Definition",
             "updated": 1630568552530,
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Yönetişim->Kavram->Superalgos Havuzları->Tanım",
+                    "text": "Yönetişim->Kavram->JulioBotPro Havuzları->Tanım",
                     "updated": 1654395439602,
                     "style": "Include"
                 }
@@ -211,11 +211,11 @@
         },
         {
             "style": "Include",
-            "text": "Governance->Concept->Superalgos Pools->Content",
+            "text": "Governance->Concept->JulioBotPro Pools->Content",
             "translations": [
                 {
                     "language": "TR",
-                    "text": "Yönetişim->Kavram->Superalgos Havuzları->İçerik",
+                    "text": "Yönetişim->Kavram->JulioBotPro Havuzları->İçerik",
                     "updated": 1654395445716,
                     "style": "Include"
                 }

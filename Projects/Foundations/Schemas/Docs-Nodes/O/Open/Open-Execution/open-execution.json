@@ -48,22 +48,22 @@
         },
         {
             "style": "Text",
-            "text": "Superalgos trading engine is designed as a generic infrastructure that allows building execution logic from the ground up, with as much simplicity or complexity as may be required.",
+            "text": "JulioBotPro trading engine is designed as a generic infrastructure that allows building execution logic from the ground up, with as much simplicity or complexity as may be required.",
             "updated": 1639571905476,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Superalgos Trading Engine ist als generische Infrastruktur konzipiert, die es ermöglicht, die Ausführungslogik (execution logic) von Grund auf zu entwickeln, und zwar so einfach oder komplex, wie es erforderlich ist.",
+                    "text": "JulioBotPro Trading Engine ist als generische Infrastruktur konzipiert, die es ermöglicht, die Ausführungslogik (execution logic) von Grund auf zu entwickeln, und zwar so einfach oder komplex, wie es erforderlich ist.",
                     "updated": 1639571965439
                 },
                 {
                     "language": "RU",
-                    "text": "Торговый движок Superalgos разработан как общая инфраструктура, которая позволяет создавать логику исполнения с нуля, с той степенью простоты или сложности, которая может потребоваться.",
+                    "text": "Торговый движок JulioBotPro разработан как общая инфраструктура, которая позволяет создавать логику исполнения с нуля, с той степенью простоты или сложности, которая может потребоваться.",
                     "updated": 1639838468524
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos ticaret motoru, gerektiği kadar basitlik veya karmaşıklık ile sıfırdan yürütme mantığı oluşturmaya izin veren genel bir altyapı olarak tasarlanmıştır.",
+                    "text": "JulioBotPro ticaret motoru, gerektiği kadar basitlik veya karmaşıklık ile sıfırdan yürütme mantığı oluşturmaya izin veren genel bir altyapı olarak tasarlanmıştır.",
                     "updated": 1654753080866
                 }
             ]

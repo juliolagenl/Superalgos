@@ -1,9 +1,9 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 118,
     "type": "Tutorial Step - Back to Work!",
     "definition": {
-        "text": "Superalgos features an in-app, interactive, searchable, editable, and multi-language docs site &mdash; and a built-in command line!",
+        "text": "JulioBotPro features an in-app, interactive, searchable, editable, and multi-language docs site &mdash; and a built-in command line!",
         "updated": 1660156022125,
         "icon": {
             "name": "status-dependency",
@@ -12,39 +12,39 @@
         "translations": [
             {
                 "language": "IT",
-                "text": "Superalgos è provvisto di una documentazione interna, editabile e multilingua, e addirittura di una command line!",
+                "text": "JulioBotPro è provvisto di una documentazione interna, editabile e multilingua, e addirittura di una command line!",
                 "updated": 1666391635027,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "Superalgos cuenta con un sitio web de documentación interactivo, editable, multilingüe y con una línea de comandos integrada.",
+                "text": "JulioBotPro cuenta con un sitio web de documentación interactivo, editable, multilingüe y con una línea de comandos integrada.",
                 "updated": 1675364411800,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Superalgos bietet eine interaktive, durchsuchbare, bearbeitbare und mehrsprachige In-App-Dokumentation und eine integrierte Befehlszeile!",
+                "text": "JulioBotPro bietet eine interaktive, durchsuchbare, bearbeitbare und mehrsprachige In-App-Dokumentation und eine integrierte Befehlszeile!",
                 "updated": 1660476467812
             },
             {
                 "language": "TR",
-                "text": "Superalgos, uygulama içi, etkileşimli, aranabilir, düzenlenebilir ve çok dilli bir dokümanlar sitesine ve yerleşik bir komut satırına sahiptir!",
+                "text": "JulioBotPro, uygulama içi, etkileşimli, aranabilir, düzenlenebilir ve çok dilli bir dokümanlar sitesine ve yerleşik bir komut satırına sahiptir!",
                 "updated": 1670013182912
             },
             {
                 "language": "ID",
-                "text": "Superalgos memiliki situs dokumentasi dalam aplikasi, dapat diedit, dan multi-bahasa, dan command line bawaan! Belajarlah menggunakan itu dan kamu akan menjadi masternya!",
+                "text": "JulioBotPro memiliki situs dokumentasi dalam aplikasi, dapat diedit, dan multi-bahasa, dan command line bawaan! Belajarlah menggunakan itu dan kamu akan menjadi masternya!",
                 "updated": 1640599441676
             },
             {
                 "language": "RU",
-                "text": "Superalgos имеет встроенный интерактивный, и доступный для поиска, редактируемый и многоязычный сайт документации - и встроенную командную строку!",
+                "text": "JulioBotPro имеет встроенный интерактивный, и доступный для поиска, редактируемый и многоязычный сайт документации - и встроенную командную строку!",
                 "updated": 1662035569296
             },
             {
                 "language": "NL",
-                "text": "Superalgos heeft een in-app, interactieve, doorzoekbare, bewerkbare en meertalige documenten site - en een ingebouwde command line!",
+                "text": "JulioBotPro heeft een in-app, interactieve, doorzoekbare, bewerkbare en meertalige documenten site - en een ingebouwde command line!",
                 "updated": 1667137569152
             }
         ]

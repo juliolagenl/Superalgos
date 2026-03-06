@@ -143,21 +143,21 @@
         },
         {
             "style": "Text",
-            "text": "One of the edges granted by trading automation is the capacity to develop and deploy an unlimited number of strategies. At the same time, Superalgos allows the administration of complexity by breaking down and structuring concepts in small units: a trading system contains strategies, which contain stages, which contain specific definitions. ",
+            "text": "One of the edges granted by trading automation is the capacity to develop and deploy an unlimited number of strategies. At the same time, JulioBotPro allows the administration of complexity by breaking down and structuring concepts in small units: a trading system contains strategies, which contain stages, which contain specific definitions. ",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Одно из преимуществ автоматизации торговли - это возможность разрабатывать и развертывать неограниченное количество стратегий. В то же время Superalgos позволяет управлять сложностью, разбивая и структурируя концепции на небольшие единицы: торговая система содержит стратегии, которые содержат этапы, которые содержат конкретные определения.",
+                    "text": "Одно из преимуществ автоматизации торговли - это возможность разрабатывать и развертывать неограниченное количество стратегий. В то же время JulioBotPro позволяет управлять сложностью, разбивая и структурируя концепции на небольшие единицы: торговая система содержит стратегии, которые содержат этапы, которые содержат конкретные определения.",
                     "updated": 1639657542835
                 },
                 {
                     "language": "TR",
-                    "text": "Ticaret otomasyonunun sağladığı avantajlardan biri, sınırsız sayıda strateji geliştirme ve uygulama kapasitesidir. Aynı zamanda, Superalgos, kavramları küçük birimlere bölerek ve yapılandırarak karmaşıklığın yönetimine izin verir: bir ticaret sistemi, belirli tanımları içeren aşamaları içeren stratejiler içerir.",
+                    "text": "Ticaret otomasyonunun sağladığı avantajlardan biri, sınırsız sayıda strateji geliştirme ve uygulama kapasitesidir. Aynı zamanda, JulioBotPro, kavramları küçük birimlere bölerek ve yapılandırarak karmaşıklığın yönetimine izin verir: bir ticaret sistemi, belirli tanımları içeren aşamaları içeren stratejiler içerir.",
                     "updated": 1642516132480
                 },
                 {
                     "language": "DE",
-                    "text": "Einer der Vorteile der Handelsautomatisierung ist die Möglichkeit, eine unbegrenzte Anzahl von Strategien zu entwickeln und einzusetzen. Gleichzeitig ermöglicht Superalgos die Verwaltung der Komplexität, indem es die Konzepte in kleine Einheiten zerlegt und strukturiert: Ein Handelssystem enthält Strategien, die wiederum Phasen enthalten, die wiederum spezifische Definitionen enthalten.",
+                    "text": "Einer der Vorteile der Handelsautomatisierung ist die Möglichkeit, eine unbegrenzte Anzahl von Strategien zu entwickeln und einzusetzen. Gleichzeitig ermöglicht JulioBotPro die Verwaltung der Komplexität, indem es die Konzepte in kleine Einheiten zerlegt und strukturiert: Ein Handelssystem enthält Strategien, die wiederum Phasen enthalten, die wiederum spezifische Definitionen enthalten.",
                     "updated": 1641600045186
                 }
             ]
@@ -185,21 +185,21 @@
         },
         {
             "style": "Text",
-            "text": "In other words, the infrastructure provided by Superalgos enables the hyperspecialization of strategies. Do not aim to trade in all sorts of market situations with the same strategy. Instead, develop a strategy for each market situation you wish to trade.",
+            "text": "In other words, the infrastructure provided by JulioBotPro enables the hyperspecialization of strategies. Do not aim to trade in all sorts of market situations with the same strategy. Instead, develop a strategy for each market situation you wish to trade.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Другими словами, инфраструктура, предоставляемая Superalgos, делает возможным гиперспециализацию стратегий. Не стремитесь торговать во всех рыночных ситуациях, используя одну и ту же стратегию. Вместо этого разработайте стратегию для каждой рыночной ситуации, которой вы хотите торговать.",
+                    "text": "Другими словами, инфраструктура, предоставляемая JulioBotPro, делает возможным гиперспециализацию стратегий. Не стремитесь торговать во всех рыночных ситуациях, используя одну и ту же стратегию. Вместо этого разработайте стратегию для каждой рыночной ситуации, которой вы хотите торговать.",
                     "updated": 1639657584380
                 },
                 {
                     "language": "TR",
-                    "text": "Başka bir deyişle, Superalgos tarafından sağlanan altyapı, stratejilerin aşırı uzmanlaşmasına olanak tanır. Aynı strateji ile her türlü piyasa durumunda işlem yapmayı hedeflemeyin. Bunun yerine, ticaret yapmak istediğiniz her piyasa durumu için bir strateji geliştirin.",
+                    "text": "Başka bir deyişle, JulioBotPro tarafından sağlanan altyapı, stratejilerin aşırı uzmanlaşmasına olanak tanır. Aynı strateji ile her türlü piyasa durumunda işlem yapmayı hedeflemeyin. Bunun yerine, ticaret yapmak istediğiniz her piyasa durumu için bir strateji geliştirin.",
                     "updated": 1642516170362
                 },
                 {
                     "language": "DE",
-                    "text": "Mit anderen Worten: Die von Superalgos bereitgestellte Infrastruktur ermöglicht die Hyperspezialisierung von Strategien. Versuchen Sie nicht, in allen möglichen Marktsituationen mit ein und derselben Strategie zu handeln. Entwickeln Sie stattdessen eine Strategie für jede Marktsituation, in der Sie handeln möchten.",
+                    "text": "Mit anderen Worten: Die von JulioBotPro bereitgestellte Infrastruktur ermöglicht die Hyperspezialisierung von Strategien. Versuchen Sie nicht, in allen möglichen Marktsituationen mit ein und derselben Strategie zu handeln. Entwickeln Sie stattdessen eine Strategie für jede Marktsituation, in der Sie handeln möchten.",
                     "updated": 1641600165692
                 }
             ]
@@ -248,28 +248,28 @@
         },
         {
             "style": "Text",
-            "text": "The framework implemented in the Superalgos Protocol is optimized to work with such a concept.",
+            "text": "The framework implemented in the JulioBotPro Protocol is optimized to work with such a concept.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Фреймворк, реализованный в протоколе Superalgos, оптимизирован для работы с такой концепцией.",
+                    "text": "Фреймворк, реализованный в протоколе JulioBotPro, оптимизирован для работы с такой концепцией.",
                     "updated": 1639657667076
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Protokolünde uygulanan çerçeve, böyle bir konseptle çalışmak üzere optimize edilmiştir.",
+                    "text": "JulioBotPro Protokolünde uygulanan çerçeve, böyle bir konseptle çalışmak üzere optimize edilmiştir.",
                     "updated": 1642516235528
                 },
                 {
                     "language": "DE",
-                    "text": "Das im Superalgos-Protokoll implementierte Framework ist für die Arbeit mit einem solchen Konzept optimiert.",
+                    "text": "Das im JulioBotPro-Protokoll implementierte Framework ist für die Arbeit mit einem solchen Konzept optimiert.",
                     "updated": 1641600302225
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "However, Superalgos is flexible enough to allow you to override this hard interpretation of the concept of a position. For example, you may design market-making strategies, a strategy to balance portfolios, or develop all sorts of ideas that don't necessarily fit in that part of the definition.",
+            "text": "However, JulioBotPro is flexible enough to allow you to override this hard interpretation of the concept of a position. For example, you may design market-making strategies, a strategy to balance portfolios, or develop all sorts of ideas that don't necessarily fit in that part of the definition.",
             "translations": [
                 {
                     "language": "RU",
@@ -278,12 +278,12 @@
                 },
                 {
                     "language": "TR",
-                    "text": "Ancak Superalgos, pozisyon kavramının bu zor yorumunu geçersiz kılmanıza izin verecek kadar esnektir.Örneğin, pazar oluşturma stratejileri, portföyleri dengelemek için bir strateji tasarlayabilir veya tanımın bu bölümüne mutlaka uymayan her türlü fikri geliştirebilirsiniz.",
+                    "text": "Ancak JulioBotPro, pozisyon kavramının bu zor yorumunu geçersiz kılmanıza izin verecek kadar esnektir.Örneğin, pazar oluşturma stratejileri, portföyleri dengelemek için bir strateji tasarlayabilir veya tanımın bu bölümüne mutlaka uymayan her türlü fikri geliştirebilirsiniz.",
                     "updated": 1642516311269
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos ist jedoch flexibel genug, um Ihnen die Möglichkeit zu geben, diese harte Interpretation des Konzepts einer Position außer Kraft zu setzen. Sie können zum Beispiel Market-Making-Strategien oder eine Strategie zum Ausgleich von Portfolios entwerfen oder alle möglichen Ideen entwickeln, die nicht unbedingt in diesen Teil der Definition passen.",
+                    "text": "JulioBotPro ist jedoch flexibel genug, um Ihnen die Möglichkeit zu geben, diese harte Interpretation des Konzepts einer Position außer Kraft zu setzen. Sie können zum Beispiel Market-Making-Strategien oder eine Strategie zum Ausgleich von Portfolios entwerfen oder alle möglichen Ideen entwickeln, die nicht unbedingt in diesen Teil der Definition passen.",
                     "updated": 1641600318185
                 }
             ]

@@ -1,7 +1,7 @@
 {
-    "review": "Superalgos Project Review",
+    "review": "JulioBotPro Project Review",
     "pageNumber": 1,
-    "type": "Superalgos Review - Leave Your Feedback!",
+    "type": "JulioBotPro Review - Leave Your Feedback!",
     "definition": {
         "text": "This is the place where you may leave your feedback and impressions about the project, for others to find and read.",
         "updated": 1610961496602,
@@ -72,34 +72,34 @@
         },
         {
             "style": "Text",
-            "text": "In order to add your own review page of the Superalgos Project, copy and paste the following code at the search bar:",
+            "text": "In order to add your own review page of the JulioBotPro Project, copy and paste the following code at the search bar:",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Чтобы добавить свою собственную страницу обзора проекта Superalgos Project, скопируйте и вставьте следующий код в строку поиска:",
+                    "text": "Чтобы добавить свою собственную страницу обзора проекта JulioBotPro Project, скопируйте и вставьте следующий код в строку поиска:",
                     "updated": 1638554154090
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Projesi ile ilgili kendi inceleme sayfanızı eklemek için aşağıdaki kodu kopyalayıp arama çubuğuna yapıştırın:",
+                    "text": "JulioBotPro Projesi ile ilgili kendi inceleme sayfanızı eklemek için aşağıdaki kodu kopyalayıp arama çubuğuna yapıştırın:",
                     "updated": 1654419705824,
                     "style": "Text"
                 },
                 {
                     "language": "DE",
-                    "text": "Um Ihre eigene Bewertungsseite des Superalgos-Projekts hinzuzufügen, kopieren Sie den folgenden Code und fügen Sie ihn in die Suchleiste ein:",
+                    "text": "Um Ihre eigene Bewertungsseite des JulioBotPro-Projekts hinzuzufügen, kopieren Sie den folgenden Code und fügen Sie ihn in die Suchleiste ein:",
                     "updated": 1685387544235
                 }
             ]
         },
         {
             "style": "Json",
-            "text": "docs.add Review to Superalgos: Superalgos Project Review->Superalgos Review - YOUR REVIEW TITLE",
+            "text": "docs.add Review to JulioBotPro: JulioBotPro Project Review->JulioBotPro Review - YOUR REVIEW TITLE",
             "updated": 1610702550459,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "docs.add Review to Superalgos: Superalgos Project Review->Superalgos Review - ЗАГОЛОВОК ОТЗЫВА",
+                    "text": "docs.add Review to JulioBotPro: JulioBotPro Project Review->JulioBotPro Review - ЗАГОЛОВОК ОТЗЫВА",
                     "updated": 1638554224915
                 }
             ]
@@ -123,23 +123,23 @@
         },
         {
             "style": "Important",
-            "text": "You need to sign your Review Page. At the en of the text, type your Github.com username. This needs to be present in order for the Review to be added to the next release of Superalgos.",
+            "text": "You need to sign your Review Page. At the en of the text, type your Github.com username. This needs to be present in order for the Review to be added to the next release of JulioBotPro.",
             "updated": 1610702866522,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "Вам необходимо подписать свою страницу отзыва Review Page . В поле \"en\" текста введите свое имя пользователя Github.com. Это необходимо для добавления обзора в следующий выпуск Superalgos.",
+                    "text": "Вам необходимо подписать свою страницу отзыва Review Page . В поле \"en\" текста введите свое имя пользователя Github.com. Это необходимо для добавления обзора в следующий выпуск JulioBotPro.",
                     "updated": 1638554375962
                 },
                 {
                     "language": "TR",
-                    "text": "İnceleme Sayfanızı imzalamanız gerekmektedir. Metnin en başına Github.com kullanıcı adınızı yazın. İncelemenin Superalgos'un bir sonraki sürümüne eklenebilmesi için bunun mevcut olması gerekir.",
+                    "text": "İnceleme Sayfanızı imzalamanız gerekmektedir. Metnin en başına Github.com kullanıcı adınızı yazın. İncelemenin JulioBotPro'un bir sonraki sürümüne eklenebilmesi için bunun mevcut olması gerekir.",
                     "updated": 1654419720434,
                     "style": "Important"
                 },
                 {
                     "language": "DE",
-                    "text": "Sie müssen Ihre Review-Seite signieren. Geben Sie am Ende des Textes Ihren Github.com-Benutzernamen ein. Dieser muss vorhanden sein, damit die Rezension zur nächsten Version von Superalgos hinzugefügt werden kann.",
+                    "text": "Sie müssen Ihre Review-Seite signieren. Geben Sie am Ende des Textes Ihren Github.com-Benutzernamen ein. Dieser muss vorhanden sein, damit die Rezension zur nächsten Version von JulioBotPro hinzugefügt werden kann.",
                     "updated": 1685387557939
                 }
             ]

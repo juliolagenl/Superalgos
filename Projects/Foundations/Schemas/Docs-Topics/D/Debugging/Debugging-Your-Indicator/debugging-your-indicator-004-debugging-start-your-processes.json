@@ -3,7 +3,7 @@
     "pageNumber": 4,
     "type": "Debugging - Start Your Processes",
     "definition": {
-        "text": "Now we have a breakpoint configured we can start the TS in Visual Studio Code. Then in the Superalgos UI we can find a Task and start this using Debug mode.",
+        "text": "Now we have a breakpoint configured we can start the TS in Visual Studio Code. Then in the JulioBotPro UI we can find a Task and start this using Debug mode.",
         "updated": 1623409454402,
         "translations": [
             {
@@ -14,17 +14,17 @@
             },
             {
                 "language": "DE",
-                "text": "Jetzt haben wir einen breakpoint konfiguriert und können den TS in Visual Studio Code starten. In der Superalgos UI (Benutzeroberfläche) können wir dann eine Task finden und diese im Debug-Modus starten.",
+                "text": "Jetzt haben wir einen breakpoint konfiguriert und können den TS in Visual Studio Code starten. In der JulioBotPro UI (Benutzeroberfläche) können wir dann eine Task finden und diese im Debug-Modus starten.",
                 "updated": 1638032216795
             },
             {
                 "language": "RU",
-                "text": "Теперь у нас настроена точка прерывания, и мы можем запустить TS в Visual Studio Code. Затем в пользовательском интерфейсе Superalgos мы можем найти задачу и запустить ее в режиме отладки.",
+                "text": "Теперь у нас настроена точка прерывания, и мы можем запустить TS в Visual Studio Code. Затем в пользовательском интерфейсе JulioBotPro мы можем найти задачу и запустить ее в режиме отладки.",
                 "updated": 1640281308480
             },
             {
                 "language": "TR",
-                "text": "Özet: Artık yapılandırılmış bir kesme noktamız var, TS'yi Visual Studio Kodunda başlatabiliriz. Ardından Superalgos kullanıcı arayüzünde ( UI ) bir Görev ( Task ) bulabilir ve bunu Hata Ayıklama modunu kullanarak başlatabiliriz.",
+                "text": "Özet: Artık yapılandırılmış bir kesme noktamız var, TS'yi Visual Studio Kodunda başlatabiliriz. Ardından JulioBotPro kullanıcı arayüzünde ( UI ) bir Görev ( Task ) bulabilir ve bunu Hata Ayıklama modunu kullanarak başlatabiliriz.",
                 "updated": 1645358839506
             }
         ]
@@ -32,44 +32,44 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "As we covered before there are three core components to Superalgos, the Client, TS and UI. ",
+            "text": "As we covered before there are three core components to JulioBotPro, the Client, TS and UI. ",
             "updated": 1623409529218,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Wie bereits erwähnt, besteht Superalgos aus drei Kernkomponenten: dem Client, dem TS und der UI.",
+                    "text": "Wie bereits erwähnt, besteht JulioBotPro aus drei Kernkomponenten: dem Client, dem TS und der UI.",
                     "updated": 1638032441543
                 },
                 {
                     "language": "RU",
-                    "text": "Как мы уже говорили, Superalgos состоит из трех основных компонентов: Client, TS и UI.",
+                    "text": "Как мы уже говорили, JulioBotPro состоит из трех основных компонентов: Client, TS и UI.",
                     "updated": 1640281325849
                 },
                 {
                     "language": "TR",
-                    "text": "Daha önce ele aldığımız gibi, Superalgos, İstemci ( Client ), TS ve UI için üç temel bileşen vardır.",
+                    "text": "Daha önce ele aldığımız gibi, JulioBotPro, İstemci ( Client ), TS ve UI için üç temel bileşen vardır.",
                     "updated": 1645358885021
                 }
             ]
         },
         {
             "style": "Text",
-            "text": "First, we need to make sure the Client and UI are running. If they are not already running, you can start the UI by going to the terminal, ensuring you are in the Superalgos root directory and enter \"node run\".",
+            "text": "First, we need to make sure the Client and UI are running. If they are not already running, you can start the UI by going to the terminal, ensuring you are in the JulioBotPro root directory and enter \"node run\".",
             "updated": 1623409611552,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Zunächst müssen wir sicherstellen, dass der Client und die UI ausgeführt werden. Wenn sie noch nicht laufen, können Sie die UI starten, indem Sie im Terminal sicherstellen, dass Sie sich im Superalgos root directory (Stammverzeichnis) befinden und \"node run\" eingeben.",
+                    "text": "Zunächst müssen wir sicherstellen, dass der Client und die UI ausgeführt werden. Wenn sie noch nicht laufen, können Sie die UI starten, indem Sie im Terminal sicherstellen, dass Sie sich im JulioBotPro root directory (Stammverzeichnis) befinden und \"node run\" eingeben.",
                     "updated": 1638035462816
                 },
                 {
                     "language": "RU",
-                    "text": "Во-первых, необходимо убедиться, что Client и UI запущены. Если они еще не запущены, вы можете запустить UI, перейдя в терминал, убедившись, что вы находитесь в корневом каталоге Superalgos, и введя \"node run\".",
+                    "text": "Во-первых, необходимо убедиться, что Client и UI запущены. Если они еще не запущены, вы можете запустить UI, перейдя в терминал, убедившись, что вы находитесь в корневом каталоге JulioBotPro, и введя \"node run\".",
                     "updated": 1640281349350
                 },
                 {
                     "language": "TR",
-                    "text": "İlk olarak, Client ve UI'nin çalıştığından emin olmamız gerekiyor. Zaten çalışmıyorlarsa, Superalgos kök dizininde olduğunuzdan emin olarak terminale giderek kullanıcı arayüzünü başlatabilir ve \"node run\" yazabilirsiniz.",
+                    "text": "İlk olarak, Client ve UI'nin çalıştığından emin olmamız gerekiyor. Zaten çalışmıyorlarsa, JulioBotPro kök dizininde olduğunuzdan emin olarak terminale giderek kullanıcı arayüzünü başlatabilir ve \"node run\" yazabilirsiniz.",
                     "updated": 1645358914556
                 }
             ]
@@ -124,22 +124,22 @@
         },
         {
             "style": "Text",
-            "text": "At this stage you should be able to access Superalgos in the browser using http://localhost:34248/ (or the particular hostname and port you use).",
+            "text": "At this stage you should be able to access JulioBotPro in the browser using http://localhost:34248/ (or the particular hostname and port you use).",
             "updated": 1623409750881,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Zu diesem Zeitpunkt sollten Sie in der Lage sein, Superalgos im Browser über http://localhost:34248/ (oder den von Ihnen verwendeten Hostnamen und Port) zu erreichen.",
+                    "text": "Zu diesem Zeitpunkt sollten Sie in der Lage sein, JulioBotPro im Browser über http://localhost:34248/ (oder den von Ihnen verwendeten Hostnamen und Port) zu erreichen.",
                     "updated": 1638035762798
                 },
                 {
                     "language": "RU",
-                    "text": "На этом этапе вы должны иметь возможность получить доступ к Superalgos в браузере, используя http://localhost:34248/ (или конкретное имя хоста и порт, которые вы используете).",
+                    "text": "На этом этапе вы должны иметь возможность получить доступ к JulioBotPro в браузере, используя http://localhost:34248/ (или конкретное имя хоста и порт, которые вы используете).",
                     "updated": 1640281412984
                 },
                 {
                     "language": "TR",
-                    "text": "Bu aşamada, tarayıcıda http://localhost:34248/ (veya kullandığınız belirli ana bilgisayar adı ve bağlantı noktası) kullanarak Superalgos'a erişebilmelisiniz.",
+                    "text": "Bu aşamada, tarayıcıda http://localhost:34248/ (veya kullandığınız belirli ana bilgisayar adı ve bağlantı noktası) kullanarak JulioBotPro'a erişebilmelisiniz.",
                     "updated": 1645359006162
                 }
             ]
@@ -360,22 +360,22 @@
         },
         {
             "style": "Note",
-            "text": "Deleting existing data from your indicator in the ..Superalgos/Data-Storage/ folder might speed up the data mining process.",
+            "text": "Deleting existing data from your indicator in the ..JulioBotPro/Data-Storage/ folder might speed up the data mining process.",
             "updated": 1623410940602,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Das Löschen vorhandener Daten aus Ihrem Indikator im Superalgos/Data-Storage/ Ordner kann den Data Mining Prozess beschleunigen.",
+                    "text": "Das Löschen vorhandener Daten aus Ihrem Indikator im JulioBotPro/Data-Storage/ Ordner kann den Data Mining Prozess beschleunigen.",
                     "updated": 1638036825328
                 },
                 {
                     "language": "RU",
-                    "text": "Удаление существующих данных из вашего индикатора в папке ...Superalgos/Data-Storage/ может ускорить процесс поиска данных.",
+                    "text": "Удаление существующих данных из вашего индикатора в папке ...JulioBotPro/Data-Storage/ может ускорить процесс поиска данных.",
                     "updated": 1640281641941
                 },
                 {
                     "language": "TR",
-                    "text": "Not: ..Superalgos/Data-Storage/ klasöründeki göstergenizden mevcut verileri silmek, veri madenciliği sürecini hızlandırabilir.",
+                    "text": "Not: ..JulioBotPro/Data-Storage/ klasöründeki göstergenizden mevcut verileri silmek, veri madenciliği sürecini hızlandırabilir.",
                     "updated": 1645359356680
                 }
             ]

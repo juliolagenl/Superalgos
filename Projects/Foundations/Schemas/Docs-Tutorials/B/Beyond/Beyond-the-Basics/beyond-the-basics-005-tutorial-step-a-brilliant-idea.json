@@ -3,7 +3,7 @@
     "pageNumber": 5,
     "type": "Tutorial Step - A Brilliant Idea",
     "definition": {
-        "text": "Superalgos is free for everyone because we want your help! We want the best minds in the space to help us build the ultimate trading automation platform!",
+        "text": "JulioBotPro is free for everyone because we want your help! We want the best minds in the space to help us build the ultimate trading automation platform!",
         "icon": {
             "name": "Nodes\\nodes-highlights",
             "project": "Foundations"
@@ -12,39 +12,39 @@
         "translations": [
             {
                 "language": "IT",
-                "text": "Superalgos è gratis per tutti, perchè vogliamo il tuo aiuto! Vogliamo le menti migliori e più volenterose per aiutarci a costruire la piattaforma di trading automatizzato definitiva!",
+                "text": "JulioBotPro è gratis per tutti, perchè vogliamo il tuo aiuto! Vogliamo le menti migliori e più volenterose per aiutarci a costruire la piattaforma di trading automatizzato definitiva!",
                 "updated": 1619632162177,
                 "style": "Definition"
             },
             {
                 "language": "ES",
-                "text": "¡Superalgos es gratis para todos porque queremos tu ayuda! ¡Queremos que las mejores mentes nos ayuden a construir la plataforma de automatización trading definitiva!",
+                "text": "¡JulioBotPro es gratis para todos porque queremos tu ayuda! ¡Queremos que las mejores mentes nos ayuden a construir la plataforma de automatización trading definitiva!",
                 "updated": 1628116911425,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Superalgos ist für jeden kostenlos, weil wir Ihre Hilfe wollen! Wir möchten, dass die besten Köpfe in diesem Bereich uns helfen, die ultimative Handelsautomatisierungsplattform zu bauen!",
+                "text": "JulioBotPro ist für jeden kostenlos, weil wir Ihre Hilfe wollen! Wir möchten, dass die besten Köpfe in diesem Bereich uns helfen, die ultimative Handelsautomatisierungsplattform zu bauen!",
                 "updated": 1634820114946
             },
             {
                 "language": "TR",
-                "text": "Superalgos herkes için ücretsizdir çünkü yardımınızı istiyoruz! En üst düzey ticaret otomasyon platformunu oluşturmamıza yardımcı olacak en iyi beyinleri istiyoruz!",
+                "text": "JulioBotPro herkes için ücretsizdir çünkü yardımınızı istiyoruz! En üst düzey ticaret otomasyon platformunu oluşturmamıza yardımcı olacak en iyi beyinleri istiyoruz!",
                 "updated": 1639862797572
             },
             {
                 "language": "RU",
-                "text": "Superalgos бесплатен для всех, потому что мы хотим вашей помощи! Мы хотим, чтобы лучшие умы в этой области помогли нам создать совершенную платформу для автоматизации торговли!",
+                "text": "JulioBotPro бесплатен для всех, потому что мы хотим вашей помощи! Мы хотим, чтобы лучшие умы в этой области помогли нам создать совершенную платформу для автоматизации торговли!",
                 "updated": 1640154671767
             },
             {
                 "language": "ID",
-                "text": "Superalgos gratis karena kami ingin bantuan dari kamu!, Kami ingin yang terbaik dari segi berpikir untuk membangunan dan membantu membuat platform trading otomatis terbaik!",
+                "text": "JulioBotPro gratis karena kami ingin bantuan dari kamu!, Kami ingin yang terbaik dari segi berpikir untuk membangunan dan membantu membuat platform trading otomatis terbaik!",
                 "updated": 1667873359601
             },
             {
                 "language": "NL",
-                "text": "Superalgos is gratis voor iedereen, want we willen jouw hulp! We willen de knapste koppen op aarde om ons te helpen het ultieme platform voor handelsautomatisering te bouwen!",
+                "text": "JulioBotPro is gratis voor iedereen, want we willen jouw hulp! We willen de knapste koppen op aarde om ons te helpen het ultieme platform voor handelsautomatisering te bouwen!",
                 "updated": 1669573461285
             }
         ]
@@ -96,12 +96,12 @@
         },
         {
             "style": "Text",
-            "text": "You've likely spent hours discovering Superalgos. We want to have your first impression, fresh from the recent experience! And we want your initial feedback to be the first of many contributions to the project.",
+            "text": "You've likely spent hours discovering JulioBotPro. We want to have your first impression, fresh from the recent experience! And we want your initial feedback to be the first of many contributions to the project.",
             "updated": 1611594469593,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Probabilmente ormai hai investito ore scoprendo Superalgos. Vorremmo sapere la tua prima impressione, fresca di un'esperienza recente! E vogliamo che il tuo feedback sia il primo di molti contributi al progetto.",
+                    "text": "Probabilmente ormai hai investito ore scoprendo JulioBotPro. Vorremmo sapere la tua prima impressione, fresca di un'esperienza recente! E vogliamo che il tuo feedback sia il primo di molti contributi al progetto.",
                     "updated": 1619632239016,
                     "style": "Text"
                 },
@@ -113,27 +113,27 @@
                 },
                 {
                     "language": "DE",
-                    "text": "Sie haben wahrscheinlich Stunden damit verbracht, Superalgos zu entdecken. Wir möchten Ihren ersten Eindruck haben, frisch aus der jüngsten Erfahrung! Und wir möchten, dass Ihr erstes Feedback der erste von vielen Beiträgen zu diesem Projekt ist.",
+                    "text": "Sie haben wahrscheinlich Stunden damit verbracht, JulioBotPro zu entdecken. Wir möchten Ihren ersten Eindruck haben, frisch aus der jüngsten Erfahrung! Und wir möchten, dass Ihr erstes Feedback der erste von vielen Beiträgen zu diesem Projekt ist.",
                     "updated": 1634820126153
                 },
                 {
                     "language": "TR",
-                    "text": "Muhtemelen Superalgos'u keşfetmek için saatler harcadınız. Superalgos hakkında ilk izleniminizi almak istiyoruz! Ve ilk geri bildiriminizin projeye yapacağınız birçok katkının ilki olmasını istiyoruz.",
+                    "text": "Muhtemelen JulioBotPro'u keşfetmek için saatler harcadınız. JulioBotPro hakkında ilk izleniminizi almak istiyoruz! Ve ilk geri bildiriminizin projeye yapacağınız birçok katkının ilki olmasını istiyoruz.",
                     "updated": 1639862913082
                 },
                 {
                     "language": "RU",
-                    "text": "Скорее всего, вы потратили часы на то, чтобы открыть для себя Superalgos. Мы хотим получить ваше первое впечатление, свежее от недавнего опыта! И мы хотим, чтобы ваш первый отзыв стал первым из многих вкладов в проект.",
+                    "text": "Скорее всего, вы потратили часы на то, чтобы открыть для себя JulioBotPro. Мы хотим получить ваше первое впечатление, свежее от недавнего опыта! И мы хотим, чтобы ваш первый отзыв стал первым из многих вкладов в проект.",
                     "updated": 1640154707766
                 },
                 {
                     "language": "ID",
-                    "text": "Kamu sepertinya akan berjam-jam belajar memahami Superalgos. Kami ingin mendengar kesan pertamamu, yang baru berdasarkan eksperiensimu! dan kami ingin kamu untuk memberik masukan pertama dari banyak kontributor di proyek ini.",
+                    "text": "Kamu sepertinya akan berjam-jam belajar memahami JulioBotPro. Kami ingin mendengar kesan pertamamu, yang baru berdasarkan eksperiensimu! dan kami ingin kamu untuk memberik masukan pertama dari banyak kontributor di proyek ini.",
                     "updated": 1667898491867
                 },
                 {
                     "language": "NL",
-                    "text": "Je hebt waarschijnlijk uren besteed aan het ontdekken van Superalgos. We willen uw eerste indruk hebben, vers van de recente ervaring! En we willen dat uw eerste feedback de eerste is van vele bijdragen aan het project.",
+                    "text": "Je hebt waarschijnlijk uren besteed aan het ontdekken van JulioBotPro. We willen uw eerste indruk hebben, vers van de recente ervaring! En we willen dat uw eerste feedback de eerste is van vele bijdragen aan het project.",
                     "updated": 1669573492946
                 }
             ]

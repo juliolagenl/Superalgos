@@ -23,7 +23,7 @@ exports.newDirContentRoute = function newDirContentRoute() {
         }
         let folder
         if(requestPath[2] === 'Root') {
-            folder = folderPath.replace('Root', '../Superalgos/')
+            folder = folderPath.replace('Root', '../JulioBotPro/')
         } else {
             folder = global.env.PATH_TO_PROJECTS + '/' + folderPath
         }

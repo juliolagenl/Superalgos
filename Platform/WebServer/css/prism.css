@@ -56,7 +56,7 @@ pre[class*="language-"] {
 	overflow: auto;
 }
 
-/* This is the main block affecting the container of code blocks in Superalgos */
+/* This is the main block affecting the container of code blocks in JulioBotPro */
 :not(pre) > code[class*="language-"],
 pre[class*="language-"] {
 	background-color: #e6eaea;

@@ -71,54 +71,54 @@
         },
         {
             "style": "Text",
-            "text": "Each release distributes a number of tokens as specified in the configuration of the top-level Superalgos Pools hierarchy. The head of this hierarchy is the master distribution pool, where it all begins in terms of the flow of Token Rewards.",
+            "text": "Each release distributes a number of tokens as specified in the configuration of the top-level JulioBotPro Pools hierarchy. The head of this hierarchy is the master distribution pool, where it all begins in terms of the flow of Token Rewards.",
             "updated": 1630510402640,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Cada lanzamiento distribuye un número de tokens como se especifica en la configuración del nivel superior. de Superalgos Pools hierarchy ( la jerarquía de Pools de Superalgos). El jefe de esta jerarquía es el grupo de distribución principal, donde todo comienza en términos del flujo o Token Rewards  ( recompensas de tokens).",
+                    "text": "Cada lanzamiento distribuye un número de tokens como se especifica en la configuración del nivel superior. de JulioBotPro Pools hierarchy ( la jerarquía de Pools de JulioBotPro). El jefe de esta jerarquía es el grupo de distribución principal, donde todo comienza en términos del flujo o Token Rewards  ( recompensas de tokens).",
                     "updated": 1639131713019
                 },
                 {
                     "language": "RU",
-                    "text": "Каждый выпуск распределяет определенное количество токенов, как указано в конфигурации иерархии Superalgos Pools верхнего уровня. Во главе этой иерархии находится главный распределительный пул, с которого все начинается с точки зрения потока вознаграждений Token Rewards.",
+                    "text": "Каждый выпуск распределяет определенное количество токенов, как указано в конфигурации иерархии JulioBotPro Pools верхнего уровня. Во главе этой иерархии находится главный распределительный пул, с которого все начинается с точки зрения потока вознаграждений Token Rewards.",
                     "updated": 1640322196870
                 },
                 {
                     "language": "TR",
-                    "text": "Her sürüm, üst düzey Superalgos Havuzları ( Superalgos Pools ) hiyerarşisinin yapılandırmasında belirtildiği gibi bir dizi jeton dağıtır. Bu hiyerarşinin başı, her şeyin Jeton ( Token Rewards ) Ödüllerinin akışı açısından başladığı ana dağıtım havuzudur.",
+                    "text": "Her sürüm, üst düzey JulioBotPro Havuzları ( JulioBotPro Pools ) hiyerarşisinin yapılandırmasında belirtildiği gibi bir dizi jeton dağıtır. Bu hiyerarşinin başı, her şeyin Jeton ( Token Rewards ) Ödüllerinin akışı açısından başladığı ana dağıtım havuzudur.",
                     "updated": 1646736446393
                 },
                 {
                     "language": "DE",
-                    "text": "Jedes Projekt verteilt eine Anzahl von Token, die in der Konfiguration der Superalgos Pool -Hierarchie auf oberster Ebene festgelegt ist. An der Spitze dieser Hierarchie steht der Master-Verteilungspool, an dem der Fluss der Token Rewards beginnt.",
+                    "text": "Jedes Projekt verteilt eine Anzahl von Token, die in der Konfiguration der JulioBotPro Pool -Hierarchie auf oberster Ebene festgelegt ist. An der Spitze dieser Hierarchie steht der Master-Verteilungspool, an dem der Fluss der Token Rewards beginnt.",
                     "updated": 1678822519409
                 }
             ]
         },
         {
             "style": "Note",
-            "text": "Visualize the flow of Token Rewards as a cascade starting at the head of the Superalgos Pools hierarchy that needs to trickle down to the different Pool nodes in the hierarchy, and then jump to the heads of other Project Definition Hierarchies.",
+            "text": "Visualize the flow of Token Rewards as a cascade starting at the head of the JulioBotPro Pools hierarchy that needs to trickle down to the different Pool nodes in the hierarchy, and then jump to the heads of other Project Definition Hierarchies.",
             "updated": 1630511702008,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Visualice el flujo de los Token Rewards como una cascada empezando en la cabeza de la jerarquía de Superalgos Poolsque necesita gotear hacia los diferentes nodos Pool en la jerarquía, y luego saltar a la cabeza de otras Project Definition Hierarchies (  jerarquías de definición de proyecto).",
+                    "text": "Visualice el flujo de los Token Rewards como una cascada empezando en la cabeza de la jerarquía de JulioBotPro Poolsque necesita gotear hacia los diferentes nodos Pool en la jerarquía, y luego saltar a la cabeza de otras Project Definition Hierarchies (  jerarquías de definición de proyecto).",
                     "updated": 1639131937082
                 },
                 {
                     "language": "RU",
-                    "text": "Представьте поток Token Rewards как каскад, начинающийся в начале иерархии Superalgos Pools, который должен просачиваться вниз к различным узлам Pool в иерархии, а затем переходить к началу других иерархий Project Definition Hierarchies.",
+                    "text": "Представьте поток Token Rewards как каскад, начинающийся в начале иерархии JulioBotPro Pools, который должен просачиваться вниз к различным узлам Pool в иерархии, а затем переходить к началу других иерархий Project Definition Hierarchies.",
                     "updated": 1640322299235
                 },
                 {
                     "language": "TR",
-                    "text": " Not: Jeton Ödülleri ( Token Rewards ) akışını, hiyerarşideki farklı Havuz düğümlerine akması ve ardından diğer Proje Tanımı ( Project Definition ) Hiyerarşilerinin başına atlaması gereken Superalgos Havuzları ( Superalgos Pools ) hiyerarşisinin başından başlayarak bir basamak olarak görselleştirin.",
+                    "text": " Not: Jeton Ödülleri ( Token Rewards ) akışını, hiyerarşideki farklı Havuz düğümlerine akması ve ardından diğer Proje Tanımı ( Project Definition ) Hiyerarşilerinin başına atlaması gereken JulioBotPro Havuzları ( JulioBotPro Pools ) hiyerarşisinin başından başlayarak bir basamak olarak görselleştirin.",
                     "updated": 1646736696741
                 },
                 {
                     "language": "DE",
-                    "text": "Stellen Sie sich den Fluss der Token Rewards als eine Kaskade vor, die an der Spitze der Superalgos Pools -Hierarchie beginnt und zu den verschiedenen Pool -Knoten in der Hierarchie und dann zu den Köpfen anderer Project Definition Hierarchies (Projektdefinitionshierarchien) hinunterrieselt.",
+                    "text": "Stellen Sie sich den Fluss der Token Rewards als eine Kaskade vor, die an der Spitze der JulioBotPro Pools -Hierarchie beginnt und zu den verschiedenen Pool -Knoten in der Hierarchie und dann zu den Köpfen anderer Project Definition Hierarchies (Projektdefinitionshierarchien) hinunterrieselt.",
                     "updated": 1678822537834
                 }
             ]
@@ -405,53 +405,53 @@
         },
         {
             "style": "Text",
-            "text": "Pool nodes in the top-level Superalgos Pools hierarchy reference other hierarchies where project definitions continue. Those hierarchies may be other Pools, Positions, Features, or Asset hierarchies.",
+            "text": "Pool nodes in the top-level JulioBotPro Pools hierarchy reference other hierarchies where project definitions continue. Those hierarchies may be other Pools, Positions, Features, or Asset hierarchies.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Los nodos de Pool en los niveles superiores de la jerarquía Superalgos Pools hacer referencia a otras jerarquías donde continúan las definiciones del proyecto. Esas jerarquías pueden ser otras jerarquías Pools, Positions, Features, o Asset ",
+                    "text": "Los nodos de Pool en los niveles superiores de la jerarquía JulioBotPro Pools hacer referencia a otras jerarquías donde continúan las definiciones del proyecto. Esas jerarquías pueden ser otras jerarquías Pools, Positions, Features, o Asset ",
                     "updated": 1639134403363
                 },
                 {
                     "language": "RU",
-                    "text": "Узлы Pool в иерархии верхнего уровня Superalgos Pools ссылаются на другие иерархии, в которых продолжаются определения проекта. Эти иерархии могут быть другими иерархиями Pool, Position, Feature или Asset.",
+                    "text": "Узлы Pool в иерархии верхнего уровня JulioBotPro Pools ссылаются на другие иерархии, в которых продолжаются определения проекта. Эти иерархии могут быть другими иерархиями Pool, Position, Feature или Asset.",
                     "updated": 1640324576119
                 },
                 {
                     "language": "TR",
-                    "text": "Üst düzey Superalgos Havuz ( Superalgos Pools ) hiyerarşisindeki havuz düğümleri, proje tanımlarının devam eden diğer hiyerarşilere başvurur. Bu hiyerarşiler diğer Havuzlar ( Pools ), Pozisyonlar ( Positions ), Özellikler ( Features ) veya Varlık ( Asset ) hiyerarşileri olabilir.",
+                    "text": "Üst düzey JulioBotPro Havuz ( JulioBotPro Pools ) hiyerarşisindeki havuz düğümleri, proje tanımlarının devam eden diğer hiyerarşilere başvurur. Bu hiyerarşiler diğer Havuzlar ( Pools ), Pozisyonlar ( Positions ), Özellikler ( Features ) veya Varlık ( Asset ) hiyerarşileri olabilir.",
                     "updated": 1646738166764
                 },
                 {
                     "language": "DE",
-                    "text": "Pool -Knoten in der Superalgos Pools -Hierarchie auf oberster Ebene verweisen auf andere Hierarchien, in denen die Projektdefinitionen fortgesetzt werden. Diese Hierarchien können andere Pools, Positions, Features oder Asset -Hierarchien sein.",
+                    "text": "Pool -Knoten in der JulioBotPro Pools -Hierarchie auf oberster Ebene verweisen auf andere Hierarchien, in denen die Projektdefinitionen fortgesetzt werden. Diese Hierarchien können andere Pools, Positions, Features oder Asset -Hierarchien sein.",
                     "updated": 1678822712052
                 }
             ]
         },
         {
             "style": "Callout",
-            "text": "When a Pool node in the Superalgos Pools hierarchy gets some Weight Power, the Token Rewards flowing to the node are immediately passed on to the referenced hierarchy. So, now the referenced hierarchy has Token Rewards of its own at the head of the hierarchy!",
+            "text": "When a Pool node in the JulioBotPro Pools hierarchy gets some Weight Power, the Token Rewards flowing to the node are immediately passed on to the referenced hierarchy. So, now the referenced hierarchy has Token Rewards of its own at the head of the hierarchy!",
             "updated": 1630513045548,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Cuando un nodo de Pool en la jerarquía de Superalgos Pools obtiene algún Weight Power, las Token Rewards que fluyen al nodo se pasan inmediatamente a la jerarquía referenciada. Entonces, ahora la jerarquía referenciada tiene Token Rewards propias a la cabeza de la jerarquía!",
+                    "text": "Cuando un nodo de Pool en la jerarquía de JulioBotPro Pools obtiene algún Weight Power, las Token Rewards que fluyen al nodo se pasan inmediatamente a la jerarquía referenciada. Entonces, ahora la jerarquía referenciada tiene Token Rewards propias a la cabeza de la jerarquía!",
                     "updated": 1639134562205
                 },
                 {
                     "language": "RU",
-                    "text": "Когда узел Pool в иерархии Superalgos Pools получает некоторый Weight Power, Token Rewards, поступающие в узел, немедленно передаются в иерархию, на которую ссылаются. Таким образом, теперь у ссылающейся иерархии есть свои собственные вознаграждения в виде токенов (Token Rewards) во главе иерархии!",
+                    "text": "Когда узел Pool в иерархии JulioBotPro Pools получает некоторый Weight Power, Token Rewards, поступающие в узел, немедленно передаются в иерархию, на которую ссылаются. Таким образом, теперь у ссылающейся иерархии есть свои собственные вознаграждения в виде токенов (Token Rewards) во главе иерархии!",
                     "updated": 1640324661621
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos Havuzları ( Superalgos Pools ) hiyerarşisindeki bir Havuz düğümü bir miktar Ağırlık Gücü ( Weight Power ) aldığında, düğüme akan Jeton Ödülleri ( Token Rewards ) hemen başvurulan hiyerarşiye iletilir. Bu nedenle, referans verilen hiyerarşinin başında kendi Jeton Ödülleri var!",
+                    "text": "JulioBotPro Havuzları ( JulioBotPro Pools ) hiyerarşisindeki bir Havuz düğümü bir miktar Ağırlık Gücü ( Weight Power ) aldığında, düğüme akan Jeton Ödülleri ( Token Rewards ) hemen başvurulan hiyerarşiye iletilir. Bu nedenle, referans verilen hiyerarşinin başında kendi Jeton Ödülleri var!",
                     "updated": 1646738378862
                 },
                 {
                     "language": "DE",
-                    "text": "Wenn ein Pool -Knoten in der Superalgos Pools -Hierarchie etwas Weight Power erhält, werden die Token Rewards, die zu diesem Knoten fließen, sofort an die referenzierte Hierarchie weitergegeben. Die referenzierte Hierarchie hat nun also ihre eigenen Token Rewards an der Spitze der Hierarchie!",
+                    "text": "Wenn ein Pool -Knoten in der JulioBotPro Pools -Hierarchie etwas Weight Power erhält, werden die Token Rewards, die zu diesem Knoten fließen, sofort an die referenzierte Hierarchie weitergegeben. Die referenzierte Hierarchie hat nun also ihre eigenen Token Rewards an der Spitze der Hierarchie!",
                     "updated": 1678822721453
                 }
             ]

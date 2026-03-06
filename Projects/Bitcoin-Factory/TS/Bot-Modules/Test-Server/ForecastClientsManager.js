@@ -14,7 +14,7 @@ exports.newForecastClientsManager = function newForecastClientsManager(processIn
 
     async function initialize() {
 
-        await scanSuperalgosUserProfiles()
+        await scanJulioBotProUserProfiles()
         SA.logger.info('Starting Network "' + networkCodeName + '" with these Forecast Clients:')
         console.table(forecastClients)
 
@@ -24,7 +24,7 @@ exports.newForecastClientsManager = function newForecastClientsManager(processIn
 
     }
 
-    async function scanSuperalgosUserProfiles() {
+    async function scanJulioBotProUserProfiles() {
         forecastClients = []
         let userProfileFIleList = await TS.projects.foundations.globals.taskConstants.TEST_SERVER.utilities.getUserProfileFilesList()
 

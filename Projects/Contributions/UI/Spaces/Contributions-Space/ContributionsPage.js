@@ -49,7 +49,7 @@ function newContributionsContributionsPage() {
 
         //Page Header
         HTML += '<div class="governance-report-page-header">'
-        HTML += '<div class="governance-image-logo-report-page"><img src="Images/superalgos-logo.png" width=200></div>'
+        HTML += '<div class="governance-image-logo-report-page"><img src="Images/juliobotpro-logo.png" width=200></div>'
         HTML += '</div>'
         HTML += `<div class="docs-title-table"><div class="docs-table-cell"><h2 class="docs-h2"> Contributions Editor</h2></div><div id="projectImageDiv" class="docs-image-container"><img src="Icons/Foundations/github.png" width="50" height="50"></div></div>`
         
@@ -166,7 +166,7 @@ function newContributionsContributionsPage() {
         HTML += '<div height="100%" class="governance-footer-row">'
 
         HTML += '<div class="governance-footer-cell">'
-        HTML += '<img src="Images/superalgos-logo-white.png" width="200 px" style="margin-bottom: 500px">'
+        HTML += '<img src="Images/juliobotpro-logo-white.png" width="200 px" style="margin-bottom: 500px">'
         HTML += '</div>'
 
         HTML += '</div>'
@@ -316,7 +316,7 @@ function newContributionsContributionsPage() {
 
         // Fall back commit message if nothing is entered 
         if (messageArray.size === 0) {
-            let messageToSend = "This is my contribution to Superalgos"
+            let messageToSend = "This is my contribution to JulioBotPro"
             messageArray.set(repoName, messageToSend)
         }
         
@@ -363,7 +363,7 @@ function newContributionsContributionsPage() {
         
         // Fall back commit message if nothing is entered 
         if (messageToSend === '') {
-            messageToSend = "This is my contribution to Superalgos"
+            messageToSend = "This is my contribution to JulioBotPro"
         }
 
         // Make sure Github credentials have been filled out

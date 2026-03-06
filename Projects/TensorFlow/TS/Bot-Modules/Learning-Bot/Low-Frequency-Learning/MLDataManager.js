@@ -278,7 +278,7 @@ exports.newMLDataObj = function(featureLen, labelLen) {
         });
         let topSeparator = "__________________________________________________";
         let separator = "==================================================";
-        let buf = "\n" + topSeparator + "\nSuperalgos ML DataFrame:\n";
+        let buf = "\n" + topSeparator + "\nJulioBotPro ML DataFrame:\n";
         let separator2 = "||||||||||||||||||||||||||||||||||||||||||||||||||";
         buf += separator;
         let fkLen = fkeys.length, fvLen = fvalues[0].length;
@@ -303,7 +303,7 @@ exports.newMLDataObj = function(featureLen, labelLen) {
         }
 
         // Statistics:
-        buf = separator2 + "\n" + separator + "\n\n" + topSeparator + "\nSuperalgos ML DataFrame Statistics:\n" + separator;
+        buf = separator2 + "\n" + separator + "\n\n" + topSeparator + "\nJulioBotPro ML DataFrame Statistics:\n" + separator;
         let statistics = stats.all();
         SA.logger.info(buf);
 

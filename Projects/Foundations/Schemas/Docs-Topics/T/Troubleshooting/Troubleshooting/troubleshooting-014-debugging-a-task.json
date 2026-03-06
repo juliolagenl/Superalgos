@@ -48,22 +48,22 @@
         },
         {
             "style": "Text",
-            "text": "1. Run the Superalgos Client In the usual manner.",
+            "text": "1. Run the JulioBotPro Client In the usual manner.",
             "updated": 1611648991679,
             "translations": [
                 {
                     "language": "RU",
-                    "text": "1. Запустите Superalgos Client обычным способом.",
+                    "text": "1. Запустите JulioBotPro Client обычным способом.",
                     "updated": 1640539809338
                 },
                 {
                     "language": "TR",
-                    "text": "1. Superalgos İstemcisini ( Client ) her zamanki gibi çalıştırın.",
+                    "text": "1. JulioBotPro İstemcisini ( Client ) her zamanki gibi çalıştırın.",
                     "updated": 1647870886592
                 },
                 {
                     "language": "DE",
-                    "text": "1. Führen Sie den Superalgos- Client auf die übliche Weise aus.",
+                    "text": "1. Führen Sie den JulioBotPro- Client auf die übliche Weise aus.",
                     "updated": 1678649142854
                 }
             ]

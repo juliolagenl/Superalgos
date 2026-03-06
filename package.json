@@ -1,9 +1,9 @@
 {
-  "name": "superalgos",
+  "name": "juliobotpro",
   "version": "1.6.1",
-  "description": "Superalgos is a free, open-source crypto trading bot",
+  "description": "JulioBotPro is a free, open-source crypto trading bot",
   "author": {
-    "name": "Superalgos Contributors"
+    "name": "JulioBotPro Contributors"
   },
   "scripts": {
     "serve": "webpack-dev-server --mode development --config ./Dashboards/webpack.config.js",
@@ -139,8 +139,8 @@
     ]
   },
   "bin": {
-    "superalgos": "manageApps.js"
+    "juliobotpro": "manageApps.js"
   },
-  "homepage": "https://www.superalgos.org/",
+  "homepage": "https://www.juliobotpro.org/",
   "license": "Apache License 2.0"
 }

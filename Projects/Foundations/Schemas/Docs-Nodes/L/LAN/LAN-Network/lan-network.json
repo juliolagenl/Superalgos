@@ -195,26 +195,26 @@
         },
         {
             "style": "Warning",
-            "text": "At this stage, the system does not implement any form of security measures, therefore, Superalgos is to be run in the context of a restricted Local Area Network only, unless you implement your own network security.",
+            "text": "At this stage, the system does not implement any form of security measures, therefore, JulioBotPro is to be run in the context of a restricted Local Area Network only, unless you implement your own network security.",
             "translations": [
                 {
                     "language": "RU",
-                    "text": "На данном этапе в системе не реализованы какие-либо меры безопасности, поэтому Superalgos следует запускать только в контексте ограниченной локальной сети, если вы не реализуете собственную сетевую безопасность.",
+                    "text": "На данном этапе в системе не реализованы какие-либо меры безопасности, поэтому JulioBotPro следует запускать только в контексте ограниченной локальной сети, если вы не реализуете собственную сетевую безопасность.",
                     "updated": 1638337639123
                 },
                 {
                     "language": "DE",
-                    "text": "In diesem Stadium implementiert das System keinerlei Sicherheitsmaßnahmen, daher sollte Superalgos nur im Rahmen eines eingeschränkten lokalen Netzwerks betrieben werden, es sei denn, Sie implementieren Ihre eigene Netzwerksicherheit.",
+                    "text": "In diesem Stadium implementiert das System keinerlei Sicherheitsmaßnahmen, daher sollte JulioBotPro nur im Rahmen eines eingeschränkten lokalen Netzwerks betrieben werden, es sei denn, Sie implementieren Ihre eigene Netzwerksicherheit.",
                     "updated": 1639570995473
                 },
                 {
                     "language": "EL",
-                    "text": "Σε αυτό το στάδιο, το σύστημα δεν εφαρμόζει κανενός είδους μέτρα ασφαλείας, επομένως, το Superalgos πρέπει να εκτελείται μόνο στο πλαίσιο ενός περιορισμένου τοπικού δικτύου, εκτός εάν εφαρμόζετε τη δική σας ασφάλεια δικτύου.",
+                    "text": "Σε αυτό το στάδιο, το σύστημα δεν εφαρμόζει κανενός είδους μέτρα ασφαλείας, επομένως, το JulioBotPro πρέπει να εκτελείται μόνο στο πλαίσιο ενός περιορισμένου τοπικού δικτύου, εκτός εάν εφαρμόζετε τη δική σας ασφάλεια δικτύου.",
                     "updated": 1641827797173
                 },
                 {
                     "language": "TR",
-                    "text": "Bu aşamada, sistem herhangi bir güvenlik önlemi uygulamamaktadır, bu nedenle Superalgos, kendi ağ güvenliğinizi uygulamadığınız sürece yalnızca kısıtlı bir Yerel Alan Ağı bağlamında çalıştırılmalıdır.",
+                    "text": "Bu aşamada, sistem herhangi bir güvenlik önlemi uygulamamaktadır, bu nedenle JulioBotPro, kendi ağ güvenliğinizi uygulamadığınız sürece yalnızca kısıtlı bir Yerel Alan Ağı bağlamında çalıştırılmalıdır.",
                     "updated": 1701083931986
                 }
             ]

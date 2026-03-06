@@ -1,5 +1,5 @@
 {
-    "tutorial": "Welcome to Superalgos!",
+    "tutorial": "Welcome to JulioBotPro!",
     "pageNumber": 60,
     "type": "Tutorial Step - Layers on Top of Layers",
     "definition": {
@@ -156,50 +156,50 @@
         },
         {
             "style": "Note",
-            "text": "Superalgos ships with many more indicators, but they are not configured in this Workspace. You will learn about them later!",
+            "text": "JulioBotPro ships with many more indicators, but they are not configured in this Workspace. You will learn about them later!",
             "updated": 1610622819519,
             "translations": [
                 {
                     "language": "IT",
-                    "text": "Superalgos è provvisto di molti più indicatori, ma non sono configurati in questo Workspace. Ne parleremo più tardi!",
+                    "text": "JulioBotPro è provvisto di molti più indicatori, ma non sono configurati in questo Workspace. Ne parleremo più tardi!",
                     "updated": 1615963772691,
                     "style": "Note"
                 },
                 {
                     "language": "ES",
-                    "text": "Superalgos conecta con muchos más indicadores, pero no están configurados en este Workspace. ¡Aprenderás sobre ellos más tarde!",
+                    "text": "JulioBotPro conecta con muchos más indicadores, pero no están configurados en este Workspace. ¡Aprenderás sobre ellos más tarde!",
                     "updated": 1675277733307,
                     "style": "Note"
                 },
                 {
                     "language": "DE",
-                    "text": "Superalgos wird mit vielen weiteren Indikatoren ausgeliefert, die jedoch in diesem Workspace nicht konfiguriert sind. Sie werden sie später kennenlernen!",
+                    "text": "JulioBotPro wird mit vielen weiteren Indikatoren ausgeliefert, die jedoch in diesem Workspace nicht konfiguriert sind. Sie werden sie später kennenlernen!",
                     "updated": 1634217927340,
                     "style": "Note"
                 },
                 {
                     "language": "TR",
-                    "text": "Superalgos birçok indikatör/osilatör gibi araçlarla birlikte gelir, ancak bunlar bu çalışma Alanında yapılandırılmamıştır. Onları daha sonra öğreneceksiniz!",
+                    "text": "JulioBotPro birçok indikatör/osilatör gibi araçlarla birlikte gelir, ancak bunlar bu çalışma Alanında yapılandırılmamıştır. Onları daha sonra öğreneceksiniz!",
                     "updated": 1669843147164
                 },
                 {
                     "language": "RU",
-                    "text": "Superalgos поставляется со многими другими индикаторами, но они не настроены в этом Workspace. Вы ознакомитесь с ними позднее.",
+                    "text": "JulioBotPro поставляется со многими другими индикаторами, но они не настроены в этом Workspace. Вы ознакомитесь с ними позднее.",
                     "updated": 1636566459062
                 },
                 {
                     "language": "ID",
-                    "text": "Superalgos berkerja dengan lebih banyak indikator, tetapi tidak dikonfigurasi di Workspace ini. Kamu akan belajar tentang mereka nanti!",
+                    "text": "JulioBotPro berkerja dengan lebih banyak indikator, tetapi tidak dikonfigurasi di Workspace ini. Kamu akan belajar tentang mereka nanti!",
                     "updated": 1639587415189
                 },
                 {
                     "language": "NL",
-                    "text": "Superalgos wordt geleverd met veel meer indicatoren, maar deze zijn niet geconfigureerd in deze Workspace. Je leert er later meer over!",
+                    "text": "JulioBotPro wordt geleverd met veel meer indicatoren, maar deze zijn niet geconfigureerd in deze Workspace. Je leert er later meer over!",
                     "updated": 1666787677538
                 },
                 {
                     "language": "FR",
-                    "text": "Superalgos est livré avec beaucoup plus d'indicateurs, mais ils ne sont pas configurés dans cet espace de travail. Vous les découvrirez plus tard !",
+                    "text": "JulioBotPro est livré avec beaucoup plus d'indicateurs, mais ils ne sont pas configurés dans cet espace de travail. Vous les découvrirez plus tard !",
                     "updated": 1668413949584
                 }
             ]

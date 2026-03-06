@@ -1,0 +1,68 @@
+
+> juliobotpro@1.6.1 start
+> node platform minMemo noBrowser
+
+
+Total RAM installed in this system is ....................... 7.77 GB
+Total RAM available for JulioBotPro is ....................... 512 MB
+
+OPTIONS ACCEPTED:
+
+minMemo ..................................................... Running with Minimum Required Memory.
+noBrowser ................................................... Running without User Interface.
+
+
+2026-03-05T23:09:47.505Z | SA | info | SUPERALGOS PLATFORM CLIENT SERVERS:
+2026-03-05T23:09:47.508Z | SA | info |
+2026-03-05T23:09:47.508Z | SA | info | Web Server .................................................. Started
+2026-03-05T23:09:47.508Z | SA | info | UI File Server .............................................. Started
+2026-03-05T23:09:47.509Z | SA | info | Project File Server ......................................... Started
+2026-03-05T23:09:47.509Z | SA | info | Plugin Server ............................................... Started
+2026-03-05T23:09:47.509Z | SA | info | Data File Server ............................................ Started
+2026-03-05T23:09:47.510Z | SA | info | Events Server ............................................... Started
+2026-03-05T23:09:47.511Z | SA | info | Task Manager Server ......................................... Started
+2026-03-05T23:09:47.512Z | SA | info | CCXT Server ................................................. Started
+2026-03-05T23:09:47.513Z | SA | info | WEB3 Server ................................................. Started
+2026-03-05T23:09:47.513Z | SA | info | Github Server ............................................... Started
+2026-03-05T23:09:47.513Z | SA | info | Bitcoin Factory Server ...................................... Started
+2026-03-05T23:09:47.513Z | SA | info |
+2026-03-05T23:09:47.513Z | SA | info | SUPERALGOS PLATFORM CLIENT INTERFACES:
+2026-03-05T23:09:47.513Z | SA | info |
+2026-03-05T23:09:47.519Z | SA | info | Web Sockets Interface ....................................... Listening at port 18041
+2026-03-05T23:09:47.532Z | SA | info | Http Interface .............................................. Listening at port 34248
+2026-03-05T23:09:47.533Z | SA | info | Dashboard App Interface ..................................... Initializing on port 18043
+2026-03-05T23:09:47.533Z | SA | info | Initial Workspace............................................ undefined undefined
+2026-03-05T23:09:47.533Z | SA | info |
+2026-03-05T23:09:47.533Z | SA | info | You are running JulioBotPro Platform 1.6.1
+2026-03-05T23:09:47.533Z | SA | info |
+2026-03-05T23:09:47.533Z | SA | info | What's new? These are the main new features in this version:
+2026-03-05T23:09:47.533Z | SA | info |
+2026-03-05T23:09:47.533Z | SA | info | JulioBotPro P2P Network ...................................... Allows interconnecting clients so that users may collaborate.
+2026-03-05T23:09:47.533Z | SA | info | Real-time Trading Signals ................................... Enables the broadcasting and consumption of trading signals.
+2026-03-05T23:09:47.533Z | SA | info | Portfolio Manager ........................................... Portfolio Manager bots supervise and manage Trading Bots for improved capital allocation and risk management.
+2026-03-05T23:09:47.533Z | SA | info |
+2026-03-05T23:09:47.533Z | SA | info | Join the @juliobotprodevelop Telegram Group to learn more!
+2026-03-05T23:09:47.533Z | SA | info |
+2026-03-05T23:09:47.534Z | SA | info | JulioBotPro Platform App is Running!
+2026-03-05T23:09:47.538Z | SA | error | uncaughtException: listen EADDRINUSE: address already in use :::18041
+Error: listen EADDRINUSE: address already in use :::18041
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at new WebSocketServer (/app/node_modules/ws/lib/websocket-server.js:97:20)
+    at setUpWebSocketServer (/app/Platform/Client/webSocketsInterface.js:26:28)
+    at Object.initialize (/app/Platform/Client/webSocketsInterface.js:21:9)
+    at Object.run (/app/Platform/PlatformApp.js:149:35)
+    at run (/app/PlatformRoot.js:113:18)
+    at runRoot (/app/PlatformRoot.js:109:3) {"error":{"code":"EADDRINUSE","errno":-98,"syscall":"listen","address":"::","port":18041},"stack":"Error: listen EADDRINUSE: address already in use :::18041\n    at Server.setupListenHandle [as _listen2] (node:net:1940:16)\n    at listenInCluster (node:net:1997:12)\n    at Server.listen (node:net:2102:7)\n    at new WebSocketServer (/app/node_modules/ws/lib/websocket-server.js:97:20)\n    at setUpWebSocketServer (/app/Platform/Client/webSocketsInterface.js:26:28)\n    at Object.initialize (/app/Platform/Client/webSocketsInterface.js:21:9)\n    at Object.run (/app/Platform/PlatformApp.js:149:35)\n    at run (/app/PlatformRoot.js:113:18)\n    at runRoot (/app/PlatformRoot.js:109:3)","exception":true,"date":"Thu Mar 05 2026 23:09:47 GMT+0000 (Coordinated Universal Time)","process":{"pid":155416,"uid":1001,"gid":1001,"cwd":"/app","execPath":"/home/jules/.nvm/versions/node/v22.22.0/bin/node","version":"v22.22.0","argv":["/home/jules/.nvm/versions/node/v22.22.0/bin/node","/app/PlatformRoot.js","/home/jules/.nvm/versions/node/v22.22.0/bin/node","/app/platform","minMemo","noBrowser"],"memoryUsage":{"rss":172134400,"heapTotal":102117376,"heapUsed":82894376,"external":5765026,"arrayBuffers":2019715}},"os":{"loadavg":[0.12,0.07,0.01],"uptime":15812.29},"trace":[{"column":16,"file":"node:net","function":"Server.setupListenHandle [as _listen2]","line":1940,"method":"setupListenHandle [as _listen2]","native":false},{"column":12,"file":"node:net","function":"listenInCluster","line":1997,"method":null,"native":false},{"column":7,"file":"node:net","function":"Server.listen","line":2102,"method":"listen","native":false},{"column":20,"file":"/app/node_modules/ws/lib/websocket-server.js","function":"new WebSocketServer","line":97,"method":null,"native":false},{"column":28,"file":"/app/Platform/Client/webSocketsInterface.js","function":"setUpWebSocketServer","line":26,"method":null,"native":false},{"column":9,"file":"/app/Platform/Client/webSocketsInterface.js","function":"Object.initialize","line":21,"method":"initialize","native":false},{"column":35,"file":"/app/Platform/PlatformApp.js","function":"Object.run","line":149,"method":"run","native":false},{"column":18,"file":"/app/PlatformRoot.js","function":"run","line":113,"method":null,"native":false},{"column":3,"file":"/app/PlatformRoot.js","function":"runRoot","line":109,"method":null,"native":false}]}
+2026-03-05T23:09:47.538Z | SA | info | The JulioBotPro Platform Client cannot be started. Reason: the port configured might be being used by another application, or JulioBotPro Platform Client might be already running.
+2026-03-05T23:09:47.544Z | SA | error | uncaughtException: listen EADDRINUSE: address already in use :::34248
+Error: listen EADDRINUSE: address already in use :::34248
+    at Server.setupListenHandle [as _listen2] (node:net:1940:16)
+    at listenInCluster (node:net:1997:12)
+    at Server.listen (node:net:2102:7)
+    at Object.initialize (/app/Platform/Client/httpInterface.js:28:57)
+    at Object.run (/app/Platform/PlatformApp.js:153:28)
+    at run (/app/PlatformRoot.js:113:18)
+    at runRoot (/app/PlatformRoot.js:109:3) {"error":{"code":"EADDRINUSE","errno":-98,"syscall":"listen","address":"::","port":34248},"stack":"Error: listen EADDRINUSE: address already in use :::34248\n    at Server.setupListenHandle [as _listen2] (node:net:1940:16)\n    at listenInCluster (node:net:1997:12)\n    at Server.listen (node:net:2102:7)\n    at Object.initialize (/app/Platform/Client/httpInterface.js:28:57)\n    at Object.run (/app/Platform/PlatformApp.js:153:28)\n    at run (/app/PlatformRoot.js:113:18)\n    at runRoot (/app/PlatformRoot.js:109:3)","exception":true,"date":"Thu Mar 05 2026 23:09:47 GMT+0000 (Coordinated Universal Time)","process":{"pid":155416,"uid":1001,"gid":1001,"cwd":"/app","execPath":"/home/jules/.nvm/versions/node/v22.22.0/bin/node","version":"v22.22.0","argv":["/home/jules/.nvm/versions/node/v22.22.0/bin/node","/app/PlatformRoot.js","/home/jules/.nvm/versions/node/v22.22.0/bin/node","/app/platform","minMemo","noBrowser"],"memoryUsage":{"rss":176197632,"heapTotal":106835968,"heapUsed":74112200,"external":5773282,"arrayBuffers":221762}},"os":{"loadavg":[0.12,0.07,0.01],"uptime":15812.3},"trace":[{"column":16,"file":"node:net","function":"Server.setupListenHandle [as _listen2]","line":1940,"method":"setupListenHandle [as _listen2]","native":false},{"column":12,"file":"node:net","function":"listenInCluster","line":1997,"method":null,"native":false},{"column":7,"file":"node:net","function":"Server.listen","line":2102,"method":"listen","native":false},{"column":57,"file":"/app/Platform/Client/httpInterface.js","function":"Object.initialize","line":28,"method":"initialize","native":false},{"column":28,"file":"/app/Platform/PlatformApp.js","function":"Object.run","line":153,"method":"run","native":false},{"column":18,"file":"/app/PlatformRoot.js","function":"run","line":113,"method":null,"native":false},{"column":3,"file":"/app/PlatformRoot.js","function":"runRoot","line":109,"method":null,"native":false}]}
+2026-03-05T23:09:47.545Z | SA | info | The JulioBotPro Platform Client cannot be started. Reason: the port configured might be being used by another application, or JulioBotPro Platform Client might be already running.

@@ -2,9 +2,9 @@
         Type=Application
         Encoding=UTF-8
         Name=app
-        Comment=Launch Shortcut for Superalgos
+        Comment=Launch Shortcut for JulioBotPro
         Path=/app/Launch-Scripts
         Exec=/app/Launch-Scripts/launch-linux-mac.sh
         Terminal=true
-        Icon=/app/Projects/Foundations/Icons/superalgos.png
+        Icon=/app/Projects/Foundations/Icons/juliobotpro.png
         Categories=Application;

@@ -6,7 +6,7 @@ import '../logo/Logo.css'
 import HomeIcon from '@mui/icons-material/Home';
 import PostAddIcon from '@mui/icons-material/PostAdd';
 import PersonIcon from '@mui/icons-material/Person';
-import pic from "../../images/superalgos.png";
+import pic from "../../images/juliobotpro.png";
 import SidebarUserProfile from "../sidebarUserProfile/SidebarUserProfile";
 import React, {useState} from "react";
 
@@ -55,7 +55,7 @@ const Sidebar = props => {
                 sx={{...stylePropsSidebarMini}} open>
                 <div className="sidebarMini">
                     <div className="iconContainer">
-                        <Avatar className="icon" alt="SuperAlgos" src={pic}/>
+                        <Avatar className="icon" alt="JulioBotPro" src={pic}/>
                     </div>
                     <Stack className="sidebarMiniContainer"
                            spacing={2}>

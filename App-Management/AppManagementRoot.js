@@ -6,7 +6,7 @@ const { stdBoxedMessage } = global.SAM
 exports.runRoot = function runRoot() {
     const welcomeMessage = `
 USAGE:
-  ${chalk.red('superalgos')} ${chalk.italic.red('[command] [options]')}
+  ${chalk.red('juliobotpro')} ${chalk.italic.red('[command] [options]')}
 
 PRIMARY COMMAND LIST:
   - ${chalk.red('run')}

@@ -35,27 +35,27 @@
     "paragraphs": [
         {
             "style": "Text",
-            "text": "The Install a New Market Tutorial taught you that installing a market sets up everything you need for a basic Superalgos workspace. This includes automatically setting up a Backtesting Session, Live Trading Session, and charts for each Trading System present in the workspace.",
+            "text": "The Install a New Market Tutorial taught you that installing a market sets up everything you need for a basic JulioBotPro workspace. This includes automatically setting up a Backtesting Session, Live Trading Session, and charts for each Trading System present in the workspace.",
             "updated": 1628361277853,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "El Install a New Market Tutorial le enseñó que instalar un mercado establece todo lo que necesita para un espacio de trabajo básico de Superalgos. Esto incluye configurar automáticamente un Backtesting Session, Live Trading Session, y gráficos para cada Trading System presente en el workspace.",
+                    "text": "El Install a New Market Tutorial le enseñó que instalar un mercado establece todo lo que necesita para un espacio de trabajo básico de JulioBotPro. Esto incluye configurar automáticamente un Backtesting Session, Live Trading Session, y gráficos para cada Trading System presente en el workspace.",
                     "updated": 1628640053192
                 },
                 {
                     "language": "DE",
-                    "text": "Im Tutorial \"Install a New Market Tutorial\" haben Sie gelernt, dass die Installation eines Marktes alles einrichtet, was Sie für einen grundlegenden Superalgos Workspace benötigen. Dazu gehört das automatische Einrichten einer Backtesting Session, Live Trading Session, und von Charts für jedes Trading System, das im Workspace vorhanden ist.",
+                    "text": "Im Tutorial \"Install a New Market Tutorial\" haben Sie gelernt, dass die Installation eines Marktes alles einrichtet, was Sie für einen grundlegenden JulioBotPro Workspace benötigen. Dazu gehört das automatische Einrichten einer Backtesting Session, Live Trading Session, und von Charts für jedes Trading System, das im Workspace vorhanden ist.",
                     "updated": 1637614488304
                 },
                 {
                     "language": "RU",
-                    "text": "В руководстве по установке нового рынка (Install a New Market Tutorial) вы узнали, что установка рынка настраивает все необходимое для базового рабочего пространства Superalgos. Это включает в себя автоматическую настройку сеанса бэктестинга (Backtesting Session),торговой сессии в реальном времени (Live Trading Session), и графиков для каждой торговой системы (Trading System)  присутствующей в рабочем пространстве.",
+                    "text": "В руководстве по установке нового рынка (Install a New Market Tutorial) вы узнали, что установка рынка настраивает все необходимое для базового рабочего пространства JulioBotPro. Это включает в себя автоматическую настройку сеанса бэктестинга (Backtesting Session),торговой сессии в реальном времени (Live Trading Session), и графиков для каждой торговой системы (Trading System)  присутствующей в рабочем пространстве.",
                     "updated": 1637916802936
                 },
                 {
                     "language": "TR",
-                    "text": "Yeni Bir Pazar Kur Eğitiminde ( Install a New Market Tutorial ), bir market kurmanın temel bir Superalgos çalışma alanı için ihtiyacınız olan her şeyi oluşturduğunu öğrendiniz. Bu, otomatik olarak bir geriye dönük test oturumu ( Backtesting Session ), canlı ticaret oturumu ( Live Trading Session ) ve çalışma alanında bulunan her ticaret sistemi (Trading System ) için çizelgeler kurmayı içerir.",
+                    "text": "Yeni Bir Pazar Kur Eğitiminde ( Install a New Market Tutorial ), bir market kurmanın temel bir JulioBotPro çalışma alanı için ihtiyacınız olan her şeyi oluşturduğunu öğrendiniz. Bu, otomatik olarak bir geriye dönük test oturumu ( Backtesting Session ), canlı ticaret oturumu ( Live Trading Session ) ve çalışma alanında bulunan her ticaret sistemi (Trading System ) için çizelgeler kurmayı içerir.",
                     "updated": 1642518723944
                 }
             ]

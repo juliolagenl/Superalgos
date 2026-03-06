@@ -1,6 +1,6 @@
 import axios from 'axios';
 import store from '../store/index'
-import superalgos from '../assets/superalgos.png'
+import juliobotpro from '../assets/juliobotpro.png'
 
 const http = axios.create({
     baseURL: "http://localhost:33248",
@@ -46,7 +46,7 @@ const http = axios.create({
 
                 // We check to see if the profile has a profile picture set and if not set a default.
                 if (thisProfileData.profilePic === undefined || thisProfileData.profilePic === '') {
-                    thisProfileData.profilePic = superalgos
+                    thisProfileData.profilePic = juliobotpro
                 }
             }
             // Here we send the userArray to the store for later use.

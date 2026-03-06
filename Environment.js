@@ -71,9 +71,9 @@ exports.newEnvironment = function () {
     setProfileOverrideValues()
 
     if (process.env.DATA_PATH) {
-        thisObject.PATH_TO_DATA_STORAGE = path.join(process.env.DATA_PATH, '/Superalgos_Data/My-Data-Storage')
-        thisObject.PATH_TO_LOG_FILES = path.join(process.env.DATA_PATH, '/Superalgos_Data/My-Log-Files')
-        thisObject.PATH_TO_MY_WORKSPACES = path.join(process.env.DATA_PATH, '/Superalgos_Data/My-Workspaces')
+        thisObject.PATH_TO_DATA_STORAGE = path.join(process.env.DATA_PATH, '/JulioBotPro_Data/My-Data-Storage')
+        thisObject.PATH_TO_LOG_FILES = path.join(process.env.DATA_PATH, '/JulioBotPro_Data/My-Log-Files')
+        thisObject.PATH_TO_MY_WORKSPACES = path.join(process.env.DATA_PATH, '/JulioBotPro_Data/My-Workspaces')
     }
 
     setLogLevelIfAvailable()

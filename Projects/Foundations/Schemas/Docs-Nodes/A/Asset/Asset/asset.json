@@ -1,22 +1,22 @@
 {
     "type": "Asset",
     "definition": {
-        "text": "An asset node is the definition of an asset in Superalgos.",
+        "text": "An asset node is the definition of an asset in JulioBotPro.",
         "updated": 1609771995506,
         "translations": [
             {
                 "language": "RU",
-                "text": "Узел Asset - это определение актива в Superalgos.",
+                "text": "Узел Asset - это определение актива в JulioBotPro.",
                 "updated": 1638622145471
             },
             {
                 "language": "TR",
-                "text": "Varlık düğümü, Superalgos'taki bir varlığın tanımıdır.",
+                "text": "Varlık düğümü, JulioBotPro'taki bir varlığın tanımıdır.",
                 "updated": 1639221932300
             },
             {
                 "language": "DE",
-                "text": "Ein Asset-Knoten ist die Definition eines Assets in Superalgos.",
+                "text": "Ein Asset-Knoten ist die Definition eines Assets in JulioBotPro.",
                 "updated": 1701930795389
             }
         ]

@@ -3,22 +3,22 @@
     "pageNumber": 14,
     "type": "Data Mining - Fetching Data From APIs",
     "definition": {
-        "text": "Superalgos allows its users to fetch data from any API on the Internet without needing to write code. Instead, users design an API Map, which is a set of definitions for how a Bot can access a certain API and how to interpret the API Server responses. With this API Map, an API Data Fetcher Bot can be configured to extract data from any API Server and store Raw Data inside the system. This raw data can later be processed and consumed by other Bots.",
+        "text": "JulioBotPro allows its users to fetch data from any API on the Internet without needing to write code. Instead, users design an API Map, which is a set of definitions for how a Bot can access a certain API and how to interpret the API Server responses. With this API Map, an API Data Fetcher Bot can be configured to extract data from any API Server and store Raw Data inside the system. This raw data can later be processed and consumed by other Bots.",
         "updated": 1635182850649,
         "translations": [
             {
                 "language": "DE",
-                "text": "Superalgos ermöglicht es seinen Nutzern, Daten von jeder API im Internet abzurufen, ohne dass sie Code schreiben müssen. Stattdessen entwerfen die Benutzer eine API Map, die eine Reihe von Definitionen dafür enthält, wie ein Bot auf eine bestimmte API zugreifen kann und wie die Antworten des API Servers zu interpretieren sind. Mit dieser API Map kann ein API Data Fetcher Bot so konfiguriert werden, dass er Daten von einem beliebigen API Server extrahiert und Rohdaten im System speichert. Diese Rohdaten können später von anderen Bots verarbeitet und konsumiert werden.",
+                "text": "JulioBotPro ermöglicht es seinen Nutzern, Daten von jeder API im Internet abzurufen, ohne dass sie Code schreiben müssen. Stattdessen entwerfen die Benutzer eine API Map, die eine Reihe von Definitionen dafür enthält, wie ein Bot auf eine bestimmte API zugreifen kann und wie die Antworten des API Servers zu interpretieren sind. Mit dieser API Map kann ein API Data Fetcher Bot so konfiguriert werden, dass er Daten von einem beliebigen API Server extrahiert und Rohdaten im System speichert. Diese Rohdaten können später von anderen Bots verarbeitet und konsumiert werden.",
                 "updated": 1635182898612
             },
             {
                 "language": "RU",
-                "text": "Superalgos позволяет пользователям получать данные из любого API в Интернете без необходимости писать код. Вместо этого пользователи создают API Map, которая представляет собой набор определений того, как бот может получить доступ к определенному API и как интерпретировать ответы сервера API Server. С помощью этого бот API Data Fetcher Bot может быть настроен для извлечения данных с любого сервера и хранения необработанных данных Raw Data внутри системы. Эти необработанные данные могут позже обрабатываться и использоваться другими ботами.",
+                "text": "JulioBotPro позволяет пользователям получать данные из любого API в Интернете без необходимости писать код. Вместо этого пользователи создают API Map, которая представляет собой набор определений того, как бот может получить доступ к определенному API и как интерпретировать ответы сервера API Server. С помощью этого бот API Data Fetcher Bot может быть настроен для извлечения данных с любого сервера и хранения необработанных данных Raw Data внутри системы. Эти необработанные данные могут позже обрабатываться и использоваться другими ботами.",
                 "updated": 1639581078565
             },
             {
                 "language": "TR",
-                "text": "Özet: Superalgos, kullanıcılarının kod yazmaya gerek kalmadan İnternet'teki herhangi bir API'den veri almasına olanak tanır. Bunun yerine kullanıcılar, bir Botun belirli bir API'ye nasıl erişebileceğine ve API Sunucusu ( API Server ) yanıtlarının nasıl yorumlanacağına ilişkin bir dizi tanım olan bir API Haritası ( API Map ) tasarlar. Bu API Haritası ile, herhangi bir API Sunucusundan veri çıkarmak ve Ham Verileri ( Raw Data ) sistem içinde depolamak için bir API Veri Alıcı Botu ( API Data Fetcher Bot ) yapılandırılabilir. Bu ham veriler daha sonra diğer Botlar tarafından işlenebilir ve tüketilebilir.",
+                "text": "Özet: JulioBotPro, kullanıcılarının kod yazmaya gerek kalmadan İnternet'teki herhangi bir API'den veri almasına olanak tanır. Bunun yerine kullanıcılar, bir Botun belirli bir API'ye nasıl erişebileceğine ve API Sunucusu ( API Server ) yanıtlarının nasıl yorumlanacağına ilişkin bir dizi tanım olan bir API Haritası ( API Map ) tasarlar. Bu API Haritası ile, herhangi bir API Sunucusundan veri çıkarmak ve Ham Verileri ( Raw Data ) sistem içinde depolamak için bir API Veri Alıcı Botu ( API Data Fetcher Bot ) yapılandırılabilir. Bu ham veriler daha sonra diğer Botlar tarafından işlenebilir ve tüketilebilir.",
                 "updated": 1645964220802
             }
         ]
@@ -609,22 +609,22 @@
         },
         {
             "style": "List",
-            "text": "Step #5: At Superalgos, get a clean workspace, without plugins pre-installed.",
+            "text": "Step #5: At JulioBotPro, get a clean workspace, without plugins pre-installed.",
             "updated": 1621976682833,
             "translations": [
                 {
                     "language": "DE",
-                    "text": "Schritt #5: Erstellen sie bei Superalgos einen freien Workspace, ohne vorinstallierte Plugins.",
+                    "text": "Schritt #5: Erstellen sie bei JulioBotPro einen freien Workspace, ohne vorinstallierte Plugins.",
                     "updated": 1635187084897
                 },
                 {
                     "language": "RU",
-                    "text": "Шаг № 5: Создайте в Superalgos чистое рабочее пространство без предустановленных плагинов.",
+                    "text": "Шаг № 5: Создайте в JulioBotPro чистое рабочее пространство без предустановленных плагинов.",
                     "updated": 1639595678796
                 },
                 {
                     "language": "TR",
-                    "text": "Adım #5: Superalgos'ta önceden kurulmuş eklentiler olmadan temiz bir çalışma alanı elde edin.",
+                    "text": "Adım #5: JulioBotPro'ta önceden kurulmuş eklentiler olmadan temiz bir çalışma alanı elde edin.",
                     "updated": 1645966426736
                 }
             ]

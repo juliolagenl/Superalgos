@@ -1,28 +1,28 @@
 {
     "type": "Community Building Programs",
     "definition": {
-        "text": "Superalgos thrives through contributions and collaboration. We designed the Community Building Programs to foster a community in which members are always ready to help and give back! The node may spawn the Referral Program, Support Program, and Mentorship Program nodes.",
+        "text": "JulioBotPro thrives through contributions and collaboration. We designed the Community Building Programs to foster a community in which members are always ready to help and give back! The node may spawn the Referral Program, Support Program, and Mentorship Program nodes.",
         "updated": 1630167175719,
         "translations": [
             {
                 "language": "ES",
-                "text": "Superalgos prospera a través de contribuciones y colaboración. Diseñamos el Community Building Programs para fomentar una comunidad en la que los miembros siempre estén dispuestos a ayudar y retribuir. El nodo puede generar los nodos Referral Program, Support Program, y Mentorship Program.",
+                "text": "JulioBotPro prospera a través de contribuciones y colaboración. Diseñamos el Community Building Programs para fomentar una comunidad en la que los miembros siempre estén dispuestos a ayudar y retribuir. El nodo puede generar los nodos Referral Program, Support Program, y Mentorship Program.",
                 "updated": 1630896389287,
                 "style": "Definition"
             },
             {
                 "language": "DE",
-                "text": "Superalgos gedeiht durch Beiträge und Zusammenarbeit. Wir haben die Community Building Programs entwickelt, um eine Gemeinschaft zu fördern, in der die Mitglieder immer bereit sind, zu helfen und etwas zurückzugeben! Der Knoten kann die Knoten Referral Program, Support Program und Mentorship Program hervorbringen.  ",
+                "text": "JulioBotPro gedeiht durch Beiträge und Zusammenarbeit. Wir haben die Community Building Programs entwickelt, um eine Gemeinschaft zu fördern, in der die Mitglieder immer bereit sind, zu helfen und etwas zurückzugeben! Der Knoten kann die Knoten Referral Program, Support Program und Mentorship Program hervorbringen.  ",
                 "updated": 1708628924452
             },
             {
                 "language": "RU",
-                "text": "Superalgos процветает благодаря вкладу и сотрудничеству. Мы разработали программы построения сообщества Community Building Programs, чтобы способствовать развитию сообщества, члены которого всегда готовы помочь и внести свой вклад! Узел может порождать узлы Referral Program, Support Program и Mentorship Program.",
+                "text": "JulioBotPro процветает благодаря вкладу и сотрудничеству. Мы разработали программы построения сообщества Community Building Programs, чтобы способствовать развитию сообщества, члены которого всегда готовы помочь и внести свой вклад! Узел может порождать узлы Referral Program, Support Program и Mentorship Program.",
                 "updated": 1638980684785
             },
             {
                 "language": "TR",
-                "text": "Superalgos, katkılar ve işbirliği yoluyla gelişir. Topluluk Oluşturma Programlarını, üyelerin her zaman yardım etmeye ve geri vermeye hazır olduğu bir topluluğu teşvik etmek için tasarladık! Bu Düğüm, Yönlendirme Programı ( Referral Program ) , Destek Programı (Support Program) ve Mentorluk Programı ( Mentorship Program ) düğümlerini oluşturabilir.",
+                "text": "JulioBotPro, katkılar ve işbirliği yoluyla gelişir. Topluluk Oluşturma Programlarını, üyelerin her zaman yardım etmeye ve geri vermeye hazır olduğu bir topluluğu teşvik etmek için tasarladık! Bu Düğüm, Yönlendirme Programı ( Referral Program ) , Destek Programı (Support Program) ve Mentorluk Programı ( Mentorship Program ) düğümlerini oluşturabilir.",
                 "updated": 1640035040189
             }
         ]
@@ -62,26 +62,26 @@
         },
         {
             "style": "Text",
-            "text": "Each of the Community Building Programs has an associated Rewards Pool and a Bonus Pool under the Governance Programs > Community Building Programs section of the Superalgos Pools hierarchy.",
+            "text": "Each of the Community Building Programs has an associated Rewards Pool and a Bonus Pool under the Governance Programs > Community Building Programs section of the JulioBotPro Pools hierarchy.",
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Cada programa del Community Building Programs tiene asociada una Rewards Pool y un Bonus Pool debajo de Governance Programs > Community Building Programs en la sección de la jerarquía de Superalgos Pools.",
+                    "text": "Cada programa del Community Building Programs tiene asociada una Rewards Pool y un Bonus Pool debajo de Governance Programs > Community Building Programs en la sección de la jerarquía de JulioBotPro Pools.",
                     "updated": 1633521703488
                 },
                 {
                     "language": "DE",
-                    "text": "Jedes der Community Building Programs hat einen zugehörigen Rewards Pool und einen Bonus Pool unter dem Abschnitt Governance Programs > Community Building Programs in der Superalgos Pools Hierarchie.",
+                    "text": "Jedes der Community Building Programs hat einen zugehörigen Rewards Pool und einen Bonus Pool unter dem Abschnitt Governance Programs > Community Building Programs in der JulioBotPro Pools Hierarchie.",
                     "updated": 1637590674330
                 },
                 {
                     "language": "RU",
-                    "text": "Каждая из программ Community Building Programs имеет связанный пул вознаграждений Rewards Pool и бонусный пул Bonus Pool в разделе Governance Programs > Community Building Programs иерархии пулов Superalgos.",
+                    "text": "Каждая из программ Community Building Programs имеет связанный пул вознаграждений Rewards Pool и бонусный пул Bonus Pool в разделе Governance Programs > Community Building Programs иерархии пулов JulioBotPro.",
                     "updated": 1638981148166
                 },
                 {
                     "language": "TR",
-                    "text": "Topluluk Oluşturma Programlarının (Community Building Programs) her birinin, Superalgos Havuzları (Superalgos Pools) hiyerarşisinin Yönetişim Programları Governance Programs) > Topluluk Oluşturma Programları bölümünde ilişkili bir Ödül Havuzu (Reward Pool) ve bir Bonus Havuzu (Bonus Pool) vardır.",
+                    "text": "Topluluk Oluşturma Programlarının (Community Building Programs) her birinin, JulioBotPro Havuzları (JulioBotPro Pools) hiyerarşisinin Yönetişim Programları Governance Programs) > Topluluk Oluşturma Programları bölümünde ilişkili bir Ödül Havuzu (Reward Pool) ve bir Bonus Havuzu (Bonus Pool) vardır.",
                     "updated": 1644482195393
                 }
             ]
@@ -223,27 +223,27 @@
         },
         {
             "style": "Callout",
-            "text": "For instance, Alice tells her friend Bob about Superalgos. When Bob eventually sets up his User Profile, he declares Alice as his referrer. This means that Alice gets 10% of the Referral Power that Bob drives to his User Referrer node. Then, Bob brings his friend Charly to Superalgos. Charly sets up his profile and declares Bob as his referrer. So now Bob gets 10% of the Referral Power that Charly drives to his User Referrer node. ",
+            "text": "For instance, Alice tells her friend Bob about JulioBotPro. When Bob eventually sets up his User Profile, he declares Alice as his referrer. This means that Alice gets 10% of the Referral Power that Bob drives to his User Referrer node. Then, Bob brings his friend Charly to JulioBotPro. Charly sets up his profile and declares Bob as his referrer. So now Bob gets 10% of the Referral Power that Charly drives to his User Referrer node. ",
             "updated": 1630683087674,
             "translations": [
                 {
                     "language": "ES",
-                    "text": "Por ejemplo, Alice le habla a su amigo Bob a cerca de Superalgos. Cuando Bob eventualmente programa su User Profile, declara que Alice es su referido. Esto significa que Alice obtiene un 10% del Referral Power que Bob dirige a su nodo User Referrer. Entonces, Bob trae a su amigo Charly a Superalgos. Charly configura su profile y declara a Bob como su referido. Entonces ahora Bob obtiene un 10% del Referral Power que Charly dirige a su nodo de User Referrer.",
+                    "text": "Por ejemplo, Alice le habla a su amigo Bob a cerca de JulioBotPro. Cuando Bob eventualmente programa su User Profile, declara que Alice es su referido. Esto significa que Alice obtiene un 10% del Referral Power que Bob dirige a su nodo User Referrer. Entonces, Bob trae a su amigo Charly a JulioBotPro. Charly configura su profile y declara a Bob como su referido. Entonces ahora Bob obtiene un 10% del Referral Power que Charly dirige a su nodo de User Referrer.",
                     "updated": 1633522898254
                 },
                 {
                     "language": "DE",
-                    "text": "Zum Beispiel erzählt Alice ihrem Freund Bob von Superalgos. Wenn Bob schließlich sein Benutzerprofil (User Profile) einrichtet, gibt er Alice als seinen Referrer an. Das bedeutet, dass Alice 10% der Referral Power erhält, die Bob zu seinem User Referrer Node treibt. Dann bringt Bob seinen Freund Charly zu Superalgos. Charly richtet sein Profil ein und gibt Bob als seinen Referrer an. Nun erhält Bob 10% der Referral Power, die Charly zu seinem User Referrer Node fährt.",
+                    "text": "Zum Beispiel erzählt Alice ihrem Freund Bob von JulioBotPro. Wenn Bob schließlich sein Benutzerprofil (User Profile) einrichtet, gibt er Alice als seinen Referrer an. Das bedeutet, dass Alice 10% der Referral Power erhält, die Bob zu seinem User Referrer Node treibt. Dann bringt Bob seinen Freund Charly zu JulioBotPro. Charly richtet sein Profil ein und gibt Bob als seinen Referrer an. Nun erhält Bob 10% der Referral Power, die Charly zu seinem User Referrer Node fährt.",
                     "updated": 1708376307087
                 },
                 {
                     "language": "RU",
-                    "text": "Например, Алиса рассказывает своему другу Бобу о Superalgos. Когда Боб в конечном итоге настраивает свой профиль пользователя, он объявляет Алису своим рефералом. Это означает, что Алиса получает 10% от реферального полномочия Referral Power, которую Боб передает своему узлу User Referrer. Затем Боб приводит своего друга Чарли в Superalgos. Чарли создает свой профиль и объявляет Боба своим рефералом. Итак, теперь Боб получает 10% реферального полномочия, которую Чарли направляет на его узел User Referrer.",
+                    "text": "Например, Алиса рассказывает своему другу Бобу о JulioBotPro. Когда Боб в конечном итоге настраивает свой профиль пользователя, он объявляет Алису своим рефералом. Это означает, что Алиса получает 10% от реферального полномочия Referral Power, которую Боб передает своему узлу User Referrer. Затем Боб приводит своего друга Чарли в JulioBotPro. Чарли создает свой профиль и объявляет Боба своим рефералом. Итак, теперь Боб получает 10% реферального полномочия, которую Чарли направляет на его узел User Referrer.",
                     "updated": 1638983297180
                 },
                 {
                     "language": "TR",
-                    "text": "Örneğin Alice, arkadaşı Bob'a'Superalgos'u anlatır. Bob Kullanıcı Profilini (User Profile) oluşturduğunda, Alice'i yönlendiren kişi olarak ilan eder. Bu, Alice'in, Bob'un Kullanıcı Yönlendiren (User Referrer) düğümüne yönlendirdiği Yönlendirme Gücünün %10'unu aldığı anlamına gelir. Ardından Bob, arkadaşı Charly'yi Superalgos'a getirir. Charly profilini oluşturur ve Bob'u yönlendiren kişi olarak ilan eder. Bob'ta, Charly'nin User Referrer düğümüne yönlendirdiği Yönlendirme Gücünün %10'unu alır. Charly, bir başka arkadaşına Superalgos'u anlatıp davet ettiğinde ise yine aynı süreç devam eder...",
+                    "text": "Örneğin Alice, arkadaşı Bob'a'JulioBotPro'u anlatır. Bob Kullanıcı Profilini (User Profile) oluşturduğunda, Alice'i yönlendiren kişi olarak ilan eder. Bu, Alice'in, Bob'un Kullanıcı Yönlendiren (User Referrer) düğümüne yönlendirdiği Yönlendirme Gücünün %10'unu aldığı anlamına gelir. Ardından Bob, arkadaşı Charly'yi JulioBotPro'a getirir. Charly profilini oluşturur ve Bob'u yönlendiren kişi olarak ilan eder. Bob'ta, Charly'nin User Referrer düğümüne yönlendirdiği Yönlendirme Gücünün %10'unu alır. Charly, bir başka arkadaşına JulioBotPro'u anlatıp davet ettiğinde ise yine aynı süreç devam eder...",
                     "updated": 1645083836645
                 }
             ]
